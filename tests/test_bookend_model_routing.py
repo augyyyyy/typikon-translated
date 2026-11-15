@@ -28,6 +28,26 @@ import run_small_pause_gate
 import autonomous_orchestrator
 
 
+@pytest.fixture(autouse=True)
+def _sandbox_epoch_pin(monkeypatch, tmp_path):
+    fake_pin = tmp_path / "EPOCH_PIN.json"
+    fake_pin.write_text(
+        json.dumps(
+            {
+                "spoke": "Translation",
+                "pinned_model_id": "gemini-4-hydrogen-high",
+                "subagent_model_parameter": "inherit",
+                "forbidden_subagent_models": ["flash", "flash_lite"],
+                "enforce_pre_invocation_pin": False,
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(orchestrator_state, "EPOCH_PIN_FILE", fake_pin)
+    return fake_pin
+
+
 def _sandbox_mon7_env(monkeypatch, tmp_path):
     fake_state_file = tmp_path / "ACTIVE_ORCHESTRATOR_STATE.json"
     fake_mon_state = tmp_path / "mon7_ws" / "orchestrator_state.json"
@@ -54,7 +74,7 @@ def _sandbox_mon7_env(monkeypatch, tmp_path):
 
 
 def test_phase_0_circuit_breaker_and_unlock(monkeypatch, tmp_path):
-    """Decision 1: New monuments start in PHASE_0_ARGON_PLANNING_LOCKED and block Cohort 1 until unlocked."""
+    """Decision 1 & 3: New monuments start in PHASE_0_ARGON_PLANNING_LOCKED (inherit) and toggle enforce_pre_invocation_pin on sprint unlock/pause."""
     _sandbox_mon7_env(monkeypatch, tmp_path)
 
     orchestrator_state.set_monument("1895_dmitrievsky_vol1")
@@ -62,21 +82,23 @@ def test_phase_0_circuit_breaker_and_unlock(monkeypatch, tmp_path):
     assert state["monument_id"] == "1895_dmitrievsky_vol1"
     assert state["routing_phase"] == "PHASE_0_ARGON_PLANNING"
     assert state["small_pause_gate_status"] == "PHASE_0_ARGON_PLANNING_LOCKED"
-    assert state["active_subagent_model"] == "flash"
+    assert state["active_subagent_model"] == "inherit"
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is False
 
     # Attempting to prepare Cohort 1 while in Phase 0 must raise PermissionError
     with pytest.raises(PermissionError, match="PHASE_0_ARGON_PLANNING_LOCKED"):
         autonomous_orchestrator.prepare_cohort(monument_id="1895_dmitrievsky_vol1", cohort_num=1)
 
-    # Unlocking Phase 1 transitions state to PHASE_1_FLASH_SPRINT
+    # Unlocking Phase 1 transitions state to PHASE_1_FLASH_SPRINT (Hydrogen Model='inherit') and enables enforce_pre_invocation_pin
     unlock_res = autonomous_orchestrator.unlock_flash_sprint(monument_id="1895_dmitrievsky_vol1")
     assert unlock_res["status"] == "PHASE_1_FLASH_SPRINT_UNLOCKED"
     assert unlock_res["routing_phase"] == "PHASE_1_FLASH_SPRINT"
-    assert unlock_res["active_subagent_model"] == "flash"
+    assert unlock_res["active_subagent_model"] == "inherit"
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is True
 
 
 def test_ephemeral_translator_and_strict_flash_lock(monkeypatch, tmp_path):
-    """Decision 2: Worker subagent uses lean 'ephemeral_translator' and strict Model='flash'."""
+    """Decision 2 & SME-01: Worker subagent uses lean 'ephemeral_translator' and strict Model='inherit' under Hydrogen."""
     _sandbox_mon7_env(monkeypatch, tmp_path)
 
     orchestrator_state.set_monument("1895_dmitrievsky_vol1")
@@ -89,7 +111,7 @@ def test_ephemeral_translator_and_strict_flash_lock(monkeypatch, tmp_path):
     manifest = autonomous_orchestrator.prepare_cohort(monument_id="1895_dmitrievsky_vol1", cohort_num=1)
     assert manifest["action"] == "INVOKE_SUBAGENT"
     assert manifest["subagent_type"] == "ephemeral_translator"
-    assert manifest["model"] == "flash"
+    assert manifest["model"] == "inherit"
 
     defn = manifest["define_subagent_if_missing"]
     assert defn["Name"] == "ephemeral_translator"
@@ -398,11 +420,13 @@ def test_phase_0_onboarding_prompt_and_defer_monument(monkeypatch, tmp_path):
     assert defer_res["status"] == "DEFERRED_TO_BACK_OF_QUEUE"
     assert defer_res["deferred_monument_id"] == "1629_kyiv_octoechos"
     assert defer_res["next_monument_id"] == "1630_lviv_octoechos"
-    assert "[/plan](slashCommand;plan) Orient on and prepare the Phase 0 implementation plan for Monument " in defer_res["onboarding_prompt"]
-    assert "[/grill-me](slashCommand;grill-me)" in defer_res["onboarding_prompt"]
+    assert defer_res["onboarding_prompt"].startswith(
+        "Orient on and prepare the Phase 0 implementation plan for Monument "
+    )
+    assert "/plan" not in defer_res["onboarding_prompt"]
+    assert "/grill-me" not in defer_res["onboarding_prompt"]
     assert "1630_lviv_octoechos" in defer_res["onboarding_prompt"]
     assert "implementation_plan.md" in defer_res["onboarding_prompt"]
-    assert not defer_res["onboarding_prompt"].startswith("/plan ")
 
     updated_reg = json.loads(fake_registry_file.read_text(encoding="utf-8"))
     keys = list(updated_reg["monuments"].keys())

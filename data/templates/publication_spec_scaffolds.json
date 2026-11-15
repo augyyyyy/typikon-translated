@@ -637,7 +637,7 @@
       "canonical_h1_instruction": "Emit H1 (`# ...`) at primary alphabetical letter headpieces (`# LETTER А`..`# LETTER ІЖИЦА`), Paterikon/Limonar Lives divisions (`# PART I`, `# DISCOURSE 1`), or scholarly monograph chapters (`# CHAPTER I`).",
       "allowed_h1_patterns": [
         "^#\\s+(?:THE\\s+)?(?:PREFACE|FOREWORD|TO\\s+THE\\s+READER|INTRODUCTION)",
-        "^#\\s+(?:THE\\s+)?(?:PART\\s+[IVXLCDM\\d]+|CHAPTER\\s+[IVXLCDM\\d]+|SECTION\\s+[IVXLCDM\\d]+|LETTER\\s+|ALPHABETICAL|NAMES\\s+AND|DISCOURSE|LIFE\\s+OF|PATERIKON|APPENDIX|INDEX|COLOPHON)"
+        "^#\\s+(?:THE\\s+)?(?:PART\\s+[IVXLCDM\\d]+|CHAPTER\\s+[IVXLCDM\\d]+|SECTION(?:\\s+[IVXLCDM\\d]+|:|\\b)|MONUMENTS\\s+OF|TYPIKA|ERRATA|LETTER\\s+|ALPHABETICAL|NAMES\\s+AND|DISCOURSE|LIFE\\s+OF|PATERIKON|APPENDIX|INDEX|COLOPHON)"
       ],
       "gate_policy": {
         "sgc02_min_ratio": 0.55,

@@ -19,16 +19,16 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 3 | `p6 (p6)` | p6 (p6), p12 (p12), p15 (p15) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 1 | `p8 (p8)` | p8 (p8) |
-| Tone 1 | `POD.T1.EXT_O_MARVELOUS_WONDER` | **O Marvelous Wonder** | 1 | `p9 (p9)` | p9 (p9) |
+| Tone 1 | `POD.T1.O_DIVNOE_CHUDO` | **O marvelous wonder** | 1 | `p9 (p9)` | p9 (p9) |
 | Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 1 | `p17 (p17)` | p17 (p17) |
-| Tone 2 | `POD.T2.EXT_O_HOUSE_OF` | **O House of Ephratha** | 6 | `p11 (p11)` | p11 (p11), p13 (p13), p15 (p15), p29 (p29) |
+| Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 6 | `p11 (p11)` | p11 (p11), p13 (p13), p15 (p15), p29 (p29) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 1 | `p16 (p16)` | p16 (p16) |
-| Tone 2 | `POD.T2.EXT_WITH_WHAT_CROWNS` | **With what crowns of praise** | 1 | `p29 (p29)` | p29 (p29) |
+| Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | 1 | `p29 (p29)` | p29 (p29) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 1 | `p7 (p7)` | p7 (p7) |
 | Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 2 | `p14 (p14)` | p14 (p14), p24 (p24) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 1 | `p22 (p22)` | p22 (p22) |
-| Tone 4 | `POD.T4.UDIVISIA_IOSIF` | **Joseph was amazed** | 1 | `p25 (p25)` | p25 (p25) |
-| Tone 4 | `POD.T4.SAME` | **The same (то́йже)** | 1 | `p25 (p25)` | p25 (p25) |
+| Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `p25 (p25)` | p25 (p25) |
+| Tone 4 | `POD.T4.MOISEI_RUTSE_RASPROSTER` | **Moses stretched forth his hands** | 1 | `p25 (p25)` | p25 (p25) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 1 | `p11 (p11)` | p11 (p11) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 1 | `p21 (p21)` | p21 (p21) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 3 | `p18 (p18)` | p18 (p18), p25 (p25) |
@@ -43,7 +43,7 @@
 | 1 | `p6` (p6) | T1 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Небным чином* | **Joy of the heavenly ranks** | "*Tone 1. Sticheron 1:*" |
 | 2 | `p7` (p7) | T3 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Красотѣ* | **Beholding the beauty of thy virginity** | "The pre-eternal and unoriginate God, Who assumed human nature, came..." |
 | 3 | `p8` (p8) | T1 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Камени знаменану* | **When the stone had been sealed** | "Eating the Lamb with Thy disciples according to the commandment..." |
-| 4 | `p9` (p9) | T1 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *О дивное чудо* | **O Marvelous Wonder** | "*Tone 1. Sticheron 1:*" |
+| 4 | `p9` (p9) | T1 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *О дивное чудо* | **O marvelous wonder** | "*Tone 1. Sticheron 1:*" |
 | 5 | `p11` (p11) | T2 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "At the Mystical Supper, Christ God gave unto the Apostles..." |
 | 6 | `p11` (p11) | T6 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Тридне́вно воскре́слъ есѝ* | **Having risen on the third day** | "Great and awesome is this Mystery, wherein God the Creator..." |
 | 7 | `p12` (p12) | T1 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Не́бнымъ чино́мъ* | **Joy of the heavenly ranks** | "Rejoice today, O Church of Christ, festively bowing down unto..." |
@@ -62,7 +62,7 @@
 | 20 | `p25` (p25) | T8 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having made thy heart a fair altar and ministered unbloody..." |
 | 21 | `p25` (p25) | T8 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Пове́лѣнное та́йнѡ* | **That which was commanded mystically** | "Having made thy heart a fair altar and ministered unbloody..." |
 | 22 | `p25` (p25) | T4 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Оу҆диви́сѧ І҆ѡ́сифъ* | **Joseph was amazed** | "Having made thy heart a fair altar and ministered unbloody..." |
-| 23 | `p25` (p25) | T4 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The same (то́йже)** | "*If it occur on Sunday, all the Sessional Hymns are..." |
+| 23 | `p25` (p25) | T4 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **Moses stretched forth his hands** | "*If it occur on Sunday, all the Sessional Hymns are..." |
 | 24 | `p25` (p25) | T8 | PART I: FESTAL OFFICES DECREED BY THE SYNOD OF ZAMOŚĆ — *Hymnographic Propers* | *Повеле́нное та́йно* | **That which was commanded mystically** | "*If it be not Sunday, the Hymns of Ascent, Tone..." |
 | 25 | `p29` (p29) | T2 | APPENDIX: MONTH OF DECEMBER — *Hymnographic Propers* | *Ки́ми похва́льными* | **With what crowns of praise** | "*Sticheron 1:*" |
 | 26 | `p29` (p29) | T2 | APPENDIX: MONTH OF DECEMBER — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "*Sticheron 1:*" |

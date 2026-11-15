@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1895_lviv_octoechos",
     "total_podoben_invocations": 193,
-    "distinct_model_families": 50,
+    "distinct_model_families": 48,
     "tones_represented": [
       1,
       2,
@@ -20,11 +20,12 @@
         "model_id": "POD.T1.NEBESNYKH_CHINOV",
         "tone": 1,
         "prescribed_model": "Joy of the heavenly ranks",
-        "total_invocations": 6,
+        "total_invocations": 7,
         "first_locus": "f. 2r (p4)",
         "attested_loci": [
           "f. 2r (p4)",
           "f. 31r (p33)",
+          "f. 46r (p48)",
           "f. 64r (p66)",
           "f. 65r (p67)",
           "f. 81r (p83)",
@@ -92,35 +93,16 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_JOY_OF_THE",
-        "tone": 1,
-        "prescribed_model": "Joy of the celestial ranks",
-        "total_invocations": 1,
-        "first_locus": "f. 46r (p48)",
-        "attested_loci": [
-          "f. 46r (p48)"
-        ]
-      },
-      {
-        "model_id": "POD.T3.EXT_THOU_WHO_DIDST",
-        "tone": 3,
-        "prescribed_model": "Thou Who didst adorn heaven with stars",
-        "total_invocations": 3,
+        "model_id": "POD.T2.NEBO_ZVEZDAMI",
+        "tone": 2,
+        "prescribed_model": "Having adorned heaven with stars",
+        "total_invocations": 4,
         "first_locus": "f. 95r (p97)",
         "attested_loci": [
           "f. 95r (p97)",
+          "f. 112r (p114)",
           "f. 1004r (p1006)",
           "f. 1006r (p1008)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.EXT_THE_SKY_WITH",
-        "tone": 1,
-        "prescribed_model": "The sky with stars",
-        "total_invocations": 1,
-        "first_locus": "f. 112r (p114)",
-        "attested_loci": [
-          "f. 112r (p114)"
         ]
       },
       {
@@ -176,7 +158,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_WE_HAVE_BECOME",
+        "model_id": "POD.T2.BOZHESTVENNAGO_BYKHOM",
         "tone": 2,
         "prescribed_model": "We have become partakers of the divine",
         "total_invocations": 1,
@@ -268,30 +250,14 @@
         "model_id": "POD.T4.ZVANNYI_SVYSHE",
         "tone": 4,
         "prescribed_model": "Being called from on high",
-        "total_invocations": 4,
+        "total_invocations": 5,
         "first_locus": "f. 379r (p381)",
         "attested_loci": [
           "f. 379r (p381)",
+          "f. 381r (p383)",
           "f. 420r (p422)",
           "f. 438r (p440)",
           "f. 470r (p472)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
-        "tone": 4,
-        "prescribed_model": "O most marvelous wonder",
-        "total_invocations": 8,
-        "first_locus": "f. 381r (p383)",
-        "attested_loci": [
-          "f. 381r (p383)",
-          "f. 862r (p864)",
-          "f. 889r (p891)",
-          "f. 890r (p892)",
-          "f. 904r (p906)",
-          "f. 905r (p907)",
-          "f. 954r (p956)",
-          "f. 988r (p990)"
         ]
       },
       {
@@ -318,7 +284,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 1,
@@ -341,20 +307,18 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 4,
+        "total_invocations": 2,
         "first_locus": "f. 404r (p406)",
         "attested_loci": [
           "f. 404r (p406)",
-          "f. 469r (p471)",
-          "f. 486r (p488)",
-          "f. 501r (p503)"
+          "f. 469r (p471)"
         ]
       },
       {
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 9,
+        "total_invocations": 11,
         "first_locus": "f. 404r (p406)",
         "attested_loci": [
           "f. 404r (p406)",
@@ -364,6 +328,8 @@
           "f. 453r (p455)",
           "f. 469r (p471)",
           "f. 485r (p487)",
+          "f. 486r (p488)",
+          "f. 501r (p503)",
           "f. 864r (p866)"
         ]
       },
@@ -479,19 +445,21 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_THE_HOPE",
+        "model_id": "POD.T6.UPOVANIE_MIRA",
         "tone": 6,
-        "prescribed_model": "The Hope",
-        "total_invocations": 1,
+        "prescribed_model": "The hope of the world",
+        "total_invocations": 3,
         "first_locus": "f. 656r (p658)",
         "attested_loci": [
-          "f. 656r (p658)"
+          "f. 656r (p658)",
+          "f. 685r (p687)",
+          "f. 734r (p736)"
         ]
       },
       {
-        "model_id": "POD.T6.EXT_DESPAIRED_OF_ON",
+        "model_id": "POD.T6.OTCHAYANNAYA",
         "tone": 6,
-        "prescribed_model": "Despaired of on account of her life",
+        "prescribed_model": "Despairing on account of her life",
         "total_invocations": 1,
         "first_locus": "f. 663r (p665)",
         "attested_loci": [
@@ -499,29 +467,13 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_O_HOPE_OF",
-        "tone": 6,
-        "prescribed_model": "O hope of the world",
-        "total_invocations": 2,
-        "first_locus": "f. 685r (p687)",
-        "attested_loci": [
-          "f. 685r (p687)",
-          "f. 734r (p736)"
-        ]
-      },
-      {
-        "model_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+        "model_id": "POD.T7.NERADIVSHE",
         "tone": 7,
-        "prescribed_model": "No longer are we forbidden",
-        "total_invocations": 7,
+        "prescribed_model": "Having disregarded temporal things",
+        "total_invocations": 2,
         "first_locus": "f. 745r (p747)",
         "attested_loci": [
           "f. 745r (p747)",
-          "f. 770r (p772)",
-          "f. 799r (p801)",
-          "f. 815r (p817)",
-          "f. 830r (p832)",
-          "f. 844r (p846)",
           "f. 859r (p861)"
         ]
       },
@@ -548,7 +500,7 @@
       {
         "model_id": "POD.T7.DNES_BDIT_IUDA",
         "tone": 7,
-        "prescribed_model": "Today Judas watches",
+        "prescribed_model": "Today Judas watcheth",
         "total_invocations": 4,
         "first_locus": "f. 769r (p771)",
         "attested_loci": [
@@ -556,6 +508,20 @@
           "f. 784r (p786)",
           "f. 800r (p802)",
           "f. 831r (p833)"
+        ]
+      },
+      {
+        "model_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+        "tone": 7,
+        "prescribed_model": "No longer are we forbidden",
+        "total_invocations": 5,
+        "first_locus": "f. 770r (p772)",
+        "attested_loci": [
+          "f. 770r (p772)",
+          "f. 799r (p801)",
+          "f. 815r (p817)",
+          "f. 830r (p832)",
+          "f. 844r (p846)"
         ]
       },
       {
@@ -568,6 +534,22 @@
           "f. 775r (p777)",
           "f. 789r (p791)",
           "f. 821r (p823)"
+        ]
+      },
+      {
+        "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
+        "tone": 8,
+        "prescribed_model": "O most marvelous wonder",
+        "total_invocations": 7,
+        "first_locus": "f. 862r (p864)",
+        "attested_loci": [
+          "f. 862r (p864)",
+          "f. 889r (p891)",
+          "f. 890r (p892)",
+          "f. 904r (p906)",
+          "f. 905r (p907)",
+          "f. 954r (p956)",
+          "f. 988r (p990)"
         ]
       },
       {
@@ -641,7 +623,7 @@
         ]
       },
       {
-        "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+        "model_id": "POD.T2.ZHENY_USLYSHITE",
         "tone": 2,
         "prescribed_model": "Give ear, ye women",
         "total_invocations": 3,
@@ -818,8 +800,8 @@
       "verbatim_1630_slavonic": "Нб҃ныхъ чинѡ́въ",
       "verbatim_slavonic_witness": "Нб҃ныхъ чинѡ́въ",
       "normalized_rubric": "*Tone 1, Podoben: \"Joy of the celestial ranks\" (Нб҃ныхъ чинѡ́въ):*",
-      "prescribed_model": "Joy of the celestial ranks",
-      "model_id": "POD.T1.EXT_JOY_OF_THE",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "Holier than all the holy powers, more honorable than all..."
     },
     {
@@ -978,7 +960,7 @@
     },
     {
       "index": 24,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 95r",
       "leaf": "p97",
       "office": "Thursday: The Holy Apostles and Saint Nicholas[^781]",
@@ -986,8 +968,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми оу҆краси́вый",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми оу҆краси́вый",
       "normalized_rubric": "*Tone 3, Podoben: \"Thou Who didst adorn heaven with stars\" (Не́бо ѕвѣзда́ми оу҆краси́вый):*",
-      "prescribed_model": "Thou Who didst adorn heaven with stars",
-      "model_id": "POD.T3.EXT_THOU_WHO_DIDST",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "Apostles of the Lord, who by the word drew up..."
     },
     {
@@ -1062,7 +1044,7 @@
     },
     {
       "index": 30,
-      "tone": 1,
+      "tone": 2,
       "locus": "f. 112r",
       "leaf": "p114",
       "office": "Friday: The Precious and Life-Giving Cross[^955]",
@@ -1070,8 +1052,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Tone 1, Podoben: \"The sky with stars\" (Не́бо ѕвѣзда́ми):*",
-      "prescribed_model": "The sky with stars",
-      "model_id": "POD.T1.EXT_THE_SKY_WITH",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "O Cross of my Christ, scepter and victory of rulers,..."
     },
     {
@@ -1393,7 +1375,7 @@
       "verbatim_slavonic_witness": "Бж҃твеннагѡ бы́хомъ",
       "normalized_rubric": "*Tone 2, Podoben: \"We have become partakers of the divine\" (Бж҃твеннагѡ бы́хомъ):*",
       "prescribed_model": "We have become partakers of the divine",
-      "model_id": "POD.T2.EXT_WE_HAVE_BECOME",
+      "model_id": "POD.T2.BOZHESTVENNAGO_BYKHOM",
       "governed_hymn_opening": "*Sessional Hymn:* Count me worthy of the divine entrance, O..."
     },
     {
@@ -1798,8 +1780,8 @@
       "verbatim_1630_slavonic": "Ѡ҆ пресла́внагѡ чꙋдесѐ",
       "verbatim_slavonic_witness": "Ѡ҆ пресла́внагѡ чꙋдесѐ",
       "normalized_rubric": "*Tone 4, Podoben: \"O most marvelous wonder\" (Ѡ҆ пресла́внагѡ чꙋдесѐ):*",
-      "prescribed_model": "O most marvelous wonder",
-      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
+      "prescribed_model": "Being called from on high",
+      "model_id": "POD.T4.ZVANNYI_SVYSHE",
       "governed_hymn_opening": "God Who is over all showed thee forth as a..."
     },
     {
@@ -1841,7 +1823,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́ся І҆ѡ́сифъ",
       "normalized_rubric": "*Tone 4, Podoben: \"Joseph was amazed\" (Оу҆диви́ся І҆ѡ́сифъ):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "By Thy voluntary counsel Thou didst endure the Cross, O..."
     },
     {
@@ -2106,8 +2088,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*[^4849]",
-      "prescribed_model": "Thou hast given a sign",
-      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "*Sticheron 1:* Zealous for the Passions of Christ, the Lover..."
     },
     {
@@ -2120,8 +2102,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "Thou hast given a sign",
-      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "Truly dread is the mystery of death! How is the..."
     },
     {
@@ -2526,8 +2508,8 @@
       "verbatim_1630_slavonic": "Оу҆пова́нїе",
       "verbatim_slavonic_witness": "Оу҆пова́нїе",
       "normalized_rubric": "*Tone 6, Podoben: \"The Hope\" (Оу҆пова́нїе):*[^6889]",
-      "prescribed_model": "The Hope",
-      "model_id": "POD.T6.EXT_THE_HOPE",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "*Sessional Hymn 1:* I shudder at the coming of Thy..."
     },
     {
@@ -2540,8 +2522,8 @@
       "verbatim_1630_slavonic": "Ѿча́ѧннаѧ житїѧ̀ ра́ди",
       "verbatim_slavonic_witness": "Ѿча́ѧннаѧ житїѧ̀ ра́ди",
       "normalized_rubric": "*Tone 6, Podoben: \"Despaired of on account of her life\" (Ѿча́ѧннаѧ житїѧ̀ ра́ди):*[^6992]",
-      "prescribed_model": "Despaired of on account of her life",
-      "model_id": "POD.T6.EXT_DESPAIRED_OF_ON",
+      "prescribed_model": "Despairing on account of her life",
+      "model_id": "POD.T6.OTCHAYANNAYA",
       "governed_hymn_opening": "*Sticheron 1:* Who will not weep for me, who have..."
     },
     {
@@ -2582,8 +2564,8 @@
       "verbatim_1630_slavonic": "Наде́жда мíра",
       "verbatim_slavonic_witness": "Наде́жда мíра",
       "normalized_rubric": "*Tone 6, Podoben: \"O hope of the world\" (Наде́жда мíра):*[^7233]",
-      "prescribed_model": "O hope of the world",
-      "model_id": "POD.T6.EXT_O_HOPE_OF",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "Seeing God hanging dead upon the Tree, Whom in the..."
     },
     {
@@ -2694,8 +2676,8 @@
       "verbatim_1630_slavonic": "Наде́жде мі́ра",
       "verbatim_slavonic_witness": "Наде́жде мі́ра",
       "normalized_rubric": "*Tone 6, Podoben: \"O hope of the world\" (Наде́жде мі́ра):*[^7823] O defense of those born of earth, protectress Mary, who didst bear in time the timeless Son and Word of God: entreat Him earnestly, as His Mother, with the martyrs, and prophets, and divine fasters, to save those who have departed.[^7824]",
-      "prescribed_model": "O hope of the world",
-      "model_id": "POD.T6.EXT_O_HOPE_OF",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "*Canon to the Holy Martyrs, Hierarchs, Venerables, and the Departed.*[^7825]"
     },
     {
@@ -2722,13 +2704,13 @@
       "verbatim_1630_slavonic": "Неради́вше ѡ҆ вре́менныхъ",
       "verbatim_slavonic_witness": "Неради́вше ѡ҆ вре́менныхъ",
       "normalized_rubric": "*Tone 7, Podoben: \"Having disregarded temporal things\" (Неради́вше ѡ҆ вре́менныхъ):*",
-      "prescribed_model": "No longer are we forbidden",
-      "model_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+      "prescribed_model": "Having disregarded temporal things",
+      "model_id": "POD.T7.NERADIVSHE",
       "governed_hymn_opening": "*Sticheron 1:* Thou wast the East of the noetic Sun,..."
     },
     {
       "index": 149,
-      "tone": 7,
+      "tone": 2,
       "locus": "f. 747r",
       "leaf": "p749",
       "office": "PART 07 — TONE 7: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS)",
@@ -2778,7 +2760,7 @@
       "verbatim_1630_slavonic": "Дне́сь бди́тъ І҆ꙋ́да",
       "verbatim_slavonic_witness": "Дне́сь бди́тъ І҆ꙋ́да",
       "normalized_rubric": "*Tone 7, Podoben: \"Today Judas watches\" (Дне́сь бди́тъ І҆ꙋ́да):*[^8258]",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "*Sticheron 1:* Lift up thine eyes, O my soul, and..."
     },
@@ -2820,7 +2802,7 @@
       "verbatim_1630_slavonic": "Дне́сь бди́тъ І҆ꙋ́да",
       "verbatim_slavonic_witness": "Дне́сь бди́тъ І҆ꙋ́да",
       "normalized_rubric": "*Tone 7, Podoben: \"Today Judas watches\" (Дне́сь бди́тъ І҆ꙋ́да):*[^8463]",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "*Sticheron 1:* O Master and all-merciful God, by whatever judgments..."
     },
@@ -2862,7 +2844,7 @@
       "verbatim_1630_slavonic": "Дне́сь бди́тъ І҆ꙋ́да",
       "verbatim_slavonic_witness": "Дне́сь бди́тъ І҆ꙋ́да",
       "normalized_rubric": "*Tone 7, Podoben: \"Today Judas watches\" (Дне́сь бди́тъ І҆ꙋ́да):*[^8683]",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "*Sticheron 1:* Seeing the Lamb stretched out upon the tree..."
     },
@@ -2918,7 +2900,7 @@
       "verbatim_1630_slavonic": "Дне́сь бди́тъ І҆ю́да",
       "verbatim_slavonic_witness": "Дне́сь бди́тъ І҆ю́да",
       "normalized_rubric": "*Tone 7, Podoben: \"Today Judas watches\" (Дне́сь бди́тъ І҆ю́да):*[^9083]",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "*Sticheron 1:* Seeing the Lamb outstretched upon the Tree between..."
     },
@@ -2946,8 +2928,8 @@
       "verbatim_1630_slavonic": "Неради́вше",
       "verbatim_slavonic_witness": "Неради́вше",
       "normalized_rubric": "*At the Aposticha, Stichera to the Departed. Tone 7, Podoben: \"Having disregarded temporal things\" (Неради́вше):*[^9471]",
-      "prescribed_model": "No longer are we forbidden",
-      "model_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+      "prescribed_model": "Having disregarded temporal things",
+      "model_id": "POD.T7.NERADIVSHE",
       "governed_hymn_opening": "*Sticheron 1:* Put to death wast Thou seen upon the..."
     },
     {
@@ -3297,12 +3279,12 @@
       "verbatim_slavonic_witness": "Жены̀ оу҆слы́шите",
       "normalized_rubric": "*Tone 2, Podoben: \"Give ear, ye women\" (Жены̀ оу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Archangels and Angels, Principalities and Dominions, Powers and Authorities, Thrones..."
     },
     {
       "index": 190,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 1004r",
       "leaf": "p1006",
       "office": "EXAPOSTILARIA AND EVANGELICAL STICHERA",
@@ -3310,8 +3292,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Tone 3, Podoben: \"Thou Who didst adorn heaven with stars\" (Не́бо ѕвѣзда́ми):*",
-      "prescribed_model": "Thou Who didst adorn heaven with stars",
-      "model_id": "POD.T3.EXT_THOU_WHO_DIDST",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "Thou Who didst adorn heaven with stars as God, and..."
     },
     {
@@ -3325,7 +3307,7 @@
       "verbatim_slavonic_witness": "Жены̀ оу҆слы́шите",
       "normalized_rubric": "*Tone 2, Podoben: \"Give ear, ye women\" (Жены̀ оу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "An invincible weapon and confirmation of faith, the divine Cross..."
     },
     {
@@ -3339,12 +3321,12 @@
       "verbatim_slavonic_witness": "Жены̀ оу҆слы́шите",
       "normalized_rubric": "*Tone 2, Podoben: \"Give ear, ye women\" (Жены̀ оу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Having run into all under the sun, ye truly preached..."
     },
     {
       "index": 193,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 1006r",
       "leaf": "p1008",
       "office": "EXAPOSTILARIA AND EVANGELICAL STICHERA",
@@ -3352,8 +3334,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Tone 3, Podoben: \"Thou Who didst adorn heaven with stars\" (Не́бо ѕвѣзда́ми):*",
-      "prescribed_model": "Thou Who didst adorn heaven with stars",
-      "model_id": "POD.T3.EXT_THOU_WHO_DIDST",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "O holy Twelve, glory of the Apostles: with honorable Nicholas..."
     }
   ]

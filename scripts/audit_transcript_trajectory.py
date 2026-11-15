@@ -149,16 +149,29 @@ def discover_cohort_subagent_transcript(
     except OSError:
         return None
 
-    # Inspect most recent transcripts first (bounded to top 300 recent sessions to cover multi-monument parallel runs)
+    # Filter transcript candidates by monument_id BEFORE applying the 300-session inspection cap
     candidates.sort(key=lambda item: item[0], reverse=True)
+    monument_candidates: List[Tuple[float, Path]] = []
+    mon_low = monument_id.lower()
+    for mtime, t_path in candidates:
+        try:
+            with open(t_path, "r", encoding="utf-8", errors="ignore") as tf:
+                line0_low = tf.readline().lower()
+        except OSError:
+            continue
+        if mon_low in line0_low:
+            monument_candidates.append((mtime, t_path))
+            if len(monument_candidates) >= 300:
+                break
+
     fallback_match: Optional[Path] = None
-    for _mtime, t_path in candidates[:300]:
+    for _mtime, t_path in monument_candidates:
         try:
             text_low = t_path.read_text(encoding="utf-8", errors="ignore").lower()
         except OSError:
             continue
 
-        if monument_id.lower() not in text_low:
+        if mon_low not in text_low:
             continue
 
         # Check if this is a worker subagent session (exclude USER_EXPLICIT parent chats and adversarial review / compacted envelopes)
@@ -409,15 +422,18 @@ def build_monument_process_autopsy(
     ws: Path,
     total_pages: int,
     brain_dir: Optional[Path] = None,
+    write_artifacts: bool = True,
 ) -> Dict[str, Any]:
     """
     Vector 12 Monument-Level Process, Hallucination & Trajectory Autopsy Builder:
     Synthesizes cohort Small Pause reports, Argon Queue resolution telemetry,
     Vector 5C orthographic integrity, and Vector 7/11/12 trajectory health into
     Audit_Reports/process_autopsy_report.json with a 0-100 Composite PHI score.
+    When write_artifacts=False, runs 100% read-only without mutating Audit_Reports/*.json.
     """
     audit_dir = ws / "Audit_Reports"
-    audit_dir.mkdir(parents=True, exist_ok=True)
+    if write_artifacts:
+        audit_dir.mkdir(parents=True, exist_ok=True)
 
     cohort_reports = sorted(audit_dir.glob("cohort*_small_pause_report.json"))
     cohorts_analyzed = len(cohort_reports)
@@ -486,7 +502,7 @@ def build_monument_process_autopsy(
                 gates["subagent_trajectory"] = traj_data
                 rep_modified = True
 
-        if rep_modified:
+        if rep_modified and write_artifacts:
             try:
                 rep_path.write_text(json.dumps(rep, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
             except OSError:
@@ -543,7 +559,8 @@ def build_monument_process_autopsy(
                     aq_live["info_telemetry_leaves"] = len(info_aq)
                     aq_live["unresolved_quarantines"] = len(quar_aq)
                     total_argon_items = len(sorted_aq)
-                    argon_q_path.write_text(json.dumps(aq_live, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
+                    if write_artifacts:
+                        argon_q_path.write_text(json.dumps(aq_live, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
             except (OSError, json.JSONDecodeError, ValueError):
                 pass
 
@@ -621,13 +638,14 @@ def build_monument_process_autopsy(
     }
 
     out_path = audit_dir / "process_autopsy_report.json"
-    try:
-        out_path.write_text(
-            json.dumps(autopsy_report, indent=2, ensure_ascii=False) + "\n",
-            encoding="utf-8",
-            newline="\n",
-        )
-    except OSError:
-        pass
+    if write_artifacts:
+        try:
+            out_path.write_text(
+                json.dumps(autopsy_report, indent=2, ensure_ascii=False) + "\n",
+                encoding="utf-8",
+                newline="\n",
+            )
+        except OSError:
+            pass
 
     return autopsy_report

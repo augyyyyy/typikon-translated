@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1491_krakow_fiol_octoechos`
 - **Total Physical Podoben Invocations**: `43`
-- **Distinct Model Families Prescribed**: `31` across Tones 1–8
+- **Distinct Model Families Prescribed**: `27` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -18,34 +18,30 @@
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 1 | `p32 (p32)` | p32 (p32) |
-| Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 2 | `p58 (p58)` | p58 (p58), p228 (p228) |
+| Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 4 | `p239 (p239)` | p239 (p239), p270 (p270), p287 (p287), p301 (p301) |
+| Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 3 | `p58 (p58)` | p58 (p58), p228 (p228), p229 (p229) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 1 | `p38 (p38)` | p38 (p38) |
-| Tone 2 | `POD.T2.SAME` | **The same (то́йже)** | 1 | `p229 (p229)` | p229 (p229) |
-| Tone 3 | `POD.EXAP.ZHENY_USLYSHITE` | **Give ear, ye women** | 4 | `p239 (p239)` | p239 (p239), p270 (p270), p287 (p287), p301 (p301) |
+| Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | 1 | `p290 (p290)` | p290 (p290) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 2 | `p64 (p64)` | p64 (p64), p69 (p69) |
-| Tone 3 | `POD.T3.EXT_EVERY_NATURE_BENDS` | **Every nature bends the knee** | 1 | `p71 (p71)` | p71 (p71) |
+| Tone 3 | `POD.T3.VSYAKO_ESTESTVO` | **Every nature bends the knee** | 1 | `p71 (p71)` | p71 (p71) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `p236 (p236)` | p236 (p236) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 1 | `p243 (p243)` | p243 (p243) |
-| Tone 3 | `POD.T3.EXT_AN_INVINCIBLE_WEAPON` | **An Invincible Weapon** | 1 | `p256 (p256)` | p256 (p256) |
-| Tone 3 | `POD.T3.EXT_STANDING_BY_THE` | **Standing by the Cross** | 1 | `p256 (p256)` | p256 (p256) |
+| Tone 3 | `POD.T3.ORUZHIE_NEPOBEDIMOE` | **An invincible weapon** | 1 | `p256 (p256)` | p256 (p256) |
+| Tone 3 | `POD.T3.PREDSTOYASHCHI_U_KRESTA` | **Standing by the Cross** | 1 | `p256 (p256)` | p256 (p256) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 2 | `p93 (p93)` | p93 (p93), p283 (p283) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 2 | `p258 (p258)` | p258 (p258), p259 (p259) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 1 | `p91 (p91)` | p91 (p91) |
-| Tone 4 | `POD.T4.UDIVISIA_IOSIF` | **Joseph was amazed** | 1 | `p96 (p96)` | p96 (p96) |
-| Tone 4 | `POD.T4.DAZHD_NAM` | **Give us, O Lord** | 1 | `p111 (p111)` | p111 (p111) |
-| Tone 4 | `POD.T4.EXT_AS_NOBLE_AMONG` | **As noble among the martyrs** | 1 | `p112 (p112)` | p112 (p112) |
-| Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 2 | `p118 (p118)` | p118 (p118), p119 (p119) |
-| Tone 5 | `POD.T5.SAME` | **The same (то́йже)** | 1 | `p137 (p137)` | p137 (p137) |
-| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 3 | `p162 (p162)` | p162 (p162), p273 (p273), p274 (p274) |
-| Tone 6 | `POD.T6.SAME` | **The same (то́йже)** | 2 | `p162 (p162)` | p162 (p162), p274 (p274) |
+| Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `p96 (p96)` | p96 (p96) |
+| Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | 1 | `p111 (p111)` | p111 (p111) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 1 | `p112 (p112)` | p112 (p112) |
+| Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 3 | `p118 (p118)` | p118 (p118), p119 (p119), p137 (p137) |
+| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 3 | `p273 (p273)` | p273 (p273), p274 (p274) |
+| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 2 | `p162 (p162)` | p162 (p162) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 1 | `p143 (p143)` | p143 (p143) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `p145 (p145)` | p145 (p145) |
-| Tone 7 | `POD.T7.EXT_NO_LONGER_AM` | **No longer am I hindered** | 1 | `p187 (p187)` | p187 (p187) |
-| Tone 7 | `POD.T7.SAME` | **The same (то́йже)** | 1 | `p187 (p187)` | p187 (p187) |
+| Tone 7 | `POD.T7.NE_KTOMU_VOZBRANENI` | **No longer are we forbidden** | 2 | `p187 (p187)` | p187 (p187) |
+| Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 2 | `p213 (p213)` | p213 (p213), p214 (p214) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 2 | `p289 (p289)` | p289 (p289) |
-| Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 1 | `p213 (p213)` | p213 (p213) |
-| Tone 8 | `POD.T8.SAME` | **The same (то́йже)** | 1 | `p214 (p214)` | p214 (p214) |
-| Tone 8 | `POD.T8.EXT_WITH_WHAT_CROWNS` | **With what crowns of praise** | 1 | `p290 (p290)` | p290 (p290) |
 | Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p291 (p291)` | p291 (p291) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 1 | `p293 (p293)` | p293 (p293) |
 
@@ -64,40 +60,40 @@
 | 7 | `p91` (p91) | T4 | SUNDAY MIDNIGHT OFFICE (TONE 4) — *Hymnographic Propers* | *Скоро предвари* | **Speedily anticipate** | "By a single nod and by the most pure counsel..." |
 | 8 | `p93` (p93) | T4 | SUNDAY MIDNIGHT OFFICE (TONE 4) — *Hymnographic Propers* | *Вознесыйся* | **Thou Who wast lifted up upon the Cross** | "Incomprehensible God and unapproachable, one God by nature: O Father,..." |
 | 9 | `p96` (p96) | T4 | SUNDAY MATINS (TONE 4) — *Hymnographic Propers* | *Удивися Иосиф* | **Joseph was amazed** | "Joseph marveled, seeing that which was beyond nature; he considered..." |
-| 10 | `p111` (p111) | T4 | SUNDAY EVENING VESPERS (TONE 4) — *Hymnographic Propers* | *Даждь нам* | **Give us, O Lord** | "*Troparion:* I have sinned, O Lover of mankind, according to..." |
-| 11 | `p112` (p112) | T4 | SUNDAY EVENING VESPERS (TONE 4) — *Hymnographic Propers* | *Ꙗко добля въ мученицѣхъ* | **As noble among the martyrs** | "*Troparion:* Receptive habitations of divine brightness and all-radiant vessels hast..." |
+| 10 | `p111` (p111) | T4 | SUNDAY EVENING VESPERS (TONE 4) — *Hymnographic Propers* | *Даждь нам* | **Grant me clouds of tears** | "*Troparion:* I have sinned, O Lover of mankind, according to..." |
+| 11 | `p112` (p112) | T4 | SUNDAY EVENING VESPERS (TONE 4) — *Hymnographic Propers* | *Ꙗко добля въ мученицѣхъ* | **As one valiant among martyrs** | "*Troparion:* Receptive habitations of divine brightness and all-radiant vessels hast..." |
 | 12 | `p118` (p118) | T5 | SUNDAY MIDNIGHT OFFICE (TONE 5) — *Hymnographic Propers* | *Собезначальное* | **The Word co-unoriginate** | "*Theotokion:* O Virgin Theotokos, thou hast given birth unto One..." |
 | 13 | `p119` (p119) | T5 | SUNDAY MIDNIGHT OFFICE (TONE 5) — *Hymnographic Propers* | *Собезначальное* | **The Word co-unoriginate** | "*Troparion:* Have mercy on me, O my Savior, have mercy..." |
-| 14 | `p137` (p137) | T5 | SUNDAY EVENING VESPERS (TONE 5) — *Hymnographic Propers* | *то́йже* | **The same (то́йже)** | "*Sticheron 4:* Enlightened by the radiant rays of Light, the..." |
+| 14 | `p137` (p137) | T5 | SUNDAY EVENING VESPERS (TONE 5) — *Hymnographic Propers* | *то́йже* | **The Word co-unoriginate** | "*Sticheron 4:* Enlightened by the radiant rays of Light, the..." |
 | 15 | `p143` (p143) | T6 | SUNDAY MIDNIGHT OFFICE (TONE 6) — *Hymnographic Propers* | *Ангельскыя силы* | **The Angelic Powers** | "*Glory... Both now... Theotokion:* O pure Virgin, look down from..." |
 | 16 | `p145` (p145) | T6 | SUNDAY MIDNIGHT OFFICE (TONE 6) — *Hymnographic Propers* | *Иже о нас съвръшив* | **Fulfilling the dispensation for our sake** | "*Glory... Both now... Theotokion:* O Virgin, look upon us, O..." |
-| 17 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Всѐ упова́нїе* | **Having laid aside all earthly hope** | "*Sticheron 1:* I have sinned, O Lover of mankind; I..." |
-| 18 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The same (то́йже)** | "*Sticheron 1:* Most radiant ranks, ineffable servants of the Godhead,..." |
-| 19 | `p187` (p187) | T7 | SUNDAY EVENING VESPERS (TONE 7) — *Hymnographic Propers* | *Оуже не възбранни* | **No longer am I hindered** | "*Sticheron 1:* Me who sin all the day long and..." |
-| 20 | `p187` (p187) | T7 | SUNDAY EVENING VESPERS (TONE 7) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The same (то́йже)** | "*Sticheron 1:* A flaming fire Thine Angels, O Lord; Thou..." |
+| 17 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Всѐ упова́нїе* | **The hope of the world** | "*Sticheron 1:* I have sinned, O Lover of mankind; I..." |
+| 18 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The hope of the world** | "*Sticheron 1:* Most radiant ranks, ineffable servants of the Godhead,..." |
+| 19 | `p187` (p187) | T7 | SUNDAY EVENING VESPERS (TONE 7) — *Hymnographic Propers* | *Оуже не възбранни* | **No longer are we forbidden** | "*Sticheron 1:* Me who sin all the day long and..." |
+| 20 | `p187` (p187) | T7 | SUNDAY EVENING VESPERS (TONE 7) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **No longer are we forbidden** | "*Sticheron 1:* A flaming fire Thine Angels, O Lord; Thou..." |
 | 21 | `p213` (p213) | T8 | WEEKDAY OFFICES OF THE OCTOECHOS (MONDAY THROUGH SATURDAY) — *Hymnographic Propers* | *Господи аще на судищи* | **O Lord, though Thou didst stand before the tribunal** | "*Sticheron 1:* O good Shepherd, Who didst lay down Thy..." |
-| 22 | `p214` (p214) | T8 | WEEKDAY OFFICES OF THE OCTOECHOS (MONDAY THROUGH SATURDAY) — *Hymnographic Propers* | *то́йже* | **The same (то́йже)** | "*Sticheron 1:* Lord, the bodiless choirs unceasingly glorify Thee, delighting..." |
+| 22 | `p214` (p214) | T8 | WEEKDAY OFFICES OF THE OCTOECHOS (MONDAY THROUGH SATURDAY) — *Hymnographic Propers* | *то́йже* | **O Lord, though Thou didst stand before the tribunal** | "*Sticheron 1:* Lord, the bodiless choirs unceasingly glorify Thee, delighting..." |
 | 23 | `p228` (p228) | T2 | MONDAY EVENING VESPERS (FOR TUESDAY) — *Hymnographic Propers* | *Егда от древа* | **When from the Tree** | "*Sticheron 1:* Lament bitterly, O my soul, and repent of..." |
-| 24 | `p229` (p229) | T2 | MONDAY EVENING VESPERS (FOR TUESDAY) — *Hymnographic Propers* | *то́йже* | **The same (то́йже)** | "*Sticheron 1:* A morning ray running before the sun, thou..." |
+| 24 | `p229` (p229) | T2 | MONDAY EVENING VESPERS (FOR TUESDAY) — *Hymnographic Propers* | *то́йже* | **When from the Tree** | "*Sticheron 1:* A morning ray running before the sun, thou..." |
 | 25 | `p236` (p236) | T3 | MONDAY EVENING VESPERS (FOR TUESDAY) — *Hymnographic Propers* | *Дѣва днесь* | **Today the Virgin** | "the prophets proclaimed, upon Him in the Jordan he laid..." |
-| 26 | `p239` (p239) | T3 | MONDAY EVENING VESPERS (FOR TUESDAY) — *Hymnographic Propers* | *Женъ оуслыши* | **Give ear, ye women** | "*Theotokion:* All the prophets proclaimed thee, O Virgin: one called..." |
+| 26 | `p239` (p239) | T2 | MONDAY EVENING VESPERS (FOR TUESDAY) — *Hymnographic Propers* | *Женъ оуслыши* | **Give ear, ye women** | "*Theotokion:* All the prophets proclaimed thee, O Virgin: one called..." |
 | 27 | `p243` (p243) | T3 | MONDAY EVENING VESPERS (FOR TUESDAY) — *Hymnographic Propers* | *Великя креста Твоего* | **Great is the power of Thy Cross, O Lord** | "*Sticheron 1:* Knowing thy great mercy, O Sovereign Lady, with..." |
-| 28 | `p256` (p256) | T3 | WEDNESDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS — *Hymnographic Propers* | *Оружіе непобѣдимое* | **An Invincible Weapon** | "*Aposticha Stichera of the Cross, Tone 3:*" |
+| 28 | `p256` (p256) | T3 | WEDNESDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS — *Hymnographic Propers* | *Оружіе непобѣдимое* | **An invincible weapon** | "*Aposticha Stichera of the Cross, Tone 3:*" |
 | 29 | `p256` (p256) | T3 | WEDNESDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS — *Hymnographic Propers* | *Предстоящи у креста* | **Standing by the Cross** | "*Aposticha Stichera of the Cross, Tone 3:*" |
 | 30 | `p258` (p258) | T4 | WEDNESDAY EVENING VESPERS (FOR THURSDAY) — *Hymnographic Propers* | *Званный свыше* | **Being called from on high** | "*Sticheron 1 (Apostle Peter):* Named mighty for the Kingdom, the..." |
 | 31 | `p259` (p259) | T4 | WEDNESDAY EVENING VESPERS (FOR THURSDAY) — *Hymnographic Propers* | *Званный свыше* | **Being called from on high** | "*Sticheron 1 (Saint Nicholas):* O Father Nicholas, the shrine of..." |
 | 32 | `p270` (p270) | T2 | WEDNESDAY EVENING VESPERS (FOR THURSDAY) — *Hymnographic Propers* | *Жены услышите* | **Give ear, ye women** | "Peter and Paul, Andrew and James, Bartholomew and Matthew, James..." |
 | 33 | `p273` (p273) | T6 | THURSDAY EVENING VESPERS (FOR FRIDAY) — *Hymnographic Propers* | *Все оупованіе·* | **Having laid aside all earthly hope** | "*Tone 6.*" |
 | 34 | `p274` (p274) | T6 | THURSDAY EVENING VESPERS (FOR FRIDAY) — *Hymnographic Propers* | *Все оупованіе·* | **Having laid aside all earthly hope** | "...whereby corruption was abolished and brought to naught, and the..." |
-| 35 | `p274` (p274) | T6 | THURSDAY EVENING VESPERS (FOR FRIDAY) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The same (то́йже)** | "*Sticheron 1 (Theotokos):* Burdened with transgressions and tempest-tossed by thoughts,..." |
+| 35 | `p274` (p274) | T6 | THURSDAY EVENING VESPERS (FOR FRIDAY) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **Having laid aside all earthly hope** | "*Sticheron 1 (Theotokos):* Burdened with transgressions and tempest-tossed by thoughts,..." |
 | 36 | `p283` (p283) | T4 | FRIDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS — *Hymnographic Propers* | *Вознесыйся на Крестъ* | **Thou Who wast lifted up upon the Cross** | "*Ode 7. Heirmos:*" |
-| 37 | `p287` (p287) | T4 | FRIDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS — *Hymnographic Propers* | *Жены услышите* | **Give ear, ye women** | "*Stavrotheotokion:* Beholding Thee nailed upon the Cross, the All-pure One,..." |
+| 37 | `p287` (p287) | T2 | FRIDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS — *Hymnographic Propers* | *Жены услышите* | **Give ear, ye women** | "*Stavrotheotokion:* Beholding Thee nailed upon the Cross, the All-pure One,..." |
 | 38 | `p289` (p289) | T8 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *О преславное чудо* | **O most marvelous wonder** | "*Tone 8.*" |
 | 39 | `p289` (p289) | T8 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *О преславное чудо* | **O most marvelous wonder** | "*Sticheron 2:* Despise me not, wretched one, lying in passions..." |
-| 40 | `p290` (p290) | T8 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *Кыими похвальными вѣнцы* | **With what crowns of praise** | "*Other Stichera to the Monastics and Hierarchs, of the same..." |
+| 40 | `p290` (p290) | T2 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *Кыими похвальными вѣнцы* | **With what crowns of praise** | "*Other Stichera to the Monastics and Hierarchs, of the same..." |
 | 41 | `p291` (p291) | T8 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *Мученицы Господни* | **Martyrs of the Lord** | "...and every infirmity ye heal; and now pray that our..." |
 | 42 | `p293` (p293) | T8 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *Повеленное тайно* | **That which was commanded mystically** | "*On Saturday, Canon to the Prophets, Apostles, Martyrs, and Venerable..." |
-| 43 | `p301` (p301) | T8 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *Жены услышите* | **Give ear, ye women** | "*Troparion (All Saints):* Glorious Prophets, sovereign Apostles, righteous Patriarchs, solitary..." |
+| 43 | `p301` (p301) | T2 | FRIDAY EVENING VESPERS (FOR SATURDAY) — *Hymnographic Propers* | *Жены услышите* | **Give ear, ye women** | "*Troparion (All Saints):* Glorious Prophets, sovereign Apostles, righteous Patriarchs, solitary..." |
 
 ---
 

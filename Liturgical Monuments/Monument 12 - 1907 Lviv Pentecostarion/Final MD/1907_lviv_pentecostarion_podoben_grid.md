@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1907_lviv_pentecostarion`
 - **Total Physical Podoben Invocations**: `260`
-- **Distinct Model Families Prescribed**: `46` across Tones 1–8
+- **Distinct Model Families Prescribed**: `39` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -17,52 +17,45 @@
 
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 20 | `f. 40r (p45)` | f. 40r (p45), f. 62r (p67), f. 76r (p81), f. 166r (p171), f. 242r (p247) (+10 more) |
+| Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 19 | `f. 40r (p45)` | f. 40r (p45), f. 62r (p67), f. 76r (p81), f. 166r (p171), f. 242r (p247) (+9 more) |
+| Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 13 | `f. 14r (p19)` | f. 14r (p19), f. 29r (p34), f. 241r (p246), f. 256r (p261), f. 266r (p271) (+7 more) |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 13 | `f. 237r (p242)` | f. 237r (p242), f. 269r (p274), f. 378r (p383), f. 407r (p412), f. 462r (p467) (+8 more) |
-| Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 12 | `f. 14r (p19)` | f. 14r (p19), f. 29r (p34), f. 241r (p246), f. 256r (p261), f. 266r (p271) (+6 more) |
-| Tone 1 | `POD.T4.UDIVISIA_IOSIF` | **Joseph was amazed** | 9 | `f. 16r (p21)` | f. 16r (p21), f. 28r (p33), f. 52r (p57), f. 61r (p66), f. 389r (p394) (+3 more) |
 | Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 7 | `f. 246r (p251)` | f. 246r (p251), f. 248r (p253), f. 260r (p265), f. 277r (p282), f. 582r (p587) (+2 more) |
-| Tone 1 | `POD.T1.EXT_THE_ANGELIC_CHOIR` | **The angelic choir** | 1 | `f. 59r (p64)` | f. 59r (p64) |
-| Tone 1 | `POD.T1.EXT_THOU_WHO_DIDST` | **Thou Who didst adorn heaven with stars** | 1 | `f. 246r (p251)` | f. 246r (p251) |
-| Tone 1 | `POD.T1.EXT_O_MARVELOUS_WONDER` | **O marvelous wonder** | 1 | `f. 626r (p631)` | f. 626r (p631) |
-| Tone 2 | `POD.T2.EXT_O_HOUSE_OF` | **O House of Ephratha** | 30 | `f. 23r (p28)` | f. 23r (p28), f. 238r (p243), f. 252r (p257), f. 257r (p262), f. 262r (p267) (+22 more) |
+| Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 1 | `f. 59r (p64)` | f. 59r (p64) |
+| Tone 1 | `POD.T1.O_DIVNOE_CHUDO` | **O marvelous wonder** | 1 | `f. 626r (p631)` | f. 626r (p631) |
+| Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 31 | `f. 23r (p28)` | f. 23r (p28), f. 238r (p243), f. 252r (p257), f. 257r (p262), f. 262r (p267) (+23 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 13 | `f. 139r (p144)` | f. 139r (p144), f. 264r (p269), f. 282r (p287), f. 303r (p308), f. 306r (p311) (+8 more) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 9 | `f. 18r (p23)` | f. 18r (p23), f. 53r (p58), f. 77r (p82), f. 290r (p295), f. 300r (p305) (+4 more) |
+| Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 6 | `f. 342r (p347)` | f. 342r (p347), f. 399r (p404), f. 441r (p446), f. 507r (p512), f. 612r (p617) |
+| Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 4 | `f. 246r (p251)` | f. 246r (p251), f. 367r (p372), f. 537r (p542), f. 551r (p556) |
 | Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 2 | `f. 50r (p55)` | f. 50r (p55), f. 310r (p315) |
-| Tone 2 | `POD.T2.EXT_MOST_BLESSED_ART` | **Most blessed art thou** | 1 | `f. 315r (p320)` | f. 315r (p320) |
-| Tone 2 | `POD.T2.EXT_UNTO_THE_MYRRHBEARING` | **Unto the Myrrh-bearing women** | 1 | `f. 326r (p331)` | f. 326r (p331) |
-| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 9 | `f. 61r (p66)` | f. 61r (p66), f. 334r (p339), f. 346r (p351), f. 351r (p356), f. 370r (p375) (+4 more) |
-| Tone 3 | `POD.EXAP.ZHENY_USLYSHITE` | **Give ear, ye women** | 6 | `f. 342r (p347)` | f. 342r (p347), f. 399r (p404), f. 441r (p446), f. 507r (p512), f. 612r (p617) |
+| Tone 2 | `POD.T2.PREBLAGOSLOVENNA_ESI` | **Most blessed art thou** | 1 | `f. 315r (p320)` | f. 315r (p320) |
+| Tone 2 | `POD.T2.MIRONOSITSAM_ZHENAM` | **Unto the Myrrh-bearing women** | 1 | `f. 326r (p331)` | f. 326r (p331) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `f. 619r (p624)` | f. 619r (p624) |
+| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 8 | `f. 61r (p66)` | f. 61r (p66), f. 334r (p339), f. 346r (p351), f. 351r (p356), f. 370r (p375) (+3 more) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 3 | `f. 331r (p336)` | f. 331r (p336), f. 347r (p352), f. 352r (p357) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 1 | `f. 76r (p81)` | f. 76r (p81) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `f. 339r (p344)` | f. 339r (p344) |
-| Tone 3 | `POD.T3.EXT_HAVING_ADORNED_THE` | **Having adorned the heavens with stars** | 1 | `f. 537r (p542)` | f. 537r (p542) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 8 | `f. 255r (p260)` | f. 255r (p260), f. 367r (p372), f. 413r (p418), f. 416r (p421), f. 421r (p426) (+3 more) |
+| Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 11 | `f. 52r (p57)` | f. 52r (p57), f. 62r (p67), f. 354r (p359), f. 362r (p367), f. 386r (p391) (+6 more) |
+| Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 9 | `f. 16r (p21)` | f. 16r (p21), f. 28r (p33), f. 52r (p57), f. 61r (p66), f. 389r (p394) (+3 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 9 | `f. 255r (p260)` | f. 255r (p260), f. 272r (p277), f. 367r (p372), f. 413r (p418), f. 416r (p421) (+4 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 8 | `f. 357r (p362)` | f. 357r (p362), f. 388r (p393), f. 415r (p420), f. 420r (p425), f. 499r (p504) (+2 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 7 | `f. 28r (p33)` | f. 28r (p33), f. 37r (p42), f. 73r (p78), f. 76r (p81), f. 438r (p443) (+1 more) |
-| Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 7 | `f. 52r (p57)` | f. 52r (p57), f. 62r (p67), f. 362r (p367), f. 392r (p397), f. 415r (p420) (+2 more) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 5 | `f. 368r (p373)` | f. 368r (p373), f. 385r (p390), f. 414r (p419), f. 521r (p526), f. 581r (p586) |
 | Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 5 | `f. 484r (p489)` | f. 484r (p489), f. 514r (p519), f. 518r (p523), f. 578r (p583), f. 585r (p590) |
-| Tone 4 | `POD.T4.EXT_O_LORD_HAVING` | **O Lord, having ascended the Cross** | 4 | `f. 354r (p359)` | f. 354r (p359), f. 386r (p391), f. 412r (p417), f. 419r (p424) |
-| Tone 4 | `POD.T4.EXT_AS_NOBLE_AMONG` | **As noble among the martyrs** | 1 | `f. 272r (p277)` | f. 272r (p277) |
-| Tone 4 | `POD.T4.EXT_THOU_WHO_DIDST` | **Thou Who didst adorn heaven with stars** | 1 | `f. 367r (p372)` | f. 367r (p372) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 11 | `f. 14r (p19)` | f. 14r (p19), f. 257r (p262), f. 357r (p362), f. 445r (p450), f. 446r (p451) (+6 more) |
 | Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 6 | `f. 298r (p303)` | f. 298r (p303), f. 373r (p378), f. 402r (p407), f. 430r (p435), f. 444r (p449) (+1 more) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `f. 447r (p452)` | f. 447r (p452), f. 452r (p457) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 8 | `f. 23r (p28)` | f. 23r (p28), f. 301r (p306), f. 519r (p524), f. 583r (p588), f. 587r (p592) (+2 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 5 | `f. 490r (p495)` | f. 490r (p495), f. 507r (p512), f. 538r (p543), f. 594r (p599), f. 598r (p603) |
-| Tone 6 | `POD.T6.EXT_DESPAIRING_ON_ACCOUNT` | **Despairing on account of her life** | 3 | `f. 491r (p496)` | f. 491r (p496), f. 510r (p515), f. 537r (p542) |
+| Tone 6 | `POD.T6.OTCHAYANNAYA` | **Despairing on account of her life** | 3 | `f. 491r (p496)` | f. 491r (p496), f. 510r (p515), f. 537r (p542) |
+| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 1 | `f. 416r (p421)` | f. 416r (p421) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 1 | `f. 649r (p654)` | f. 649r (p654) |
-| Tone 7 | `POD.T7.EXT_HOPE_OF_THE` | **Hope of the world** | 1 | `f. 416r (p421)` | f. 416r (p421) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 18 | `f. 16r (p21)` | f. 16r (p21), f. 40r (p45), f. 52r (p57), f. 359r (p364), f. 370r (p375) (+13 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 9 | `f. 29r (p34)` | f. 29r (p34), f. 482r (p487), f. 523r (p528), f. 546r (p551), f. 547r (p552) (+4 more) |
-| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 2 | `f. 344r (p349)` | f. 344r (p349), f. 593r (p598) |
-| Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 2 | `f. 395r (p400)` | f. 395r (p400), f. 502r (p507) |
-| Tone 8 | `POD.T8.EXT_AS_THE_FIRSTFRUITS` | **As the first-fruits of nature** | 1 | `f. 41r (p46)` | f. 41r (p46) |
-| Tone 8 | `POD.T8.EXT_O_MARVELOUS_WONDER` | **O marvelous wonder** | 1 | `f. 318r (p323)` | f. 318r (p323) |
-| Tone 8 | `POD.T8.EXT_O_HOUSE_OF` | **O House of Ephratha** | 1 | `f. 376r (p381)` | f. 376r (p381) |
-| Tone 8 | `POD.T8.EXT_THE_PARADISE_IN` | **The Paradise in Eden** | 1 | `f. 527r (p532)` | f. 527r (p532) |
-| Tone 8 | `POD.T8.EXT_HAVING_ADORNED_THE` | **Having adorned the heavens with stars** | 1 | `f. 551r (p556)` | f. 551r (p556) |
+| Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 3 | `f. 41r (p46)` | f. 41r (p46), f. 395r (p400), f. 502r (p507) |
+| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 3 | `f. 318r (p323)` | f. 318r (p323), f. 344r (p349), f. 593r (p598) |
+| Tone 8 | `POD.T8.V_EDEME_RAI` | **The Paradise in Eden** | 1 | `f. 527r (p532)` | f. 527r (p532) |
 
 ---
 
@@ -72,7 +65,7 @@
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
 | 1 | `f. 14r` (p19) | T1 | SATURDAY OF HOLY AND RIGHTEOUS LAZARUS[^23] — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "Having had compassion upon the tears of Martha and Mary,..." |
 | 2 | `f. 14r` (p19) | T5 | SATURDAY OF HOLY AND RIGHTEOUS LAZARUS[^23] — *Hymnographic Propers* | *Собезнача́льное Сло́во* | **The Word co-unoriginate** | "Coming unto Bethany, O Fountain of wisdom and foreknowledge, Thou..." |
-| 3 | `f. 16r` (p21) | T1 | SATURDAY OF HOLY AND RIGHTEOUS LAZARUS[^23] — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "Together the sisters of Lazarus stood before Christ, and weeping..." |
+| 3 | `f. 16r` (p21) | T4 | SATURDAY OF HOLY AND RIGHTEOUS LAZARUS[^23] — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "Together the sisters of Lazarus stood before Christ, and weeping..." |
 | 4 | `f. 16r` (p21) | T8 | SATURDAY OF HOLY AND RIGHTEOUS LAZARUS[^23] — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Foreknowing all things as Creator, in Bethany Thou didst foretell..." |
 | 5 | `f. 18r` (p23) | T2 | SATURDAY OF HOLY AND RIGHTEOUS LAZARUS[^23] — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "The Joy of all, Christ, the Truth, the Light, the..." |
 | 6 | `f. 23r` (p28) | T6 | ON THE SATURDAY OF PALMS, AT SMALL VESPERS[^36] — *Hymnographic Propers* | *Тридне́внѡ* | **Having risen on the third day** | "*Sticheron:*" |
@@ -88,7 +81,7 @@
 | 16 | `f. 40r` (p45) | T1 | ON GREAT AND HOLY MONDAY — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "The present day causes the venerable Sufferings to shine forth..." |
 | 17 | `f. 40r` (p45) | T1 | ON GREAT AND HOLY MONDAY — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "O Invisible Judge, how wast Thou seen in the flesh,..." |
 | 18 | `f. 40r` (p45) | T8 | ON GREAT AND HOLY MONDAY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "The present day brings light as the beginning of the..." |
-| 19 | `f. 41r` (p46) | T8 | ON GREAT AND HOLY MONDAY — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As the first-fruits of nature** | "Jacob lamented the loss of Joseph, while the noble one..." |
+| 19 | `f. 41r` (p46) | T8 | ON GREAT AND HOLY MONDAY — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As first-fruits of nature** | "Jacob lamented the loss of Joseph, while the noble one..." |
 | 20 | `f. 50r` (p55) | T2 | ON HOLY AND GREAT MONDAY, AT COMPLINE — *Hymnographic Propers* | *Милосе́рдїя сꙋ́щи* | **Being the wellspring of loving-kindness** | "Moved by compassion, O Christ our Benefactor, Thou goest forth..." |
 | 21 | `f. 52r` (p57) | T4 | ON HOLY AND GREAT TUESDAY, AT MATINS[^76] — *Hymnographic Propers* | *Вознесы́йся на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "Brethren, let us love the Bridegroom, let us adorn our..." |
 | 22 | `f. 52r` (p57) | T4 | ON HOLY AND GREAT TUESDAY, AT MATINS[^76] — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "O Savior, the priests and scribes, having maliciously gathered an..." |
@@ -112,7 +105,7 @@
 | 40 | `f. 241r` (p246) | T1 | PART II: SUNDAY OF SAINT THOMAS (ANTIPASCHA) AND SECOND WEEK AFTER PASCHA — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "Unto the disciples hidden through fear of the Jews, and..." |
 | 41 | `f. 242r` (p247) | T1 | PART II: SUNDAY OF SAINT THOMAS (ANTIPASCHA) AND SECOND WEEK AFTER PASCHA — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "Thou didst stand, O Life, before the disciples, though the..." |
 | 42 | `f. 242r` (p247) | T1 | PART II: SUNDAY OF SAINT THOMAS (ANTIPASCHA) AND SECOND WEEK AFTER PASCHA — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "Beholding My Side and the wounds of the nails, O..." |
-| 43 | `f. 246r` (p251) | T1 | PART II: SUNDAY OF SAINT THOMAS (ANTIPASCHA) AND SECOND WEEK AFTER PASCHA — *Hymnographic Propers* | *Ꙗ҆́кѡ ѕвѣзда́ми* | **Thou Who didst adorn heaven with stars** | "Having examined the wounds of My limbs with thy hand,..." |
+| 43 | `f. 246r` (p251) | T2 | PART II: SUNDAY OF SAINT THOMAS (ANTIPASCHA) AND SECOND WEEK AFTER PASCHA — *Hymnographic Propers* | *Ꙗ҆́кѡ ѕвѣзда́ми* | **Having adorned heaven with stars** | "Having examined the wounds of My limbs with thy hand,..." |
 | 44 | `f. 246r` (p251) | T1 | PART II: SUNDAY OF SAINT THOMAS (ANTIPASCHA) AND SECOND WEEK AFTER PASCHA — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "After Thy fearful Rising from the tomb, O Giver of..." |
 | 45 | `f. 248r` (p253) | T1 | ON THE SUNDAY OF ANTIPASCHA, AT VESPERS — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "After Thy fearful Rising from the tomb, O Giver of..." |
 | 46 | `f. 251r` (p256) | T1 | ON MONDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Having touched with his hand the unendurable Side, Thomas the..." |
@@ -133,7 +126,7 @@
 | 61 | `f. 271r` (p276) | T1 | ON FRIDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "We venerate the Tree of Thy Cross, O Lover of..." |
 | 62 | `f. 271r` (p276) | T1 | ON FRIDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "The undefiled Ewe-lamb, beholding hanging dead upon the Tree the..." |
 | 63 | `f. 271r` (p276) | T1 | ON FRIDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "Blessed art thou, who didst feel the wounds of the..." |
-| 64 | `f. 272r` (p277) | T4 | ON FRIDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As noble among the martyrs** | "Having been crucified, Thou didst open paradise unto men, and..." |
+| 64 | `f. 272r` (p277) | T4 | ON FRIDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Having been crucified, Thou didst open paradise unto men, and..." |
 | 65 | `f. 276r` (p281) | T1 | ON SATURDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "While the soldiers were guarding Thy tomb, O Savior, they..." |
 | 66 | `f. 276r` (p281) | T1 | ON SATURDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "The women came early in the morning unto the tomb,..." |
 | 67 | `f. 277r` (p282) | T1 | ON SATURDAY OF THOMAS WEEK, AT MATINS — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "Unto the disciples hidden through fear of the Jews, and..." |
@@ -153,25 +146,25 @@
 | 81 | `f. 315r` (p320) | T2 | ON THURSDAY OF THE MYRRH-BEARING WOMEN, AT MATINS — *Hymnographic Propers* | *Пребл҃гослове́нна* | **Most blessed art thou** | "Bearing the myrrh of Thy burial, the women secretly came..." |
 | 82 | `f. 315r` (p320) | T2 | ON THURSDAY OF THE MYRRH-BEARING WOMEN, AT MATINS — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Bringing myrrh, O Savior, the women sought diligently to anoint..." |
 | 83 | `f. 316r` (p321) | T2 | ON THURSDAY OF THE MYRRH-BEARING WOMEN, AT MATINS — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "When Thou didst rise as God, then Thou gavest joy,..." |
-| 84 | `f. 318r` (p323) | T8 | ON THURSDAY OF THE MYRRH-BEARING WOMEN, AT VESPERS — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O marvelous wonder** | "Following the footsteps of Christ when He appeared, O venerable..." |
+| 84 | `f. 318r` (p323) | T8 | ON THURSDAY OF THE MYRRH-BEARING WOMEN, AT VESPERS — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "Following the footsteps of Christ when He appeared, O venerable..." |
 | 85 | `f. 320r` (p325) | T2 | ON FRIDAY OF THE MYRRH-BEARING WOMEN, AT MATINS — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Ardently the women brought myrrh unto the tomb, O Savior;..." |
 | 86 | `f. 321r` (p326) | T2 | ON FRIDAY OF THE MYRRH-BEARING WOMEN, AT MATINS — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "The women disciples of Christ rejoice, having heard the words..." |
 | 87 | `f. 326r` (p331) | T2 | ON SATURDAY OF THE MYRRH-BEARING WOMEN, AT MATINS — *Hymnographic Propers* | *Мѵроно́сицамъ жена́мъ* | **Unto the Myrrh-bearing women** | "The choir of Thy disciples rejoices in unison with the..." |
 | 88 | `f. 331r` (p336) | T3 | FOURTH SUNDAY AFTER PASCHA, OF THE PARALYTIC — *Hymnographic Propers* | *Ве́лїѧ крⷭ҇та̀* | **Great is the power of Thy Cross, O Lord** | "Having received a great benefit through thee, O Most Pure,..." |
 | 89 | `f. 334r` (p339) | T3 | ON THE FOURTH SUNDAY AFTER PASCHA, OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Having assumed all human things, and having accomplished all that..." |
 | 90 | `f. 339r` (p344) | T3 | ON THE FOURTH SUNDAY AFTER PASCHA, OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Дѣ́ва дне́сь* | **Today the Virgin** | "My soul, O Lord, grievously paralyzed by all manner of..." |
-| 91 | `f. 342r` (p347) | T3 | ON THE FOURTH SUNDAY AFTER PASCHA, OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Жены̀ ᲂу҆слы́шите* | **Give ear, ye women** | "*Glory...:*" |
+| 91 | `f. 342r` (p347) | T2 | ON THE FOURTH SUNDAY AFTER PASCHA, OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Жены̀ ᲂу҆слы́шите* | **Give ear, ye women** | "*Glory...:*" |
 | 92 | `f. 344r` (p349) | T8 | ON THE SUNDAY OF THE PARALYTIC, AT VESPERS — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Sticheron 1:*" |
 | 93 | `f. 346r` (p351) | T3 | ON MONDAY OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Those who were paralyzed found the all-healing cure of the..." |
 | 94 | `f. 347r` (p352) | T3 | ON MONDAY OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Ве́лїѧ крⷭ҇та̀* | **Great is the power of Thy Cross, O Lord** | "*Sticheron 1:*" |
-| 95 | `f. 351r` (p356) | T1 | ON TUESDAY OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Those who were paralyzed found the all-healing cure of the..." |
+| 95 | `f. 351r` (p356) | T3 | ON TUESDAY OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Those who were paralyzed found the all-healing cure of the..." |
 | 96 | `f. 352r` (p357) | T3 | ON TUESDAY OF THE PARALYTIC, AT MATINS — *Hymnographic Propers* | *Ве́лїѧ крⷭ҇та̀* | **Great is the power of Thy Cross, O Lord** | "*Sticheron 1:*" |
-| 97 | `f. 354r` (p359) | T4 | ON TUESDAY OF THE FOURTH WEEK AFTER PASCHA, AT VESPERS — *Hymnographic Propers* | *Гдⷭ҇и возше́дъ на крⷭ҇тъ* | **O Lord, having ascended the Cross** | "*Sticheron 1:*" |
+| 97 | `f. 354r` (p359) | T4 | ON TUESDAY OF THE FOURTH WEEK AFTER PASCHA, AT VESPERS — *Hymnographic Propers* | *Гдⷭ҇и возше́дъ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "*Sticheron 1:*" |
 | 98 | `f. 357r` (p362) | T4 | ON WEDNESDAY OF MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Knowing the thoughts of the hearts of all, standing in..." |
 | 99 | `f. 357r` (p362) | T5 | ON WEDNESDAY OF MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Собезнача́льное Сло́во* | **The Word co-unoriginate** | "Standing in the temple, as the honorable feast of Pentecost..." |
 | 100 | `f. 359r` (p364) | T8 | ON WEDNESDAY OF MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Премꙋ́дрости сло́ва* | **Guiding unto wisdom** | "Standing in the midst of the sanctuary, as the feast..." |
 | 101 | `f. 362r` (p367) | T4 | ON WEDNESDAY OF MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "As the legal feast was halfway through, O Creator and..." |
-| 102 | `f. 367r` (p372) | T4 | ON WEDNESDAY OF MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ ѕвѣзда́ми* | **Thou Who didst adorn heaven with stars** | "Thou Who hast the chalice of inexhaustible gifts, grant me..." |
+| 102 | `f. 367r` (p372) | T2 | ON WEDNESDAY OF MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ ѕвѣзда́ми* | **Having adorned heaven with stars** | "Thou Who hast the chalice of inexhaustible gifts, grant me..." |
 | 103 | `f. 367r` (p372) | T4 | ON WEDNESDAY OF MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The Wisdom and Power, the Father's Radiance, the Co-Eternal Word..." |
 | 104 | `f. 368r` (p373) | T4 | ON WEDNESDAY OF MID-PENTECOST, AT VESPERS — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Having previously destroyed the dominion of death by Thy death,..." |
 | 105 | `f. 370r` (p375) | T3 | ON THURSDAY AFTER MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Having assumed all that is human and made all that..." |
@@ -180,32 +173,32 @@
 | 108 | `f. 373r` (p378) | T5 | ON THURSDAY AFTER MID-PENTECOST, AT VESPERS — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Today the light-manifest and beautiful, all-holy Midpoint of the Savior's..." |
 | 109 | `f. 375r` (p380) | T3 | ON FRIDAY AFTER MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Having chosen to suffer the Cross and death, Thou didst..." |
 | 110 | `f. 375r` (p380) | T8 | ON FRIDAY AFTER MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Премꙋ́дрости сло́ва* | **Guiding unto wisdom** | "Pouring forth unto the world the water of wisdom and..." |
-| 111 | `f. 376r` (p381) | T8 | ON FRIDAY AFTER MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Being wholly with God, O Thou Word, desiring to deliver..." |
+| 111 | `f. 376r` (p381) | T2 | ON FRIDAY AFTER MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Being wholly with God, O Thou Word, desiring to deliver..." |
 | 112 | `f. 378r` (p383) | T1 | ON FRIDAY AFTER MID-PENTECOST, AT VESPERS — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "The Creator of all and Giver of life, the Word..." |
 | 113 | `f. 380r` (p385) | T8 | ON SATURDAY AFTER MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *Премꙋ́дрости сло́ва* | **Guiding unto wisdom** | "When the feast of the Law was halfway through, Thou..." |
 | 114 | `f. 381r` (p386) | T2 | ON SATURDAY AFTER MID-PENTECOST, AT MATINS — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "The flowing fountain of Thy wisdom pours forth spiritual water,..." |
 | 115 | `f. 385r` (p390) | T4 | FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "The Son Who is from the Unoriginate Father without beginning..." |
-| 116 | `f. 386r` (p391) | T4 | AT GREAT VESPERS — *Hymnographic Propers* | *Гд҃и возше́дъ на кр҃тъ* | **O Lord, having ascended the Cross** | "*The midpoint of the days has arrived...*" |
+| 116 | `f. 386r` (p391) | T4 | AT GREAT VESPERS — *Hymnographic Propers* | *Гд҃и возше́дъ на кр҃тъ* | **Thou Who wast lifted up upon the Cross** | "*The midpoint of the days has arrived...*" |
 | 117 | `f. 388r` (p393) | T4 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Thou didst arise from the tomb as immortal, O Savior;..." |
 | 118 | `f. 389r` (p394) | T4 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Оу҆диви́сѧ І҆ѡ́сифъ* | **Joseph was amazed** | "Having descended from the heights on high, Gabriel came unto..." |
 | 119 | `f. 392r` (p397) | T4 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Let heaven rejoice, let earthly things be glad, for Christ..." |
 | 120 | `f. 395r` (p400) | T8 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As first-fruits of nature** | "Having come with faith unto the well, the Samaritan woman..." |
 | 121 | `f. 399r` (p404) | T2 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Жены̀* | **Give ear, ye women** | "Into Samaria didst Thou come, O my all-powerful Savior, and..." |
-| 122 | `f. 402r` (p407) | T4 | ON THE SUNDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "That all-holy Mid-point of the Savior's Resurrection, radiant and beautiful..." |
+| 122 | `f. 402r` (p407) | T5 | ON THE SUNDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "That all-holy Mid-point of the Savior's Resurrection, radiant and beautiful..." |
 | 123 | `f. 404r` (p409) | T8 | ON MONDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Премꙋ́дрость* | **Guiding unto wisdom** | "The Wisdom and Word of the Father, Who also gave..." |
 | 124 | `f. 405r` (p410) | T2 | ON MONDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *До́ме Е҆ѵфра́ѳовъ* | **O House of Ephratha** | "Having bowed the heavens, Thou didst come down, O my..." |
 | 125 | `f. 407r` (p412) | T1 | ON MONDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Нбⷭ҇ныхъ чино́въ* | **Joy of the heavenly ranks** | "The Root of all and Giver of life, the Word..." |
 | 126 | `f. 408r` (p413) | T4 | ON TUESDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Оу҆диви́сѧ Їѡ́сифъ* | **Joseph was amazed** | "By Thine own voluntary will Thou didst endure the Cross,..." |
 | 127 | `f. 409r` (p414) | T8 | ON TUESDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Премꙋ́дрости сло́ва* | **Guiding unto wisdom** | "Pouring forth the water of wisdom and life unto the..." |
 | 128 | `f. 410r` (p415) | T2 | ON TUESDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *До́ме Е҆ѵфра́ѳовъ* | **O House of Ephratha** | "Being the End and the Beginning, and the Mid-point, Thou..." |
-| 129 | `f. 412r` (p417) | T4 | ON TUESDAY OF THE FIFTH WEEK AFTER PASCHA, AT VESPERS — *Hymnographic Propers* | *Гдⷭ҇и возше́дъ на крⷭ҇тъ* | **O Lord, having ascended the Cross** | "The mid-point of the days hath arrived, beginning from the..." |
+| 129 | `f. 412r` (p417) | T4 | ON TUESDAY OF THE FIFTH WEEK AFTER PASCHA, AT VESPERS — *Hymnographic Propers* | *Гдⷭ҇и возше́дъ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "The mid-point of the days hath arrived, beginning from the..." |
 | 130 | `f. 413r` (p418) | T4 | ON WEDNESDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The Wisdom and Power, the Radiance of the Father, the..." |
 | 131 | `f. 414r` (p419) | T4 | ON WEDNESDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Finding the Samaritan woman at the well, Christ asked of..." |
 | 132 | `f. 415r` (p420) | T4 | ON THURSDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Вознесы́йсѧ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "Having been crucified of Thine own will for our sake,..." |
 | 133 | `f. 415r` (p420) | T4 | ON THURSDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Thou hast shown forth Thy disciples as luminaries in the..." |
-| 134 | `f. 416r` (p421) | T7 | ON THURSDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Оу҆пова́нїе мі́рꙋ* | **Hope of the world** | "As unto the faithful Samaritan woman, O Lord, Thou didst..." |
+| 134 | `f. 416r` (p421) | T6 | ON THURSDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Оу҆пова́нїе мі́рꙋ* | **The hope of the world** | "As unto the faithful Samaritan woman, O Lord, Thou didst..." |
 | 135 | `f. 416r` (p421) | T4 | ON THURSDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Being the Fountain of goodness and the Abyss, and Guardian..." |
-| 136 | `f. 419r` (p424) | T4 | ON THURSDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Гдⷭ҇и возше́дъ на крⷭ҇тъ* | **O Lord, having ascended the Cross** | "Behold Him of Whom Moses wrote in the Law that..." |
+| 136 | `f. 419r` (p424) | T4 | ON THURSDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Гдⷭ҇и возше́дъ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "Behold Him of Whom Moses wrote in the Law that..." |
 | 137 | `f. 420r` (p425) | T4 | ON FRIDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Unto the Cross, O Savior, the Jews nailed Thee, whereby..." |
 | 138 | `f. 420r` (p425) | T4 | ON FRIDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having come to draw water customarily from the earthly and..." |
 | 139 | `f. 421r` (p426) | T4 | ON FRIDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Having come unto the well to draw with a bucket,..." |
@@ -214,8 +207,8 @@
 | 142 | `f. 430r` (p435) | T5 | SIXTH SUNDAY AFTER PASCHA, OF THE BLIND MAN — *Hymnographic Propers* | *Ра́дꙋйсѧ по́стникѡмъ* | **Rejoice, O container of ascetics** | "Rejoice, Seal of the Prophets, proclamation of the divinely-speaking Apostles:..." |
 | 143 | `f. 436r` (p441) | T8 | ON THE SIXTH SUNDAY AFTER PASCHA, OF THE BLIND MAN, AT MATINS — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Passing by, the Master and Creator of the ages found..." |
 | 144 | `f. 438r` (p443) | T4 | ON THE SIXTH SUNDAY AFTER PASCHA, OF THE BLIND MAN, AT MATINS — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "Blinded in the eyes of my soul, I come unto..." |
-| 145 | `f. 441r` (p446) | T4 | ON THE SIXTH SUNDAY AFTER PASCHA, OF THE BLIND MAN, AT MATINS — *Hymnographic Propers* | *Подо́бенъ* | **Give ear, ye women** | "Enlighten my spiritual eyes, O Lord, blinded by darksome sin,..." |
-| 146 | `f. 441r` (p446) | T4 | ON THE SIXTH SUNDAY AFTER PASCHA, OF THE BLIND MAN, AT MATINS — *Hymnographic Propers* | *Жєны̀ оу҆слы́шите* | **Give ear, ye women** | "Passing by, our Savior found a man blind, lacking eyes;..." |
+| 145 | `f. 441r` (p446) | T2 | ON THE SIXTH SUNDAY AFTER PASCHA, OF THE BLIND MAN, AT MATINS — *Hymnographic Propers* | *Подо́бенъ* | **Give ear, ye women** | "Enlighten my spiritual eyes, O Lord, blinded by darksome sin,..." |
+| 146 | `f. 441r` (p446) | T2 | ON THE SIXTH SUNDAY AFTER PASCHA, OF THE BLIND MAN, AT MATINS — *Hymnographic Propers* | *Жєны̀ оу҆слы́шите* | **Give ear, ye women** | "Passing by, our Savior found a man blind, lacking eyes;..." |
 | 147 | `f. 444r` (p449) | T5 | ON THE SUNDAY OF THE BLIND MAN, AT VESPERS[^1326] — *Hymnographic Propers* | *Ра́дꙋйсѧ по́стникѡвъ* | **Rejoice, O container of ascetics** | "Being Light unto all human nature, and the Eye unto..." |
 | 148 | `f. 445r` (p450) | T5 | ON MONDAY OF THE BLIND MAN, AT MATINS[^1338] — *Hymnographic Propers* | *Собезна́чальное Сло́во* | **The Word co-unoriginate** | "Let us praise the Cross of the Lord, let us..." |
 | 149 | `f. 446r` (p451) | T5 | ON MONDAY OF THE BLIND MAN, AT MATINS[^1338] — *Hymnographic Propers* | *Собезна́чальное Сло́во* | **The Word co-unoriginate** | "Before Thy Cross and Resurrection, O Compassionate One, as Thou..." |
@@ -228,7 +221,7 @@
 | 156 | `f. 462r` (p467) | T1 | ON THURSDAY OF THE SIXTH WEEK AFTER PASCHA: THE FEAST OF THE ASCENSION OF OUR LORD GOD AND SAVIOR JESUS CHRIST[^1521] — *Hymnographic Propers* | *Нб҃нымъ чинѡ́мъ* | **Joy of the heavenly ranks** | "Thou didst fashion human nature, renewing all things through Thyself,..." |
 | 157 | `f. 463r` (p468) | T2 | ON THURSDAY OF THE SIXTH WEEK AFTER PASCHA: THE FEAST OF THE ASCENSION OF OUR LORD GOD AND SAVIOR JESUS CHRIST[^1521] — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "O marvelous wonder! For human nature ascended into the heavens,..." |
 | 158 | `f. 463r` (p468) | T2 | ON THURSDAY OF THE SIXTH WEEK AFTER PASCHA: THE FEAST OF THE ASCENSION OF OUR LORD GOD AND SAVIOR JESUS CHRIST[^1521] — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Beholding the Lord borne upon the clouds, the Mother of..." |
-| 159 | `f. 468r` (p473) | T1 | ON THURSDAY OF THE ASCENSION, AT MATINS[^1576] — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **While the soldiers were guarding Thy tomb** | "While the Angels marveled at the strange ascent, and the..." |
+| 159 | `f. 468r` (p473) | T1 | ON THURSDAY OF THE ASCENSION, AT MATINS[^1576] — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "While the Angels marveled at the strange ascent, and the..." |
 | 160 | `f. 468r` (p473) | T3 | ON THURSDAY OF THE ASCENSION, AT MATINS[^1576] — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "The pre-eternal and unoriginate God, having deified the human nature..." |
 | 161 | `f. 469r` (p474) | T5 | ON THURSDAY OF THE ASCENSION, AT MATINS[^1576] — *Hymnographic Propers* | *Собезнача́льное Сло́во* | **The Word co-unoriginate** | "O Thou Who didst descend from heaven unto the earthly..." |
 | 162 | `f. 471r` (p476) | T8 | ON THURSDAY OF THE ASCENSION, AT MATINS[^1576] — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having mounted upon the clouds of heaven, leaving peace unto..." |
@@ -269,7 +262,7 @@
 | 197 | `f. 523r` (p528) | T2 | ON THURSDAY AFTER THE SUNDAY OF THE HOLY FATHERS, AT MATINS[^2123] — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Having fulfilled the Father's good pleasure, O Good One, and..." |
 | 198 | `f. 527r` (p532) | T8 | ON SATURDAY BEFORE PENTECOST (OF SOULS), AT VESPERS ON FRIDAY EVENING[^2149] — *Hymnographic Propers* | *И҆́же во Є҆де́мѣ* | **The Paradise in Eden** | "Performing today the memory of all the dead from the..." |
 | 199 | `f. 534r` (p539) | T5 | ON SATURDAY OF SOULS, AT MATINS[^2165] — *Hymnographic Propers* | *Собезнача́льное Сло́во* | **The Word co-unoriginate** | "O Thou Who for our sake didst endure the Cross..." |
-| 200 | `f. 537r` (p542) | T3 | ON SATURDAY OF SOULS, AT MATINS[^2165] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned the heavens with stars** | "Celebrating the memory of all who have fallen asleep in..." |
+| 200 | `f. 537r` (p542) | T2 | ON SATURDAY OF SOULS, AT MATINS[^2165] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Celebrating the memory of all who have fallen asleep in..." |
 | 201 | `f. 537r` (p542) | T6 | ON SATURDAY OF SOULS, AT MATINS[^2165] — *Hymnographic Propers* | *Ѿча́ѧннаѧ* | **Despairing on account of her life** | "Dread is the end of death, and terrible is the..." |
 | 202 | `f. 538r` (p543) | T6 | ON SATURDAY OF SOULS, AT MATINS[^2165] — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "O Most Merciful One, Who hast incomprehensible tender compassion toward..." |
 | 203 | `f. 540r` (p545) | T1 | ON THE SUNDAY OF HOLY PENTECOST, ON SATURDAY EVENING, AT LITTLE VESPERS — *Hymnographic Propers* | *Нбⷭ҇ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Today the nations are renewed to declare more clearly the..." |
@@ -277,7 +270,7 @@
 | 205 | `f. 545r` (p550) | T4 | ON THE SUNDAY OF PENTECOST, AT MATINS[^2301] — *Hymnographic Propers* | *Оу҆диви́сѧ І҆ѡ́сифъ* | **Joseph was amazed** | "Let us, the faithful, brightly celebrate the feast after the..." |
 | 206 | `f. 546r` (p551) | T8 | ON THE SUNDAY OF PENTECOST, AT MATINS[^2301] — *Hymnographic Propers* | *Повелѣ́нное та́йно* | **That which was commanded mystically** | "After Thine Arising from the tomb, O Christ, and Thy..." |
 | 207 | `f. 547r` (p552) | T8 | ON THE SUNDAY OF PENTECOST, AT MATINS[^2301] — *Hymnographic Propers* | *Повелѣ́нное та́йно* | **That which was commanded mystically** | "The lovers of the Savior were filled with joy, and..." |
-| 208 | `f. 551r` (p556) | T8 | ON THE SUNDAY OF PENTECOST, AT MATINS[^2301] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned the heavens with stars** | "All-Holy Spirit, Who proceedest from the Father, and through the..." |
+| 208 | `f. 551r` (p556) | T2 | ON THE SUNDAY OF PENTECOST, AT MATINS[^2301] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "All-Holy Spirit, Who proceedest from the Father, and through the..." |
 | 209 | `f. 569r` (p574) | T8 | ON THE SUNDAY OF HOLY PENTECOST, AT COMPLINE[^2523] — *Hymnographic Propers* | *Премꙋ́дрости сло́ва* | **Guiding unto wisdom** | "The All-Holy Spirit, having now descended upon the Apostles in..." |
 | 210 | `f. 571r` (p576) | T4 | ON MONDAY OF THE HOLY SPIRIT, AT MATINS[^2569] — *Hymnographic Propers* | *Оу҆диви́сѧ І҆ѡ́сифъ* | **Joseph was amazed** | "The post-festal, O ye faithful, and final feast let us..." |
 | 211 | `f. 572r` (p577) | T8 | ON MONDAY OF THE HOLY SPIRIT, AT MATINS[^2569] — *Hymnographic Propers* | *Премꙋ́дрости сло́ва* | **Guiding unto wisdom** | "The All-Holy Spirit, having now descended upon the Apostles in..." |
@@ -307,14 +300,14 @@
 | 235 | `f. 599r` (p604) | T8 | SUNDAY OF ALL SAINTS: AT MATINS — *Hymnographic Propers* | *Повелѣ́нное та́йнѡ* | **That which was commanded mystically** | "Gabriel, clad in white, radiant as in the appearance of..." |
 | 236 | `f. 599r` (p604) | T8 | SUNDAY OF ALL SAINTS: AT MATINS — *Hymnographic Propers* | *Премꙋ́дрости Сло́ва* | **Guiding unto wisdom** | "Having truly risen from the tomb, Thou didst command the..." |
 | 237 | `f. 603r` (p608) | T8 | SUNDAY OF ALL SAINTS: AT MATINS — *Hymnographic Propers* | *Премꙋ́дрости сло́ва* | **Guiding unto wisdom** | "Celebrating the holy memory of Thy Forefathers, Fathers, Patriarchs, Apostles,..." |
-| 238 | `f. 612r` (p617) | T8 | SUNDAY OF ALL SAINTS: AT MATINS — *Hymnographic Propers* | *Жены̀ оу҆слы́шите* | **Give ear, ye women** | "The Baptist and Forerunner, the Apostles, Prophets, Martyrs, Hierarchs, Ascetics,..." |
+| 238 | `f. 612r` (p617) | T2 | SUNDAY OF ALL SAINTS: AT MATINS — *Hymnographic Propers* | *Жены̀ оу҆слы́шите* | **Give ear, ye women** | "The Baptist and Forerunner, the Apostles, Prophets, Martyrs, Hierarchs, Ascetics,..." |
 | 239 | `f. 612r` (p617) | T4 | SUNDAY OF ALL SAINTS: AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The Lord hath made marvelous the Saints who are upon..." |
 | 240 | `f. 617r` (p622) | T1 | OFFICE OF THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Let us hymn the heavenly Bread of life, descending unceasingly..." |
 | 241 | `f. 619r` (p624) | T4 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having taken the heavenly bread and the cup, Christ blessed..." |
-| 242 | `f. 619r` (p624) | T4 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "O eternal and unoriginate God, having assumed human nature, Thou..." |
+| 242 | `f. 619r` (p624) | T2 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Let us go up with the disciples** | "O eternal and unoriginate God, having assumed human nature, Thou..." |
 | 243 | `f. 621r` (p626) | T1 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "Eating the lamb with Thy disciples, O Master, according to..." |
 | 244 | `f. 626r` (p631) | T1 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Ѡ҆ ди́вное чꙋ́до* | **O marvelous wonder** | "*Sticheron:*" |
-| 245 | `f. 629r` (p634) | T2 | ON THE SAME THURSDAY EVENING[^2862] — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O house of Ephratha** | "*Sticheron:*" |
+| 245 | `f. 629r` (p634) | T2 | ON THE SAME THURSDAY EVENING[^2862] — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "*Sticheron:*" |
 | 246 | `f. 630r` (p635) | T6 | ON FRIDAY AT MATINS[^2867] — *Hymnographic Propers* | *Тридне́венъ воскре́слъ* | **Having risen on the third day** | "*Sticheron:*" |
 | 247 | `f. 633r` (p638) | T1 | ON SATURDAY AT MATINS[^2879] — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "*Sticheron:*" |
 | 248 | `f. 634r` (p639) | T6 | ON SATURDAY AT MATINS[^2879] — *Hymnographic Propers* | *Тридне́венъ воскре́слъ* | **Having risen on the third day** | "*Sticheron:*" |

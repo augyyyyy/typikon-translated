@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1630_lviv_octoechos",
     "total_podoben_invocations": 146,
-    "distinct_model_families": 48,
+    "distinct_model_families": 41,
     "tones_represented": [
       1,
       2,
@@ -52,29 +52,18 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 8,
+        "total_invocations": 11,
         "first_locus": "f. 13r (p12)",
         "attested_loci": [
           "f. 13r (p12)",
           "f. 17r (p16)",
+          "f. 17v (p17)",
           "f. 21v (p21)",
           "f. 26r (p25)",
           "f. 29v (p29)",
           "f. 29r (p32)",
           "f. 29v (p33)",
           "f. 33v (p38)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.SAME",
-        "tone": 1,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 3,
-        "first_locus": "f. 13r (p12)",
-        "attested_loci": [
-          "f. 13r (p12)",
-          "f. 17v (p17)",
-          "f. 29v (p29)"
         ]
       },
       {
@@ -92,15 +81,19 @@
         "model_id": "POD.T2.EGDA_OT_DREVA",
         "tone": 2,
         "prescribed_model": "When from the Tree",
-        "total_invocations": 11,
+        "total_invocations": 18,
         "first_locus": "f. 35r (p36)",
         "attested_loci": [
           "f. 35r (p36)",
           "f. 42r (p43)",
+          "f. 42v (p44)",
           "f. 46r (p47)",
+          "f. 46v (p48)",
           "f. 50v (p52)",
+          "f. 51r (p52)",
           "f. 54v (p56)",
           "f. 55r (p56)",
+          "f. 56r (p57)",
           "f. 59r (p60)",
           "f. 59v (p61)",
           "f. 63r (p64)",
@@ -120,31 +113,15 @@
         ]
       },
       {
-        "model_id": "POD.T2.SAME",
-        "tone": 2,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 6,
-        "first_locus": "f. 42v (p44)",
-        "attested_loci": [
-          "f. 42v (p44)",
-          "f. 46v (p48)",
-          "f. 51r (p52)",
-          "f. 55r (p56)",
-          "f. 59r (p60)",
-          "f. 63v (p65)"
-        ]
-      },
-      {
         "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
         "tone": 2,
         "prescribed_model": "Being the wellspring of loving-kindness",
-        "total_invocations": 5,
+        "total_invocations": 4,
         "first_locus": "f. 43r (p44)",
         "attested_loci": [
           "f. 43r (p44)",
           "f. 47r (p48)",
-          "f. 51v (p53)",
-          "f. 56r (p57)"
+          "f. 51v (p53)"
         ]
       },
       {
@@ -175,7 +152,7 @@
         "model_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
         "tone": 3,
         "prescribed_model": "Great is the power of Thy martyrs",
-        "total_invocations": 4,
+        "total_invocations": 6,
         "first_locus": "f. 75v (p76)",
         "attested_loci": [
           "f. 75v (p76)",
@@ -202,17 +179,6 @@
         "first_locus": "f. 80v (p81)",
         "attested_loci": [
           "f. 80v (p81)"
-        ]
-      },
-      {
-        "model_id": "POD.T3.SAME",
-        "tone": 3,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 2,
-        "first_locus": "f. 88v (p89)",
-        "attested_loci": [
-          "f. 88v (p89)",
-          "f. 97r (p97)"
         ]
       },
       {
@@ -246,7 +212,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 1,
@@ -259,7 +225,7 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 4,
+        "total_invocations": 5,
         "first_locus": "f. 110r (p110)",
         "attested_loci": [
           "f. 110r (p110)",
@@ -272,12 +238,13 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 5,
+        "total_invocations": 7,
         "first_locus": "f. 110r (p110)",
         "attested_loci": [
           "f. 110r (p110)",
           "f. 119r (p119)",
           "f. 122r (p122)",
+          "f. 122v (p123)",
           "f. 127v (p128)",
           "f. 131v (p132)"
         ]
@@ -290,18 +257,6 @@
         "first_locus": "f. 114r (p114)",
         "attested_loci": [
           "f. 114r (p114)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.SAME",
-        "tone": 4,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 3,
-        "first_locus": "f. 119r (p119)",
-        "attested_loci": [
-          "f. 119r (p119)",
-          "f. 122v (p123)",
-          "f. 132r (p132)"
         ]
       },
       {
@@ -342,11 +297,11 @@
           "f. 148v (p148)",
           "f. 153r (p152)",
           "f. 157r (p156)",
+          "f. 157v (p157)",
           "f. 161v (p161)",
           "f. 164v (p164)",
           "f. 165r (p164)",
-          "f. 186v (p186)",
-          "f. 224v (p224)"
+          "f. 186v (p186)"
         ]
       },
       {
@@ -361,20 +316,10 @@
         ]
       },
       {
-        "model_id": "POD.T5.SAME",
-        "tone": 5,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 1,
-        "first_locus": "f. 157v (p157)",
-        "attested_loci": [
-          "f. 157v (p157)"
-        ]
-      },
-      {
         "model_id": "POD.T6.VSE_OTLOZHSHE",
         "tone": 6,
         "prescribed_model": "Having laid aside all earthly hope",
-        "total_invocations": 7,
+        "total_invocations": 8,
         "first_locus": "f. 170r (p169)",
         "attested_loci": [
           "f. 170r (p169)",
@@ -382,6 +327,7 @@
           "f. 185r (p184)",
           "f. 186r (p185)",
           "f. 193v (p193)",
+          "f. 193vB (p193)",
           "f. 196v (p196)"
         ]
       },
@@ -399,23 +345,25 @@
         "model_id": "POD.T6.ANGELSKIYA_SILY",
         "tone": 6,
         "prescribed_model": "The Angelic Powers",
-        "total_invocations": 2,
+        "total_invocations": 3,
         "first_locus": "f. 178r (p177)",
         "attested_loci": [
           "f. 178r (p177)",
-          "f. 189rA (p188)"
+          "f. 189rA (p188)",
+          "f. 221r (p220)"
         ]
       },
       {
         "model_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
         "tone": 6,
         "prescribed_model": "Having risen on the third day",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "f. 178r (p177)",
         "attested_loci": [
           "f. 178r (p177)",
           "f. 119r (p119)",
-          "f. 157r (p156)"
+          "f. 157r (p156)",
+          "f. 186rA (p185)"
         ]
       },
       {
@@ -429,20 +377,8 @@
         ]
       },
       {
-        "model_id": "POD.T6.SAME",
-        "tone": 6,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 3,
-        "first_locus": "f. 186rA (p185)",
-        "attested_loci": [
-          "f. 186rA (p185)",
-          "f. 221r (p220)",
-          "f. 193vB (p193)"
-        ]
-      },
-      {
         "model_id": "POD.T6.OGNYA_OSTROV",
-        "tone": 7,
+        "tone": 6,
         "prescribed_model": "The island of fire",
         "total_invocations": 1,
         "first_locus": "f. 200v (p200)",
@@ -453,7 +389,7 @@
       {
         "model_id": "POD.T7.DNES_BDIT_IUDA",
         "tone": 7,
-        "prescribed_model": "Today Judas watches",
+        "prescribed_model": "Today Judas watcheth",
         "total_invocations": 4,
         "first_locus": "f. 144v (p144)",
         "attested_loci": [
@@ -467,12 +403,13 @@
         "model_id": "POD.T7.NE_KTOMU_VOZBRANENI",
         "tone": 7,
         "prescribed_model": "No longer are we forbidden",
-        "total_invocations": 5,
+        "total_invocations": 6,
         "first_locus": "f. 206rA (p205)",
         "attested_loci": [
           "f. 206rA (p205)",
           "f. 153r (p152)",
           "f. 185v (p185)",
+          "f. 248r (p247)",
           "f. 189r (p188)",
           "f. 224r (p223)"
         ]
@@ -490,13 +427,13 @@
         ]
       },
       {
-        "model_id": "POD.T7.SAME",
+        "model_id": "POD.T7.RADUISYA",
         "tone": 7,
-        "prescribed_model": "The same (то́йже)",
+        "prescribed_model": "Rejoice",
         "total_invocations": 1,
-        "first_locus": "f. 248r (p247)",
+        "first_locus": "f. 224v (p224)",
         "attested_loci": [
-          "f. 248r (p247)"
+          "f. 224v (p224)"
         ]
       },
       {
@@ -543,22 +480,12 @@
         "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
         "tone": 8,
         "prescribed_model": "O most marvelous wonder",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "f. 239r (p238)",
         "attested_loci": [
           "f. 239r (p238)",
           "f. 220v (p220)",
           "f. 248v (p248)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.SAME",
-        "tone": 8,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 1,
-        "first_locus": "f. 239r (p238)",
-        "attested_loci": [
-          "f. 239r (p238)"
         ]
       },
       {
@@ -660,9 +587,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T1.SAME",
-      "governed_hymn_opening": "Bodiless Angels, standing before the throne of God and illuminated..."
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "governed_hymn_opening": "Bodiless Angels, standing before the throne of God and illuminated...",
+      "resolved_via_backref": true
     },
     {
       "index": 6,
@@ -688,9 +616,10 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*Podoben: \"The same\" (то́йже):* [^29]",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T1.SAME",
-      "governed_hymn_opening": "Marvelous Prophet, Baptist of Christ and Forerunner: my heart is..."
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "governed_hymn_opening": "Marvelous Prophet, Baptist of Christ and Forerunner: my heart is...",
+      "resolved_via_backref": true
     },
     {
       "index": 8,
@@ -800,9 +729,10 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*Podoben: \"The same\" (то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T1.SAME",
-      "governed_hymn_opening": "The undefiled Virgin, seeing on the Tree of old Him..."
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "governed_hymn_opening": "The undefiled Virgin, seeing on the Tree of old Him...",
+      "resolved_via_backref": true
     },
     {
       "index": 16,
@@ -912,9 +842,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T2.SAME",
-      "governed_hymn_opening": "Thrones, Cherubim, and Seraphim, Dominions, Powers, honorable Authorities, Angels, Archangels,..."
+      "prescribed_model": "When from the Tree",
+      "model_id": "POD.T2.EGDA_OT_DREVA",
+      "governed_hymn_opening": "Thrones, Cherubim, and Seraphim, Dominions, Powers, honorable Authorities, Angels, Archangels,...",
+      "resolved_via_backref": true
     },
     {
       "index": 24,
@@ -954,9 +885,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T2.SAME",
-      "governed_hymn_opening": "O Preacher and Baptist of Christ, Angel, Apostle, Martyr, Prophet,..."
+      "prescribed_model": "When from the Tree",
+      "model_id": "POD.T2.EGDA_OT_DREVA",
+      "governed_hymn_opening": "O Preacher and Baptist of Christ, Angel, Apostle, Martyr, Prophet,...",
+      "resolved_via_backref": true
     },
     {
       "index": 27,
@@ -996,9 +928,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T2.SAME",
-      "governed_hymn_opening": "As the protectress of all men: the present time is..."
+      "prescribed_model": "When from the Tree",
+      "model_id": "POD.T2.EGDA_OT_DREVA",
+      "governed_hymn_opening": "As the protectress of all men: the present time is...",
+      "resolved_via_backref": true
     },
     {
       "index": 30,
@@ -1066,9 +999,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T2.SAME",
-      "governed_hymn_opening": "Having lived in Myra as a venerable one: thou wast..."
+      "prescribed_model": "When from the Tree",
+      "model_id": "POD.T2.EGDA_OT_DREVA",
+      "governed_hymn_opening": "Having lived in Myra as a venerable one: thou wast...",
+      "resolved_via_backref": true
     },
     {
       "index": 35,
@@ -1080,8 +1014,8 @@
       "verbatim_1630_slavonic": "г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи",
       "verbatim_slavonic_witness": "г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи",
       "normalized_rubric": "*Podoben: \"Being the wellspring of loving-kindness\" (г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи):*",
-      "prescribed_model": "Being the wellspring of loving-kindness",
-      "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
+      "prescribed_model": "When from the Tree",
+      "model_id": "POD.T2.EGDA_OT_DREVA",
       "governed_hymn_opening": "Having sent forth Thy holy disciples into the world as..."
     },
     {
@@ -1108,9 +1042,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T2.SAME",
-      "governed_hymn_opening": "Beholding Thee, O Jesus, lifted up upon the Tree of..."
+      "prescribed_model": "When from the Tree",
+      "model_id": "POD.T2.EGDA_OT_DREVA",
+      "governed_hymn_opening": "Beholding Thee, O Jesus, lifted up upon the Tree of...",
+      "resolved_via_backref": true
     },
     {
       "index": 38,
@@ -1164,9 +1099,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T2.SAME",
-      "governed_hymn_opening": "Having not loved earthly pleasures, O passion-bearers: ye were counted..."
+      "prescribed_model": "When from the Tree",
+      "model_id": "POD.T2.EGDA_OT_DREVA",
+      "governed_hymn_opening": "Having not loved earthly pleasures, O passion-bearers: ye were counted...",
+      "resolved_via_backref": true
     },
     {
       "index": 42,
@@ -1346,9 +1282,10 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*Podoben: \"The same\" (то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T3.SAME",
-      "governed_hymn_opening": "I, the wretched one, have been wounded by the bite..."
+      "prescribed_model": "Great is the power of Thy martyrs",
+      "model_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
+      "governed_hymn_opening": "I, the wretched one, have been wounded by the bite...",
+      "resolved_via_backref": true
     },
     {
       "index": 55,
@@ -1388,9 +1325,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T3.SAME",
-      "governed_hymn_opening": "Great is the power of Thy Cross, O Lord: for..."
+      "prescribed_model": "Great is the power of Thy martyrs",
+      "model_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
+      "governed_hymn_opening": "Great is the power of Thy Cross, O Lord: for...",
+      "resolved_via_backref": true
     },
     {
       "index": 58,
@@ -1431,7 +1369,7 @@
       "verbatim_slavonic_witness": "По: [Оу҆диви́ся І҆ѡ́сифъ]",
       "normalized_rubric": "*Podoben: \"Joseph was amazed\" (По: [Оу҆диви́ся І҆ѡ́сифъ]):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "By Thy voluntary counsel Thou didst endure crucifixion, O Savior,..."
     },
     {
@@ -1500,9 +1438,10 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*Podoben: \"The same\" (то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T4.SAME",
-      "governed_hymn_opening": "When she beheld Thee nailed upon the Cross, O Lord,..."
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
+      "governed_hymn_opening": "When she beheld Thee nailed upon the Cross, O Lord,...",
+      "resolved_via_backref": true
     },
     {
       "index": 66,
@@ -1528,9 +1467,10 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*Podoben: \"The same\" (то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T4.SAME",
-      "governed_hymn_opening": "With divine myrrh the divine spiritual grace anointed thee, and..."
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
+      "governed_hymn_opening": "With divine myrrh the divine spiritual grace anointed thee, and...",
+      "resolved_via_backref": true
     },
     {
       "index": 68,
@@ -1598,9 +1538,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T4.SAME",
-      "governed_hymn_opening": "Living sacrifices, rational whole-burnt offerings, O Martyrs of the Lord,..."
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
+      "governed_hymn_opening": "Living sacrifices, rational whole-burnt offerings, O Martyrs of the Lord,...",
+      "resolved_via_backref": true
     },
     {
       "index": 73,
@@ -1808,9 +1749,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T5.SAME",
-      "governed_hymn_opening": "Rejoice, O sacred head, pure dwelling of virtues, divine rule..."
+      "prescribed_model": "Rejoice, O container of ascetics",
+      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "governed_hymn_opening": "Rejoice, O sacred head, pure dwelling of virtues, divine rule...",
+      "resolved_via_backref": true
     },
     {
       "index": 88,
@@ -2060,9 +2002,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T6.SAME",
-      "governed_hymn_opening": "O blessed Nicholas, have compassion on me who fall down..."
+      "prescribed_model": "Having risen on the third day",
+      "model_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
+      "governed_hymn_opening": "O blessed Nicholas, have compassion on me who fall down...",
+      "resolved_via_backref": true
     },
     {
       "index": 106,
@@ -2102,9 +2045,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T6.SAME",
-      "governed_hymn_opening": "Enliven my soul that is slain by many passions, O..."
+      "prescribed_model": "The Angelic Powers",
+      "model_id": "POD.T6.ANGELSKIYA_SILY",
+      "governed_hymn_opening": "Enliven my soul that is slain by many passions, O...",
+      "resolved_via_backref": true
     },
     {
       "index": 109,
@@ -2130,9 +2074,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T6.SAME",
-      "governed_hymn_opening": "Thy Martyrs, O Lord, did not deny Thee, nor did..."
+      "prescribed_model": "Having laid aside all earthly hope",
+      "model_id": "POD.T6.VSE_OTLOZHSHE",
+      "governed_hymn_opening": "Thy Martyrs, O Lord, did not deny Thee, nor did...",
+      "resolved_via_backref": true
     },
     {
       "index": 111,
@@ -2150,7 +2095,7 @@
     },
     {
       "index": 112,
-      "tone": 7,
+      "tone": 6,
       "locus": "f. 200v",
       "leaf": "p200",
       "office": "SUNDAY MIDNIGHT OFFICE (TONE 7)",
@@ -2172,7 +2117,7 @@
       "verbatim_1630_slavonic": "Дне́сь бди́тъ Ію́да",
       "verbatim_slavonic_witness": "Дне́сь бди́тъ Ію́да",
       "normalized_rubric": "*Podoben: \"Today Judas watches\" (Дне́сь бди́тъ Ію́да):*",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "Lift up thine eye, O my soul, and look upon..."
     },
@@ -2214,7 +2159,7 @@
       "verbatim_1630_slavonic": "Дне́сь бди́тъ Ію́да",
       "verbatim_slavonic_witness": "Дне́сь бди́тъ Ію́да",
       "normalized_rubric": "*Podoben: \"Today Judas watches\" (Дне́сь бди́тъ Ію́да):*",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "O all-compassionate Master and God: by whatever judgments Thou knowest,..."
     },
@@ -2256,7 +2201,7 @@
       "verbatim_1630_slavonic": "Дне́сь І҆ꙋ́да",
       "verbatim_slavonic_witness": "Дне́сь І҆ꙋ́да",
       "normalized_rubric": "*Podoben: \"Today Judas watches\" (Дне́сь І҆ꙋ́да):*",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "Beholding the Lamb stretched upon the Tree...[^291]"
     },
@@ -2284,9 +2229,10 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*Podoben: \"The same\" (то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T7.SAME",
-      "governed_hymn_opening": "As of old thou didst deliver the three commanders who..."
+      "prescribed_model": "No longer are we forbidden",
+      "model_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+      "governed_hymn_opening": "As of old thou didst deliver the three commanders who...",
+      "resolved_via_backref": true
     },
     {
       "index": 122,
@@ -2326,7 +2272,7 @@
       "verbatim_1630_slavonic": "Дне́сь І҆ꙋ́да",
       "verbatim_slavonic_witness": "Дне́сь І҆ꙋ́да",
       "normalized_rubric": "*Podoben: \"Today Judas watches\" (Дне́сь І҆ꙋ́да):*",
-      "prescribed_model": "Today Judas watches",
+      "prescribed_model": "Today Judas watcheth",
       "model_id": "POD.T7.DNES_BDIT_IUDA",
       "governed_hymn_opening": "Beholding the Lamb stretched upon the Tree, the spotless Ewe-lamb..."
     },
@@ -2354,8 +2300,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйся по́стникѡвъ",
       "verbatim_slavonic_witness": "Ра́дꙋйся по́стникѡвъ",
       "normalized_rubric": "*Podoben: \"Rejoice, O container of ascetics\" (Ра́дꙋйся по́стникѡвъ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "*Hymn for the Departed (Поко́инъ):*"
     },
     {
@@ -2452,9 +2398,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T8.SAME",
-      "governed_hymn_opening": "Blessed John Forerunner: ever increasing my humble soul in love..."
+      "prescribed_model": "O most marvelous wonder",
+      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
+      "governed_hymn_opening": "Blessed John Forerunner: ever increasing my humble soul in love...",
+      "resolved_via_backref": true
     },
     {
       "index": 134,

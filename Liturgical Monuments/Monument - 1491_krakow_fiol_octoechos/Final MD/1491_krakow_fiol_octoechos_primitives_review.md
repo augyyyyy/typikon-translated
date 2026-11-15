@@ -41,7 +41,7 @@
 | `POD.T8.MUCHENITSY_GOSPODNI` | Tone 8 | *Мученицы Господни* | **Martyrs of the Lord** | `C29:p290` (1x) |
 | `POD.T3.DEVA_DNESS` | Tone 3 | *Дѣва днесь* | **Today the Virgin** | `C24:p235` (1x) |
 | `POD.T4.VOZNESYISYA_NA_KREST` | Tone 4 | *Вознесыйся* | **Thou Who wast lifted up upon the Cross** | `C10:p93, C29:p283` (2x) |
-| `POD.EXAP.ZHENY_USLYSHITE` | Tone 1 | *Женъ оуслыши* | **Give ear, ye women** | `C24:p239, C29:p287, C31:p301` (3x) |
+| `POD.T2.ZHENY_USLYSHITE` | Tone 1 | *Женъ оуслыши* | **Give ear, ye women** | `C24:p239, C29:p287, C31:p301` (3x) |
 | `POD.SAME.TOIZHE` | Tones 1–8 | *то́йже / Гла́съ и҆ подо́бенъ то́йже* | **The same / The same Tone and Podoben** | `C14:p137, C17:p162, C19:p187, C22:p214 (+2 more)` (6x) |
 
 ---

@@ -47,9 +47,9 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_O_MARVELOUS_WONDER",
+        "model_id": "POD.T1.O_DIVNOE_CHUDO",
         "tone": 1,
-        "prescribed_model": "O Marvelous Wonder",
+        "prescribed_model": "O marvelous wonder",
         "total_invocations": 1,
         "first_locus": "p9 (p9)",
         "attested_loci": [
@@ -57,7 +57,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_O_HOUSE_OF",
+        "model_id": "POD.T2.DOM_EVFRATOV",
         "tone": 2,
         "prescribed_model": "O House of Ephratha",
         "total_invocations": 6,
@@ -152,7 +152,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 1,
@@ -162,9 +162,9 @@
         ]
       },
       {
-        "model_id": "POD.T4.SAME",
+        "model_id": "POD.T4.MOISEI_RUTSE_RASPROSTER",
         "tone": 4,
-        "prescribed_model": "The same (то́йже)",
+        "prescribed_model": "Moses stretched forth his hands",
         "total_invocations": 1,
         "first_locus": "p25 (p25)",
         "attested_loci": [
@@ -172,7 +172,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_WITH_WHAT_CROWNS",
+        "model_id": "POD.T2.KIIMI_POKHVALNYMI",
         "tone": 2,
         "prescribed_model": "With what crowns of praise",
         "total_invocations": 1,
@@ -236,8 +236,8 @@
       "verbatim_1630_slavonic": "О дивное чудо",
       "verbatim_slavonic_witness": "О дивное чудо",
       "normalized_rubric": "*At the Praises, Stichera, Tone 1, Podoben: \"O Marvelous Wonder\" (О дивное чудо):*",
-      "prescribed_model": "O Marvelous Wonder",
-      "model_id": "POD.T1.EXT_O_MARVELOUS_WONDER",
+      "prescribed_model": "O marvelous wonder",
+      "model_id": "POD.T1.O_DIVNOE_CHUDO",
       "governed_hymn_opening": "*Tone 1. Sticheron 1:*"
     },
     {
@@ -251,7 +251,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "At the Mystical Supper, Christ God gave unto the Apostles..."
     },
     {
@@ -293,7 +293,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "Isaac blessed Jacob, saying: God give thee of the dew..."
     },
     {
@@ -321,7 +321,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "O House of David, sing a psalm of praise; for..."
     },
     {
@@ -349,7 +349,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "This is the Living Bread, That came down from Heaven,..."
     },
     {
@@ -363,7 +363,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "My Flesh is meat indeed, and My Blood is drink..."
     },
     {
@@ -489,7 +489,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ І҆ѡ́сифъ",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone 4, Podoben: \"Joseph was amazed\" (Оу҆диви́сѧ І҆ѡ́сифъ):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Having made thy heart a fair altar and ministered unbloody..."
     },
     {
@@ -502,8 +502,8 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Glory... Now and ever... Of the Feast of the Elevation, the same Tone and Podoben: Moses stretched forth his hands unto the height of heaven (Гла́съ и҆ подо́бенъ то́йже)...*",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T4.SAME",
+      "prescribed_model": "Moses stretched forth his hands",
+      "model_id": "POD.T4.MOISEI_RUTSE_RASPROSTER",
       "governed_hymn_opening": "*If it occur on Sunday, all the Sessional Hymns are..."
     },
     {
@@ -531,7 +531,7 @@
       "verbatim_slavonic_witness": "Ки́ми похва́льными",
       "normalized_rubric": "*At Vespers: \"Blessed is the man,\" 1st Stasis. At \"Lord, I have cried,\" 8 Stichera: 3 of the Forefeast, 2 to the holy woman, and 3 to the Saint. Tone 2, Podoben: \"With what crowns of praise\" (Ки́ми похва́льными):*",
       "prescribed_model": "With what crowns of praise",
-      "model_id": "POD.T2.EXT_WITH_WHAT_CROWNS",
+      "model_id": "POD.T2.KIIMI_POKHVALNYMI",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -545,7 +545,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*AT THE APOSTICHA, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:*"
     }
   ]

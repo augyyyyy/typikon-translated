@@ -47,6 +47,61 @@ from concurrency_lock import atomic_write_json, atomic_update_registry
 STATE_FILE = PROJECT_ROOT / "Liturgical Monuments" / "ACTIVE_ORCHESTRATOR_STATE.json"
 REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
 SCAFFOLDS_FILE = PROJECT_ROOT / "data" / "templates" / "publication_spec_scaffolds.json"
+EPOCH_PIN_FILE: Optional[Path] = None
+
+
+def _resolve_epoch_pin_path() -> Path:
+    return EPOCH_PIN_FILE if EPOCH_PIN_FILE is not None else (PROJECT_ROOT / "_brain" / "EPOCH_PIN.json")
+
+
+def load_epoch_pin() -> Dict[str, Any]:
+    """Loads _brain/EPOCH_PIN.json dynamically (sandbox-safe for tmp_path monkeypatches)."""
+    pin_path = _resolve_epoch_pin_path()
+    if not pin_path.exists():
+        return {}
+    try:
+        return json.loads(pin_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        return {}
+
+
+def resolve_worker_subagent_model() -> str:
+    """
+    Resolves the Stage-1A worker subagent Model parameter from _brain/EPOCH_PIN.json:
+      - Returns 'inherit' when pinned_model_id starts with 'gemini-4-hydrogen' (SME-01).
+      - Falls back to 'flash' only when unpinned.
+    """
+    pin = load_epoch_pin()
+    pinned_id = str(pin.get("pinned_model_id", "")).strip().lower()
+    if pinned_id.startswith("gemini-4-hydrogen"):
+        return str(pin.get("subagent_model_parameter") or "inherit")
+    if pin.get("subagent_model_parameter"):
+        return str(pin["subagent_model_parameter"])
+    return "flash"
+
+
+def set_epoch_pre_invocation_pin(enabled: bool) -> bool:
+    """
+    Sprint-scoped PreInvocation pin toggle (Decision 3):
+    Flips enforce_pre_invocation_pin in _brain/EPOCH_PIN.json during active Stage-1A
+    cohort extraction sprints while never mutating production _brain/EPOCH_PIN.json
+    inside monkeypatched unit tests unless EPOCH_PIN_FILE is explicitly pointed at tmp_path.
+    """
+    default_state = PROJECT_ROOT / "Liturgical Monuments" / "ACTIVE_ORCHESTRATOR_STATE.json"
+    if STATE_FILE != default_state and EPOCH_PIN_FILE is None:
+        return False
+    pin_path = _resolve_epoch_pin_path()
+    if not pin_path.exists():
+        return False
+    try:
+        pin = json.loads(pin_path.read_text(encoding="utf-8"))
+        if bool(pin.get("enforce_pre_invocation_pin", False)) == bool(enabled):
+            return True
+        pin["enforce_pre_invocation_pin"] = bool(enabled)
+        atomic_write_json(pin_path, pin, lock_name="epoch_pin")
+        return True
+    except (OSError, json.JSONDecodeError):
+        return False
 
 VALID_MONUMENT_TYPES = (
     "typikon",
@@ -362,7 +417,7 @@ def load_state(monument_id: Optional[str] = None) -> Dict[str, Any]:
         "current_cohort": num_cohorts if is_completed else 1,
         "current_cohort_range": f"pp. 1-{first_end} (leaves p1-p{first_end})",
         "routing_phase": "PHASE_2_ARGON_DEEP_AUDIT" if is_completed else "PHASE_0_ARGON_PLANNING",
-        "active_subagent_model": "inherit" if is_completed else "flash",
+        "active_subagent_model": "inherit" if is_completed else resolve_worker_subagent_model(),
         "argon_review_queue_count": 0,
         "unresolved_quarantines": 0,
         "cohort_retry_counts": {},
@@ -473,6 +528,8 @@ def pause_monument(monument_id: str) -> Dict[str, Any]:
         atomic_update_registry(_mark_paused, registry_path=REGISTRY_FILE)
 
     save_state(state, monument_id=monument_id)
+    if not get_active_leased_monuments():
+        set_epoch_pre_invocation_pin(False)
 
     print(f"Paused monument '{monument_id}' (active_lease=False, completed_cohorts={len(state.get('completed_cohorts', []))}).")
     return state
@@ -503,6 +560,12 @@ def resume_monument(monument_id: str) -> Dict[str, Any]:
         atomic_update_registry(_mark_in_progress, registry_path=REGISTRY_FILE)
 
     save_state(state, monument_id=monument_id)
+    if state.get("routing_phase") == "PHASE_1_FLASH_SPRINT" and restored_gate not in (
+        "PHASE_0_ARGON_PLANNING_LOCKED",
+        "AWAITING_ARGON_POST_SPRINT_AUDIT",
+        "GRAND_PAUSE_READY_FOR_HUMAN_INSPECTION",
+    ):
+        set_epoch_pre_invocation_pin(True)
 
     print(f"Resumed monument '{monument_id}' (active_lease=True, gate={restored_gate}).")
     return state
@@ -665,7 +728,7 @@ def set_monument(monument_id: str) -> None:
         "current_cohort": 1,
         "current_cohort_range": f"pp. 1-{first_end} (leaves p1-p{first_end})",
         "routing_phase": "PHASE_0_ARGON_PLANNING",
-        "active_subagent_model": "flash",
+        "active_subagent_model": resolve_worker_subagent_model(),
         "argon_review_queue_count": 0,
         "unresolved_quarantines": 0,
         "cohort_retry_counts": {},

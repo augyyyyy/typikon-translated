@@ -4,19 +4,20 @@
   "summary": {
     "monument_id": "1491_krakow_fiol_horologion",
     "total_podoben_invocations": 129,
-    "distinct_model_families": 38,
+    "distinct_model_families": 27,
     "tones_represented": [
       1,
       2,
       3,
       4,
+      5,
       6,
       8
     ],
     "families": [
       {
-        "model_id": "POD.EXAP.ZHENY_USLYSHITE",
-        "tone": 3,
+        "model_id": "POD.T2.ZHENY_USLYSHITE",
+        "tone": 2,
         "prescribed_model": "Give ear, ye women",
         "total_invocations": 6,
         "first_locus": "p7 (p7)",
@@ -63,7 +64,7 @@
         "model_id": "POD.T2.VYSHNIKH_ISHCHA",
         "tone": 2,
         "prescribed_model": "Seeking the highest",
-        "total_invocations": 22,
+        "total_invocations": 23,
         "first_locus": "p151 (p151)",
         "attested_loci": [
           "p151 (p151)",
@@ -88,7 +89,7 @@
         "model_id": "POD.T4.VOZNESYISYA_NA_KREST",
         "tone": 4,
         "prescribed_model": "Thou Who wast lifted up upon the Cross",
-        "total_invocations": 10,
+        "total_invocations": 11,
         "first_locus": "p155 (p155)",
         "attested_loci": [
           "p155 (p155)",
@@ -98,14 +99,15 @@
           "p229 (p229)",
           "p239 (p239)",
           "p351 (p351)",
-          "p357 (p357)"
+          "p357 (p357)",
+          "p397 (p397)"
         ]
       },
       {
         "model_id": "POD.T8.YAKO_NACHATKI_ESTESTVA",
         "tone": 8,
         "prescribed_model": "As first-fruits of nature",
-        "total_invocations": 6,
+        "total_invocations": 8,
         "first_locus": "p155 (p155)",
         "attested_loci": [
           "p155 (p155)",
@@ -113,7 +115,8 @@
           "p208 (p208)",
           "p219 (p219)",
           "p236 (p236)",
-          "p247 (p247)"
+          "p247 (p247)",
+          "p341 (p341)"
         ]
       },
       {
@@ -137,9 +140,9 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_IN_THE_WOMB",
+        "model_id": "POD.T1.V_UTROBE",
         "tone": 1,
-        "prescribed_model": "In the Womb",
+        "prescribed_model": "In the womb",
         "total_invocations": 1,
         "first_locus": "p172 (p172)",
         "attested_loci": [
@@ -147,41 +150,49 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_THE_FIRM_AND",
-        "tone": 4,
-        "prescribed_model": "The Firm and God-Proclaiming Preachers",
-        "total_invocations": 1,
+        "model_id": "POD.T2.TVERDYYA",
+        "tone": 2,
+        "prescribed_model": "The firm and God-proclaiming preachers",
+        "total_invocations": 6,
         "first_locus": "p178 (p178)",
         "attested_loci": [
-          "p178 (p178)"
+          "p178 (p178)",
+          "p208 (p208)",
+          "p222 (p222)",
+          "p250 (p250)",
+          "p339 (p339)"
         ]
       },
       {
         "model_id": "POD.T6.EZHE_O_NAS",
         "tone": 6,
         "prescribed_model": "Fulfilling the dispensation for our sake",
-        "total_invocations": 2,
+        "total_invocations": 4,
         "first_locus": "p181 (p181)",
         "attested_loci": [
           "p181 (p181)",
-          "p219 (p219)"
+          "p219 (p219)",
+          "p359 (p359)"
         ]
       },
       {
-        "model_id": "POD.T8.EXT_TO_THEE_THE",
+        "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
         "tone": 8,
-        "prescribed_model": "To Thee, the Champion Leader",
-        "total_invocations": 3,
+        "prescribed_model": "To thee, the Champion Leader",
+        "total_invocations": 6,
         "first_locus": "p186 (p186)",
         "attested_loci": [
           "p186 (p186)",
+          "p212 (p212)",
+          "p213 (p213)",
+          "p283 (p283)",
           "p368 (p368)"
         ]
       },
       {
-        "model_id": "POD.T8.EXT_IN_THE_IMAGE",
+        "model_id": "POD.T8.V_OBRAZ",
         "tone": 8,
-        "prescribed_model": "In the Image",
+        "prescribed_model": "In the image",
         "total_invocations": 1,
         "first_locus": "p196 (p196)",
         "attested_loci": [
@@ -189,50 +200,8 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_THE_FIRM",
+        "model_id": "POD.T2.DOM_EVFRATOV",
         "tone": 2,
-        "prescribed_model": "The Firm",
-        "total_invocations": 4,
-        "first_locus": "p208 (p208)",
-        "attested_loci": [
-          "p208 (p208)",
-          "p250 (p250)",
-          "p339 (p339)"
-        ]
-      },
-      {
-        "model_id": "POD.T6.EXT_TO_THEE_CHAMPION",
-        "tone": 6,
-        "prescribed_model": "To Thee, Champion Leader",
-        "total_invocations": 1,
-        "first_locus": "p212 (p212)",
-        "attested_loci": [
-          "p212 (p212)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.EXT_TO_THEE_CHAMPION",
-        "tone": 8,
-        "prescribed_model": "To Thee, Champion Leader",
-        "total_invocations": 1,
-        "first_locus": "p213 (p213)",
-        "attested_loci": [
-          "p213 (p213)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_FIRM_AND_GODBEARING",
-        "tone": 2,
-        "prescribed_model": "Firm [and God-bearing]",
-        "total_invocations": 1,
-        "first_locus": "p222 (p222)",
-        "attested_loci": [
-          "p222 (p222)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.EXT_O_HOUSE_OF",
-        "tone": 1,
         "prescribed_model": "O House of Ephratha",
         "total_invocations": 1,
         "first_locus": "p231 (p231)",
@@ -242,7 +211,7 @@
       },
       {
         "model_id": "POD.T4.YAKO_DOBLYA",
-        "tone": 1,
+        "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
         "total_invocations": 2,
         "first_locus": "p229 (p229)",
@@ -263,7 +232,7 @@
       },
       {
         "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
-        "tone": 2,
+        "tone": 5,
         "prescribed_model": "Rejoice, O life-bearing Cross",
         "total_invocations": 1,
         "first_locus": "p284 (p284)",
@@ -272,48 +241,15 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_TO_THE_CHOSEN",
-        "tone": 8,
-        "prescribed_model": "To the chosen...",
-        "total_invocations": 1,
-        "first_locus": "p283 (p283)",
-        "attested_loci": [
-          "p283 (p283)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.EXT_THE_ANGELIC_CHOIR",
-        "tone": 4,
-        "prescribed_model": "The angelic choir",
-        "total_invocations": 2,
-        "first_locus": "p318 (p318)",
-        "attested_loci": [
-          "p318 (p318)",
-          "p414 (p414)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+        "model_id": "POD.T1.LIK_ANGELSKII",
         "tone": 1,
         "prescribed_model": "The angelic choir",
-        "total_invocations": 2,
+        "total_invocations": 5,
         "first_locus": "p318 (p318)",
         "attested_loci": [
           "p318 (p318)",
-          "p368 (p368)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.ZVANNYI_SVYSHE",
-        "tone": 4,
-        "prescribed_model": "Being called from on high",
-        "total_invocations": 4,
-        "first_locus": "p327 (p327)",
-        "attested_loci": [
-          "p327 (p327)",
-          "p331 (p331)",
-          "p334 (p334)",
-          "p503 (p503)"
+          "p368 (p368)",
+          "p414 (p414)"
         ]
       },
       {
@@ -328,9 +264,21 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_WHAT_A_MARVELOUS",
+        "model_id": "POD.T4.ZVANNYI_SVYSHE",
+        "tone": 4,
+        "prescribed_model": "Being called from on high",
+        "total_invocations": 3,
+        "first_locus": "p331 (p331)",
+        "attested_loci": [
+          "p331 (p331)",
+          "p334 (p334)",
+          "p503 (p503)"
+        ]
+      },
+      {
+        "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
         "tone": 8,
-        "prescribed_model": "What a marvelous wonder",
+        "prescribed_model": "O most marvelous wonder",
         "total_invocations": 1,
         "first_locus": "p332 (p332)",
         "attested_loci": [
@@ -339,7 +287,7 @@
       },
       {
         "model_id": "POD.T1.EGDA_PRIIDESHI",
-        "tone": 2,
+        "tone": 1,
         "prescribed_model": "When Thou shalt come",
         "total_invocations": 2,
         "first_locus": "p336 (p336)",
@@ -348,19 +296,9 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_AS_THE_FIRSTFRUITS",
-        "tone": 8,
-        "prescribed_model": "As the firstfruits...",
-        "total_invocations": 2,
-        "first_locus": "p341 (p341)",
-        "attested_loci": [
-          "p341 (p341)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_IN_PRAYERS",
+        "model_id": "POD.T2.V_MOLITVAKH",
         "tone": 2,
-        "prescribed_model": "In prayers...",
+        "prescribed_model": "In prayers",
         "total_invocations": 2,
         "first_locus": "p349 (p349)",
         "attested_loci": [
@@ -368,39 +306,9 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_HE_WHO_FULFILLED",
-        "tone": 8,
-        "prescribed_model": "He Who fulfilled the dispensation for us...",
-        "total_invocations": 1,
-        "first_locus": "p359 (p359)",
-        "attested_loci": [
-          "p359 (p359)"
-        ]
-      },
-      {
-        "model_id": "POD.T6.EXT_HE_WHO_FULFILLED",
+        "model_id": "POD.T6.OTCHAYANNAYA",
         "tone": 6,
-        "prescribed_model": "He Who fulfilled the dispensation for us...",
-        "total_invocations": 1,
-        "first_locus": "p359 (p359)",
-        "attested_loci": [
-          "p359 (p359)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.EXT_THE_ANGELIC_CHOIR",
-        "tone": 8,
-        "prescribed_model": "The angelic choir...",
-        "total_invocations": 1,
-        "first_locus": "p368 (p368)",
-        "attested_loci": [
-          "p368 (p368)"
-        ]
-      },
-      {
-        "model_id": "POD.T6.EXT_DESPAIRING_OF_SALVATION",
-        "tone": 6,
-        "prescribed_model": "Despairing of salvation...",
+        "prescribed_model": "Despairing on account of her life",
         "total_invocations": 1,
         "first_locus": "p382 (p382)",
         "attested_loci": [
@@ -419,19 +327,9 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_THOU_WHO_DIDST",
-        "tone": 1,
-        "prescribed_model": "Thou Who didst willingly ascend...",
-        "total_invocations": 1,
-        "first_locus": "p397 (p397)",
-        "attested_loci": [
-          "p397 (p397)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.EXT_LORD_I_HAVE",
+        "model_id": "POD.T4.PREZHDE_CHESTNAGO_KRESTA",
         "tone": 4,
-        "prescribed_model": "Lord, I have cried,",
+        "prescribed_model": "Before Thy Precious Cross",
         "total_invocations": 1,
         "first_locus": "p401 (p401)",
         "attested_loci": [
@@ -439,7 +337,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_A_MARVEL_TODAY",
+        "model_id": "POD.T4.PRESLAVNAYA_DNES",
         "tone": 4,
         "prescribed_model": "A marvel today",
         "total_invocations": 1,
@@ -449,9 +347,9 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_HAVING_LAID_UP",
+        "model_id": "POD.T6.UPOVANIE_MIRA",
         "tone": 6,
-        "prescribed_model": "Having laid up all hope",
+        "prescribed_model": "The hope of the world",
         "total_invocations": 2,
         "first_locus": "p513 (p513)",
         "attested_loci": [
@@ -464,7 +362,7 @@
   "invocations": [
     {
       "index": 1,
-      "tone": 3,
+      "tone": 2,
       "locus": "p7",
       "leaf": "p7",
       "office": "EXAPOSTILARIA OF THE WEEK",
@@ -473,12 +371,12 @@
       "verbatim_slavonic_witness": "Жены ѹслыши",
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены ѹслыши):*[^17]",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "O Archangels and Angels, Principalities and Dominions, Powers and Authorities,..."
     },
     {
       "index": 2,
-      "tone": 3,
+      "tone": 2,
       "locus": "p7",
       "leaf": "p7",
       "office": "EXAPOSTILARIA OF THE WEEK",
@@ -487,12 +385,12 @@
       "verbatim_slavonic_witness": "Жены ѹслыши",
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены ѹслыши):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "O most glorious Prophet and Forerunner of grace, who didst..."
     },
     {
       "index": 3,
-      "tone": 3,
+      "tone": 2,
       "locus": "p8",
       "leaf": "p8",
       "office": "EXAPOSTILARIA OF THE WEEK",
@@ -501,12 +399,12 @@
       "verbatim_slavonic_witness": "Жены ѹслыши",
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены ѹслыши):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "As an invincible weapon and the confirmation of the faith..."
     },
     {
       "index": 4,
-      "tone": 3,
+      "tone": 2,
       "locus": "p8",
       "leaf": "p8",
       "office": "EXAPOSTILARIA OF THE WEEK",
@@ -515,12 +413,12 @@
       "verbatim_slavonic_witness": "Жены ѹслыши",
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены ѹслыши):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Let all of us praise in faith Peter and Paul,..."
     },
     {
       "index": 5,
-      "tone": 3,
+      "tone": 2,
       "locus": "p9",
       "leaf": "p9",
       "office": "EXAPOSTILARIA OF THE WEEK",
@@ -529,12 +427,12 @@
       "verbatim_slavonic_witness": "Жены ѹслыши",
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены ѹслыши):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Rejoice, O most pure Cross, invincible wall of the world,..."
     },
     {
       "index": 6,
-      "tone": 3,
+      "tone": 2,
       "locus": "p9",
       "leaf": "p9",
       "office": "EXAPOSTILARIA OF THE WEEK",
@@ -543,7 +441,7 @@
       "verbatim_slavonic_witness": "Жены ѹслыши",
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены ѹслыши):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "O most glorious Prophets, and blessed Apostles, righteous Patriarchs, united..."
     },
     {
@@ -710,8 +608,8 @@
       "verbatim_1630_slavonic": "В утробе",
       "verbatim_slavonic_witness": "В утробе",
       "normalized_rubric": "*At Matins: Canon of the Octoechos, and of the Forerunner on 6. After Ode 6, Kontakion, Tone 1, Podoben: \"In the Womb\" (В утробе):*[^222]",
-      "prescribed_model": "In the Womb",
-      "model_id": "POD.T1.EXT_IN_THE_WOMB",
+      "prescribed_model": "In the womb",
+      "model_id": "POD.T1.V_UTROBE",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -758,7 +656,7 @@
     },
     {
       "index": 22,
-      "tone": 4,
+      "tone": 2,
       "locus": "p178",
       "leaf": "p178",
       "office": "MONTH OF SEPTEMBER",
@@ -766,8 +664,8 @@
       "verbatim_1630_slavonic": "Твердыя и боговещанныя проповедатели",
       "verbatim_slavonic_witness": "Твердыя и боговещанныя проповедатели",
       "normalized_rubric": "*On the 28th day: Our Venerable Father and Confessor Chariton. At Vespers: Stichera on 6; Glory, Tone 4: \"O God-bearing Chariton\"; Both now, Theotokion. At the Aposticha, of the feast; Glory, Tone 8: \"And repentance likewise...\"; Both now, Theotokion. Troparion: \"With the streams of thy tears...\" [written on the 3rd of this month]. At Matins: Canon of the Octoechos, and of the saint on 4. After Ode 6, Kontakion, Tone 2, Podoben: \"The Firm and God-Proclaiming Preachers\" (Твердыя и боговещанныя проповедатели):*[^228]",
-      "prescribed_model": "The Firm and God-Proclaiming Preachers",
-      "model_id": "POD.T4.EXT_THE_FIRM_AND",
+      "prescribed_model": "The firm and God-proclaiming preachers",
+      "model_id": "POD.T2.TVERDYYA",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -808,8 +706,8 @@
       "verbatim_1630_slavonic": "Взбранной воеводе",
       "verbatim_slavonic_witness": "Взбранной воеводе",
       "normalized_rubric": "*At Matins: Canon of the Octoechos, and of the saint on 6. Kontakion after Ode 6, Tone 8, Podoben: \"To Thee, the Champion Leader\" (Взбранной воеводе):*",
-      "prescribed_model": "To Thee, the Champion Leader",
-      "model_id": "POD.T8.EXT_TO_THEE_THE",
+      "prescribed_model": "To thee, the Champion Leader",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -878,8 +776,8 @@
       "verbatim_1630_slavonic": "В образ",
       "verbatim_slavonic_witness": "В образ",
       "normalized_rubric": "*Kontakion of Cosmas, Tone 8, Podoben: \"In the Image\" (В образ):*",
-      "prescribed_model": "In the Image",
-      "model_id": "POD.T8.EXT_IN_THE_IMAGE",
+      "prescribed_model": "In the image",
+      "model_id": "POD.T8.V_OBRAZ",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -906,13 +804,13 @@
       "verbatim_1630_slavonic": "Твердыя",
       "verbatim_slavonic_witness": "Твердыя",
       "normalized_rubric": "*At Matins: Canon of the Octoechos, and of the saints on 6. After Ode 6, Kontakion, Tone 2, Podoben: \"The Firm\" (Твердыя):*",
-      "prescribed_model": "The Firm",
-      "model_id": "POD.T2.EXT_THE_FIRM",
+      "prescribed_model": "The firm and God-proclaiming preachers",
+      "model_id": "POD.T2.TVERDYYA",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
       "index": 33,
-      "tone": 6,
+      "tone": 8,
       "locus": "p212",
       "leaf": "p212",
       "office": "MONTH OF SEPTEMBER",
@@ -920,8 +818,8 @@
       "verbatim_1630_slavonic": "Взбранной воеводѣ",
       "verbatim_slavonic_witness": "Взбранной воеводѣ",
       "normalized_rubric": "*At Vespers: Stichera of the saints on 6; Glory, Tone 6: \"Venerable father, from thy youth...\"; Both now, Theotokion of the Octoechos. At the Aposticha: of the Octoechos; Glory: \"The multitudes of monastics [today]...\"; Both now, Theotokion. Troparion: \"By the flow of thy tears...\", is said. At Matins: Canons of the Octoechos, and of the saints. After Ode 6, Kontakion, Tone 8, Podoben: \"To Thee, Champion Leader\" (Взбранной воеводѣ):*[^262]",
-      "prescribed_model": "To Thee, Champion Leader",
-      "model_id": "POD.T6.EXT_TO_THEE_CHAMPION",
+      "prescribed_model": "To thee, the Champion Leader",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -934,8 +832,8 @@
       "verbatim_1630_slavonic": "Взбранной воеводѣ",
       "verbatim_slavonic_witness": "Взбранной воеводѣ",
       "normalized_rubric": "*At Matins: Canons of the Octoechos, and of the saint. After Ode 6, Kontakion, Tone 8, Podoben: \"To Thee, Champion Leader\" (Взбранной воеводѣ):*",
-      "prescribed_model": "To Thee, Champion Leader",
-      "model_id": "POD.T8.EXT_TO_THEE_CHAMPION",
+      "prescribed_model": "To thee, the Champion Leader",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -968,7 +866,7 @@
     },
     {
       "index": 37,
-      "tone": 4,
+      "tone": 6,
       "locus": "p219",
       "leaf": "p219",
       "office": "MONTH OF SEPTEMBER",
@@ -982,7 +880,7 @@
     },
     {
       "index": 38,
-      "tone": 6,
+      "tone": 8,
       "locus": "p219",
       "leaf": "p219",
       "office": "MONTH OF SEPTEMBER",
@@ -1004,8 +902,8 @@
       "verbatim_1630_slavonic": "Твердыя",
       "verbatim_slavonic_witness": "Твердыя",
       "normalized_rubric": "*After Ode 6, the same Kontakion [or second Kontakion], Tone 2, Podoben: \"Firm [and God-bearing]\" (Твердыя):*",
-      "prescribed_model": "Firm [and God-bearing]",
-      "model_id": "POD.T2.EXT_FIRM_AND_GODBEARING",
+      "prescribed_model": "The firm and God-proclaiming preachers",
+      "model_id": "POD.T2.TVERDYYA",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -1024,7 +922,7 @@
     },
     {
       "index": 41,
-      "tone": 1,
+      "tone": 2,
       "locus": "p231",
       "leaf": "p231",
       "office": "MONTH OF SEPTEMBER",
@@ -1033,12 +931,12 @@
       "verbatim_slavonic_witness": "Доме Евфратовъ",
       "normalized_rubric": "*On the 21st day: The Entry into the Temple of our Most Holy Lady the Theotokos. We celebrate all day, singing an All-Night Vigil, and Small Vespers Stichera of the feast, 3, Tone 1, on 4: \"O marvelous wonder\"; Glory... Both now, of the feast. At the Aposticha: of the feast, 3, Tone 2, Podoben: \"O House of Ephratha\" (Доме Евфратовъ); and we say the verses: \"The virgins shall be brought unto the King after her\" [LXX Ps. 44:15]; \"They shall be brought in gladness and rejoicing\" [LXX Ps. 44:16]; Glory... Both now, what they wish. Troparion, Tone 4:*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T1.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Troparion:*"
     },
     {
       "index": 42,
-      "tone": 1,
+      "tone": 4,
       "locus": "p229",
       "leaf": "p229",
       "office": "MONTH OF SEPTEMBER",
@@ -1066,7 +964,7 @@
     },
     {
       "index": 44,
-      "tone": 1,
+      "tone": 8,
       "locus": "p236",
       "leaf": "p236",
       "office": "MONTH OF SEPTEMBER",
@@ -1094,7 +992,7 @@
     },
     {
       "index": 46,
-      "tone": 6,
+      "tone": 4,
       "locus": "p239",
       "leaf": "p239",
       "office": "MONTH OF SEPTEMBER",
@@ -1122,7 +1020,7 @@
     },
     {
       "index": 48,
-      "tone": 6,
+      "tone": 3,
       "locus": "p242",
       "leaf": "p242",
       "office": "MONTH OF SEPTEMBER",
@@ -1172,13 +1070,13 @@
       "verbatim_1630_slavonic": "Твердыя",
       "verbatim_slavonic_witness": "Твердыя",
       "normalized_rubric": "*At Matins: Canons of the Octoechos and of the saints. After Ode 3, Kontakion [of St. Eleutherius], Tone 2, Podoben: \"The Firm...\" (Твердыя):*",
-      "prescribed_model": "The Firm...",
-      "model_id": "POD.T2.EXT_THE_FIRM",
+      "prescribed_model": "The firm and God-proclaiming preachers",
+      "model_id": "POD.T2.TVERDYYA",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
       "index": 52,
-      "tone": 2,
+      "tone": 5,
       "locus": "p284",
       "leaf": "p284",
       "office": "MONTH OF SEPTEMBER",
@@ -1200,8 +1098,8 @@
       "verbatim_1630_slavonic": "Въ избраннои",
       "verbatim_slavonic_witness": "Въ избраннои",
       "normalized_rubric": "*At Matins: Troparion of the feast, and of the saints; Glory, of the saint; Both now, of the feast. Sessional hymns of the feast. Canons: of the feast to 6; of the saints to 4; and of the saint to 4. After Ode 3, Kontakion of the saint, Tone 8, Podoben: \"To the chosen...\" (Въ избраннои):*",
-      "prescribed_model": "To the chosen...",
-      "model_id": "POD.T8.EXT_TO_THE_CHOSEN",
+      "prescribed_model": "To thee, the Champion Leader",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "*Kontakion:*"
     },
     {
@@ -1248,7 +1146,7 @@
     },
     {
       "index": 57,
-      "tone": 4,
+      "tone": 1,
       "locus": "p318",
       "leaf": "p318",
       "office": "MONTH OF SEPTEMBER",
@@ -1257,7 +1155,7 @@
       "verbatim_slavonic_witness": "Ликъ ангельскій",
       "normalized_rubric": "*On the 10th day: Of our father among the saints Gregory, Bishop of Nyssa; and of Saint Dometian, Bishop of Melitene; and of our venerable father Marcian. The service is sung... Troparion, Tone 4: \"O God of our fathers...\"; Glory, Both now, of the feast. At Matins: Canon of the feast and of the saints. After Ode 3, Troparion [Sessional hymn], Tone 1, Podoben: \"The angelic choir\" (Ликъ ангельскій):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T4.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "*Beholding with the eyes of the soul, O hierarch, thou..."
     },
     {
@@ -1271,7 +1169,7 @@
       "verbatim_slavonic_witness": "Ликъ ангельскій",
       "normalized_rubric": "*Sessional Hymn, Tone 1, Podoben: \"The angelic choir\" (Ликъ ангельскій):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "*Beholding with the eyes of the soul, O hierarch, thou..."
     },
     {
@@ -1304,16 +1202,16 @@
     },
     {
       "index": 61,
-      "tone": 4,
+      "tone": 2,
       "locus": "p327",
       "leaf": "p327",
       "office": "MONTH OF SEPTEMBER",
       "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "Званному свыше",
-      "verbatim_slavonic_witness": "Званному свыше",
+      "verbatim_1630_slavonic": "Въ вышнихъ ищя",
+      "verbatim_slavonic_witness": "Въ вышнихъ ищя",
       "normalized_rubric": "*Glory, Both now, Theotokion. At Great Vespers: \"Blessed is the man...\" [Kathisma 1]. On \"Lord, I have cried\": Prosomoia, 3, Tone 4, Podoben: \"Called from on high\" (Званному свыше), on 8; Glory, Tone 6: \"According to the image...\"; Both now, Dogmatikon Theotokion: \"Who would not bless thee...?\". Entrance; Prokeimenon; 3 Lections common to venerable monastics. At the Litiya: Idiomela, 3, of the saint, Tone 2; Glory, Tone 5: \"O venerable father...\"; Both now, Theotokion: \"Sing, O ye people...\". At the Aposticha: Prosomoia, 3; Glory of the saint, Tone 8: \"The multitude of monastics...\"; Both now, Theotokion. Blessing of loaves: \"Rejoice, O Virgin Theotokos...\" twice, and of the saint once: \"Zealous like Elijah...\", and reading of the holy*[^375] *from the Life of the saint. At Matins: Troparion of the saint; Glory, Both now, Theotokion. 3 Kathismata; Sessional hymns of the saint; and the Polyeleos. Sessional hymn of the 4th Tone. Prokeimenon: \"Precious in the sight of the Lord is the death of His saints\" [LXX Ps. 115:6]; Verse: \"What shall I render unto the Lord for all that He hath rendered unto me?\" [LXX Ps. 115:3]. \"Let every breath praise the Lord\" [LXX Ps. 150:6]. Gospel from Luke, in memory of the 2nd Sunday [Lk. 6:17–23]. Psalm 50 [LXX Ps. 50:3]; Sticheron of the saint. Canon of the Mother of God: \"Holding fast amidst many [temptations]...\", with the heirmos to 6, and of the saint to 8. After Ode 3, Sessional hymn; Glory, Both now, Theotokion. After Ode 6, Kontakion of the saint, Tone 2, Podoben: \"Seeking the highest\" (Въ вышнихъ ищя):*",
-      "prescribed_model": "Being called from on high",
-      "model_id": "POD.T4.ZVANNYI_SVYSHE",
+      "prescribed_model": "Seeking the highest",
+      "model_id": "POD.T2.VYSHNIKH_ISHCHA",
       "governed_hymn_opening": "*Forsaking the turmoils of this life, thou didst end thy..."
     },
     {
@@ -1368,13 +1266,13 @@
       "verbatim_1630_slavonic": "Покидно жество",
       "verbatim_slavonic_witness": "Покидно жество",
       "normalized_rubric": "*At Vespers: Stichera of the saint on 6, Tone 8, Podoben: \"What a marvelous wonder\" (Покидно жество); Both now, Theotokion. At the Aposticha: from the Octoechos. Troparion: \"Guide of Orthodoxy...\", October 11; Glory, to the martyrs: \"Thy martyrs, O Lord...\"; Both now, Theotokion. At Matins*[^380] *Canon of the Octoechos, and of the saints two. After Ode 3, Kontakion, Tone 6:*",
-      "prescribed_model": "What a marvelous wonder",
-      "model_id": "POD.T8.EXT_WHAT_A_MARVELOUS",
+      "prescribed_model": "O most marvelous wonder",
+      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "governed_hymn_opening": "*Kontakion, Tone 6:*"
     },
     {
       "index": 66,
-      "tone": 1,
+      "tone": 3,
       "locus": "p334",
       "leaf": "p334",
       "office": "MONTH OF SEPTEMBER",
@@ -1444,7 +1342,7 @@
     },
     {
       "index": 71,
-      "tone": 2,
+      "tone": 1,
       "locus": "p336",
       "leaf": "p336",
       "office": "MONTH OF SEPTEMBER",
@@ -1472,7 +1370,7 @@
     },
     {
       "index": 73,
-      "tone": 6,
+      "tone": 2,
       "locus": "p337",
       "leaf": "p337",
       "office": "MONTH OF SEPTEMBER",
@@ -1508,8 +1406,8 @@
       "verbatim_1630_slavonic": "Твердыя",
       "verbatim_slavonic_witness": "Твердыя",
       "normalized_rubric": "*After Ode 3, Sessional hymns of the saints. After Ode 6, Kontakion, Tone 2, Podoben: \"The firm...\" (Твердыя):*",
-      "prescribed_model": "The firm...",
-      "model_id": "POD.T2.EXT_THE_FIRM",
+      "prescribed_model": "The firm and God-proclaiming preachers",
+      "model_id": "POD.T2.TVERDYYA",
       "governed_hymn_opening": "*The holy and God-proclaimed preachers, the pinnacle of teachers, O..."
     },
     {
@@ -1522,8 +1420,8 @@
       "verbatim_1630_slavonic": "Твердыя",
       "verbatim_slavonic_witness": "Твердыя",
       "normalized_rubric": "*Kontakion, Tone 2, Podoben: \"The firm...\" (Твердыя):*",
-      "prescribed_model": "The firm...",
-      "model_id": "POD.T2.EXT_THE_FIRM",
+      "prescribed_model": "The firm and God-proclaiming preachers",
+      "model_id": "POD.T2.TVERDYYA",
       "governed_hymn_opening": "*The holy and God-proclaimed preachers, the pinnacle of teachers, O..."
     },
     {
@@ -1564,8 +1462,8 @@
       "verbatim_1630_slavonic": "ꙗко паткы",
       "verbatim_slavonic_witness": "ꙗко паткы",
       "normalized_rubric": "*At Matins: Troparion of the forefeast twice; Glory, of the saint; Both now, of the forefeast. After the Kathismata: in the Octoechos. Canons: in the Octoechos on 4; and of the forefeast on 4; and of the saint on 4. After Ode 6, Kontakion, Tone 8, Podoben: \"As the firstfruits...\" (ꙗко паткы):*",
-      "prescribed_model": "As the firstfruits...",
-      "model_id": "POD.T8.EXT_AS_THE_FIRSTFRUITS",
+      "prescribed_model": "As first-fruits of nature",
+      "model_id": "POD.T8.YAKO_NACHATKI_ESTESTVA",
       "governed_hymn_opening": "Having destroyed the polytheism of the tormentor's threat from the..."
     },
     {
@@ -1578,13 +1476,13 @@
       "verbatim_1630_slavonic": "ꙗко паткы",
       "verbatim_slavonic_witness": "ꙗко паткы",
       "normalized_rubric": "*Kontakion of the Holy Martyr Tryphon, Tone 8, Podoben: \"As the firstfruits...\" (ꙗко паткы):*",
-      "prescribed_model": "As the firstfruits...",
-      "model_id": "POD.T8.EXT_AS_THE_FIRSTFRUITS",
+      "prescribed_model": "As first-fruits of nature",
+      "model_id": "POD.T8.YAKO_NACHATKI_ESTESTVA",
       "governed_hymn_opening": "Having destroyed the polytheism of the tormentor's threat from the..."
     },
     {
       "index": 81,
-      "tone": 8,
+      "tone": 2,
       "locus": "p345",
       "leaf": "p345",
       "office": "MONTH OF SEPTEMBER",
@@ -1620,8 +1518,8 @@
       "verbatim_1630_slavonic": "Въ молитвахъ / ꙗко паткы",
       "verbatim_slavonic_witness": "Въ молитвахъ / ꙗко паткы",
       "normalized_rubric": "*At Matins: Canons: in the Octoechos on 4; and of the prophet on 4; and of Nicholas on 6. After Ode 3, Kontakion of the prophet, Tone 2, Podoben: \"In prayers...\" (Въ молитвахъ / ꙗко паткы):*",
-      "prescribed_model": "In prayers...",
-      "model_id": "POD.T2.EXT_IN_PRAYERS",
+      "prescribed_model": "In prayers",
+      "model_id": "POD.T2.V_MOLITVAKH",
       "governed_hymn_opening": "Having received the gift of prophecy, O prophet and martyr,..."
     },
     {
@@ -1634,8 +1532,8 @@
       "verbatim_1630_slavonic": "Въ молитвахъ",
       "verbatim_slavonic_witness": "Въ молитвахъ",
       "normalized_rubric": "*Kontakion of the Holy Prophet Isaiah, Tone 2, Podoben: \"In prayers...\" (Въ молитвахъ):*",
-      "prescribed_model": "In prayers...",
-      "model_id": "POD.T2.EXT_IN_PRAYERS",
+      "prescribed_model": "In prayers",
+      "model_id": "POD.T2.V_MOLITVAKH",
       "governed_hymn_opening": "Having received the gift of prophecy, O prophet and martyr,..."
     },
     {
@@ -1752,7 +1650,7 @@
     },
     {
       "index": 93,
-      "tone": 8,
+      "tone": 6,
       "locus": "p359",
       "leaf": "p359",
       "office": "MONTH OF SEPTEMBER",
@@ -1760,8 +1658,8 @@
       "verbatim_1630_slavonic": "Иже о нас",
       "verbatim_slavonic_witness": "Иже о нас",
       "normalized_rubric": "*Troparion: \"Of Orthodoxy...\" [Tone 8], [see] January 18. Kontakion, Tone 6, Podoben: \"He Who fulfilled the dispensation for us...\" (Иже о нас):*",
-      "prescribed_model": "He Who fulfilled the dispensation for us...",
-      "model_id": "POD.T8.EXT_HE_WHO_FULFILLED",
+      "prescribed_model": "Fulfilling the dispensation for our sake",
+      "model_id": "POD.T6.EZHE_O_NAS",
       "governed_hymn_opening": "An abyss of teachings of theology thou didst openly pour..."
     },
     {
@@ -1774,8 +1672,8 @@
       "verbatim_1630_slavonic": "Иже о нас",
       "verbatim_slavonic_witness": "Иже о нас",
       "normalized_rubric": "*Kontakion of St. Cyril of Alexandria, Tone 6, Podoben: \"He Who fulfilled the dispensation for us...\" (Иже о нас):*",
-      "prescribed_model": "He Who fulfilled the dispensation for us...",
-      "model_id": "POD.T6.EXT_HE_WHO_FULFILLED",
+      "prescribed_model": "Fulfilling the dispensation for our sake",
+      "model_id": "POD.T6.EZHE_O_NAS",
       "governed_hymn_opening": "An abyss of teachings of theology thou didst openly pour..."
     },
     {
@@ -1836,7 +1734,7 @@
     },
     {
       "index": 99,
-      "tone": 4,
+      "tone": 2,
       "locus": "p360",
       "leaf": "p360",
       "office": "MONTH OF SEPTEMBER",
@@ -1892,7 +1790,7 @@
     },
     {
       "index": 103,
-      "tone": 8,
+      "tone": 1,
       "locus": "p368",
       "leaf": "p368",
       "office": "MONTH OF SEPTEMBER",
@@ -1900,8 +1798,8 @@
       "verbatim_1630_slavonic": "Ликъ ангельскїй",
       "verbatim_slavonic_witness": "Ликъ ангельскїй",
       "normalized_rubric": "*Troparion: \"In thee, O father...\" [Tone 8], [see] October 1. Kontakion, Tone 1, Podoben: \"The angelic choir...\" (Ликъ ангельскїй):*",
-      "prescribed_model": "The angelic choir...",
-      "model_id": "POD.T8.EXT_THE_ANGELIC_CHOIR",
+      "prescribed_model": "The angelic choir",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "An ever-blossoming garden of virtues bringing forth fruit thou wast..."
     },
     {
@@ -1914,8 +1812,8 @@
       "verbatim_1630_slavonic": "Ликъ ангельскїй",
       "verbatim_slavonic_witness": "Ликъ ангельскїй",
       "normalized_rubric": "*Kontakion of Venerable David of Thessalonica, Tone 1, Podoben: \"The angelic choir...\" (Ликъ ангельскїй):*",
-      "prescribed_model": "The angelic choir...",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "prescribed_model": "The angelic choir",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "An ever-blossoming garden of virtues bringing forth fruit thou wast..."
     },
     {
@@ -1928,8 +1826,8 @@
       "verbatim_1630_slavonic": "Взбранной",
       "verbatim_slavonic_witness": "Взбранной",
       "normalized_rubric": "*Stichera of the saint on 6; at the Aposticha, in the Octoechos; Glory, and now, Theotokion. Troparion: \"In thy patience...\" [Tone 8], [see] November 22. At Matins: Canon from Ode 3 on 6. Kontakion, Tone 8, Podoben: \"To thee, the championed leader\" (Взбранной):*",
-      "prescribed_model": "To thee, the championed leader",
-      "model_id": "POD.T8.EXT_TO_THEE_THE",
+      "prescribed_model": "To thee, the Champion Leader",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "As unto an excellent physician and an acceptable intercessor, fleeing..."
     },
     {
@@ -1942,13 +1840,13 @@
       "verbatim_1630_slavonic": "Взбранной",
       "verbatim_slavonic_witness": "Взбранной",
       "normalized_rubric": "*Kontakion of Venerable Samson the Hospitable, Tone 8, Podoben: \"To thee, the championed leader\" (Взбранной):*",
-      "prescribed_model": "To thee, the championed leader",
-      "model_id": "POD.T8.EXT_TO_THEE_THE",
+      "prescribed_model": "To thee, the Champion Leader",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "As unto an excellent physician and an acceptable intercessor, fleeing..."
     },
     {
       "index": 107,
-      "tone": 6,
+      "tone": 2,
       "locus": "p381",
       "leaf": "p381",
       "office": "MONTH OF SEPTEMBER",
@@ -1970,8 +1868,8 @@
       "verbatim_1630_slavonic": "По не спасаемаа",
       "verbatim_slavonic_witness": "По не спасаемаа",
       "normalized_rubric": "*At Vespers: Stichera of the saints on 6, Tone 6, Podoben: \"Despairing of salvation...\" (По не спасаемаа); Glory, Tone 6: \"The mystic trumpets...\"; Both now, Theotokion: \"Who doth not call thee blessed...\". At the Aposticha: Glory, Tone 4: \"A supplicatory hymn...\"; Both now, Theotokion. Troparion, Tone 8:*[^430]",
-      "prescribed_model": "Despairing of salvation...",
-      "model_id": "POD.T6.EXT_DESPAIRING_OF_SALVATION",
+      "prescribed_model": "Despairing on account of her life",
+      "model_id": "POD.T6.OTCHAYANNAYA",
       "governed_hymn_opening": "*Troparion of the Holy Fathers of the Ecumenical Councils, Tone..."
     },
     {
@@ -1990,7 +1888,7 @@
     },
     {
       "index": 110,
-      "tone": 4,
+      "tone": 3,
       "locus": "p386",
       "leaf": "p386",
       "office": "MONTH OF SEPTEMBER",
@@ -2046,7 +1944,7 @@
     },
     {
       "index": 114,
-      "tone": 1,
+      "tone": 4,
       "locus": "p397",
       "leaf": "p397",
       "office": "MONTH OF SEPTEMBER",
@@ -2054,8 +1952,8 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*Then Sessional hymn; Glory, of the Cross; Both now, Theotokion. After Ode 6, Kontakion of the Cross. After the Kathisma [at Matins], at the Praises: stichera 3 of the Cross, and of the saints 3 idiomela: 1st, Tone 1: \"O much-suffering mother...\"; 2nd, Tone 4: \"Seven pillars...\"; 3rd, Tone 5: \"Keepers of the Law...\"; Glory, Tone 4, that concerning the Maccabees; Both now, of the Cross, Podoben: \"Thou Who didst willingly ascend...\" [Tone 4].*",
-      "prescribed_model": "Thou Who didst willingly ascend...",
-      "model_id": "POD.T1.EXT_THOU_WHO_DIDST",
+      "prescribed_model": "Thou Who wast lifted up upon the Cross",
+      "model_id": "POD.T4.VOZNESYISYA_NA_KREST",
       "governed_hymn_opening": "*The Great Doxology. While the brethren are singing, the priest..."
     },
     {
@@ -2096,13 +1994,13 @@
       "verbatim_1630_slavonic": "Пре́жде честна́гѡ твоегѡ̀ Крⷭ҇та̀",
       "verbatim_slavonic_witness": "Пре́жде честна́гѡ твоегѡ̀ Крⷭ҇та̀",
       "normalized_rubric": "*Blessed is the man. On \"Lord, I have cried,\" we sing 8 verses, with Idiomela 4 of the feast, Podoben: Tone 4, \"Before Thy Precious Cross\"; Glory, and now, Tone 6: \"Prefiguring...\" Entrance. Prokeimenon of the day, and three readings (Пре́жде честна́гѡ твоегѡ̀ Крⷭ҇та̀):*[^463]",
-      "prescribed_model": "Lord, I have cried,",
-      "model_id": "POD.T4.EXT_LORD_I_HAVE",
+      "prescribed_model": "Before Thy Precious Cross",
+      "model_id": "POD.T4.PREZHDE_CHESTNAGO_KRESTA",
       "governed_hymn_opening": "*Two from Exodus: \"The Lord said unto Moses: Come up..."
     },
     {
       "index": 118,
-      "tone": 4,
+      "tone": 1,
       "locus": "p414",
       "leaf": "p414",
       "office": "MONTH OF SEPTEMBER",
@@ -2111,12 +2009,12 @@
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*The Holy Apostle Thaddaeus, and the Martyr Bassa [August 21]. The Holy Martyr Agathonicus [August 22]: on that day is chanted according to the weekly tone [of the Oktoechos]; Stichera of both on 4 of the Saint; and now, of the feast; on the Aposticha, all of the feast; Troparion*[^487] *\"Thy martyrs, O Lord...\" Glory, and now, of the feast. At Matins: Troparion of the feast twice; Glory, of the Saint; And now, of the feast. Sessional hymns of the feast. Canon of the feast on 6, and of the Saints two [canons]. After Ode 3, Kontakion of the Saint, Tone 4, Podoben: \"The angelic choir\":*[^488]",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T4.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "*Kontakion of the Holy Martyr Agathonicus:*"
     },
     {
       "index": 119,
-      "tone": 3,
+      "tone": 4,
       "locus": "p417",
       "leaf": "p417",
       "office": "MONTH OF SEPTEMBER",
@@ -2144,7 +2042,7 @@
     },
     {
       "index": 121,
-      "tone": 2,
+      "tone": 4,
       "locus": "p420",
       "leaf": "p420",
       "office": "MONTH OF SEPTEMBER",
@@ -2158,7 +2056,7 @@
     },
     {
       "index": 122,
-      "tone": 3,
+      "tone": 1,
       "locus": "p494",
       "leaf": "p494",
       "office": "SYNAXARION OF THE TRIODION AND PENTECOSTARION",
@@ -2172,7 +2070,7 @@
     },
     {
       "index": 123,
-      "tone": 1,
+      "tone": 3,
       "locus": "p501",
       "leaf": "p501",
       "office": "SYNAXARION OF THE TRIODION AND PENTECOSTARION",
@@ -2195,7 +2093,7 @@
       "verbatim_slavonic_witness": "Преславная днесь",
       "normalized_rubric": "*On Wednesday of the 4th [Week] of Pentecost [Feast of Mid-Pentecost], on Tuesday evening:*[^763] *The customary stichology [Kathisma at Vespers]; Stichera on 6, Tone 4, Podoben: \"A marvel today\" (Преславная днесь) Glory, Both now, Tone 6, of the feast; Entrance; at the Aposticha: 3 idiomela: 2 of Tone 1, and 1 of Tone 2; and when the feast is at the midst, they are chanted; and we say the verses:* Remember Thy congregation which Thou hast purchased from the beginning! [Ps. 73:2a][^764]",
       "prescribed_model": "A marvel today",
-      "model_id": "POD.T4.EXT_A_MARVEL_TODAY",
+      "model_id": "POD.T4.PRESLAVNAYA_DNES",
       "governed_hymn_opening": "*Glory, Both now, Tone 8:* \"The feast being at the..."
     },
     {
@@ -2236,8 +2134,8 @@
       "verbatim_1630_slavonic": "Всѐ оу҆пова́нїе",
       "verbatim_slavonic_witness": "Всѐ оу҆пова́нїе",
       "normalized_rubric": "*At the Praises: Resurrectional stichera 4, and of the Fathers on 4, Tone 6, Podoben: \"Having laid up all hope\" (Всѐ оу҆пова́нїе):* \"Having laid up all hope...\"; *Glory, Tone 8:* \"The choir of the holy Fathers...\"; *Both now:* \"Most blessed art thou, [O Virgin Theotokos...]\"; *Resurrectional Troparion; Ektenia and Dismissal.*",
-      "prescribed_model": "Having laid up all hope",
-      "model_id": "POD.T6.EXT_HAVING_LAID_UP",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "*At the Liturgy: From the Canon of the Holy Fathers,..."
     },
     {
@@ -2250,8 +2148,8 @@
       "verbatim_1630_slavonic": "Всѐ оу҆пова́нїе",
       "verbatim_slavonic_witness": "Всѐ оу҆пова́нїе",
       "normalized_rubric": "*At the Aposticha: of the Fathers, Tone 6, Podoben: \"Having laid up all hope\" (Всѐ оу҆пова́нїе):* \"Having laid up all hope...\" *Glory, Tone 3:* \"Apostolic [traditions]...\"; *Both now, Tone 6:* \"God is gone up with a shout...\". *Troparion of the Fathers; Glory, Both now, of the feast; and the feast of the Fathers is concluded.*",
-      "prescribed_model": "Having laid up all hope",
-      "model_id": "POD.T6.EXT_HAVING_LAID_UP",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "*On Thursday of the 7th Week [Eve of the Apodosis..."
     },
     {

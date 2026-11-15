@@ -1,0 +1,19 @@
+{
+  "schema_version": "SME-01-v1.0",
+  "spoke": "Translation",
+  "pinned_model_id": "gemini-4-hydrogen-high",
+  "pinned_model_display": "Gemini 4 Hydrogen (High)",
+  "thinking_tier": "high",
+  "subagent_model_parameter": "inherit",
+  "forbidden_subagent_models": [
+    "flash",
+    "flash_lite"
+  ],
+  "enforce_pre_invocation_pin": false,
+  "sub_batch_units": 10,
+  "wave_quantization_max_cohorts_per_24h": 35,
+  "quota_floor_pct": 15,
+  "calibration_bench_id": "BENCH_B_1895_DMITRIEVSKY_VOL1_COHORT_15",
+  "calibration_artifact": "../reports/sme04_gemini_4_hydrogen_high_calibration_2026_11_12.json",
+  "pinned_at_utc": "2026-11-14T00:00:00Z"
+}

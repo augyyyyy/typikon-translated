@@ -26,6 +26,7 @@ import argparse
 import json
 import re
 import sys
+import unicodedata
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Tuple
 
@@ -55,19 +56,161 @@ RE_INLINE_FOLIO = re.compile(
 )
 
 
+LEGACY_PODOBEN_ID_MAP: Dict[str, str] = {
+    "POD.EXAP.ZHENY_USLYSHITE": "POD.T2.ZHENY_USLYSHITE",
+    "POD.T4.UDIVISIA_IOSIF": "POD.T4.UDIVISYA_IOSIF",
+    "POD.T8.HOSPODY_ASHCHE_NA_SUDYSHCHY": "POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI",
+    "POD.T6.VSIU_OTLOZHYVSHE": "POD.T6.VSE_OTLOZHSHE",
+}
+
+TITLO_CONTRACTIONS: Dict[str, str] = {
+    "нбних": "небесних",
+    "небних": "небесних",
+    "нбним": "небесним",
+    "небним": "небесним",
+    "нбни": "небесни",
+    "небни": "небесни",
+    "нбо": "небо",
+    "агглский": "ангельский",
+    "аггльский": "ангельский",
+    "аггелский": "ангельский",
+    "аггельский": "ангельский",
+    "агглския": "ангельския",
+    "аггльския": "ангельския",
+    "аггелския": "ангельския",
+    "аггельстии": "ангельстии",
+    "аггелстии": "ангельстии",
+    "аггли": "ангели",
+    "аггл": "ангел",
+    "архаггльски": "архангельски",
+    "архаггельски": "архангельски",
+    "дхом": "духом",
+    "стилищи": "святилищи",
+    "стлищи": "святилищи",
+    "стилище": "святилище",
+    "стлище": "святилище",
+    "млтвах": "молитвах",
+    "учнком": "учеником",
+    "учнки": "ученики",
+    "бжия": "божия",
+    "бжию": "божию",
+    "бжтвенния": "божественния",
+    "бжественния": "божественния",
+    "бжтвеннаго": "божественнаго",
+    "бжественней": "божественней",
+    "бговещанния": "боговещанния",
+    "бгозванния": "богозванния",
+    "бгозванний": "богозванний",
+    "бгородицу": "богородицу",
+    "мчнци": "мученици",
+    "мчници": "мученици",
+    "мунци": "мученици",
+    "муници": "мученици",
+    "мучници": "мученици",
+    "мчник": "мученик",
+    "мунк": "мученик",
+    "муник": "мученик",
+    "мчнк": "мученик",
+    "спсе": "спасе",
+    "спса": "спаса",
+    "крте": "кресте",
+    "крта": "креста",
+    "крт": "крест",
+    "крст": "крест",
+    "крту": "кресту",
+    "кртаобразно": "крестообразно",
+    "кртообразно": "крестообразно",
+    "гди": "господи",
+    "гдни": "господни",
+    "гдь": "господь",
+    "гд": "господь",
+    "престла": "престола",
+    "оче": "отче",
+    "чловеколюбче": "человеколюбче",
+    "члколюбче": "человеколюбче",
+    "блгоутробиа": "благоутробия",
+    "благоутробиа": "благоутробия",
+    "блгоутробия": "благоутробия",
+    "млрдиа": "милосердия",
+    "милосердиа": "милосердия",
+    "млрдия": "милосердия",
+    "преблгословенна": "преблагословенна",
+    "преблгословена": "преблагословена",
+    "преблгвенная": "преблагословенная",
+    "блгвенная": "благословенная",
+    "блгообразний": "благообразний",
+    "блгих": "благих",
+    "блгодать": "благодать",
+    "блгтвлная": "благодатная",
+    "блгтная": "благодатная",
+    "блгодатная": "благодатная",
+    "пречтому": "пречистому",
+    "пречтую": "пречистую",
+    "чтную": "честную",
+    "страдалческую": "страдальческую",
+    "стии": "святии",
+    "стейшая": "святейшая",
+    "троца": "троица",
+    "трца": "троица",
+    "въскрниа": "воскресения",
+    "въскрсе": "воскресе",
+    "воскрсе": "воскресе",
+    "воскрс": "воскрес",
+    "въскрс": "воскрес",
+    "мртви": "мертвих",
+    "днь": "день",
+    "два": "дева",
+    "двства": "девства",
+    "дтва": "девства",
+    "девтва": "девства",
+    "двчу": "девичу",
+    "радосте": "радование",
+}
+
+TONE_WORD_MAP: Dict[str, int] = {
+    "one": 1, "two": 2, "three": 3, "four": 4,
+    "five": 5, "six": 6, "seven": 7, "eight": 8,
+    "i": 1, "ii": 2, "iii": 3, "iv": 4,
+    "v": 5, "vi": 6, "vii": 7, "viii": 8,
+}
+
+
+def canonicalize_podoben_id(model_id: str, pod_catalog: Optional[Dict[str, Dict[str, Any]]] = None) -> str:
+    """Resolves any legacy Podoben ID alias (e.g. POD.EXAP.ZHENY_USLYSHITE) to its canonical POD.T<1..8>.* ID."""
+    if model_id in LEGACY_PODOBEN_ID_MAP:
+        return LEGACY_PODOBEN_ID_MAP[model_id]
+    if pod_catalog:
+        for cid, entry in pod_catalog.items():
+            if model_id in entry.get("legacy_id_aliases", []):
+                return cid
+    return model_id
+
+
 def normalize_slavonic_tier2(text: str) -> str:
-    """Normalizes Church Slavonic orthography to a canonical stem for cross-century matching."""
+    """Normalizes Church Slavonic and Ruthenian/Ukrainian orthography & titla to a canonical stem."""
     if not text:
         return ""
     s = DIACRITICS_RE.sub("", text.lower())
+    s = s.replace("\u1c82у", "у").replace("оу", "у")
     replacements = {
+        "\u1c82": "о",
+        "\u1c8a": "у",
+        "Ꙗ": "я",
+        "ꙗ": "я",
+        "Ѥ": "е",
+        "ѥ": "е",
+        "Ѻ": "о",
+        "ѻ": "о",
         "ѡ": "о",
         "ѿ": "от",
         "ѣ": "е",
+        "є": "е",
         "і": "и",
         "ї": "и",
         "ѵ": "и",
-        "є": "е",
+        "ꙑ": "и",
+        "ы": "и",
+        "ґ": "г",
         "ꙋ": "у",
         "ѹ": "у",
         "ѧ": "я",
@@ -78,16 +221,19 @@ def normalize_slavonic_tier2(text: str) -> str:
         "ѱ": "пс",
         "ѳ": "ф",
         "ѕ": "з",
-        "ꙑ": "ы",
     }
     for old_c, new_c in replacements.items():
         s = s.replace(old_c, new_c)
-    s = re.sub(r"^\[?подо?б(?:енъ?)?:?\]?\s*", "", s)
-    s = re.sub(r"^по:?\s*\[?", "", s)
+    s = re.sub(r"^\s*[\*\[\(]*\s*подо?б(?:енъ?)?\s*[:.,]?\]?\s*", "", s)
+    s = re.sub(r"^\s*[\*\[\(]*\s*по(?:\s*[:.,]\s*|\s+\[)\[?", "", s)
     s = re.sub(r"[^а-я0-9\s]", " ", s)
-    words = []
+    words: List[str] = []
     for w in s.split():
         w = w.rstrip("ъь")
+        if not w:
+            continue
+        w = re.sub(r"^вз(?=[гдбвжз])", "воз", w)
+        w = TITLO_CONTRACTIONS.get(w, w)
         if w:
             words.append(w)
     return " ".join(words)
@@ -215,6 +361,216 @@ def build_cohort_coordinate_maps(
     return folio_map, leaf_locus_map, fn_leaf_map, line_key_coords
 
 
+def normalize_greek_stem(text: str) -> str:
+    """Normalizes polytonic Greek text to a lowercase monotonic comparison stem."""
+    if not text:
+        return ""
+    decomposed = unicodedata.normalize("NFD", text.lower())
+    no_marks = re.sub(r"[\u0300-\u036f]", "", decomposed)
+    cleaned = re.sub(r"[^\u0370-\u03ff\s]", " ", no_marks)
+    return " ".join(cleaned.split())
+
+
+def normalize_english_incipit(text: str) -> str:
+    """Normalizes an English Podoben incipit for alias matching."""
+    if not text:
+        return ""
+    s = re.sub(r"\[\^\d+\]", "", text)
+    s = s.replace("…", " ").replace("...", " ")
+    s = re.sub(r"[^a-z0-9\s]", " ", s.lower())
+    return " ".join(s.split())
+
+
+def is_delegated_or_pokoin_podoben(ln: str) -> bool:
+    """Returns True when 'Podoben:' is a delegated folio pointer, bare label, or Pokoin ('For the Departed:') mis-expansion."""
+    cleaned = re.sub(r"\[\^\d+\]", "", ln).strip()
+    first_ln = cleaned.splitlines()[0].strip()
+    if re.search(r"\bFor\s+the\s+Departed\s*:\s*\*?\s*(?:Podoben|Model)\s*:", first_ln, re.IGNORECASE):
+        return True
+    if re.search(
+        r"\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody)\s*:\s*\*?\s*[\(\[]\s*see\b",
+        first_ln,
+        re.IGNORECASE,
+    ):
+        return True
+    if re.search(
+        r"\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model)\s*:\s*\*?\s*$",
+        first_ln,
+        re.IGNORECASE,
+    ) and not re.search(
+        r"\bsame\s+(?:Tone\s+and\s+)?(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model|melody)\s*:\s*\*?\s*$",
+        first_ln,
+        re.IGNORECASE,
+    ):
+        return True
+    return False
+
+
+def extract_podoben_clause_and_tone(ln: str, default_tone: int) -> Tuple[str, int, str]:
+    """
+    Extracts (bounded_podoben_clause, resolved_local_tone, extracted_english_incipit)
+    strictly anchored to the active Podoben/Prosomoion label on `ln`.
+    """
+    cleaned_ln = re.sub(r"\[\^\d+\]", "", ln).strip()
+    label_re = re.compile(
+        r"\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model)\s*:",
+        re.IGNORECASE,
+    )
+    matches = list(label_re.finditer(cleaned_ln))
+    if not matches:
+        matches = list(re.finditer(r"\bTo\s*:", cleaned_ln, re.IGNORECASE))
+    if not matches:
+        return cleaned_ln, default_tone, ""
+
+    last_m = matches[-1]
+    before_lbl = cleaned_ln[: last_m.start()]
+    after_lbl = cleaned_ln[last_m.end() :].strip()
+
+    # Determine local Tone: check immediately after 'Podoben:' first, then nearest 'Tone N' before 'Podoben:'
+    tone_pat = re.compile(
+        r"\bTONE\s+(\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|I|II|III|IV|V|VI|VII|VIII)\b",
+        re.IGNORECASE,
+    )
+    resolved_tone = default_tone
+    m_after_tone = re.match(
+        r"^[\*\s—–-]*TONE\s+(\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|I|II|III|IV|V|VI|VII|VIII)\b[\s,.:;-]*",
+        after_lbl,
+        re.IGNORECASE,
+    )
+    if m_after_tone:
+        t_raw = m_after_tone.group(1).lower()
+        cand_t = TONE_WORD_MAP.get(t_raw, int(t_raw) if t_raw.isdigit() else default_tone)
+        if 1 <= cand_t <= 8:
+            resolved_tone = cand_t
+        after_lbl = after_lbl[m_after_tone.end() :].strip()
+    else:
+        before_tones = list(tone_pat.finditer(before_lbl))
+        if before_tones:
+            t_raw = before_tones[-1].group(1).lower()
+            cand_t = TONE_WORD_MAP.get(t_raw, int(t_raw) if t_raw.isdigit() else default_tone)
+            if 1 <= cand_t <= 8:
+                resolved_tone = cand_t
+
+    after_clean = re.sub(r"^[\*\s—–-]+", "", after_lbl)
+    quoted_eng = ""
+    m_dq = re.match(r'^"([^"]+)"', after_clean)
+    m_cq = re.match(r"^“([^”]+)”", after_clean)
+    m_sq = re.match(r"^[‘']([^’'\n]{2,})[’']", after_clean)
+    if m_dq:
+        quoted_eng = m_dq.group(1).strip()
+    elif m_cq:
+        quoted_eng = m_cq.group(1).strip()
+    elif m_sq:
+        quoted_eng = m_sq.group(1).strip()
+    else:
+        unq = re.split(r"\s*[\(\[\:;]|\.\.\.|…", after_clean, maxsplit=1)[0]
+        unq = unq.strip().strip("*\"'“”.,")
+        if unq:
+            quoted_eng = " ".join(unq.split()[:10])
+
+    bounded_clause = cleaned_ln[last_m.start() :]
+    return bounded_clause, resolved_tone, quoted_eng
+
+
+def _match_against_candidates(
+    cands: List[Tuple[str, Dict[str, Any]]],
+    quoted_eng_low: str,
+    slav_norm: str,
+    greek_norm: str,
+    allow_first_word_stem: bool = False,
+) -> Optional[Tuple[str, str, str]]:
+    """Evaluates a candidate list (same-tone or cross-tone) across Slavonic, Ukrainian, Greek, and English strata."""
+    # Step 1: Exact Slavonic / Ukrainian normalized match
+    if slav_norm and slav_norm not in ("тойже", "тоиже"):
+        for cand_id, cand in cands:
+            slav_cands = [cand.get("slavonic_canonical", ""), cand.get("slavonic_stem", "")]
+            slav_cands.extend(cand.get("slavonic_patterns", []))
+            slav_cands.extend(cand.get("ukrainian_aliases", []))
+            slav_cands.extend(cand.get("attested_slavonic_variants", []))
+            for sc in slav_cands:
+                sc_head = re.split(r"[:.;/]", sc, maxsplit=1)[0]
+                sc_norm = normalize_slavonic_tier2(sc_head)
+                if sc_norm and sc_norm == slav_norm:
+                    return cand_id, cand["english_canonical"], cand.get("greek", "—")
+
+        # Step 2: Longest Slavonic / Ukrainian pattern containment (sorted descending by pattern length)
+        slav_ranked: List[Tuple[int, str, str, Dict[str, Any]]] = []
+        for cand_id, cand in cands:
+            slav_cands = [cand.get("slavonic_canonical", ""), cand.get("slavonic_stem", "")]
+            slav_cands.extend(cand.get("slavonic_patterns", []))
+            slav_cands.extend(cand.get("ukrainian_aliases", []))
+            slav_cands.extend(cand.get("attested_slavonic_variants", []))
+            for sc in slav_cands:
+                sc_head = re.split(r"[:.;/]", sc, maxsplit=1)[0]
+                sc_norm = normalize_slavonic_tier2(sc_head)
+                if len(sc_norm) >= 5:
+                    slav_ranked.append((len(sc_norm), sc_norm, cand_id, cand))
+        slav_ranked.sort(key=lambda item: item[0], reverse=True)
+        for _, sc_norm, cand_id, cand in slav_ranked:
+            if (
+                re.search(rf"(?:^|\s){re.escape(sc_norm)}(?:\s|$)", slav_norm)
+                or slav_norm.startswith(sc_norm)
+                or (len(slav_norm) >= 5 and sc_norm.startswith(slav_norm))
+            ):
+                return cand_id, cand["english_canonical"], cand.get("greek", "—")
+
+    # Step 3: Exact Greek match
+    if greek_norm and len(greek_norm) >= 5:
+        for cand_id, cand in cands:
+            cg_norm = normalize_greek_stem(cand.get("greek", ""))
+            if cg_norm and (
+                cg_norm == greek_norm
+                or greek_norm.startswith(cg_norm)
+                or cg_norm.startswith(greek_norm)
+            ):
+                return cand_id, cand["english_canonical"], cand.get("greek", "—")
+
+    # Step 4: Exact English canonical / alias / attested variant match
+    if quoted_eng_low:
+        for cand_id, cand in cands:
+            eng_cands = [cand.get("english_canonical", "")]
+            eng_cands.extend(cand.get("english_aliases", []))
+            eng_cands.extend(cand.get("attested_english_variants", []))
+            for ec in eng_cands:
+                ec_clean = normalize_english_incipit(ec)
+                if ec_clean and ec_clean == quoted_eng_low:
+                    return cand_id, cand["english_canonical"], cand.get("greek", "—")
+
+        # Step 5: Longest multi-word English containment (min 10 chars to prevent short-word false steals)
+        eng_ranked: List[Tuple[int, str, str, Dict[str, Any]]] = []
+        for cand_id, cand in cands:
+            eng_cands = [cand.get("english_canonical", "")]
+            eng_cands.extend(cand.get("english_aliases", []))
+            eng_cands.extend(cand.get("attested_english_variants", []))
+            for ec in eng_cands:
+                ec_clean = normalize_english_incipit(ec)
+                if len(ec_clean) >= 10:
+                    eng_ranked.append((len(ec_clean), ec_clean, cand_id, cand))
+        eng_ranked.sort(key=lambda item: item[0], reverse=True)
+        if len(quoted_eng_low) >= 10:
+            for _, ec_clean, cand_id, cand in eng_ranked:
+                if (
+                    re.search(rf"(?:^|\s){re.escape(ec_clean)}(?:\s|$)", quoted_eng_low)
+                    or re.search(rf"(?:^|\s){re.escape(quoted_eng_low)}(?:\s|$)", ec_clean)
+                ):
+                    return cand_id, cand["english_canonical"], cand.get("greek", "—")
+
+    # Step 6: Same-tone first-word Slavonic stem match for abbreviated Slavonic witnesses
+    if allow_first_word_stem and slav_norm and slav_norm not in ("тойже", "тоиже"):
+        slav_words = slav_norm.split()
+        if slav_words and len(slav_words[0]) >= 5:
+            first_w = slav_words[0]
+            for cand_id, cand in cands:
+                cand_stem = normalize_slavonic_tier2(cand.get("slavonic_stem", "") or cand.get("slavonic_canonical", ""))
+                cand_words = cand_stem.split()
+                if cand_words and len(cand_words[0]) >= 5 and (
+                    cand_words[0].startswith(first_w[:5]) or first_w.startswith(cand_words[0][:5])
+                ):
+                    return cand_id, cand["english_canonical"], cand.get("greek", "—")
+
+    return None
+
+
 def match_podoben_model(
     ln: str,
     slav_witness: str,
@@ -223,95 +579,94 @@ def match_podoben_model(
 ) -> Tuple[str, str, str]:
     """
     Resolves (model_id, model_title, greek_automelon) for a Podoben rubric line using:
-      1. Same-model check ('The same' / 'тойже')
-      2. Exact or substring English canonical / alias / attested variant match
-      3. Tier-2 normalized Slavonic witness match against slavonic_stem / patterns / variants
-      4. Dynamic POD.T{tone}.EXT_{slug} minting when a codex prescribes a genuine non-Octoechos Automelon
+      1. Bounded Podoben clause parsing + local Tone resolution
+      2. Explicit Same-model ('The same' / 'тойже') check
+      3. Same-tone 5-stratum diachronic lookup -> Cross-tone fallback (returning canonical POD.T<true_tone>.* ID)
+      4. Dynamic POD.T{tone}.EXT_{slug} minting strictly reserved for unseen future hapax rubrics
     """
-    if re.search(r'\bThe\s+same\b|то́?йже|тѡ́?йже', ln, re.IGNORECASE) and not re.search(
-        r'Podoben:\s*"(?!The\s+same)[^"]+"', ln, re.IGNORECASE
-    ):
-        return f"POD.T{curr_tone}.SAME", "The same (то́йже)", "Τὸ αὐτό"
+    bounded_clause, local_tone, quoted_eng = extract_podoben_clause_and_tone(ln, curr_tone)
+    quoted_eng_low = normalize_english_incipit(quoted_eng)
 
-    ordered_cands = (
-        [(cid, c) for cid, c in pod_catalog.items() if c.get("tone") == curr_tone]
-        + [(cid, c) for cid, c in pod_catalog.items() if c.get("tone") != curr_tone]
+    slav_clean = re.sub(r"^\[Подо́бенъ:\]\s*", "", (slav_witness or "").strip())
+    slav_head = re.split(r"[:.;/]", slav_clean, maxsplit=1)[0]
+    slav_norm = normalize_slavonic_tier2(slav_head)
+    greek_norm = normalize_greek_stem(f"{bounded_clause} {slav_witness}")
+
+    is_explicit_same_eng = quoted_eng_low in (
+        "the same",
+        "same",
+        "the same tone and podoben",
+        "same tone and podoben",
+        "same podoben",
+        "the same podoben",
+        "same melody",
+        "the same melody",
+        "same model",
+        "the same model",
     )
+    has_same_backref_phrase = bool(
+        re.search(
+            r"\b(?:same\s+(?:Tone\s+and\s+)?(?:Podoben|Prosomoion|Model|melody)|(?:Podoben|Prosomoion|Model)\s*:\s*[\"“]?(?:The\s+)?same\b|то́?йже|тѡ́?йже)",
+            bounded_clause,
+            re.IGNORECASE,
+        )
+    )
+    if is_explicit_same_eng or (
+        (not quoted_eng_low and slav_norm in ("тойже", "тоиже"))
+        or (not quoted_eng_low and has_same_backref_phrase)
+    ):
+        return f"POD.T{local_tone}.SAME", "The same (то́йже)", "Τὸ αὐτό"
 
-    m_quoted = re.search(r'Podoben:\s*"([^"]+)"', ln, re.IGNORECASE)
-    if not m_quoted:
-        m_quoted = re.search(r'"([^"]+)"', ln)
-    quoted_eng = m_quoted.group(1).strip() if m_quoted else ""
-    quoted_eng_low = re.sub(r"[^a-z0-9\s]", "", quoted_eng.lower()).strip()
+    normalized_catalog: Dict[str, Dict[str, Any]] = {}
+    for raw_cid, entry in pod_catalog.items():
+        canon_cid = canonicalize_podoben_id(raw_cid, pod_catalog)
+        normalized_catalog[canon_cid] = entry
 
-    # Pass 1: Exact English canonical or alias match
-    if quoted_eng_low:
-        for m_cand_id, m_cand in ordered_cands:
-            eng_cands = [m_cand.get("english_canonical", "")]
-            eng_cands.extend(m_cand.get("english_aliases", []))
-            eng_cands.extend(m_cand.get("attested_english_variants", []))
-            for ec in eng_cands:
-                ec_clean = re.sub(r"[^a-z0-9\s]", "", ec.lower()).strip()
-                if ec_clean and (
-                    ec_clean == quoted_eng_low
-                    or (len(ec_clean) >= 10 and (ec_clean in quoted_eng_low or quoted_eng_low in ec_clean))
-                ):
-                    return m_cand_id, m_cand["english_canonical"], m_cand.get("greek", "—")
+    same_tone_cands = [(cid, c) for cid, c in normalized_catalog.items() if c.get("tone") == local_tone]
+    cross_tone_cands = [(cid, c) for cid, c in normalized_catalog.items() if c.get("tone") != local_tone]
 
-    # Pass 2: Tier-2 normalized Slavonic witness match
-    slav_norm = normalize_slavonic_tier2(slav_witness)
-    if slav_norm and slav_norm not in ("тойже", "тоиже"):
-        for m_cand_id, m_cand in ordered_cands:
-            slav_cands = [
-                m_cand.get("slavonic_canonical", ""),
-                m_cand.get("slavonic_stem", ""),
-            ]
-            slav_cands.extend(m_cand.get("slavonic_patterns", []))
-            slav_cands.extend(m_cand.get("attested_slavonic_variants", []))
-            for sc in slav_cands:
-                sc_norm = normalize_slavonic_tier2(sc)
-                if sc_norm and (
-                    sc_norm == slav_norm
-                    or sc_norm.startswith(slav_norm)
-                    or slav_norm.startswith(sc_norm)
-                ):
-                    return m_cand_id, m_cand["english_canonical"], m_cand.get("greek", "—")
+    res = _match_against_candidates(
+        same_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=True
+    )
+    if res:
+        cid, title, grk = res
+        return canonicalize_podoben_id(cid, normalized_catalog), title, grk
 
-        # Pass 2b: First-word stem + Tone match for abbreviated Slavonic witnesses (e.g. 'Нб҃ныхъ чинѡ́въ', 'Премудрости')
-        slav_words = slav_norm.split()
-        if slav_words:
-            first_w = slav_words[0]
-            for m_cand_id, m_cand in ordered_cands:
-                if m_cand.get("tone") != curr_tone:
-                    continue
-                cand_stem = normalize_slavonic_tier2(m_cand.get("slavonic_stem", ""))
-                cand_words = cand_stem.split()
-                if cand_words and len(first_w) >= 4 and (
-                    cand_words[0].startswith(first_w[:4]) or first_w.startswith(cand_words[0][:4])
-                ):
-                    return m_cand_id, m_cand["english_canonical"], m_cand.get("greek", "—")
+    res_cross = _match_against_candidates(
+        cross_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=False
+    )
+    if res_cross:
+        cid, title, grk = res_cross
+        return canonicalize_podoben_id(cid, normalized_catalog), title, grk
 
-    # Pass 3: Well-known Pan-Byzantine Automela present in early printed/Triodion/Pentecostarion codices
-    known_extended_automela = [
-        (4, ["udivisia iosif", "удивися иосиф", "оудивися иосиф", "joseph was amazed", "joseph marveled"], "POD.T4.UDIVISIA_IOSIF", "Joseph was amazed", "Κατεπλάγη Ἰωσήφ"),
-        (4, ["dazhd nam", "даждь нам", "дажд нам", "give us"], "POD.T4.DAZHD_NAM", "Give us, O Lord", "Δὸς ἡμῖν"),
-        (8, ["hospody ashche i na sudyshchy", "господи аще и на судищи", "гди аще и на судищи", "lord even though at the tribunal", "lord though thou didst stand"], "POD.T8.HOSPODY_ASHCHE_NA_SUDYSHCHY", "Lord, even though at the tribunal", "Κύριε, εἰ καὶ κριτηρίῳ"),
-        (6, ["upovaniem", "оупованием", "having placed all their hope", "всю отложивше"], "POD.T6.VSIU_OTLOZHYVSHE", "Having laid aside all", "Ὅλην ἀποθέμενοι"),
-    ]
-    combined_probe = f"{quoted_eng_low} {slav_norm}"
-    for k_tone, triggers, k_id, k_title, k_greek in known_extended_automela:
-        if any(t in combined_probe for t in triggers):
-            return k_id, k_title, k_greek
-
-    # Pass 4: Dynamic codex-attested Automelon minting (never fall back to 'UNKNOWN' when an explicit incipit is printed)
-    if quoted_eng and quoted_eng.lower() not in ("the same", "same"):
-        slug_words = re.sub(r"[^a-z0-9\s]", "", quoted_eng.lower()).split()[:3]
+    # Pass 4: Dynamic codex-attested Automelon minting strictly for unseen future hapax rubrics
+    if quoted_eng and quoted_eng_low not in ("the same", "same"):
+        slug_words = quoted_eng_low.split()[:3]
         slug = "_".join(slug_words).upper() or "AUTOMELON"
-        return f"POD.T{curr_tone}.EXT_{slug}", quoted_eng, "—"
+        return f"POD.T{local_tone}.EXT_{slug}", quoted_eng, "—"
     if slav_norm and slav_norm not in ("тойже", "тоиже"):
-        return f"POD.T{curr_tone}.EXT_SLAV", slav_witness, "—"
+        return f"POD.T{local_tone}.EXT_SLAV", slav_witness, "—"
 
-    return f"POD.T{curr_tone}.SAME", "The same (то́йже)", "Τὸ αὐτό"
+    return f"POD.T{local_tone}.SAME", "The same (то́йже)", "Τὸ αὐτό"
+
+
+def resolve_stateful_same_antecedent(
+    tone: int,
+    office_by_tone: Dict[int, Tuple[str, str, str]],
+    office_active: Optional[Tuple[str, str, str]],
+    part_by_tone: Dict[int, Tuple[str, str, str]],
+    part_active: Optional[Tuple[str, str, str]],
+) -> Optional[Tuple[str, str, str]]:
+    """Resolves a stateful 'The same' (*тойже*) back-reference within the active office or continuous codex part."""
+    if tone in office_by_tone:
+        return office_by_tone[tone]
+    if office_active is not None:
+        return office_active
+    if tone in part_by_tone:
+        return part_by_tone[tone]
+    if part_active is not None:
+        return part_active
+    return None
 
 
 def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple[List[Dict[str, Any]], Dict[str, Any], Path, str]:
@@ -325,7 +680,7 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
         raise FileNotFoundError(f"Missing complete edition: {comp_file}")
 
     registry = json.loads(REGISTRY_FILE.read_text(encoding="utf-8"))
-    pod_catalog = {p["id"]: p for p in registry.get("podoben_models", [])}
+    pod_catalog = {canonicalize_podoben_id(p["id"]): p for p in registry.get("podoben_models", [])}
     folio_offset = int(mon_cfg.get("folio_offset", 0) or 0)
     total_pages = int(mon_cfg.get("total_physical_pages", 300) or 300)
 
@@ -356,12 +711,10 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
     curr_leaf = 1
     seen_slav_idx_by_leaf: Dict[int, int] = {}
 
-    word_to_num = {
-        "one": 1, "two": 2, "three": 3, "four": 4,
-        "five": 5, "six": 6, "seven": 7, "eight": 8,
-        "i": 1, "ii": 2, "iii": 3, "iv": 4,
-        "v": 5, "vi": 6, "vii": 7, "viii": 8,
-    }
+    office_last_by_tone: Dict[int, Tuple[str, str, str]] = {}
+    office_last_active: Optional[Tuple[str, str, str]] = None
+    part_last_by_tone: Dict[int, Tuple[str, str, str]] = {}
+    part_last_active: Optional[Tuple[str, str, str]] = None
 
     in_toc = False
     for idx, raw_line in enumerate(lines):
@@ -369,15 +722,15 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
         if not ln:
             continue
 
-        if re.match(r"^#{1,3}\s*Master\s+Table\s+of\s+Contents\b", ln, re.IGNORECASE):
+        if re.match(r"^#{1,3}\s*(?:Master\s+)?Table\s+of\s+Contents\b", ln, re.IGNORECASE):
             in_toc = True
             continue
         if in_toc:
-            if ln == "---" or (ln.startswith("# ") and "Table of Contents" not in ln):
+            if ln == "---" or (ln.startswith("#") and "Table of Contents" not in ln):
                 in_toc = False
             else:
                 continue
-        if re.match(r"^-\s+\[[^\]]+\]\(#[^\)]+\)", ln):
+        if re.match(r"^(?:-|\*)\s+(?:\*\*)?\[[^\]]+\]\(#[^\)]+\)", ln):
             continue
 
         # 1. Track explicit 2-up or inline folio milestone
@@ -405,26 +758,44 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
                     curr_leaf = cand_leaf
                     curr_locus = cand_locus
 
-        # Track Tone from major headings or inline rubrics
-        m_t = re.search(r"\bTONE\s+(\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|I|II|III|IV|V|VI|VII|VIII)\b", ln, re.IGNORECASE)
-        if m_t:
-            t_val = m_t.group(1).lower()
-            resolved_t = word_to_num.get(t_val, int(t_val) if t_val.isdigit() else curr_tone)
-            if 1 <= resolved_t <= 8:
-                curr_tone = resolved_t
-            if re.match(r"^#\s*TONE\b", ln, re.IGNORECASE):
-                curr_office = f"Tone {curr_tone}"
-                continue
+        # Track Tone from major headings or non-Podoben lines (on Podoben lines, local Tone is resolved per clause)
+        has_podoben_on_line = bool(re.search(r"\bpodoben:", ln, re.IGNORECASE)) and not is_delegated_or_pokoin_podoben(ln)
+        if not has_podoben_on_line:
+            all_tones = list(
+                re.finditer(
+                    r"\bTONE\s+(\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|I|II|III|IV|V|VI|VII|VIII)\b",
+                    ln,
+                    re.IGNORECASE,
+                )
+            )
+            if all_tones:
+                t_val = all_tones[-1].group(1).lower()
+                resolved_t = TONE_WORD_MAP.get(t_val, int(t_val) if t_val.isdigit() else curr_tone)
+                if 1 <= resolved_t <= 8:
+                    curr_tone = resolved_t
+                if re.match(r"^#\s*TONE\b", ln, re.IGNORECASE):
+                    curr_office = f"Tone {curr_tone}"
+                    office_last_by_tone.clear()
+                    office_last_active = None
+                    part_last_by_tone.clear()
+                    part_last_active = None
+                    continue
 
-        # Track Major H1/H2 Office
+        # Track Major H1/H2 Office (resetting office-level stateful antecedent; H1 also resets part-level)
         m_h1 = re.match(r"^#\s+(.+)$", ln)
         if m_h1:
             curr_office = m_h1.group(1).strip()
+            office_last_by_tone.clear()
+            office_last_active = None
+            part_last_by_tone.clear()
+            part_last_active = None
             continue
 
         m_off = re.match(r"^##\s*(.+)$", ln)
         if m_off:
             curr_office = m_off.group(1).strip()
+            office_last_by_tone.clear()
+            office_last_active = None
             continue
 
         # Track Service Section (H3 or inline office/section rubric)
@@ -434,12 +805,14 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
             continue
 
         # Check Podoben rubric
-        if re.search(r"\bpodoben:", ln, re.IGNORECASE):
+        if has_podoben_on_line:
+            _, local_tone, _ = extract_podoben_clause_and_tone(ln, curr_tone)
+            curr_tone = local_tone
+
             governed_hymn = ""
             for look in range(idx + 1, min(idx + 6, len(lines))):
                 nxt = lines[look].strip()
                 if nxt and not nxt.startswith("#") and not re.search(r"\bpodoben:", nxt, re.IGNORECASE) and not nxt.startswith("*Verse:") and nxt != "---":
-                    # Also check if governed hymn line resolves a more specific 1-up leaf
                     nxt_key = normalize_line_key(nxt)
                     if nxt_key in line_key_coords:
                         coords_list = line_key_coords[nxt_key]
@@ -452,9 +825,10 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
                     governed_hymn = " ".join(clean_hymn.split()[:10]) + ("..." if len(clean_hymn.split()) > 10 else "")
                     break
 
-            m_paren_cyr = re.search(r"\(([^)]*[\u0400-\u04ff\ua640-\ua69f][^)]*)\)", ln)
-            if m_paren_cyr:
-                slav_witness = m_paren_cyr.group(1).strip()
+            _, _, after_clause_probe = extract_podoben_clause_and_tone(ln, curr_tone)
+            m_paren_all = list(re.finditer(r"\(([^)]*[\u0400-\u04ff\ua640-\ua69f\u1c80-\u1c8f][^)]*)\)", ln))
+            if m_paren_all:
+                slav_witness = m_paren_all[-1].group(1).strip()
             else:
                 s_lns = source_leaves.get(curr_leaf, [])
                 s_pods: List[str] = []
@@ -491,9 +865,38 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
                 pod_catalog=pod_catalog,
             )
 
-            invocations.append({
+            resolved_via_backref = False
+            if model_id.endswith(".SAME"):
+                ant = resolve_stateful_same_antecedent(
+                    curr_tone,
+                    office_last_by_tone,
+                    office_last_active,
+                    part_last_by_tone,
+                    part_last_active,
+                )
+                if ant is not None:
+                    model_id, model_title, greek_automelon = ant
+                    resolved_via_backref = True
+            else:
+                ant_tuple = (model_id, model_title, greek_automelon)
+                office_last_by_tone[curr_tone] = ant_tuple
+                office_last_active = ant_tuple
+                part_last_by_tone[curr_tone] = ant_tuple
+                part_last_active = ant_tuple
+                if model_id in pod_catalog:
+                    canon_t = int(pod_catalog[model_id].get("tone", curr_tone))
+                    office_last_by_tone[canon_t] = ant_tuple
+                    part_last_by_tone[canon_t] = ant_tuple
+
+            effective_tone = (
+                int(pod_catalog[model_id].get("tone", curr_tone))
+                if model_id in pod_catalog
+                else curr_tone
+            )
+
+            inv_rec: Dict[str, Any] = {
                 "index": len(invocations) + 1,
-                "tone": curr_tone,
+                "tone": effective_tone,
                 "locus": curr_locus,
                 "leaf": f"p{curr_leaf}",
                 "office": curr_office,
@@ -504,15 +907,33 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
                 "prescribed_model": model_title,
                 "model_id": model_id,
                 "governed_hymn_opening": governed_hymn,
-            })
+            }
+            if resolved_via_backref:
+                inv_rec["resolved_via_backref"] = True
+            invocations.append(inv_rec)
+
+            # Update trailing Tone if another Tone appears after Podoben on a multi-clause line
+            trailing_tones = list(
+                re.finditer(
+                    r"\bTONE\s+(\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT|I|II|III|IV|V|VI|VII|VIII)\b",
+                    ln,
+                    re.IGNORECASE,
+                )
+            )
+            if trailing_tones:
+                t_last = trailing_tones[-1].group(1).lower()
+                res_last = TONE_WORD_MAP.get(t_last, int(t_last) if t_last.isdigit() else curr_tone)
+                if 1 <= res_last <= 8:
+                    curr_tone = res_last
 
     families: Dict[str, Dict[str, Any]] = {}
     for inv in invocations:
         m_id = inv["model_id"]
         if m_id not in families:
+            fam_tone = int(pod_catalog[m_id].get("tone", inv["tone"])) if m_id in pod_catalog else inv["tone"]
             families[m_id] = {
                 "model_id": m_id,
-                "tone": inv["tone"],
+                "tone": fam_tone,
                 "prescribed_model": inv["prescribed_model"],
                 "total_invocations": 0,
                 "first_locus": f"{inv['locus']} ({inv['leaf']})",

@@ -637,7 +637,7 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "primitive_id": "POD.T2.ZHENY_USLYSHITE",
       "locus": "C24:p239",
       "tone": 1,
       "slavonic_source": "Женъ оуслыши",
@@ -789,7 +789,7 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "primitive_id": "POD.T2.ZHENY_USLYSHITE",
       "locus": "C29:p287",
       "tone": 1,
       "slavonic_source": "Жены услышите",
@@ -881,7 +881,7 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "primitive_id": "POD.T2.ZHENY_USLYSHITE",
       "locus": "C31:p301",
       "tone": 1,
       "slavonic_source": "Жены услышите",

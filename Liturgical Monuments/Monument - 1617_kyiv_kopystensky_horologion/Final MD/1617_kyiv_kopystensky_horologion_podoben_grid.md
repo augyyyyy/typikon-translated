@@ -19,7 +19,7 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 1 | `f. 159r (p182)` | f. 159r (p182) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 1 | `f. 156v (p180)` | f. 156v (p180) |
-| Tone 8 | `POD.T8.EXT_IT_IS_TRULY` | **It Is Truly Meet** | 1 | `f. 40r (p63)` | f. 40r (p63) |
+| Tone 8 | `POD.T8.DOSTOINO_EST` | **It is truly meet** | 1 | `f. 40r (p63)` | f. 40r (p63) |
 
 ---
 
@@ -27,7 +27,7 @@
 
 | # | Locus | Tone | Office & Service Slot | Source Slavonic Rubric Witness | Prescribed Podoben Reading | Governed Hymn Incipit |
 | :---: | :---: | :---: | :--- | :--- | :--- | :--- |
-| 1 | `f. 40r` (p63) | T8 | SUNDAY MIDNIGHT OFFICE — *Hymnographic Propers* | *Достойно есть* | **It Is Truly Meet** | "It is truly meet in a manner worthy of God..." |
+| 1 | `f. 40r` (p63) | T8 | SUNDAY MIDNIGHT OFFICE — *Hymnographic Propers* | *Достойно есть* | **It is truly meet** | "It is truly meet in a manner worthy of God..." |
 | 2 | `f. 156v` (p180) | T6 | KANONIKON: THE VENERABLE PARAKLESIS TO THE MOST HOLY THEOTOKOS [^450] — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "Cast us not away unto human protection, O Most Pure..." |
 | 3 | `f. 159r` (p182) | T2 | KANONIKON: THE VENERABLE PARAKLESIS TO THE MOST HOLY THEOTOKOS [^450] — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва тя̀ мр҃тва, а҆рїмаѳе́й* | **When from the Tree** | "Thou prayest for all, O Good One, who with faith..." |
 

@@ -1,13 +1,18 @@
 {
   "monument_id": "1895_dmitrievsky_vol1",
+  "status": "paused",
+  "active_lease": false,
   "routing_phase": "PHASE_0_ARGON_PLANNING",
   "small_pause_gate_status": "PHASE_0_ARGON_PLANNING_LOCKED",
   "active_subagent_model": null,
+  "google_model_epoch": "gemini-4-hydrogen-high",
   "current_cohort": 1,
   "current_cohort_range": "pp. 1-10 (leaves p1-p10)",
+  "completed_cohorts": [],
+  "translated_pages": 0,
   "completed_pages": 0,
   "remaining_pages": 1090,
   "total_physical_pages": 1090,
   "pre_rerun_archive_dir": "archive/pre_rerun_20261110_213709",
-  "updated_at_utc": "2026-11-10T21:37:09.914830+00:00"
+  "updated_at_utc": "2026-11-15T21:35:00+00:00"
 }

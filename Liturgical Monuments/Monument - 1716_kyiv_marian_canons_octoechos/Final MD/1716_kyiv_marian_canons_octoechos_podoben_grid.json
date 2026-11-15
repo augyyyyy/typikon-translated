@@ -37,7 +37,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_WE_HAVE_BECOME",
+        "model_id": "POD.T2.BOZHESTVENNAGO_BYKHOM",
         "tone": 2,
         "prescribed_model": "We have become partakers of the divine",
         "total_invocations": 1,
@@ -67,7 +67,7 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_TO_THEE_THE",
+        "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
         "tone": 8,
         "prescribed_model": "To thee, the Champion Leader",
         "total_invocations": 2,
@@ -161,7 +161,7 @@
       "verbatim_slavonic_witness": "Бж҃їю бы́хомъ",
       "normalized_rubric": "*Lord, have mercy (3 times). Glory... Both now... Sessional Hymn, Tone 2, Podoben: \"We have become partakers of the divine\" (Бж҃їю бы́хомъ):*[^27]",
       "prescribed_model": "We have become partakers of the divine",
-      "model_id": "POD.T2.EXT_WE_HAVE_BECOME",
+      "model_id": "POD.T2.BOZHESTVENNAGO_BYKHOM",
       "governed_hymn_opening": "Vouchsafe me the divine entrance, O Pure One, by thy..."
     },
     {
@@ -217,7 +217,7 @@
       "verbatim_slavonic_witness": "Возбра́нной Воево́дѣ",
       "normalized_rubric": "*Lord, have mercy (3 times). Glory... Both now... Sessional Hymn, Tone 8, Podoben: \"To thee, the Champion Leader\" (Возбра́нной Воево́дѣ):*",
       "prescribed_model": "To thee, the Champion Leader",
-      "model_id": "POD.T8.EXT_TO_THEE_THE",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "To thee, the Champion Leader, do we thy servants dedicate..."
     },
     {
@@ -231,7 +231,7 @@
       "verbatim_slavonic_witness": "Возбра́нной Воево́дѣ",
       "normalized_rubric": "*Lord, have mercy (3 times). Glory... Both now... Sessional Hymn, Tone 8, Podoben: \"To thee, the Champion Leader\" (Возбра́нной Воево́дѣ):*",
       "prescribed_model": "To thee, the Champion Leader",
-      "model_id": "POD.T8.EXT_TO_THEE_THE",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "Let us the faithful praise another piety for the hosts,..."
     }
   ]

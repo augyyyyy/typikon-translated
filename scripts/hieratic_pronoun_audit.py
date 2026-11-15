@@ -31,9 +31,9 @@ PROJECT_ROOT = SCRIPT_DIR.parent
 REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
 
 HUMAN_INDICATORS = re.compile(
-    r'\b(?:Priest|priest|Deacon|deacon|Reader|reader|Bishop|bishop|Metropolitan|'
-    r'Patriarch|patriarch|Patriarchal|patriarchal|Archimandrite|archimandrite|Hierodeacon|hierodeacon|Primikirios|primikirios|'
-    r'Archbishop|Archpriest|Protodeacon|Hierarch|Superior|Abbot|celebrant|'
+    r'\b(?:Priest|priest|priests|Deacon|deacon|Reader|reader|readers|Bishop|bishop|bishops|Metropolitan|metropolitans|'
+    r'Patriarch|patriarch|patriarchs|Patriarchal|patriarchal|Archimandrite|archimandrite|Hierodeacon|hierodeacon|Primikirios|primikirios|'
+    r'Archbishop|Archpriest|Protodeacon|Hierarch|Superior|Abbot|Ecclesiarch|ecclesiarch|Canonarch|canonarch|taper-bearer|taper-bearers|celebrant|'
     r'saint|saints|Saint|Saints|Prophet|prophet|Forerunner|forerunner|Baptist|baptist|Apostle|apostle|Martyr|martyr|Hieromartyr|passion-bearer|passion-bearers|'
     r'Monk|monk|Father|fathers|Synod|Dolnytsky|Mark|Sabbas|Basil|Chrysostom|'
     r'Nicholas|George|Theodore|Joannicius|Athanasius|Gregory|Neilos|Nilus|Bartholomew|'
@@ -50,24 +50,24 @@ HUMAN_INDICATORS = re.compile(
     r'student|students|cleric|clerics|seminarian|seminarians|celebrating|celebrated|'
     r'preacher|preachers|preaching|'
     r'man|men|mankind|creature|creatures|human|humanity|person|persons|soul|souls|'
-    r'heretic|heretics|schismatic|schismatics|deceiver|deceivers|sinner|sinners|ungodly|'
-    r'Judas|Iscariot|betrayer|betrayers|thief|thieves|robber|robbers|'
+    r'heretic|heretics|schismatic|schismatics|deceiver|deceivers|sinner|sinners|ungodly|tormentor|apostate|lawless one|impiety|'
+    r'Judas|Iscariot|betrayer|betrayers|thief|thieves|robber|robbers|Eliphaz|Job|friend|friends|'
     r'Satan|devil|demon|demons|Lucifer|adversary|evil one|serpent|dragon|foe|corrupter|one who held them fast|O Death|O Hades|death|hades|grave|tomb|hell|pit|O (?:three-part |precious |most precious |life-giving )?Cross|'
-    r'O Jordan|O sea|O Cave|O Manger|O Desert|O Earth|O Heaven|O Paradise|O Eden|O Ark|O Temple|O City|Mount Horeb|'
-    r'Matrona|Xenophon|Porphyrios|Eusebius|Naaman|angel|angels|teacher|teachers|primate|president|herald|our prince|initiate|imitator|sufferer|bodiless|gold-flowing Euphrates|pattern of piety|heresies thou|bestowed upon thee|'
-    r'O (?:all-|most )?glorious one|O wise one|O all-valiant one|O God-wise|O God-receiver|O divinely revealed one|O exceedingly rich one|all-comely citizen|impassable gate|bridal chamber|full of grace|Queen of all|pure boast|all-honorable|'
+    r'O Jordan|Jordan|O sea|O Cave|O Manger|O Desert|O Earth|O Heaven|O Paradise|O Eden|O Ark|O Temple|O City|Mount Horeb|Forsaken|Desolate|'
+    r'Matrona|Xenophon|Porphyrios|Eusebius|Naaman|Phocas|angel|angels|teacher|teachers|primate|president|herald|our prince|initiate|imitator|sufferer|bodiless|gold-flowing Euphrates|pattern of piety|heresies thou|bestowed upon thee|performer of divine wonders|'
+    r'O (?:all-|most )?glorious one|O wise one|O all-valiant one|O God-wise|O God-receiver|O divinely revealed one|O exceedingly rich one|all-comely citizen|impassable gate|bridal chamber|full of grace|full of God\'s grace|Queen of all|pure boast|all-honorable|All-holy Lady|most pure womb|thy womb|thine arm|thine arms|'
     r'martyrdom|banishments|chrism of priesthood|thy course|by adoption|lusts of the flesh|strict fasting|faint from fasting|thine abstinence|thine alms|his tears|his complete|see me again|'
-    r'all-blessed|thrice-blessed|most blessed|divinely wise|all-wise|all-praised|all-honored|hieromartyr|hieromartyrs|Andrew|ever-memorable|wonderworker|god-bearer|god-bearing|myrrh-bearer|myrrh-bearers|virgin-martyr|archpastor|ascetic|faster|anchorite|stylite|unmercenary|unmercenaries|'
-    r'household|family|parent|parents|husband|wife|woman|women|maiden|maidens|Samaritan|intercessor|intercessors|children|child|son|daughter|'
+    r'all-blessed|thrice-blessed|most blessed|divinely wise|all-wise|all-praised|all-honored|hieromartyr|hieromartyrs|Andrew|ever-memorable|wonderworker|god-bearer|god-bearing|myrrh-bearer|myrrh-bearers|virgin-martyr|archpastor|ascetic|faster|fasters|anchorite|stylite|unmercenary|unmercenaries|'
+    r'household|family|parent|parents|husband|wife|woman|women|maiden|maidens|Samaritan|intercessor|intercessors|children|child|son|daughter|ewe-lamb|'
     r'servant|servants|handmaid|handmaids|serving|served|'
     r'righteous|blessed|blessed one|departed|deceased|reposed|'
     r'flock|sheep|lay down|striketh|striking|repeateth|repeating|breast|'
     r'thyself|oneself|himself|herself|themselves|'
-    r'hear thee|give ear unto thee|declare unto thee|preserve thy|thy heart|unto Christ thou|glory of God thou|Take up thy bed|with thee|encompass thee|compassion on thee|grant thee|deliver thee|teach thee|give thee|forgive thee|lead thee|open unto thee|glorified thee|vouchsafed thee|robed thee|strengthened thy|thy God|Pasa he ktisis|'
+    r'hear\s*/?\s*thee|give ear unto thee|declare unto thee|preserve thy|thy heart|unto Christ thou|glory of God thou|Take up thy bed|with thee|encompass thee|compassion on thee|have mercy on (?:him|thee)|grant thee|deliver thee|teach thee|give thee|forgive thee|lead thee|open unto thee|glorified thee|glorify thee|vouchsafed thee|robed thee|strengthened thy|thy God|thy Creator|thy Bridegroom|thy Lord|God his Savior|born of thee|flesh from thee|forth from thee|incarnate within thee|sacerdotal|martyric|revival|Pasa he ktisis|'
     r'bow|bows|bowing|boweth|shall bow|foldeth|setteth|lowereth|raiseth|'
     r'hands|his hands|his head|head|lips|my lips|mouth|eyes|ears|feet|knees|'
     r'kneeleth|kneeling|kneels|standeth|stands|prostrateth|prostrates|censing|reciteth|recites|taketh|takes|speaks|saying|signs|'
-    r'he that|him that|he who|him who|those who|whosoever|whoever|God speed|bid him|biddeth|'
+    r'everyone that|every one that|they that|he that|him that|he who|him who|those who|whosoever|whoever|God speed|bid him|biddeth|'
     r'Theotokos|O Theotokos|Theotokion|Stavrotheotokion|Mother of God|O Mother of God|Mother of my God|Birthgiver of God|O Birthgiver of God|Birthgiver|O Birthgiver|Birth-giver of God|Bride of God|Virgin Mary|Ever-Virgin|Most Holy Lady|Our Lady|O Lady|Virgin|O Virgin|All-Immaculate|all-immaculate|All-Spotless|all-spotless|O All-Spotless|Spotless One|spotless one|O Spotless One|All-Pure|all-pure|Pure One|protectress|Immaculate|immaculate|Sion|Zion|Jerusalem|Bethlehem|Ephratha|all-pure Mother|pure Mother|Sovereign Lady|all-lauded|incarnate of|incarnate from)\b',
     re.IGNORECASE
 )
@@ -113,7 +113,21 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
         (re.compile(r'\b(thine)\b'), 'thine'),
     ]
 
+    vocative_deity_re = re.compile(
+        r'\bO\s+(?:my\s+|our\s+)?(?:Lord|God|Christ|Jesus|Savior|Saviour|Holy\s+Spirit|Comforter|Trinity|Holy\s+Trinity|Creator|Redeemer|Master|Word|Almighty)\b(?!-)',
+        re.IGNORECASE,
+    )
+    second_person_human_re = re.compile(
+        r'\b(?:Theotokos|Mother of God|Bride of God|Birthgiver|Virgin|Lady|holy Mother|Most Pure Mother|Champion Leader|Pure One|Spotless One|all-pure|all-immaculate|all-honorable|All-holy Lady|full of grace|Queen of all|pure boast|gate of Thy condescension|wise one|Cross|Jordan|Sion|Zion|Jerusalem|Bethlehem|Ephratha|martyr|saint|apostle|prophet|hierarch|father|monk|king|passion-bearer|forerunner|baptist|brother|servant|handmaid|woman|maiden|child|son|daughter|soul|sinner|publican|harlot|statue|spirit|Phocas|Philip|Matthew)\b',
+        re.IGNORECASE,
+    )
+
     for line_num, line in enumerate(lines, 1):
+        if re.match(r"^\s*\[\^\d+\]:", line):
+            continue
+        sent_spans = [(m_s.start(), m_s.end(), m_s.group(0)) for m_s in re.finditer(r"[^.!?\n]+", line)]
+        if not sent_spans:
+            continue
         for pat, p_name in pronoun_patterns:
             for match in pat.finditer(line):
                 matched_str = match.group(1)
@@ -121,34 +135,105 @@ def audit_file(filepath: Path) -> Dict[str, Any]:
                     continue
 
                 start = match.start()
-                ws = max(0, start - window)
-                we = min(len(line), match.end() + window)
-                context = line[ws:we]
+                sent_idx = 0
+                for idx_s, (ss, se, _stxt) in enumerate(sent_spans):
+                    if ss <= start <= se:
+                        sent_idx = idx_s
+                        break
+                sent_start, _sent_end, local_sent = sent_spans[sent_idx]
+                local_before = line[sent_start:start]
+                open_quotes_before = local_before.count('"') % 2 == 1
+                unquoted_local_before = (
+                    local_before
+                    if open_quotes_before
+                    else re.sub(r'\"[^\"]*\"|“[^”]*”', '""', local_before)
+                )
+                scrubbed_local_before = MARIAN_GENITIVE_SCRUB_RE.sub("Theotokos", unquoted_local_before)
+                # Subclause bounded by speech/quote/semicolon shifts (':', ';', '"')
+                speech_subclause = re.split(r"[:;\"“”]+", local_sent[0 : start - sent_start])[-1]
+                immediate_subclause_before = re.split(r"[,:;—–\(\)]+", scrubbed_local_before)[-1]
 
-                # Direct doxological address check ('glory to thee' / 'glory be to thee') even if clergy nouns appear nearby
-                if p_name == "thee" and re.search(r"\bglory\s+(?:be\s+)?(?:to|unto)\s+$", line[max(0, start - 20):start], re.IGNORECASE):
-                    near_ctx = line[max(0, start - 140):min(len(line), match.end() + 140)]
-                    if not re.search(r"\b(?:Theotokos|Mother of God|Bride of God|Birthgiver|Virgin|Lady|Pure One|all-pure|all-immaculate|all-honorable|full of grace|Queen of all|pure boast|Cross|passion-bearer|martyr|by thy prayers|Philip)\b", near_ctx, re.IGNORECASE):
+                # Direct doxological address ('glory to thee') overrides nearby rubric clergy nouns
+                # unless human king/Marian/saint addressee is in the sentence or preceding sentence
+                if p_name == "thee" and re.search(r"\bglory\s+(?:be\s+)?(?:to|unto)\s+$", local_before, re.IGNORECASE):
+                    prev_sent_ctx = " ".join(s_item[2] for s_item in sent_spans[:sent_idx]) if sent_idx > 0 else ""
+                    if not second_person_human_re.search(f"{prev_sent_ctx} {local_sent}"):
                         violations.append({
                             "line": line_num,
                             "pronoun": matched_str,
-                            "context": context.strip(),
+                            "context": local_sent.strip(),
                             "position": start
                         })
                         continue
 
-                # Check if human/Marian/adversary indicator overrides
-                if HUMAN_INDICATORS.search(context):
+                is_2p = p_name in ("thou", "thee", "thy", "thine")
+                if is_2p:
+                    # 2nd-person pronoun only refers to Deity when vocative Deity address occurs
+                    # in the same speech-clause (not across ':' or '"' quotation shifts or single-quoted incipits)
+                    raw_speech_seg = re.split(r"[:;\"“”]+", local_sent)[
+                        len(re.split(r"[:;\"“”]+", local_sent[0 : start - sent_start])) - 1
+                    ]
+                    raw_speech_seg = re.sub(r"'O\s+[^'\n]+(?:'|$)", "''", raw_speech_seg)
+                    scrubbed_speech = MARIAN_GENITIVE_SCRUB_RE.sub("Theotokos", raw_speech_seg)
+                    if not vocative_deity_re.search(scrubbed_speech):
+                        continue
+                    if (
+                        second_person_human_re.search(local_sent)
+                        or HUMAN_INDICATORS.search(speech_subclause)
+                        or re.search(r"\bappear\s+before\s+Thee\b", local_sent)
+                    ):
+                        continue
+                    violations.append({
+                        "line": line_num,
+                        "pronoun": matched_str,
+                        "context": local_sent.strip(),
+                        "position": start
+                    })
                     continue
 
-                scrubbed_context = MARIAN_GENITIVE_SCRUB_RE.sub("Theotokos", context)
+                # 3rd-person pronoun ('he', 'him', 'his')
+                has_fresh_deity_subject = bool(
+                    re.search(r'\b(?:God|Christ|Lord|Savior|Jesus|Holy Spirit)\b', immediate_subclause_before, re.IGNORECASE)
+                    and p_name == "he"
+                    and not re.search(r'\bin\s+God\s+$', immediate_subclause_before, re.IGNORECASE)
+                )
+                if sent_idx > 0 and not has_fresh_deity_subject:
+                    prev_joined = " ".join(s_item[2] for s_item in sent_spans[:sent_idx])
+                    clause_ctx = f"{prev_joined} {local_sent}"
+                else:
+                    clause_ctx = local_sent
+
+                if HUMAN_INDICATORS.search(clause_ctx):
+                    continue
+
+                unquoted_clause_ctx = (
+                    clause_ctx
+                    if open_quotes_before
+                    else re.sub(r'\"[^\"]*\"|“[^”]*”', '""', clause_ctx)
+                )
+                scrubbed_context = MARIAN_GENITIVE_SCRUB_RE.sub("Theotokos", unquoted_clause_ctx)
                 if DEITY_KEYWORDS.search(scrubbed_context):
-                    before_match = MARIAN_GENITIVE_SCRUB_RE.sub("Theotokos", line[max(0, start - 40):start])
-                    if re.search(r'\b(?:God|Christ|Lord|Savior|Jesus|Holy Spirit)\b', before_match, re.IGNORECASE):
+                    is_human_object_of_deity = bool(
+                        p_name in ("him", "his")
+                        and re.search(
+                            r'\b(?:God|Christ|Jesus|Lord|Savior|Saviour|Spirit)(?:\s+(?:our|my|the|God|Lord|may|will|shall|can|doth|does|hath|has|had|did|is\s+able\s+to))*\s+[a-z]+(?:\s+in|\s+unto|\s+to|\s+upon|\s+on)?\s+$',
+                            immediate_subclause_before,
+                            re.IGNORECASE,
+                        )
+                    )
+                    if (
+                        not is_human_object_of_deity
+                        and not re.search(r'\bin\s+God\s+$', immediate_subclause_before, re.IGNORECASE)
+                        and re.search(
+                            r'\b(?:God|Christ|Lord|Savior|Jesus|Holy Spirit)\b',
+                            immediate_subclause_before,
+                            re.IGNORECASE,
+                        )
+                    ):
                         violations.append({
                             "line": line_num,
                             "pronoun": matched_str,
-                            "context": context.strip(),
+                            "context": local_sent.strip(),
                             "position": start
                         })
 

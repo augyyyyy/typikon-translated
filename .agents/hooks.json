@@ -1,6 +1,23 @@
 {
   "translation-governance": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "py ../../scripts/ecosystem_runtime_hook.py --mode pre-invocation",
+        "timeout": 5
+      }
+    ],
     "PreToolUse": [
+      {
+        "matcher": "write_file|edit_file|run_command|invoke_subagent|swarm",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py ../../scripts/ecosystem_runtime_hook.py --mode pre-tool",
+            "timeout": 5
+          }
+        ]
+      },
       {
         "matcher": "search_web|run_command|write_file|edit_file",
         "hooks": [
@@ -10,6 +27,13 @@
             "timeout": 10
           }
         ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "py ../../scripts/ecosystem_runtime_hook.py --mode stop",
+        "timeout": 5
       }
     ]
   }

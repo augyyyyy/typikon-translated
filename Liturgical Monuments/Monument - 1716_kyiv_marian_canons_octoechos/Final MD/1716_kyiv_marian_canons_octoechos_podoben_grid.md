@@ -19,10 +19,10 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 4 | `f. 7v (p18)` | f. 7v (p18), f. 11r (p21), f. 19r (p29), f. 22v (p33) |
 | Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 2 | `f. 37v (p48)` | f. 37v (p48), f. 49r (p59) |
-| Tone 2 | `POD.T2.EXT_WE_HAVE_BECOME` | **We have become partakers of the divine** | 1 | `f. 45r (p55)` | f. 45r (p55) |
+| Tone 2 | `POD.T2.BOZHESTVENNAGO_BYKHOM` | **We have become partakers of the divine** | 1 | `f. 45r (p55)` | f. 45r (p55) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 1 | `f. 61r (p71)` | f. 61r (p71) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 1 | `f. 65r (p75)` | f. 65r (p75) |
-| Tone 8 | `POD.T8.EXT_TO_THEE_THE` | **To thee, the Champion Leader** | 2 | `f. 185r (p195)` | f. 185r (p195), f. 188v (p199) |
+| Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 2 | `f. 185r (p195)` | f. 185r (p195), f. 188v (p199) |
 
 ---
 

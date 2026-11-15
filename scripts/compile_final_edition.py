@@ -1189,6 +1189,13 @@ class UniversalPublicationEngine:
         # 6. Scaffolding Purging & Seam Stitching
         print("[Step 5] Purging academic scaffolding and stitching cohort seams...")
         source_dir = self.ws_dir / "Source Text"
+        if source_dir.exists():
+            from scripts.audit_transcript_trajectory import heal_source_orthographic_hypercorrections
+            for sf_v5c in sorted(source_dir.glob("*cohort*_source.txt")):
+                raw_sf = sf_v5c.read_text(encoding="utf-8")
+                healed_sf, cnt_sf = heal_source_orthographic_hypercorrections(raw_sf)
+                if cnt_sf > 0:
+                    _safe_write_text(sf_v5c, healed_sf)
         is_hymnographic_2up = (
             source_dir.exists()
             and bool(list(source_dir.glob("*source.txt")))

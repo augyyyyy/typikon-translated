@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1895_lviv_octoechos`
 - **Total Physical Podoben Invocations**: `193`
-- **Distinct Model Families Prescribed**: `50` across Tones 1–8
+- **Distinct Model Families Prescribed**: `48` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -19,31 +19,28 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 12 | `f. 12r (p14)` | f. 12r (p14), f. 14r (p16), f. 17r (p19), f. 34r (p36), f. 36r (p38) (+7 more) |
 | Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 11 | `f. 30r (p32)` | f. 30r (p32), f. 47r (p49), f. 63r (p65), f. 80r (p82), f. 81r (p83) (+5 more) |
-| Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 6 | `f. 2r (p4)` | f. 2r (p4), f. 31r (p33), f. 64r (p66), f. 65r (p67), f. 81r (p83) (+1 more) |
+| Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 7 | `f. 2r (p4)` | f. 2r (p4), f. 31r (p33), f. 46r (p48), f. 64r (p66), f. 65r (p67) (+2 more) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 1 | `f. 16r (p18)` | f. 16r (p18) |
 | Tone 1 | `POD.T1.EGDA_PRIIDESHI` | **When Thou shalt come** | 1 | `f. 24r (p26)` | f. 24r (p26) |
-| Tone 1 | `POD.T1.EXT_JOY_OF_THE` | **Joy of the celestial ranks** | 1 | `f. 46r (p48)` | f. 46r (p48) |
-| Tone 1 | `POD.T1.EXT_THE_SKY_WITH` | **The sky with stars** | 1 | `f. 112r (p114)` | f. 112r (p114) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 17 | `f. 133r (p135)` | f. 133r (p135), f. 156r (p158), f. 171r (p173), f. 188r (p190), f. 189r (p191) (+9 more) |
 | Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 11 | `f. 141r (p143)` | f. 141r (p143), f. 143r (p145), f. 160r (p162), f. 162r (p164), f. 175r (p177) (+5 more) |
-| Tone 2 | `POD.EXAP.ZHENY_USLYSHITE` | **Give ear, ye women** | 3 | `f. 1004r (p1006)` | f. 1004r (p1006), f. 1005r (p1007) |
+| Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 4 | `f. 95r (p97)` | f. 95r (p97), f. 112r (p114), f. 1004r (p1006), f. 1006r (p1008) |
+| Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 3 | `f. 1004r (p1006)` | f. 1004r (p1006), f. 1005r (p1007) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 1 | `f. 194r (p196)` | f. 194r (p196) |
-| Tone 2 | `POD.T2.EXT_WE_HAVE_BECOME` | **We have become partakers of the divine** | 1 | `f. 208r (p210)` | f. 208r (p210) |
+| Tone 2 | `POD.T2.BOZHESTVENNAGO_BYKHOM` | **We have become partakers of the divine** | 1 | `f. 208r (p210)` | f. 208r (p210) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 7 | `f. 263r (p265)` | f. 263r (p265), f. 267r (p269), f. 285r (p287), f. 298r (p300), f. 301r (p303) (+1 more) |
 | Tone 3 | `POD.T3.VELIA_MUCHENIK_TVOIKH` | **Great is the power of Thy martyrs** | 4 | `f. 279r (p281)` | f. 279r (p281), f. 311r (p313), f. 327r (p329), f. 360r (p362) |
-| Tone 3 | `POD.T3.EXT_THOU_WHO_DIDST` | **Thou Who didst adorn heaven with stars** | 3 | `f. 95r (p97)` | f. 95r (p97), f. 1004r (p1006), f. 1006r (p1008) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 2 | `f. 265r (p267)` | f. 265r (p267), f. 273r (p275) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 1 | `f. 282r (p284)` | f. 282r (p284) |
 | Tone 3 | `POD.T3.KRESTOOBRAZNO` | **In the likeness of the Cross** | 1 | `f. 294r (p296)` | f. 294r (p296) |
 | Tone 3 | `POD.T3.POSTAVISHA_TRIDESYATE` | **They weighed thirty pieces of silver** | 1 | `f. 343r (p345)` | f. 343r (p345) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 1 | `f. 376r (p378)` | f. 376r (p378) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 9 | `f. 404r (p406)` | f. 404r (p406), f. 437r (p439), f. 438r (p440), f. 452r (p454), f. 453r (p455) (+3 more) |
-| Tone 4 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `f. 381r (p383)` | f. 381r (p383), f. 862r (p864), f. 889r (p891), f. 890r (p892), f. 904r (p906) (+3 more) |
-| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 4 | `f. 379r (p381)` | f. 379r (p381), f. 420r (p422), f. 438r (p440), f. 470r (p472) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 11 | `f. 404r (p406)` | f. 404r (p406), f. 437r (p439), f. 438r (p440), f. 452r (p454), f. 453r (p455) (+5 more) |
+| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 5 | `f. 379r (p381)` | f. 379r (p381), f. 381r (p383), f. 420r (p422), f. 438r (p440), f. 470r (p472) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 4 | `f. 387r (p389)` | f. 387r (p389), f. 410r (p412), f. 459r (p461), f. 460r (p462) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 4 | `f. 404r (p406)` | f. 404r (p406), f. 469r (p471), f. 486r (p488), f. 501r (p503) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 2 | `f. 404r (p406)` | f. 404r (p406), f. 469r (p471) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 1 | `f. 389r (p391)` | f. 389r (p391) |
-| Tone 4 | `POD.T4.UDIVISIA_IOSIF` | **Joseph was amazed** | 1 | `f. 391r (p393)` | f. 391r (p393) |
+| Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `f. 391r (p393)` | f. 391r (p393) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 1 | `f. 397r (p399)` | f. 397r (p399) |
 | Tone 4 | `POD.T4.KHOTEKH_SLEZAMI` | **With tears I desired** | 1 | `f. 420r (p422)` | f. 420r (p422) |
 | Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 11 | `f. 504r (p506)` | f. 504r (p506), f. 528r (p530), f. 529r (p531), f. 543r (p545), f. 560r (p562) (+6 more) |
@@ -51,16 +48,17 @@
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `f. 562r (p564)` | f. 562r (p564), f. 591r (p593) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 7 | `f. 624r (p626)` | f. 624r (p626), f. 670r (p672), f. 686r (p688), f. 695r (p697), f. 702r (p704) (+2 more) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 4 | `f. 650r (p652)` | f. 650r (p652), f. 680r (p682), f. 695r (p697), f. 711r (p713) |
+| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 3 | `f. 656r (p658)` | f. 656r (p658), f. 685r (p687), f. 734r (p736) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 2 | `f. 632r (p634)` | f. 632r (p634), f. 634r (p636) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 2 | `f. 649r (p651)` | f. 649r (p651), f. 710r (p712) |
-| Tone 6 | `POD.T6.EXT_O_HOPE_OF` | **O hope of the world** | 2 | `f. 685r (p687)` | f. 685r (p687), f. 734r (p736) |
-| Tone 6 | `POD.T6.EXT_THE_HOPE` | **The Hope** | 1 | `f. 656r (p658)` | f. 656r (p658) |
-| Tone 6 | `POD.T6.EXT_DESPAIRED_OF_ON` | **Despaired of on account of her life** | 1 | `f. 663r (p665)` | f. 663r (p665) |
-| Tone 7 | `POD.T7.NE_KTOMU_VOZBRANENI` | **No longer are we forbidden** | 7 | `f. 745r (p747)` | f. 745r (p747), f. 770r (p772), f. 799r (p801), f. 815r (p817), f. 830r (p832) (+2 more) |
-| Tone 7 | `POD.T7.DNES_BDIT_IUDA` | **Today Judas watches** | 4 | `f. 769r (p771)` | f. 769r (p771), f. 784r (p786), f. 800r (p802), f. 831r (p833) |
+| Tone 6 | `POD.T6.OTCHAYANNAYA` | **Despairing on account of her life** | 1 | `f. 663r (p665)` | f. 663r (p665) |
+| Tone 7 | `POD.T7.NE_KTOMU_VOZBRANENI` | **No longer are we forbidden** | 5 | `f. 770r (p772)` | f. 770r (p772), f. 799r (p801), f. 815r (p817), f. 830r (p832), f. 844r (p846) |
+| Tone 7 | `POD.T7.DNES_BDIT_IUDA` | **Today Judas watcheth** | 4 | `f. 769r (p771)` | f. 769r (p771), f. 784r (p786), f. 800r (p802), f. 831r (p833) |
 | Tone 7 | `POD.T7.PLOD_CHREVA` | **Fruit of thy womb** | 3 | `f. 775r (p777)` | f. 775r (p777), f. 789r (p791), f. 821r (p823) |
+| Tone 7 | `POD.T7.NERADIVSHE` | **Having disregarded temporal things** | 2 | `f. 745r (p747)` | f. 745r (p747), f. 859r (p861) |
 | Tone 7 | `POD.T7.IZHE_MENE_RADI` | **He Who for my sake** | 1 | `f. 753r (p755)` | f. 753r (p755) |
 | Tone 7 | `POD.T7.OGNYA_SVETLEE` | **Brighter than fire** | 1 | `f. 754r (p756)` | f. 754r (p756) |
+| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 7 | `f. 862r (p864)` | f. 862r (p864), f. 889r (p891), f. 890r (p892), f. 904r (p906), f. 905r (p907) (+2 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 7 | `f. 871r (p873)` | f. 871r (p873), f. 873r (p875), f. 896r (p898), f. 911r (p913), f. 927r (p929) (+2 more) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 4 | `f. 888r (p890)` | f. 888r (p890), f. 889r (p891), f. 922r (p924), f. 938r (p940) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 2 | `f. 926r (p928)` | f. 926r (p928), f. 978r (p980) |
@@ -85,7 +83,7 @@
 | 9 | `f. 34r` (p36) | T1 | Monday: The Holy Bodiless Powers[^248] — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "All of us have acquired thee as an intercessor before..." |
 | 10 | `f. 36r` (p38) | T1 | Monday: The Holy Bodiless Powers[^248] — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "*Sessional Hymn 1:* Make haste to open Fatherly embraces unto..." |
 | 11 | `f. 37r` (p39) | T1 | Monday: The Holy Bodiless Powers[^248] — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "*Sessional Hymn 1:* Thy tribunal is fearful and Thy judgment..." |
-| 12 | `f. 46r` (p48) | T1 | Monday: The Holy Bodiless Powers[^248] — *Hymnographic Propers* | *Нб҃ныхъ чинѡ́въ* | **Joy of the celestial ranks** | "Holier than all the holy powers, more honorable than all..." |
+| 12 | `f. 46r` (p48) | T1 | Monday: The Holy Bodiless Powers[^248] — *Hymnographic Propers* | *Нб҃ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Holier than all the holy powers, more honorable than all..." |
 | 13 | `f. 47r` (p49) | T1 | Tuesday: The Holy Forerunner[^426] — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченици* | **O all-lauded martyrs** | "*Sticheron 1:* All my life have I shamefully squandered, O..." |
 | 14 | `f. 50r` (p52) | T1 | Tuesday: The Holy Forerunner[^426] — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "Pilot my wretched life, O Pure One, and have compassion,..." |
 | 15 | `f. 53r` (p55) | T1 | Tuesday: The Holy Forerunner[^426] — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "*Sessional Hymn 1:* I have fallen among thieves through my..." |
@@ -97,13 +95,13 @@
 | 21 | `f. 81r` (p83) | T1 | Thursday: The Holy Apostles and Saint Nicholas[^781] — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "*Sticheron 1:* Glorious Apostles, God-called disciples of Christ, teachers of..." |
 | 22 | `f. 81r` (p83) | T1 | Thursday: The Holy Apostles and Saint Nicholas[^781] — *Hymnographic Propers* | *Нбⷭ҇ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "*Sticheron 1:* Flitting over the flowers of the Church like..." |
 | 23 | `f. 84r` (p86) | T1 | Thursday: The Holy Apostles and Saint Nicholas[^781] — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "O Virgin and nourisher of One of the Trinity, beautiful..." |
-| 24 | `f. 95r` (p97) | T3 | Thursday: The Holy Apostles and Saint Nicholas[^781] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми оу҆краси́вый* | **Thou Who didst adorn heaven with stars** | "Apostles of the Lord, who by the word drew up..." |
+| 24 | `f. 95r` (p97) | T2 | Thursday: The Holy Apostles and Saint Nicholas[^781] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми оу҆краси́вый* | **Having adorned heaven with stars** | "Apostles of the Lord, who by the word drew up..." |
 | 25 | `f. 96r` (p98) | T1 | Thursday: The Holy Apostles and Saint Nicholas[^781] — *Hymnographic Propers* | *Нбⷭ҇ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Prophetically let us praise the Virgin: the golden urn of..." |
 | 26 | `f. 97r` (p99) | T1 | Friday: The Precious and Life-Giving Cross[^955] — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченици* | **O all-lauded martyrs** | "*Sticheron 1:* Upon the Cross Thou didst stretch out Thy..." |
 | 27 | `f. 97r` (p99) | T1 | Friday: The Precious and Life-Giving Cross[^955] — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **O all-lauded martyrs** | "*Sticheron 1:* Beholding the undefiled Virgin once upon the tree..." |
 | 28 | `f. 98r` (p100) | T1 | Friday: The Precious and Life-Giving Cross[^955] — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "Beholding Thy wrongful slaughter, O Christ, the Virgin, weeping, cried..." |
 | 29 | `f. 101r` (p103) | T1 | Friday: The Precious and Life-Giving Cross[^955] — *Hymnographic Propers* | *Гро́бъ тво́й Спа́се* | **While the soldiers were guarding Thy tomb** | "Beholding the Lamb and Shepherd hanging dead upon the tree,..." |
-| 30 | `f. 112r` (p114) | T1 | Friday: The Precious and Life-Giving Cross[^955] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **The sky with stars** | "O Cross of my Christ, scepter and victory of rulers,..." |
+| 30 | `f. 112r` (p114) | T2 | Friday: The Precious and Life-Giving Cross[^955] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "O Cross of my Christ, scepter and victory of rulers,..." |
 | 31 | `f. 112r` (p114) | T1 | Friday: The Precious and Life-Giving Cross[^955] — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченици* | **O all-lauded martyrs** | "When the Ewe-lamb, the Ewe-lamb and all-immaculate Sovereign Lady, beheld..." |
 | 32 | `f. 113r` (p115) | T1 | Saturday: All Saints and the Departed[^1125] — *Hymnographic Propers* | *Прехва́льнїи мꙋ́ченици* | **O all-lauded martyrs** | "*Sticheron 1:* The martyrs in unified festivity, by the streams..." |
 | 33 | `f. 119r` (p121) | T1 | Saturday: All Saints and the Departed[^1125] — *Hymnographic Propers* | *Гро́бъ тво́й Спа́се* | **While the soldiers were guarding Thy tomb** | "In a place of light, in the choir of the..." |
@@ -155,7 +153,7 @@
 | 79 | `f. 360r` (p362) | T3 | Saturday: All Saints and the Departed[^3442] — *Hymnographic Propers* | *Ве́лїа мꙋ́ченикъ* | **Great is the power of Thy martyrs** | "*Sticheron 1:* Suffering stoutly, O valiant martyrs, and having endured..." |
 | 80 | `f. 376r` (p378) | T3 | Saturday: All Saints and the Departed[^3442] — *Hymnographic Propers* | *Ве́лїа крⷭ҇та̀ твоегѡ̀* | **Great is the power of Thy Cross, O Lord** | "*Sticheron 1:* I glorify Thy precious Cross, whereby life and..." |
 | 81 | `f. 379r` (p381) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Зва́нный свь́ше* | **Being called from on high** | "Save those who piously worship thy birthgiving from every assault..." |
-| 82 | `f. 381r` (p383) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "God Who is over all showed thee forth as a..." |
+| 82 | `f. 381r` (p383) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **Being called from on high** | "God Who is over all showed thee forth as a..." |
 | 83 | `f. 387r` (p389) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "O three-sun, uncreated, and consubstantial Unity, three-hypostatic and incomprehensible! have..." |
 | 84 | `f. 389r` (p391) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Вознесы́йся на крⷭ҇тъ во́лею* | **Thou Who wast lifted up upon the Cross** | "O incomprehensible and unapproachable God, Who art one by nature,..." |
 | 85 | `f. 391r` (p393) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "By Thy voluntary counsel Thou didst endure the Cross, O..." |
@@ -177,8 +175,8 @@
 | 101 | `f. 469r` (p471) | T4 | Friday: The Precious and Life-Giving Cross[^4657] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Sticheron 1:* Tossed by demonic assaults and driven into the..." |
 | 102 | `f. 470r` (p472) | T4 | Friday: The Precious and Life-Giving Cross[^4657] — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Weep not for Me, O Mother, beholding hanging upon the..." |
 | 103 | `f. 485r` (p487) | T4 | Friday: The Precious and Life-Giving Cross[^4657] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "When the Ewe-lamb and Thy Mother beheld Thee nailed upon..." |
-| 104 | `f. 486r` (p488) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:* Zealous for the Passions of Christ, the Lover..." |
-| 105 | `f. 501r` (p503) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Truly dread is the mystery of death! How is the..." |
+| 104 | `f. 486r` (p488) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "*Sticheron 1:* Zealous for the Passions of Christ, the Lover..." |
+| 105 | `f. 501r` (p503) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Truly dread is the mystery of death! How is the..." |
 | 106 | `f. 504r` (p506) | T5 | PART 05 — TONE 5: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | "I stretch forth my hands unto thee, and open my..." |
 | 107 | `f. 512r` (p514) | T5 | PART 05 — TONE 5: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Собезначáлное Сло́во* | **The Word co-unoriginate** | "Thou art merciful, O indivisible Trinity; for Thou hast mercy..." |
 | 108 | `f. 514r` (p516) | T5 | PART 05 — TONE 5: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Собезначáлное Сло́во* | **The Word co-unoriginate** | "Let us glorify the thrice-sunned Light, and now worship the..." |
@@ -207,11 +205,11 @@
 | 131 | `f. 634r` (p636) | T6 | PART 06 — TONE 6: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Є҆́же ѡ҆ на́съ* | **Fulfilling the dispensation for our sake** | "O Father and Son with the Holy Spirit, look down..." |
 | 132 | `f. 649r` (p651) | T6 | Monday: The Holy Bodiless Powers — *Hymnographic Propers* | *А҆́гг҃лскїѧ си́лы* | **The Angelic Powers** | "*Sticheron 1:* Grant me tears of repentance, O Savior, with..." |
 | 133 | `f. 650r` (p652) | T6 | Monday: The Holy Bodiless Powers — *Hymnographic Propers* | *Тридне́внѡ воскре́слъ є҆сѝ* | **Having risen on the third day** | "*Sticheron 4:* The Angelic Powers, O Christ, standing before Thy..." |
-| 134 | `f. 656r` (p658) | T6 | Monday: The Holy Bodiless Powers — *Hymnographic Propers* | *Оу҆пова́нїе* | **The Hope** | "*Sessional Hymn 1:* I shudder at the coming of Thy..." |
-| 135 | `f. 663r` (p665) | T6 | Tuesday: The Holy Forerunner — *Hymnographic Propers* | *Ѿча́ѧннаѧ житїѧ̀ ра́ди* | **Despaired of on account of her life** | "*Sticheron 1:* Who will not weep for me, who have..." |
+| 134 | `f. 656r` (p658) | T6 | Monday: The Holy Bodiless Powers — *Hymnographic Propers* | *Оу҆пова́нїе* | **The hope of the world** | "*Sessional Hymn 1:* I shudder at the coming of Thy..." |
+| 135 | `f. 663r` (p665) | T6 | Tuesday: The Holy Forerunner — *Hymnographic Propers* | *Ѿча́ѧннаѧ житїѧ̀ ра́ди* | **Despairing on account of her life** | "*Sticheron 1:* Who will not weep for me, who have..." |
 | 136 | `f. 670r` (p672) | T6 | Tuesday: The Holy Forerunner — *Hymnographic Propers* | *Всѐ возло́жше* | **Having laid aside all earthly hope** | "*Sessional Hymn 1:* As thou didst show unto the people..." |
 | 137 | `f. 680r` (p682) | T6 | Wednesday: The Precious and Life-Giving Cross — *Hymnographic Propers* | *Тридне́внѡ воскре́слъ є҆сѝ* | **Having risen on the third day** | "*Sticheron 1:* When Thou wast crucified, O long-suffering Lord, Thou..." |
-| 138 | `f. 685r` (p687) | T6 | Wednesday: The Precious and Life-Giving Cross — *Hymnographic Propers* | *Наде́жда мíра* | **O hope of the world** | "Seeing God hanging dead upon the Tree, Whom in the..." |
+| 138 | `f. 685r` (p687) | T6 | Wednesday: The Precious and Life-Giving Cross — *Hymnographic Propers* | *Наде́жда мíра* | **The hope of the world** | "Seeing God hanging dead upon the Tree, Whom in the..." |
 | 139 | `f. 686r` (p688) | T6 | Wednesday: The Precious and Life-Giving Cross — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "*Sessional Hymn 1:* When creation saw Thee willingly nailed to..." |
 | 140 | `f. 695r` (p697) | T6 | Wednesday: The Precious and Life-Giving Cross — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "When of old the undefiled Ewe-lamb and immaculate Sovereign Lady..." |
 | 141 | `f. 695r` (p697) | T6 | Thursday: The Holy Apostles and Saint Nicholas — *Hymnographic Propers* | *Тридне́венъ воскре́слъ є҆сѝ* | **Having risen on the third day** | "*Sticheron 1:* Ministers of the great mysteries of God were..." |
@@ -219,25 +217,25 @@
 | 143 | `f. 710r` (p712) | T6 | Friday: The Precious and Life-Giving Cross — *Hymnographic Propers* | *А҆́ггелскїѧ си̑лы* | **The Angelic Powers** | "*Sticheron 1:* Tripped up because of the tree, the forefather..." |
 | 144 | `f. 711r` (p713) | T6 | Friday: The Precious and Life-Giving Cross — *Hymnographic Propers* | *Тридне́внѡ воскре́слъ є҆сѝ* | **Having risen on the third day** | "Beholding Thee crucified, O Christ, She that gave Thee birth..." |
 | 145 | `f. 727r` (p729) | T6 | Saturday: All Saints and the Departed[^7740] — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "*Sticheron 1:* Walking in the footsteps of Christ's passions, the..." |
-| 146 | `f. 734r` (p736) | T6 | Saturday: All Saints and the Departed[^7740] — *Hymnographic Propers* | *Наде́жде мі́ра* | **O hope of the world** | "*Canon to the Holy Martyrs, Hierarchs, Venerables, and the Departed.*[^7825]" |
+| 146 | `f. 734r` (p736) | T6 | Saturday: All Saints and the Departed[^7740] — *Hymnographic Propers* | *Наде́жде мі́ра* | **The hope of the world** | "*Canon to the Holy Martyrs, Hierarchs, Venerables, and the Departed.*[^7825]" |
 | 147 | `f. 742r` (p744) | T6 | Saturday: All Saints and the Departed[^7740] — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "Possessing incomprehensible compassion toward us, and an inexhaustible fountain of..." |
-| 148 | `f. 745r` (p747) | T7 | PART 07 — TONE 7: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Неради́вше ѡ҆ вре́менныхъ* | **No longer are we forbidden** | "*Sticheron 1:* Thou wast the East of the noetic Sun,..." |
-| 149 | `f. 747r` (p749) | T7 | PART 07 — TONE 7: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "*Sticheron 8 (Theotokion 1):* Thou art the joy of Angels,..." |
+| 148 | `f. 745r` (p747) | T7 | PART 07 — TONE 7: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Неради́вше ѡ҆ вре́менныхъ* | **Having disregarded temporal things** | "*Sticheron 1:* Thou wast the East of the noetic Sun,..." |
+| 149 | `f. 747r` (p749) | T2 | PART 07 — TONE 7: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "*Sticheron 8 (Theotokion 1):* Thou art the joy of Angels,..." |
 | 150 | `f. 753r` (p755) | T7 | PART 07 — TONE 7: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *И҆́же менѐ ра́ди* | **He Who for my sake** | "Have mercy on Thy servants who have sinned, O Holy..." |
 | 151 | `f. 754r` (p756) | T7 | PART 07 — TONE 7: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *О҆гнѧ̀ свѣтлѣ́йши* | **Brighter than fire** | "O consubstantial Trinity, tri-hypostatic Monad! Have mercy on those whom..." |
-| 152 | `f. 769r` (p771) | T7 | Monday: The Holy Bodiless Powers[^8255] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watches** | "*Sticheron 1:* Lift up thine eyes, O my soul, and..." |
+| 152 | `f. 769r` (p771) | T7 | Monday: The Holy Bodiless Powers[^8255] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watcheth** | "*Sticheron 1:* Lift up thine eyes, O my soul, and..." |
 | 153 | `f. 770r` (p772) | T7 | Monday: The Holy Bodiless Powers[^8255] — *Hymnographic Propers* | *Не ктомꙋ̀ возбрани́ми* | **No longer are we forbidden** | "*Sticheron 1:* Enlightened by the rays of the Trinity, O..." |
 | 154 | `f. 775r` (p777) | T7 | Monday: The Holy Bodiless Powers[^8255] — *Hymnographic Propers* | *Пло́дъ чре́ва* | **Fruit of thy womb** | "*Sessional Hymn 1:* The storm of various passions and of..." |
-| 155 | `f. 784r` (p786) | T7 | Tuesday: The Holy Forerunner[^8460] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watches** | "*Sticheron 1:* O Master and all-merciful God, by whatever judgments..." |
+| 155 | `f. 784r` (p786) | T7 | Tuesday: The Holy Forerunner[^8460] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watcheth** | "*Sticheron 1:* O Master and all-merciful God, by whatever judgments..." |
 | 156 | `f. 789r` (p791) | T7 | Tuesday: The Holy Forerunner[^8460] — *Hymnographic Propers* | *Пло́дъ чре́ва твоегѡ̀* | **Fruit of thy womb** | "*Sessional Hymn 1:* Even as the harlot I fall down..." |
 | 157 | `f. 799r` (p801) | T7 | Wednesday: The Precious and Life-Giving Cross[^8674] — *Hymnographic Propers* | *Не ктомꙋ̀ возбраня́еми є҆смы̀* | **No longer are we forbidden** | "*Sticheron 1:* A tree cast me out of paradise of..." |
-| 158 | `f. 800r` (p802) | T7 | Wednesday: The Precious and Life-Giving Cross[^8674] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watches** | "*Sticheron 1:* Seeing the Lamb stretched out upon the tree..." |
+| 158 | `f. 800r` (p802) | T7 | Wednesday: The Precious and Life-Giving Cross[^8674] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watcheth** | "*Sticheron 1:* Seeing the Lamb stretched out upon the tree..." |
 | 159 | `f. 815r` (p817) | T7 | Thursday: The Holy Apostles and Saint Nicholas[^8879] — *Hymnographic Propers* | *Не ктомꙋ̀ возбраня́еми є҆смы̀* | **No longer are we forbidden** | "*Sticheron 1:* Having cultivated the whole earth with the plow..." |
 | 160 | `f. 821r` (p823) | T7 | Thursday: The Holy Apostles and Saint Nicholas[^8879] — *Hymnographic Propers* | *Пло́дъ чре́ва* | **Fruit of thy womb** | "*Sessional Hymn 1:* All-praised disciples of the Lord, who, like..." |
 | 161 | `f. 830r` (p832) | T7 | Friday: The Precious and Life-Giving Cross[^9075] — *Hymnographic Propers* | *Не ктомꙋ̀ возбрана́еми є҆смы̀* | **No longer are we forbidden** | "*Sticheron 1:* That Thou mightest make man God, O Christ,..." |
-| 162 | `f. 831r` (p833) | T7 | Friday: The Precious and Life-Giving Cross[^9075] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ю́да* | **Today Judas watches** | "*Sticheron 1:* Seeing the Lamb outstretched upon the Tree between..." |
+| 162 | `f. 831r` (p833) | T7 | Friday: The Precious and Life-Giving Cross[^9075] — *Hymnographic Propers* | *Дне́сь бди́тъ І҆ю́да* | **Today Judas watcheth** | "*Sticheron 1:* Seeing the Lamb outstretched upon the Tree between..." |
 | 163 | `f. 844r` (p846) | T7 | Saturday: All Saints and the Departed[^9271] — *Hymnographic Propers* | *Не ктомѹ̀ возбранѧ́еми є҆смы̀* | **No longer are we forbidden** | "*Sticheron 1:* The martyrs drove away the darkness of godlessness,..." |
-| 164 | `f. 859r` (p861) | T7 | Saturday: All Saints and the Departed[^9271] — *Hymnographic Propers* | *Неради́вше* | **No longer are we forbidden** | "*Sticheron 1:* Put to death wast Thou seen upon the..." |
+| 164 | `f. 859r` (p861) | T7 | Saturday: All Saints and the Departed[^9271] — *Hymnographic Propers* | *Неради́вше* | **Having disregarded temporal things** | "*Sticheron 1:* Put to death wast Thou seen upon the..." |
 | 165 | `f. 862r` (p864) | T8 | PART 08 — TONE 8: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чудесѐ* | **O most marvelous wonder** | "*Sticheron 1:* Rejoice, O all-hymned Theotokos! Rejoice, fountain welling forth..." |
 | 166 | `f. 864r` (p866) | T4 | PART 08 — TONE 8: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ꙗ҆́кѡ до́бла* | **As one valiant among martyrs** | "*Sticheron 8 (To the Theotokos):* The ranks of Angels glorify..." |
 | 167 | `f. 871r` (p873) | T8 | PART 08 — TONE 8: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Повелѣ́нное та́йнѡ* | **That which was commanded mystically** | "The power of the thrice-radiant and honorable Godhead, let us..." |
@@ -263,10 +261,10 @@
 | 187 | `f. 978r` (p980) | T8 | Saturday: All Saints and the Departed[^10760] — *Hymnographic Propers* | *Премꙋ́дрости наста́вниче* | **Guiding unto wisdom** | "*Sessional Hymn 1:*" |
 | 188 | `f. 988r` (p990) | T8 | Saturday: All Saints and the Departed[^10760] — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Sticheron 1:*" |
 | 189 | `f. 1004r` (p1006) | T2 | EXAPOSTILARIA AND EVANGELICAL STICHERA — *Hymnographic Propers* | *Жены̀ оу҆слы́шите* | **Give ear, ye women** | "Archangels and Angels, Principalities and Dominions, Powers and Authorities, Thrones..." |
-| 190 | `f. 1004r` (p1006) | T3 | EXAPOSTILARIA AND EVANGELICAL STICHERA — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Thou Who didst adorn heaven with stars** | "Thou Who didst adorn heaven with stars as God, and..." |
+| 190 | `f. 1004r` (p1006) | T2 | EXAPOSTILARIA AND EVANGELICAL STICHERA — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Thou Who didst adorn heaven with stars as God, and..." |
 | 191 | `f. 1005r` (p1007) | T2 | EXAPOSTILARIA AND EVANGELICAL STICHERA — *Hymnographic Propers* | *Жены̀ оу҆слы́шите* | **Give ear, ye women** | "An invincible weapon and confirmation of faith, the divine Cross..." |
 | 192 | `f. 1005r` (p1007) | T2 | EXAPOSTILARIA AND EVANGELICAL STICHERA — *Hymnographic Propers* | *Жены̀ оу҆слы́шите* | **Give ear, ye women** | "Having run into all under the sun, ye truly preached..." |
-| 193 | `f. 1006r` (p1008) | T3 | EXAPOSTILARIA AND EVANGELICAL STICHERA — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Thou Who didst adorn heaven with stars** | "O holy Twelve, glory of the Apostles: with honorable Nicholas..." |
+| 193 | `f. 1006r` (p1008) | T2 | EXAPOSTILARIA AND EVANGELICAL STICHERA — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "O holy Twelve, glory of the Apostles: with honorable Nicholas..." |
 
 ---
 

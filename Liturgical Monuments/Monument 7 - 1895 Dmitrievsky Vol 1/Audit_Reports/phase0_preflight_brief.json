@@ -41,9 +41,37 @@
     "rear_apparatus": "Errata, Corrigenda & Additions (Опечатки, поправки и дополненія) pp. I-XXV, concluding on leaves p1088-p1090 (pp. XXIII-XXV)"
   },
   "gate0_assessment": {
-    "status": "DEFERRED_TO_DEDICATED_HYBRID_SESSION",
-    "stratification_tier": "Tier 3 (Complete Clean-Slate Re-Run Required)",
-    "rationale": "Authentic monumental edition of 16 primary Byzantine/Slavonic Typika with 147-page Russian scholarly prolegomena (1,090 leaves total). Requires dedicated 3-Phase Bookend execution (Argon Phase 0 /grill-me on front-matter prolegomena vs. diplomatic Greek witnesses -> UI switch to Gemini 3.8 Flash for 109 ten-leaf cohorts -> Argon Phase 2 audit)."
+    "status": "CLEAN_SLATE_VAULTED_READY_FOR_HYDROGEN_WAVE_SPRINT",
+    "stratification_tier": "Tier 3 (Complete Clean-Slate Re-Run Vaulted)",
+    "rationale": "Authentic monumental edition of 16 primary Byzantine/Slavonic Typika with 147-page Russian scholarly prolegomena (1,090 leaves total). All 121 partial pre-rerun artifacts vaulted to archive/pre_rerun_20261110_213709/; pinned to Gemini 4 Hydrogen (High) (Model='inherit') via _brain/EPOCH_PIN.json under SME-05 wave quantization."
+  },
+  "sme05_wave_schedule": {
+    "pinned_model_id": "gemini-4-hydrogen-high",
+    "subagent_model_parameter": "inherit",
+    "cohort_size_leaves": 10,
+    "total_cohorts": 109,
+    "max_cohorts_per_24h": 35,
+    "quota_floor_pct": 15,
+    "waves": [
+      {
+        "wave_id": "Wave 41-A",
+        "cohorts": "1-15",
+        "leaves": "p1-p150",
+        "scope": "Title page, Table of Contents, and 147-page Russian scholarly prolegomena"
+      },
+      {
+        "wave_id": "Wave 41-B",
+        "cohorts": "16-60",
+        "leaves": "p151-p600",
+        "scope": "Primary Byzantine & Slavonic Typika Part I (quantized in <= 35-cohort 24h windows)"
+      },
+      {
+        "wave_id": "Wave 41-C",
+        "cohorts": "61-109",
+        "leaves": "p601-p1090",
+        "scope": "Primary Typika Part II and Rear Errata/Corrigenda pp. I-XXV (quantized in <= 35-cohort 24h windows)"
+      }
+    ]
   },
   "pre_rerun_archive": "archive/pre_rerun_20261110_213709"
 }

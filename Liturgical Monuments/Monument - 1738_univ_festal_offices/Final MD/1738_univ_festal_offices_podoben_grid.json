@@ -10,13 +10,13 @@
       2,
       3,
       4,
-      5,
+      6,
       8
     ],
     "families": [
       {
         "model_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
-        "tone": 5,
+        "tone": 6,
         "prescribed_model": "Having risen on the third day",
         "total_invocations": 1,
         "first_locus": "f. 1r (p3)",
@@ -26,7 +26,7 @@
       },
       {
         "model_id": "POD.T1.NEBESNYKH_CHINOV",
-        "tone": 4,
+        "tone": 1,
         "prescribed_model": "Joy of the heavenly ranks",
         "total_invocations": 2,
         "first_locus": "f. 2r (p4)",
@@ -56,9 +56,9 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_A_MARVELOUS_WONDER",
+        "model_id": "POD.T1.O_DIVNOE_CHUDO",
         "tone": 1,
-        "prescribed_model": "A Marvelous Wonder",
+        "prescribed_model": "O marvelous wonder",
         "total_invocations": 1,
         "first_locus": "f. 5v (p8)",
         "attested_loci": [
@@ -66,7 +66,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_O_HOUSE_OF",
+        "model_id": "POD.T2.DOM_EVFRATOV",
         "tone": 2,
         "prescribed_model": "O House of Ephratha",
         "total_invocations": 4,
@@ -90,7 +90,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_THINE_ANGELS_SHALL",
+        "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
         "tone": 2,
         "prescribed_model": "Thine Angels shall go forth, O Savior",
         "total_invocations": 1,
@@ -120,7 +120,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 1,
@@ -130,9 +130,9 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_SENT_FORTH_SECRETLY",
-        "tone": 4,
-        "prescribed_model": "Sent forth secretly",
+        "model_id": "POD.T8.POVELENNOE_TAINSTVENNO",
+        "tone": 8,
+        "prescribed_model": "That which was commanded mystically",
         "total_invocations": 1,
         "first_locus": "f. 16r (p18)",
         "attested_loci": [
@@ -144,7 +144,7 @@
   "invocations": [
     {
       "index": 1,
-      "tone": 5,
+      "tone": 6,
       "locus": "f. 1r",
       "leaf": "p3",
       "office": "PART I: OFFICE OF THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST",
@@ -158,7 +158,7 @@
     },
     {
       "index": 2,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 2r",
       "leaf": "p4",
       "office": "PART I: OFFICE OF THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST",
@@ -208,8 +208,8 @@
       "verbatim_1630_slavonic": "Ди́вное чꙋ́до",
       "verbatim_slavonic_witness": "Ди́вное чꙋ́до",
       "normalized_rubric": "*At the Praises, Stichera (4), Tone 1, Podoben: \"A Marvelous Wonder\" (Ди́вное чꙋ́до):*",
-      "prescribed_model": "A Marvelous Wonder",
-      "model_id": "POD.T1.EXT_A_MARVELOUS_WONDER",
+      "prescribed_model": "O marvelous wonder",
+      "model_id": "POD.T1.O_DIVNOE_CHUDO",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -223,7 +223,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:*[^18]"
     },
     {
@@ -251,7 +251,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -279,7 +279,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -293,7 +293,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -307,7 +307,7 @@
       "verbatim_slavonic_witness": "А҆́гг҃ли твоѝ прїи́дꙋтъ",
       "normalized_rubric": "*Stichera, Tone 2, Podoben: \"Thine Angels shall go forth, O Savior\" (А҆́гг҃ли твоѝ прїи́дꙋтъ):*",
       "prescribed_model": "Thine Angels shall go forth, O Savior",
-      "model_id": "POD.T2.EXT_THINE_ANGELS_SHALL",
+      "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -363,12 +363,12 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ І҆ѡ́сифъ",
       "normalized_rubric": "*After the 2nd Kathisma: Sessional Hymn, Tone 4, Podoben: \"Joseph Was Amazed\" (Оу҆диви́сѧ І҆ѡ́сифъ):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Having made thy heart a beautiful altar, thou didst offer..."
     },
     {
       "index": 17,
-      "tone": 4,
+      "tone": 8,
       "locus": "f. 16r",
       "leaf": "p18",
       "office": "OFFICE OF THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT",
@@ -376,8 +376,8 @@
       "verbatim_1630_slavonic": "Повелѣ́нное та́йнѡ",
       "verbatim_slavonic_witness": "Повелѣ́нное та́йнѡ",
       "normalized_rubric": "*Glory... Both now... Of the Feast of the Exaltation, Tone the same, Podoben: \"Sent forth secretly\" (Повелѣ́нное та́йнѡ): \"In Paradise of old the tree stripped me bare...\"*",
-      "prescribed_model": "Sent forth secretly",
-      "model_id": "POD.T4.EXT_SENT_FORTH_SECRETLY",
+      "prescribed_model": "That which was commanded mystically",
+      "model_id": "POD.T8.POVELENNOE_TAINSTVENNO",
       "governed_hymn_opening": "*If it be not Sunday, the Gradual Hymns, Tone 4,..."
     }
   ]

@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1757_pochaiv_festal_offices",
     "total_podoben_invocations": 27,
-    "distinct_model_families": 17,
+    "distinct_model_families": 13,
     "tones_represented": [
       1,
       2,
@@ -15,9 +15,9 @@
     ],
     "families": [
       {
-        "model_id": "POD.T1.EXT_JOY_OF_THE",
+        "model_id": "POD.T1.NEBESNYKH_CHINOV",
         "tone": 1,
-        "prescribed_model": "Joy of the heavenly hosts",
+        "prescribed_model": "Joy of the heavenly ranks",
         "total_invocations": 3,
         "first_locus": "f. 2v (p5)",
         "attested_loci": [
@@ -30,7 +30,7 @@
         "model_id": "POD.T4.SKORO_PREDVARI",
         "tone": 4,
         "prescribed_model": "Speedily anticipate",
-        "total_invocations": 2,
+        "total_invocations": 3,
         "first_locus": "f. 2v (p5)",
         "attested_loci": [
           "f. 2v (p5)",
@@ -48,9 +48,9 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_WHILE_THE_STONE",
-        "tone": 4,
-        "prescribed_model": "While the stone was sealed",
+        "model_id": "POD.T1.KAMENI_ZAPECHATLENU",
+        "tone": 1,
+        "prescribed_model": "When the stone had been sealed",
         "total_invocations": 1,
         "first_locus": "f. 3v (p6)",
         "attested_loci": [
@@ -58,7 +58,7 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_O_MARVELOUS_WONDER",
+        "model_id": "POD.T1.O_DIVNOE_CHUDO",
         "tone": 1,
         "prescribed_model": "O marvelous wonder",
         "total_invocations": 1,
@@ -68,25 +68,17 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_O_HOUSE_OF",
-        "tone": 6,
+        "model_id": "POD.T2.DOM_EVFRATOV",
+        "tone": 2,
         "prescribed_model": "O House of Ephratha",
-        "total_invocations": 2,
+        "total_invocations": 6,
         "first_locus": "f. 5v (p8)",
         "attested_loci": [
           "f. 5v (p8)",
-          "f. 7r (p9)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.SAME",
-        "tone": 8,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 2,
-        "first_locus": "f. 5v (p8)",
-        "attested_loci": [
-          "f. 5v (p8)",
-          "f. 10v (p13)"
+          "f. 7r (p9)",
+          "f. 8r (p10)",
+          "f. 6v (p10)",
+          "f. 8v (p11)"
         ]
       },
       {
@@ -103,23 +95,12 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 2,
+        "total_invocations": 3,
         "first_locus": "f. 7r (p9)",
         "attested_loci": [
           "f. 7r (p9)",
+          "f. 10r (p12)",
           "f. 15r (p17)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_O_HOUSE_OF",
-        "tone": 2,
-        "prescribed_model": "O House of Ephratha",
-        "total_invocations": 3,
-        "first_locus": "f. 8r (p10)",
-        "attested_loci": [
-          "f. 8r (p10)",
-          "f. 6v (p10)",
-          "f. 8v (p11)"
         ]
       },
       {
@@ -133,20 +114,10 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_AS_NOBLE_AMONG",
-        "tone": 4,
-        "prescribed_model": "As noble among martyrs",
-        "total_invocations": 1,
-        "first_locus": "f. 10r (p12)",
-        "attested_loci": [
-          "f. 10r (p12)"
-        ]
-      },
-      {
         "model_id": "POD.T8.POVELENNOE_TAINSTVENNO",
         "tone": 8,
         "prescribed_model": "That which was commanded mystically",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "f. 10v (p13)",
         "attested_loci": [
           "f. 10v (p13)",
@@ -155,9 +126,9 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_YE_ANGELIC_POWERS",
+        "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
         "tone": 2,
-        "prescribed_model": "Ye angelic powers, go before",
+        "prescribed_model": "Thine Angels shall go forth, O Savior",
         "total_invocations": 1,
         "first_locus": "f. 12r (p14)",
         "attested_loci": [
@@ -165,9 +136,9 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_AS_NOBLE_AMONG",
-        "tone": 1,
-        "prescribed_model": "As noble among martyrs",
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "tone": 8,
+        "prescribed_model": "Martyrs of the Lord",
         "total_invocations": 1,
         "first_locus": "f. 13r (p15)",
         "attested_loci": [
@@ -175,23 +146,13 @@
         ]
       },
       {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 1,
         "first_locus": "f. 15v (p18)",
         "attested_loci": [
           "f. 15v (p18)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.SAME",
-        "tone": 4,
-        "prescribed_model": "The same (то́йже)",
-        "total_invocations": 1,
-        "first_locus": "f. 16v (p19)",
-        "attested_loci": [
-          "f. 16v (p19)"
         ]
       }
     ]
@@ -207,8 +168,8 @@
       "verbatim_1630_slavonic": "Не́бныхъ чинѡ́въ",
       "verbatim_slavonic_witness": "Не́бныхъ чинѡ́въ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 1. Podoben: \"Joy of the heavenly hosts\" (Не́бныхъ чинѡ́въ):*",
-      "prescribed_model": "Joy of the heavenly hosts",
-      "model_id": "POD.T1.EXT_JOY_OF_THE",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "*Sticheron 1:* Let us hymn the heavenly, living Bread, ineffably..."
     },
     {
@@ -241,7 +202,7 @@
     },
     {
       "index": 4,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 3v",
       "leaf": "p6",
       "office": "PART I: OFFICE FOR THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST",
@@ -249,8 +210,8 @@
       "verbatim_1630_slavonic": "Ка́мени знамена́ну",
       "verbatim_slavonic_witness": "Ка́мени знамена́ну",
       "normalized_rubric": "*Sessional Hymn, Tone 4. Podoben: \"While the stone was sealed\" (Ка́мени знамена́ну):*",
-      "prescribed_model": "While the stone was sealed",
-      "model_id": "POD.T4.EXT_WHILE_THE_STONE",
+      "prescribed_model": "When the stone had been sealed",
+      "model_id": "POD.T1.KAMENI_ZAPECHATLENU",
       "governed_hymn_opening": "O Lord and Master, instead of the lamb according to..."
     },
     {
@@ -264,12 +225,12 @@
       "verbatim_slavonic_witness": "Ѽ ди́вное чꙋ́до",
       "normalized_rubric": "*At the Praises, Stichera, Tone 1. Podoben: \"O marvelous wonder\" (Ѽ ди́вное чꙋ́до):*",
       "prescribed_model": "O marvelous wonder",
-      "model_id": "POD.T1.EXT_O_MARVELOUS_WONDER",
+      "model_id": "POD.T1.O_DIVNOE_CHUDO",
       "governed_hymn_opening": "*Sticheron 1:* O marvelous wonder! The Fountain of life is..."
     },
     {
       "index": 6,
-      "tone": 6,
+      "tone": 2,
       "locus": "f. 5v",
       "leaf": "p8",
       "office": "PART I: OFFICE FOR THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST",
@@ -278,12 +239,12 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 6. Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T6.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:* At the mystical Supper, Christ God gave us..."
     },
     {
       "index": 7,
-      "tone": 8,
+      "tone": 2,
       "locus": "f. 5v",
       "leaf": "p8",
       "office": "PART I: OFFICE FOR THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST",
@@ -291,9 +252,10 @@
       "verbatim_1630_slavonic": "Подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Подо́бенъ то́йже",
       "normalized_rubric": "*Glory... Tone 8. Podoben: The same (Подо́бенъ то́йже):* We praise Thee, O Christ our good Savior, Who didst pour out Thy Blood for the salvation of mankind.",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T8.SAME",
-      "governed_hymn_opening": "*Now and ever... The same:* O Virgin Mary, Birthgiver of..."
+      "prescribed_model": "O House of Ephratha",
+      "model_id": "POD.T2.DOM_EVFRATOV",
+      "governed_hymn_opening": "*Now and ever... The same:* O Virgin Mary, Birthgiver of...",
+      "resolved_via_backref": true
     },
     {
       "index": 8,
@@ -319,13 +281,13 @@
       "verbatim_1630_slavonic": "Не́бныхъ чинѡ́въ",
       "verbatim_slavonic_witness": "Не́бныхъ чинѡ́въ",
       "normalized_rubric": "*On Saturday at Matins, at the Aposticha, Stichera, Tone 1. Podoben: \"Joy of the heavenly hosts\" (Не́бныхъ чинѡ́въ):*",
-      "prescribed_model": "Joy of the heavenly hosts",
-      "model_id": "POD.T1.EXT_JOY_OF_THE",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "*Sticheron 1:* Rejoice today, O Church of Christ, festively worshiping..."
     },
     {
       "index": 10,
-      "tone": 6,
+      "tone": 2,
       "locus": "f. 7r",
       "leaf": "p9",
       "office": "PART I: OFFICE FOR THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST",
@@ -334,7 +296,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 6. Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T6.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:* Isaac blessed Jacob, saying: God give thee of..."
     },
     {
@@ -362,7 +324,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2. Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:* O house of David, what do we behold?..."
     },
     {
@@ -375,8 +337,8 @@
       "verbatim_1630_slavonic": "Не́бныхъ чинѡ́въ",
       "verbatim_slavonic_witness": "Не́бныхъ чинѡ́въ",
       "normalized_rubric": "*On Tuesday at Matins, at the Aposticha, Tone 1. Podoben: \"Joy of the heavenly hosts\" (Не́бныхъ чинѡ́въ): 1. \"Rejoice today, O Church of Christ\"; 2. \"In the large upper room\"; 3. \"Taking the Cup\": with their verses. Glory... Now and ever... Tone 6: \"Beyond nature, O all-pure Virgin\": (see fol. 6v)[^34]*",
-      "prescribed_model": "Joy of the heavenly hosts",
-      "model_id": "POD.T1.EXT_JOY_OF_THE",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "*ON TUESDAY EVENING.*"
     },
     {
@@ -390,7 +352,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At \"Lord, I have cried\", Stichera, Tone 2. Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:* This is the living Bread, which came down..."
     },
     {
@@ -404,7 +366,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*On Wednesday at Matins, at the Aposticha, Stichera, Tone 2. Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron 1:* \"My Flesh is meat indeed, and My Blood..."
     },
     {
@@ -431,8 +393,8 @@
       "verbatim_1630_slavonic": "Прихва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Прихва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 4. Podoben: \"As noble among martyrs\" (Прихва́льнїи мꙋ́ченицы):[^38]*",
-      "prescribed_model": "As noble among martyrs",
-      "model_id": "POD.T4.EXT_AS_NOBLE_AMONG",
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "*Sticheron 1:* Standing by the Cross of her Son and..."
     },
     {
@@ -459,9 +421,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone and Podoben: The same (Гла́съ и҆ подо́бенъ то́йже).* What is this spectacle that is visible to mine eyes, O Master! He Who holds all creation is lifted up upon the Tree, and Thou diest, Who givest life unto all! cried weeping the Birthgiver of God, when she beheld Him Who ineffably shone forth from her, God and Man, lifted up upon the Tree. (Twice).",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T8.SAME",
-      "governed_hymn_opening": "*Megalynarion:* We magnify thee, O all-blameless Virgin, Mother of Christ..."
+      "prescribed_model": "That which was commanded mystically",
+      "model_id": "POD.T8.POVELENNOE_TAINSTVENNO",
+      "governed_hymn_opening": "*Megalynarion:* We magnify thee, O all-blameless Virgin, Mother of Christ...",
+      "resolved_via_backref": true
     },
     {
       "index": 20,
@@ -473,13 +436,13 @@
       "verbatim_1630_slavonic": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
       "verbatim_slavonic_witness": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
       "normalized_rubric": "*At the Praises, Stichera, on 4, Tone 2. Podoben: \"Ye angelic powers, go before\" (А҆́гг҃льскїѧ пред̾иди́те си́лы):*",
-      "prescribed_model": "Ye angelic powers, go before",
-      "model_id": "POD.T2.EXT_YE_ANGELIC_POWERS",
+      "prescribed_model": "Thine Angels shall go forth, O Savior",
+      "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
       "governed_hymn_opening": "*Sticheron 1:* Vivify my soul, slain by many passions, O..."
     },
     {
       "index": 21,
-      "tone": 1,
+      "tone": 8,
       "locus": "f. 13r",
       "leaf": "p15",
       "office": "PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49]",
@@ -487,13 +450,13 @@
       "verbatim_1630_slavonic": "Прихва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Прихва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*If it fall on a Sunday, on Saturday at Vespers we chant the kathisma: \"Blessed is the man\": All of the Resurrection. At \"Lord, I have cried\", Resurrection Stichera on 4, and to the Saint on 6. But if it fall on another day, we sing the Stichera of the Feast of the Exaltation [of the Cross], and to the Saint, Stichera, Tone 1. Podoben: \"As noble among martyrs\" (Прихва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "As noble among martyrs",
-      "model_id": "POD.T1.EXT_AS_NOBLE_AMONG",
+      "prescribed_model": "Martyrs of the Lord",
+      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
       "governed_hymn_opening": "*Sticheron 1:* Having stained thy sacred vestment with martyr's blood,..."
     },
     {
       "index": 22,
-      "tone": 1,
+      "tone": 4,
       "locus": "f. 15r",
       "leaf": "p17",
       "office": "PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49]",
@@ -530,7 +493,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́ся І҆ѡ́сифъ",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone 4. Podoben: \"Joseph was amazed\" (Оу҆диви́ся І҆ѡ́сифъ):* An altar of blood was thy heart hidden within, and bloodless sacrifices celebrating thou didst offer unto God: and thou sufferedst valiantly from ungodly enemies, and having endured multifaceted torments, thou wast offered as an acceptable sacrifice unto Christ our God Who sacrificed Himself for us, O all-blessed Hieromartyr Josaphat, praised by all: Whom earnestly pray evermore, for all who with love hymn thee.",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "*Glory... Now and ever... of the Feast:* Moses having stretched..."
     },
     {
@@ -571,9 +534,10 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Glory... Now and ever... of the Feast, Tone and Podoben: The same (Гла́съ и҆ подо́бенъ то́йже).* In thee, O thrice-blessed and life-giving Cross, the people rejoicing celebrate with immaterial choirs: ranks of hierarchs reverently sing praise, the multitude of monastics and ascetics bow down, and Christ Who was crucified we all glorify.",
-      "prescribed_model": "The same (то́йже)",
-      "model_id": "POD.T4.SAME",
-      "governed_hymn_opening": "*Ode 4. Heirmos: I have heard, O Lord, the report..."
+      "prescribed_model": "Speedily anticipate",
+      "model_id": "POD.T4.SKORO_PREDVARI",
+      "governed_hymn_opening": "*Ode 4. Heirmos: I have heard, O Lord, the report...",
+      "resolved_via_backref": true
     }
   ]
 }

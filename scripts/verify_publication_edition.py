@@ -763,21 +763,24 @@ def verify_monument_publication(monument_id: str) -> bool:
     # -------------------------------------------------------------
     print("\n[Gate 8] Building Process, Hallucination & Trajectory Autopsy (PHI v3.0)...")
     from scripts.audit_transcript_trajectory import (
+        audit_source_orthographic_authenticity,
         build_monument_process_autopsy,
-        heal_source_orthographic_hypercorrections,
     )
     src_dir_v5c = ws_dir / "Source Text"
+    v5c_live_violations = 0
     if src_dir_v5c.exists():
         for sf_v5c in sorted(src_dir_v5c.glob("*cohort*_source.txt")):
-            raw_sf = sf_v5c.read_text(encoding="utf-8")
-            healed_sf, cnt_sf = heal_source_orthographic_hypercorrections(raw_sf)
-            if cnt_sf > 0:
-                sf_v5c.write_text(healed_sf, encoding="utf-8", newline="\n")
+            v5c_check = audit_source_orthographic_authenticity(sf_v5c)
+            v5c_live_violations += int(v5c_check.get("violation_count", 0))
     autopsy_res = build_monument_process_autopsy(
         monument_id=monument_id,
         ws=ws_dir,
         total_pages=total_pages,
+        write_artifacts=False,
     )
+    if v5c_live_violations > 0:
+        autopsy_res["passed"] = False
+        autopsy_res.setdefault("vectors", {})["vector_5c_fake_archaism_violations"] = v5c_live_violations
     phi_val = autopsy_res.get("phi_score", 100.0)
     pillars = autopsy_res.get("pillars", {})
     vecs = autopsy_res.get("vectors", {})

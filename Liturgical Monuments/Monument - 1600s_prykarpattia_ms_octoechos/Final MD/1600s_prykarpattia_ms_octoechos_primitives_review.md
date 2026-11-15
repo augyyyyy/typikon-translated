@@ -189,7 +189,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | Horologion Troparion of the Holy Cross; chanted as a Sessional model in some recensions. |
 | Tone 7 | `POD.T7.IZHE_MENE_RADI` | **He Who for my sake** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
 | Tone 7 | `POD.T7.OGNYA_SVETLEE` | **Brighter than fire** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 1 | `POD.EXAP.ZHENY_USLYSHITE` | **Give ear, ye women** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | Menaion December cycle (Forefeast of the Nativity); not used in the weekly Octoechos. |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | Tone 4 Sessional Hymn model; omitted when weekday cycles are condensed. |
 | Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | Cross-tone borrowed model heading. |

@@ -3,8 +3,8 @@
   "description": "Comprehensive Physical Podoben Invocation Concordance for Kyiv-Pechersk Lenten Triodion (Petro Mohyla, Kyiv, 1640)",
   "summary": {
     "monument_id": "1640_kyiv_triodion",
-    "total_podoben_invocations": 233,
-    "distinct_model_families": 102,
+    "total_podoben_invocations": 232,
+    "distinct_model_families": 86,
     "tones_represented": [
       1,
       2,
@@ -16,16 +16,6 @@
       8
     ],
     "families": [
-      {
-        "model_id": "POD.T1.EXT_SLAV",
-        "tone": 1,
-        "prescribed_model": "Зри́ ниже́ на лї, зі҃ . На Ча́сѣ, Тро́: въ: Сл: препр: ин: Бо: те́ѡ: а҃ Ко: препра: въ Трїѡ̀ премѣнѧ́юще гле́мъ . На Лїтꙋргі́и Бл҃же́: Гла́сꙋ на д҃ . И҆ въ Трїѡ́: пѣ́: г҃ . на д҃ . и҆ препр: пѣ́: ѕ, на д҃ . а҆ Попр: си́це рцѝ . По Вхо́дѣ, Тро́: въ: и҆ Препра́з: Сла́ва: Конда́къ въ Трїѡ́ди . И҆ ны́нѣ: Препра́з: Прокі́: А҆́плъ . Є҆ѵлїе . и҆ Прї: днѝ, и҆ Бцы :~",
-        "total_invocations": 1,
-        "first_locus": "p18 (p18)",
-        "attested_loci": [
-          "p18 (p18)"
-        ]
-      },
       {
         "model_id": "POD.T4.SKORO_PREDVARI",
         "tone": 4,
@@ -52,7 +42,7 @@
         ]
       },
       {
-        "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+        "model_id": "POD.T2.ZHENY_USLYSHITE",
         "tone": 2,
         "prescribed_model": "Give ear, ye women",
         "total_invocations": 8,
@@ -96,9 +86,9 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_IN_EDEN_OF",
+        "model_id": "POD.T8.V_EDEME_RAI",
         "tone": 8,
-        "prescribed_model": "In Eden of old",
+        "prescribed_model": "The Paradise in Eden",
         "total_invocations": 6,
         "first_locus": "p45 (p45)",
         "attested_loci": [
@@ -124,8 +114,8 @@
         ]
       },
       {
-        "model_id": "POD.T3.EXT_HAVING_ADORNED_HEAVEN",
-        "tone": 3,
+        "model_id": "POD.T2.NEBO_ZVEZDAMI",
+        "tone": 2,
         "prescribed_model": "Having adorned heaven with stars",
         "total_invocations": 3,
         "first_locus": "p53 (p53)",
@@ -139,12 +129,11 @@
         "model_id": "POD.T6.VSE_OTLOZHSHE",
         "tone": 6,
         "prescribed_model": "Having laid aside all earthly hope",
-        "total_invocations": 14,
+        "total_invocations": 13,
         "first_locus": "p63 (p63)",
         "attested_loci": [
           "p63 (p63)",
           "p66 (p66)",
-          "p126 (p126)",
           "p164 (p164)",
           "p320 (p320)",
           "p321 (p321)",
@@ -158,15 +147,13 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_LET_US_ASSEMBLE",
+        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
         "tone": 2,
-        "prescribed_model": "Let us assemble with the disciples",
-        "total_invocations": 4,
+        "prescribed_model": "While the disciples looked on",
+        "total_invocations": 2,
         "first_locus": "p83 (p83)",
         "attested_loci": [
           "p83 (p83)",
-          "p161 (p161)",
-          "p179 (p179)",
           "p453 (p453)"
         ]
       },
@@ -241,10 +228,26 @@
         ]
       },
       {
+        "model_id": "POD.T6.UPOVANIE_MIRA",
+        "tone": 6,
+        "prescribed_model": "The hope of the world",
+        "total_invocations": 7,
+        "first_locus": "p126 (p126)",
+        "attested_loci": [
+          "p126 (p126)",
+          "p216 (p216)",
+          "p237 (p237)",
+          "p261 (p261)",
+          "p279 (p279)",
+          "p563 (p563)",
+          "p723 (p723)"
+        ]
+      },
+      {
         "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
         "tone": 8,
         "prescribed_model": "O most marvelous wonder",
-        "total_invocations": 9,
+        "total_invocations": 10,
         "first_locus": "p140 (p140)",
         "attested_loci": [
           "p140 (p140)",
@@ -252,6 +255,7 @@
           "p287 (p287)",
           "p454 (p454)",
           "p614 (p614)",
+          "p617 (p617)",
           "p728 (p728)",
           "p838 (p838)"
         ]
@@ -273,13 +277,14 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_THE_PASTORAL_REEDPIPE",
-        "tone": 4,
-        "prescribed_model": "The pastoral reed-pipe",
-        "total_invocations": 1,
+        "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
+        "tone": 8,
+        "prescribed_model": "The shepherds' pipes",
+        "total_invocations": 2,
         "first_locus": "p147 (p147)",
         "attested_loci": [
-          "p147 (p147)"
+          "p147 (p147)",
+          "p384 (p384)"
         ]
       },
       {
@@ -294,7 +299,21 @@
         ]
       },
       {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+        "tone": 2,
+        "prescribed_model": "Let us go up with the disciples",
+        "total_invocations": 5,
+        "first_locus": "p161 (p161)",
+        "attested_loci": [
+          "p161 (p161)",
+          "p179 (p179)",
+          "p314 (p314)",
+          "p335 (p335)",
+          "p815 (p815)"
+        ]
+      },
+      {
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 2,
@@ -305,24 +324,26 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_SURPASSING_UNDERSTANDING",
+        "model_id": "POD.T2.PACHE_UMA",
         "tone": 2,
         "prescribed_model": "Surpassing understanding",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "p182 (p182)",
         "attested_loci": [
-          "p182 (p182)"
+          "p182 (p182)",
+          "p653 (p653)"
         ]
       },
       {
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 6,
+        "total_invocations": 7,
         "first_locus": "p183 (p183)",
         "attested_loci": [
           "p183 (p183)",
           "p274 (p274)",
+          "p523 (p523)",
           "p535 (p535)",
           "p737 (p737)",
           "p774 (p774)"
@@ -332,19 +353,21 @@
         "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
         "tone": 2,
         "prescribed_model": "Being the wellspring of loving-kindness",
-        "total_invocations": 4,
+        "total_invocations": 6,
         "first_locus": "p188 (p188)",
         "attested_loci": [
           "p188 (p188)",
+          "p220 (p220)",
           "p241 (p241)",
+          "p283 (p283)",
           "p478 (p478)",
           "p815 (p815)"
         ]
       },
       {
-        "model_id": "POD.T2.EXT_WE_VENERATE_THINE",
+        "model_id": "POD.T2.PRECHISTOMU_TVOEMU_OBRAZU",
         "tone": 2,
-        "prescribed_model": "We venerate Thine all-pure icon",
+        "prescribed_model": "Unto Thy most pure icon",
         "total_invocations": 1,
         "first_locus": "p188 (p188)",
         "attested_loci": [
@@ -352,7 +375,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_SURPASSING_ALL",
+        "model_id": "POD.T2.VSEKH_PREIDU",
         "tone": 2,
         "prescribed_model": "Surpassing all",
         "total_invocations": 1,
@@ -373,39 +396,18 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_HOPE_OF_THE",
-        "tone": 6,
-        "prescribed_model": "Hope of the world",
-        "total_invocations": 3,
-        "first_locus": "p216 (p216)",
-        "attested_loci": [
-          "p216 (p216)",
-          "p261 (p261)",
-          "p279 (p279)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_MOST_BLESSED",
+        "model_id": "POD.T2.PREBLAGOSLOVENNA_ESI",
         "tone": 2,
-        "prescribed_model": "Most blessed",
-        "total_invocations": 1,
+        "prescribed_model": "Most blessed art thou",
+        "total_invocations": 2,
         "first_locus": "p220 (p220)",
         "attested_loci": [
-          "p220 (p220)"
+          "p220 (p220)",
+          "p647 (p647)"
         ]
       },
       {
-        "model_id": "POD.T2.EXT_THE_DOORS_OF",
-        "tone": 2,
-        "prescribed_model": "The doors of compassion",
-        "total_invocations": 1,
-        "first_locus": "p220 (p220)",
-        "attested_loci": [
-          "p220 (p220)"
-        ]
-      },
-      {
-        "model_id": "POD.T5.EXT_O_LORD_THE",
+        "model_id": "POD.T5.GOSPODI_CHASHU_MUKI",
         "tone": 5,
         "prescribed_model": "O Lord, the cup of torment",
         "total_invocations": 1,
@@ -415,7 +417,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_WHEN_THOU_DIDST",
+        "model_id": "POD.T2.YAKO_YAVISYA",
         "tone": 2,
         "prescribed_model": "When Thou didst appear",
         "total_invocations": 1,
@@ -425,7 +427,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_FOR_THE_DEEDS",
+        "model_id": "POD.T2.SDELANNYKH_MI",
         "tone": 2,
         "prescribed_model": "For the deeds done by me",
         "total_invocations": 1,
@@ -435,27 +437,18 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_HOPE_OF_THE",
-        "tone": 4,
-        "prescribed_model": "Hope of the world",
-        "total_invocations": 1,
-        "first_locus": "p237 (p237)",
-        "attested_loci": [
-          "p237 (p237)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_THE_NOBLE_JOSEPH",
+        "model_id": "POD.T2.BLAGOOBRAZNYI_IOSIF",
         "tone": 2,
         "prescribed_model": "The noble Joseph",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "p241 (p241)",
         "attested_loci": [
-          "p241 (p241)"
+          "p241 (p241)",
+          "p282 (p282)"
         ]
       },
       {
-        "model_id": "POD.T2.EXT_UNTO_THE_LIFEGIVING",
+        "model_id": "POD.T2.ZHIVOTVORYASHCHEMU_KRESTU",
         "tone": 2,
         "prescribed_model": "Unto the Life-giving Cross",
         "total_invocations": 1,
@@ -465,7 +458,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_THOU_WHO_DIDST",
+        "model_id": "POD.T2.UMERSHCHVYI_PACHE",
         "tone": 2,
         "prescribed_model": "Thou Who didst put to death",
         "total_invocations": 1,
@@ -475,9 +468,9 @@
         ]
       },
       {
-        "model_id": "POD.T5.EXT_MORE_HOLY_THAN",
+        "model_id": "POD.T5.SVETLEISHAYA_KHERUVIM",
         "tone": 5,
-        "prescribed_model": "More holy than the Cherubim",
+        "prescribed_model": "Brighter than the Cherubim",
         "total_invocations": 1,
         "first_locus": "p264 (p264)",
         "attested_loci": [
@@ -485,7 +478,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_OUR_ENLIGHTENER",
+        "model_id": "POD.T2.PROSVETITELYA_NASHEGO",
         "tone": 2,
         "prescribed_model": "Our Enlightener",
         "total_invocations": 1,
@@ -495,33 +488,13 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_O_THE_GREAT",
+        "model_id": "POD.T2.O_VELIKAGO_TAINSTVA",
         "tone": 2,
         "prescribed_model": "O the great mystery",
         "total_invocations": 1,
         "first_locus": "p270 (p270)",
         "attested_loci": [
           "p270 (p270)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_NOBLE_JOSEPH",
-        "tone": 2,
-        "prescribed_model": "Noble Joseph",
-        "total_invocations": 1,
-        "first_locus": "p282 (p282)",
-        "attested_loci": [
-          "p282 (p282)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_SINCE_THOU_ART",
-        "tone": 2,
-        "prescribed_model": "Since thou art a well-spring",
-        "total_invocations": 1,
-        "first_locus": "p283 (p283)",
-        "attested_loci": [
-          "p283 (p283)"
         ]
       },
       {
@@ -536,31 +509,21 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_WITH_THE_DISCIPLES",
-        "tone": 8,
-        "prescribed_model": "With the Disciples",
-        "total_invocations": 2,
-        "first_locus": "p314 (p314)",
-        "attested_loci": [
-          "p314 (p314)",
-          "p335 (p335)"
-        ]
-      },
-      {
         "model_id": "POD.T1.NEBESNYKH_CHINOV",
         "tone": 1,
         "prescribed_model": "Joy of the heavenly ranks",
-        "total_invocations": 4,
+        "total_invocations": 5,
         "first_locus": "p315 (p315)",
         "attested_loci": [
           "p315 (p315)",
           "p318 (p318)",
           "p453 (p453)",
-          "p462 (p462)"
+          "p462 (p462)",
+          "p524 (p524)"
         ]
       },
       {
-        "model_id": "POD.T2.EXT_O_HOUSE_OF",
+        "model_id": "POD.T2.DOM_EVFRATOV",
         "tone": 2,
         "prescribed_model": "O House of Ephratha",
         "total_invocations": 2,
@@ -571,7 +534,7 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+        "model_id": "POD.T1.LIK_ANGELSKII",
         "tone": 1,
         "prescribed_model": "The angelic choir",
         "total_invocations": 1,
@@ -610,7 +573,7 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_HAVE_MERCY_ON",
+        "model_id": "POD.T6.POMILUI_NAS_GOSPODI",
         "tone": 6,
         "prescribed_model": "Have mercy on us, O Lord, have mercy on us",
         "total_invocations": 1,
@@ -632,27 +595,20 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_HAVING_RISEN_FROM",
+        "model_id": "POD.T8.VOSKRES_IZ_MERTVYKH",
         "tone": 8,
         "prescribed_model": "Having risen from the dead",
-        "total_invocations": 1,
+        "total_invocations": 4,
         "first_locus": "p383 (p383)",
         "attested_loci": [
-          "p383 (p383)"
+          "p383 (p383)",
+          "p541 (p541)",
+          "p685 (p685)",
+          "p839 (p839)"
         ]
       },
       {
-        "model_id": "POD.T8.EXT_THE_SHEPHERDS_PIPE",
-        "tone": 8,
-        "prescribed_model": "The shepherd's pipe",
-        "total_invocations": 1,
-        "first_locus": "p384 (p384)",
-        "attested_loci": [
-          "p384 (p384)"
-        ]
-      },
-      {
-        "model_id": "POD.T3.EXT_O_VALIANT_MARTYRS",
+        "model_id": "POD.T3.DOBLII_MUCHENITSY",
         "tone": 3,
         "prescribed_model": "O valiant martyrs",
         "total_invocations": 1,
@@ -665,26 +621,24 @@
         "model_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
         "tone": 3,
         "prescribed_model": "Great is the power of Thy martyrs",
-        "total_invocations": 2,
+        "total_invocations": 1,
         "first_locus": "p393 (p393)",
         "attested_loci": [
-          "p393 (p393)",
-          "p539 (p539)"
+          "p393 (p393)"
         ]
       },
       {
         "model_id": "POD.T3.KRASOTE_DEVSTVA",
         "tone": 3,
         "prescribed_model": "Beholding the beauty of thy virginity",
-        "total_invocations": 6,
+        "total_invocations": 5,
         "first_locus": "p394 (p394)",
         "attested_loci": [
           "p394 (p394)",
           "p403 (p403)",
           "p477 (p477)",
           "p541 (p541)",
-          "p636 (p636)",
-          "p815 (p815)"
+          "p636 (p636)"
         ]
       },
       {
@@ -709,23 +663,25 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_O_LORD_STANDING",
+        "model_id": "POD.T6.GOSPODI_NA_GROBE",
         "tone": 6,
-        "prescribed_model": "O Lord, standing before",
-        "total_invocations": 1,
+        "prescribed_model": "O Lord, standing at the tomb",
+        "total_invocations": 2,
         "first_locus": "p404 (p404)",
         "attested_loci": [
-          "p404 (p404)"
+          "p404 (p404)",
+          "p823 (p823)"
         ]
       },
       {
-        "model_id": "POD.T5.EXT_O_LORD_AT",
+        "model_id": "POD.T5.GOSPODI_PRI_MOISEI",
         "tone": 5,
         "prescribed_model": "O Lord, at the time of Moses",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "p411 (p411)",
         "attested_loci": [
-          "p411 (p411)"
+          "p411 (p411)",
+          "p798 (p798)"
         ]
       },
       {
@@ -742,7 +698,7 @@
         ]
       },
       {
-        "model_id": "POD.T5.EXT_TODAY_SHINES_FORTH",
+        "model_id": "POD.T5.SIYAET_DNES",
         "tone": 5,
         "prescribed_model": "Today shines forth",
         "total_invocations": 2,
@@ -753,7 +709,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_WITH_WHAT_CROWNS",
+        "model_id": "POD.T2.KIIMI_POKHVALNYMI",
         "tone": 2,
         "prescribed_model": "With what crowns of praise",
         "total_invocations": 1,
@@ -763,7 +719,7 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_TO_THEE_THE",
+        "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
         "tone": 8,
         "prescribed_model": "To thee, the Champion Leader",
         "total_invocations": 1,
@@ -773,9 +729,9 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_AN_ANGEL_OF",
+        "model_id": "POD.T8.ANGEL_PREDSTATEL",
         "tone": 8,
-        "prescribed_model": "An Angel of the First Rank",
+        "prescribed_model": "An Angel of the first rank",
         "total_invocations": 1,
         "first_locus": "p442 (p442)",
         "attested_loci": [
@@ -783,7 +739,7 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_INNUMERABLE",
+        "model_id": "POD.T8.NEISCHETEN",
         "tone": 8,
         "prescribed_model": "Innumerable",
         "total_invocations": 1,
@@ -793,7 +749,7 @@
         ]
       },
       {
-        "model_id": "POD.T3.EXT_COME_ALL_YE",
+        "model_id": "POD.T3.PRIIDITE_VSI",
         "tone": 3,
         "prescribed_model": "Come, all ye",
         "total_invocations": 1,
@@ -803,7 +759,7 @@
         ]
       },
       {
-        "model_id": "POD.T3.EXT_LET_THE_HEAVENS",
+        "model_id": "POD.T3.DA_VESELYATSYA",
         "tone": 3,
         "prescribed_model": "Let the heavens rejoice",
         "total_invocations": 1,
@@ -824,7 +780,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_LET_HIM_BE",
+        "model_id": "POD.T2.DA_RASPNETSYA",
         "tone": 2,
         "prescribed_model": "Let Him be crucified",
         "total_invocations": 1,
@@ -834,7 +790,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_HAVING_RISEN_FROM",
+        "model_id": "POD.T2.VOSKRES_OT_GROBA",
         "tone": 2,
         "prescribed_model": "Having risen from the tomb",
         "total_invocations": 1,
@@ -844,9 +800,9 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_ON_THE_RIGHT",
+        "model_id": "POD.T6.ODESNUYU_SPASA",
         "tone": 6,
-        "prescribed_model": "On the right hand of the Savior",
+        "prescribed_model": "At the right hand of the Savior",
         "total_invocations": 1,
         "first_locus": "p485 (p485)",
         "attested_loci": [
@@ -854,13 +810,14 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_A_CLOUD_OF",
+        "model_id": "POD.T1.OBLAK_TYA_SVETA",
         "tone": 1,
-        "prescribed_model": "A cloud of light",
-        "total_invocations": 1,
+        "prescribed_model": "Thee, the cloud of light",
+        "total_invocations": 2,
         "first_locus": "p496 (p496)",
         "attested_loci": [
-          "p496 (p496)"
+          "p496 (p496)",
+          "p790 (p790)"
         ]
       },
       {
@@ -876,28 +833,8 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_AS_NOBLE_AMONG",
-        "tone": 1,
-        "prescribed_model": "As noble among Martyrs",
-        "total_invocations": 1,
-        "first_locus": "p523 (p523)",
-        "attested_loci": [
-          "p523 (p523)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.EXT_JOY_OF_THE",
-        "tone": 1,
-        "prescribed_model": "Joy of the celestial ranks",
-        "total_invocations": 1,
-        "first_locus": "p524 (p524)",
-        "attested_loci": [
-          "p524 (p524)"
-        ]
-      },
-      {
         "model_id": "POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI",
-        "tone": 2,
+        "tone": 8,
         "prescribed_model": "O Lord, though Thou didst stand before the tribunal",
         "total_invocations": 2,
         "first_locus": "p539 (p539)",
@@ -907,17 +844,17 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_THOU_ART_RISEN",
-        "tone": 8,
-        "prescribed_model": "Thou art risen from the tomb",
+        "model_id": "POD.T3.VELIE_CHUDO",
+        "tone": 3,
+        "prescribed_model": "A great wonder",
         "total_invocations": 1,
-        "first_locus": "p541 (p541)",
+        "first_locus": "p539 (p539)",
         "attested_loci": [
-          "p541 (p541)"
+          "p539 (p539)"
         ]
       },
       {
-        "model_id": "POD.T8.EXT_THE_MOTHER_OF",
+        "model_id": "POD.T8.BOGORODITSU",
         "tone": 8,
         "prescribed_model": "The Mother of God",
         "total_invocations": 1,
@@ -927,9 +864,9 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_THE_UNSHAKABLE_CONFIRMATION",
+        "model_id": "POD.T8.NEPOKOLEBIMOE_UTVERZHDENIE",
         "tone": 8,
-        "prescribed_model": "The unshakable confirmation",
+        "prescribed_model": "An unshakable foundation",
         "total_invocations": 1,
         "first_locus": "p552 (p552)",
         "attested_loci": [
@@ -937,8 +874,8 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_OF_OLD_MOSES",
-        "tone": 4,
+        "model_id": "POD.T1.DREVLE_MOISEI",
+        "tone": 1,
         "prescribed_model": "Of old Moses",
         "total_invocations": 1,
         "first_locus": "p559 (p559)",
@@ -947,20 +884,9 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_THE_HOPE_OF",
-        "tone": 6,
-        "prescribed_model": "The hope of the world",
-        "total_invocations": 2,
-        "first_locus": "p563 (p563)",
-        "attested_loci": [
-          "p563 (p563)",
-          "p723 (p723)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.EXT_IN_THE_SPIRIT",
-        "tone": 1,
-        "prescribed_model": "In the Spirit",
+        "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
+        "tone": 2,
+        "prescribed_model": "By the Spirit in the sanctuary",
         "total_invocations": 1,
         "first_locus": "p574 (p574)",
         "attested_loci": [
@@ -968,9 +894,9 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_THE_SPIRITUAL_DIAMOND",
+        "model_id": "POD.T4.UMNAGO_ADAMANTA",
         "tone": 4,
-        "prescribed_model": "The spiritual diamond",
+        "prescribed_model": "Of the spiritual adamant",
         "total_invocations": 1,
         "first_locus": "p587 (p587)",
         "attested_loci": [
@@ -978,18 +904,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.ZVANNYI_SVYSHE",
-        "tone": 4,
-        "prescribed_model": "Being called from on high",
-        "total_invocations": 2,
-        "first_locus": "p617 (p617)",
-        "attested_loci": [
-          "p617 (p617)",
-          "p834 (p834)"
-        ]
-      },
-      {
-        "model_id": "POD.T5.EXT_STRANGE_WONDER",
+        "model_id": "POD.T5.STRANNOE",
         "tone": 5,
         "prescribed_model": "Strange wonder",
         "total_invocations": 1,
@@ -1009,9 +924,9 @@
         ]
       },
       {
-        "model_id": "POD.T7.EXT_THY_PROTECTION",
+        "model_id": "POD.T7.POD_KROV_TVOI",
         "tone": 7,
-        "prescribed_model": "Thy protection",
+        "prescribed_model": "Beneath thy protection",
         "total_invocations": 1,
         "first_locus": "p634 (p634)",
         "attested_loci": [
@@ -1019,9 +934,9 @@
         ]
       },
       {
-        "model_id": "POD.T7.EXT_TELL_US",
+        "model_id": "POD.T7.GOSPODI_MY_ESMY",
         "tone": 7,
-        "prescribed_model": "Tell us",
+        "prescribed_model": "Lord, we are Thy people",
         "total_invocations": 1,
         "first_locus": "p636 (p636)",
         "attested_loci": [
@@ -1029,9 +944,9 @@
         ]
       },
       {
-        "model_id": "POD.T3.EXT_THE_SIGN_OF",
+        "model_id": "POD.T3.KRESTOOBRAZNO",
         "tone": 3,
-        "prescribed_model": "The Sign of the Cross",
+        "prescribed_model": "In the likeness of the Cross",
         "total_invocations": 1,
         "first_locus": "p643 (p643)",
         "attested_loci": [
@@ -1039,7 +954,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_DIVINELY_SUMMONED_MARTYRS",
+        "model_id": "POD.T2.BOGOZVANNYYA_MUCHENITSY",
         "tone": 2,
         "prescribed_model": "Divinely summoned martyrs",
         "total_invocations": 1,
@@ -1049,27 +964,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_MOST_BLESSED_ART",
-        "tone": 2,
-        "prescribed_model": "Most blessed art thou",
-        "total_invocations": 1,
-        "first_locus": "p647 (p647)",
-        "attested_loci": [
-          "p647 (p647)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_HIGHER_THAN_THE",
-        "tone": 2,
-        "prescribed_model": "Higher than the mind",
-        "total_invocations": 1,
-        "first_locus": "p653 (p653)",
-        "attested_loci": [
-          "p653 (p653)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.EXT_UNTO_THINE_ALLPURE",
+        "model_id": "POD.T1.PRECHISTOMU_TI_OBRAZU",
         "tone": 1,
         "prescribed_model": "Unto Thine all-pure icon",
         "total_invocations": 1,
@@ -1089,19 +984,9 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_THOU_DIDST_ARISE",
-        "tone": 8,
-        "prescribed_model": "Thou didst arise from the tomb",
-        "total_invocations": 1,
-        "first_locus": "p685 (p685)",
-        "attested_loci": [
-          "p685 (p685)"
-        ]
-      },
-      {
-        "model_id": "POD.T6.EXT_ARCHANGELICALLY_LET_US",
+        "model_id": "POD.T6.ARKHANGELSKI_VOSPOIM",
         "tone": 6,
-        "prescribed_model": "Archangelically let us sing, ye faithful",
+        "prescribed_model": "Archangelically let us hymn",
         "total_invocations": 1,
         "first_locus": "p717 (p717)",
         "attested_loci": [
@@ -1109,27 +994,7 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_A_LIGHT_CLOUD",
-        "tone": 1,
-        "prescribed_model": "A light cloud",
-        "total_invocations": 1,
-        "first_locus": "p790 (p790)",
-        "attested_loci": [
-          "p790 (p790)"
-        ]
-      },
-      {
-        "model_id": "POD.T5.EXT_LORD_IN_THE",
-        "tone": 5,
-        "prescribed_model": "Lord, in the days of Moses",
-        "total_invocations": 1,
-        "first_locus": "p798 (p798)",
-        "attested_loci": [
-          "p798 (p798)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_THE_STONE_OF",
+        "model_id": "POD.T2.KAMEN_GROBNYI",
         "tone": 2,
         "prescribed_model": "The stone of the tomb",
         "total_invocations": 1,
@@ -1139,23 +1004,13 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_LORD_STANDING_AT",
-        "tone": 6,
-        "prescribed_model": "Lord, [standing] at the tomb of Lazarus",
-        "total_invocations": 1,
-        "first_locus": "p823 (p823)",
-        "attested_loci": [
-          "p823 (p823)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.EXT_HAVING_RISEN_FROM",
+        "model_id": "POD.T4.ZVANNYI_SVYSHE",
         "tone": 4,
-        "prescribed_model": "Having risen from the dead",
+        "prescribed_model": "Being called from on high",
         "total_invocations": 1,
-        "first_locus": "p839 (p839)",
+        "first_locus": "p834 (p834)",
         "attested_loci": [
-          "p839 (p839)"
+          "p834 (p834)"
         ]
       }
     ]
@@ -1163,20 +1018,6 @@
   "invocations": [
     {
       "index": 1,
-      "tone": 1,
-      "locus": "p18",
-      "leaf": "p18",
-      "office": "Sunday of the Publican and the Pharisee",
-      "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "Зри́ ниже́ на лї, зі҃ . На Ча́сѣ, Тро́: въ: Сл: препр: ин: Бо: те́ѡ: а҃ Ко: препра: въ Трїѡ̀ премѣнѧ́юще гле́мъ . На Лїтꙋргі́и Бл҃же́: Гла́сꙋ на д҃ . И҆ въ Трїѡ́: пѣ́: г҃ . на д҃ . и҆ препр: пѣ́: ѕ, на д҃ . а҆ Попр: си́це рцѝ . По Вхо́дѣ, Тро́: въ: и҆ Препра́з: Сла́ва: Конда́къ въ Трїѡ́ди . И҆ ны́нѣ: Препра́з: Прокі́: А҆́плъ . Є҆ѵлїе . и҆ Прї: днѝ, и҆ Бцы :~",
-      "verbatim_slavonic_witness": "Зри́ ниже́ на лї, зі҃ . На Ча́сѣ, Тро́: въ: Сл: препр: ин: Бо: те́ѡ: а҃ Ко: препра: въ Трїѡ̀ премѣнѧ́юще гле́мъ . На Лїтꙋргі́и Бл҃же́: Гла́сꙋ на д҃ . И҆ въ Трїѡ́: пѣ́: г҃ . на д҃ . и҆ препр: пѣ́: ѕ, на д҃ . а҆ Попр: си́це рцѝ . По Вхо́дѣ, Тро́: въ: и҆ Препра́з: Сла́ва: Конда́къ въ Трїѡ́ди . И҆ ны́нѣ: Препра́з: Прокі́: А҆́плъ . Є҆ѵлїе . и҆ Прї: днѝ, и҆ Бцы :~",
-      "normalized_rubric": "*...and in the Triodion on 4. Sessional hymn: After Ode 3, Kontakion and Ikos of the Forefeast, and Sessional hymn in the Triodion on 2. Glory... Both now... of the Forefeast. Sessional hymn of the Resurrection. Glory... in the Triodion. Both now... of the Forefeast. At the Praises, Resurrectional Stichera 4, and of the Forefeast on 2, and in the Triodion 2. Glory... in the Triodion, Podoben: (see below on fol. 17). At the Hours, Troparion of the Resurrection; Glory... of the Forefeast; Both now... Theotokion; at the 1st Hour, of the Forefeast, alternating with the Triodion. At the Liturgy, the Beatitudes of the Tone on 4, and in the Triodion Ode 3 on 4, and of the Forefeast Ode 6 on 4; and on the Afterfeast say thus: After the Entrance, Troparion of the Resurrection and of the Forefeast; Glory... Kontakion in the Triodion; Both now... of the Forefeast; Prokeimenon, Apostle, Gospel, and Communion Verse of the day and of the Theotokos.*",
-      "prescribed_model": "Зри́ ниже́ на лї, зі҃ . На Ча́сѣ, Тро́: въ: Сл: препр: ин: Бо: те́ѡ: а҃ Ко: препра: въ Трїѡ̀ премѣнѧ́юще гле́мъ . На Лїтꙋргі́и Бл҃же́: Гла́сꙋ на д҃ . И҆ въ Трїѡ́: пѣ́: г҃ . на д҃ . и҆ препр: пѣ́: ѕ, на д҃ . а҆ Попр: си́це рцѝ . По Вхо́дѣ, Тро́: въ: и҆ Препра́з: Сла́ва: Конда́къ въ Трїѡ́ди . И҆ ны́нѣ: Препра́з: Прокі́: А҆́плъ . Є҆ѵлїе . и҆ Прї: днѝ, и҆ Бцы :~",
-      "model_id": "POD.T1.EXT_SLAV",
-      "governed_hymn_opening": "*When the Feast of the Meeting of the Lord falls..."
-    },
-    {
-      "index": 2,
       "tone": 4,
       "locus": "p21",
       "leaf": "p21",
@@ -1190,7 +1031,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Humility exalted the Publican who was held fast..."
     },
     {
-      "index": 3,
+      "index": 2,
       "tone": 2,
       "locus": "p23",
       "leaf": "p23",
@@ -1204,7 +1045,7 @@
       "governed_hymn_opening": "*Kontakion:* Having once justified the Publican when he cried out,..."
     },
     {
-      "index": 4,
+      "index": 3,
       "tone": 2,
       "locus": "p29",
       "leaf": "p29",
@@ -1214,11 +1055,11 @@
       "verbatim_slavonic_witness": "Же́ны ѹ҆слы́шите",
       "normalized_rubric": "*Tone 2, Podoben: \"Give ear, ye women\" (Же́ны ѹ҆слы́шите):*[^79]",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "*Glory Sunday.*"
     },
     {
-      "index": 5,
+      "index": 4,
       "tone": 1,
       "locus": "p35",
       "leaf": "p35",
@@ -1232,7 +1073,7 @@
       "governed_hymn_opening": "Hasten to open unto me the Father's embraces! Prodigally have..."
     },
     {
-      "index": 6,
+      "index": 5,
       "tone": 3,
       "locus": "p37",
       "leaf": "p37",
@@ -1246,7 +1087,7 @@
       "governed_hymn_opening": "From Thy fatherly glory have I senselessly departed, having squandered..."
     },
     {
-      "index": 7,
+      "index": 6,
       "tone": 2,
       "locus": "p41",
       "leaf": "p41",
@@ -1256,8 +1097,22 @@
       "verbatim_slavonic_witness": "Же́ны ѹ҆слы́шите",
       "normalized_rubric": "*Tone 2, Podoben: \"Give ear, ye women\" (Же́ны ѹ҆слы́шите):*[^121]",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "The riches which Thou gavest me, O Good One, have..."
+    },
+    {
+      "index": 7,
+      "tone": 8,
+      "locus": "p45",
+      "leaf": "p45",
+      "office": "Meatfare Saturday",
+      "section": "Hymnographic Propers",
+      "verbatim_1630_slavonic": "И҆́же въ є҆де́мѣ",
+      "verbatim_slavonic_witness": "И҆́же въ є҆де́мѣ",
+      "normalized_rubric": "*At \"Lord, I have cried\": Stichera of the Octoechos, 3; and of the Triodion, 3. Tone 8, Podoben: \"In Eden of old\" (И҆́же въ є҆де́мѣ):*[^130]",
+      "prescribed_model": "The Paradise in Eden",
+      "model_id": "POD.T8.V_EDEME_RAI",
+      "governed_hymn_opening": "*Meatfare Saturday.*"
     },
     {
       "index": 8,
@@ -1268,27 +1123,13 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "И҆́же въ є҆де́мѣ",
       "verbatim_slavonic_witness": "И҆́же въ є҆де́мѣ",
-      "normalized_rubric": "*At \"Lord, I have cried\": Stichera of the Octoechos, 3; and of the Triodion, 3. Tone 8, Podoben: \"In Eden of old\" (И҆́же въ є҆де́мѣ):*[^130]",
-      "prescribed_model": "In Eden of old",
-      "model_id": "POD.T8.EXT_IN_EDEN_OF",
+      "normalized_rubric": "*Sticheron 1, Tone 8, Podoben: \"In Eden of old\" (И҆́же въ є҆де́мѣ):* Today, O faithful, making commemoration by name of all the dead from the ages who lived in piety in the faith: let us hymn the Savior and Lord, earnestly beseeching for them that in the hour of judgment they may give a good defense unto Him, our very God Who judges all the earth, that having obtained a place at His right hand in joy, in the portion of the Righteous and in the radiant lot of the Saints, they may be accounted worthy of His heavenly Kingdom!",
+      "prescribed_model": "The Paradise in Eden",
+      "model_id": "POD.T8.V_EDEME_RAI",
       "governed_hymn_opening": "*Meatfare Saturday.*"
     },
     {
       "index": 9,
-      "tone": 8,
-      "locus": "p45",
-      "leaf": "p45",
-      "office": "Meatfare Saturday",
-      "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "И҆́же въ є҆де́мѣ",
-      "verbatim_slavonic_witness": "И҆́же въ є҆де́мѣ",
-      "normalized_rubric": "*Sticheron 1, Tone 8, Podoben: \"In Eden of old\" (И҆́же въ є҆де́мѣ):* Today, O faithful, making commemoration by name of all the dead from the ages who lived in piety in the faith: let us hymn the Savior and Lord, earnestly beseeching for them that in the hour of judgment they may give a good defense unto Him, our very God Who judges all the earth, that having obtained a place at His right hand in joy, in the portion of the Righteous and in the radiant lot of the Saints, they may be accounted worthy of His heavenly Kingdom!",
-      "prescribed_model": "In Eden of old",
-      "model_id": "POD.T8.EXT_IN_EDEN_OF",
-      "governed_hymn_opening": "*Meatfare Saturday.*"
-    },
-    {
-      "index": 10,
       "tone": 5,
       "locus": "p51",
       "leaf": "p51",
@@ -1302,8 +1143,8 @@
       "governed_hymn_opening": "O Thou Who for our sake didst endure the Cross..."
     },
     {
-      "index": 11,
-      "tone": 3,
+      "index": 10,
+      "tone": 2,
       "locus": "p53",
       "leaf": "p53",
       "office": "Meatfare Saturday",
@@ -1312,11 +1153,11 @@
       "verbatim_slavonic_witness": "Небо звѣздами",
       "normalized_rubric": "*Exapostilarion. Tone 3, Podoben: \"Having adorned heaven with stars\" (Небо звѣздами):* O Thou Who rulest over the living and the dead as God: give rest unto Thy servants in the tabernacles of Thine elect! For though they sinned, O Savior, yet they departed not from Thee! *Twice.*[^192]",
       "prescribed_model": "Having adorned heaven with stars",
-      "model_id": "POD.T3.EXT_HAVING_ADORNED_HEAVEN",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "*Meatfare Saturday.*"
     },
     {
-      "index": 12,
+      "index": 11,
       "tone": 2,
       "locus": "p53",
       "leaf": "p53",
@@ -1326,11 +1167,11 @@
       "verbatim_slavonic_witness": "Жены услышите",
       "normalized_rubric": "*Glory... Tone 2, Podoben: \"Give ear, ye women\" (Жены услышите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "*Meatfare Saturday.*"
     },
     {
-      "index": 13,
+      "index": 12,
       "tone": 8,
       "locus": "p62",
       "leaf": "p62",
@@ -1339,12 +1180,12 @@
       "verbatim_1630_slavonic": "Въ Едемѣ рай",
       "verbatim_slavonic_witness": "Въ Едемѣ рай",
       "normalized_rubric": "*At the Praises: Stichera on 4. Tone 8, Podoben: \"In Eden of old\" (Въ Едемѣ рай):*[^193]",
-      "prescribed_model": "In Eden of old",
-      "model_id": "POD.T8.EXT_IN_EDEN_OF",
+      "prescribed_model": "The Paradise in Eden",
+      "model_id": "POD.T8.V_EDEME_RAI",
       "governed_hymn_opening": "*Sticheron 1:* Come before the end, all ye brethren, beholding..."
     },
     {
-      "index": 14,
+      "index": 13,
       "tone": 6,
       "locus": "p63",
       "leaf": "p63",
@@ -1358,7 +1199,7 @@
       "governed_hymn_opening": "*Sticheron 1:* Possessing incomprehensible compassion toward us and an inexhaustible..."
     },
     {
-      "index": 15,
+      "index": 14,
       "tone": 6,
       "locus": "p66",
       "leaf": "p66",
@@ -1372,8 +1213,8 @@
       "governed_hymn_opening": "*Sticheron 1:* When Thou shalt come, O most righteous Judge,..."
     },
     {
-      "index": 16,
-      "tone": 4,
+      "index": 15,
+      "tone": 1,
       "locus": "p72",
       "leaf": "p72",
       "office": "Sunday of Meatfare",
@@ -1386,7 +1227,7 @@
       "governed_hymn_opening": "*Glory... Both now... Theotokion:* In thy womb, by the Divine..."
     },
     {
-      "index": 17,
+      "index": 16,
       "tone": 2,
       "locus": "p83",
       "leaf": "p83",
@@ -1395,12 +1236,12 @@
       "verbatim_1630_slavonic": "Соꙋчени́кѡмъ",
       "verbatim_slavonic_witness": "Соꙋчени́кѡмъ",
       "normalized_rubric": "*Exapostilarion of the Resurrection. Then the present one, Tone 2, Podoben: \"Let us assemble with the disciples\" (Соꙋчени́кѡмъ):*[^240]",
-      "prescribed_model": "Let us assemble with the disciples",
-      "model_id": "POD.T2.EXT_LET_US_ASSEMBLE",
+      "prescribed_model": "While the disciples looked on",
+      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
       "governed_hymn_opening": "Reflecting upon the dread day of judgment and Thine ineffable..."
     },
     {
-      "index": 18,
+      "index": 17,
       "tone": 2,
       "locus": "p83",
       "leaf": "p83",
@@ -1410,11 +1251,11 @@
       "verbatim_slavonic_witness": "Жены ꙋ҆слы́шите",
       "normalized_rubric": "*Another Exapostilarion, Tone 2, Podoben: \"Give ear, ye women\" (Жены ꙋ҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Behold, the day of the Lord Almighty comes! And who..."
     },
     {
-      "index": 19,
+      "index": 18,
       "tone": 1,
       "locus": "p89",
       "leaf": "p89",
@@ -1428,7 +1269,7 @@
       "governed_hymn_opening": "The portal of divine repentance is opened! Let us draw..."
     },
     {
-      "index": 20,
+      "index": 19,
       "tone": 8,
       "locus": "p94",
       "leaf": "p94",
@@ -1442,7 +1283,7 @@
       "governed_hymn_opening": "O all-good Word, Who with the Father and the Spirit..."
     },
     {
-      "index": 21,
+      "index": 20,
       "tone": 1,
       "locus": "p100",
       "leaf": "p100",
@@ -1456,8 +1297,8 @@
       "governed_hymn_opening": "Beholding Him upon the Tree of old Whom she had..."
     },
     {
-      "index": 22,
-      "tone": 4,
+      "index": 21,
+      "tone": 1,
       "locus": "p112",
       "leaf": "p112",
       "office": "Wednesday of Cheesefare",
@@ -1470,7 +1311,7 @@
       "governed_hymn_opening": "A sword has pierced, O Son, said the Virgin, when..."
     },
     {
-      "index": 23,
+      "index": 22,
       "tone": 4,
       "locus": "p119",
       "leaf": "p119",
@@ -1484,7 +1325,7 @@
       "governed_hymn_opening": "Even as Moses led Israel out of bondage through the..."
     },
     {
-      "index": 24,
+      "index": 23,
       "tone": 2,
       "locus": "p126",
       "leaf": "p126",
@@ -1498,7 +1339,7 @@
       "governed_hymn_opening": "When thou didst behold hanging upon the Tree the ripe..."
     },
     {
-      "index": 25,
+      "index": 24,
       "tone": 6,
       "locus": "p126",
       "leaf": "p126",
@@ -1507,12 +1348,12 @@
       "verbatim_1630_slavonic": "Всѐ оу҆пова́нїе",
       "verbatim_slavonic_witness": "Всѐ оу҆пова́нїе",
       "normalized_rubric": "*At the 2nd Stichology: Sessional Hymn from the Triodion, Tone 6, Podoben: \"Having placed all their hope\" (Всѐ оу҆пова́нїе):*",
-      "prescribed_model": "Having laid aside all earthly hope",
-      "model_id": "POD.T6.VSE_OTLOZHSHE",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "Exalt the horn of the Church, O precious Cross! Cast..."
     },
     {
-      "index": 26,
+      "index": 25,
       "tone": 8,
       "locus": "p140",
       "leaf": "p140",
@@ -1526,7 +1367,7 @@
       "governed_hymn_opening": ""
     },
     {
-      "index": 27,
+      "index": 26,
       "tone": 8,
       "locus": "p140",
       "leaf": "p140",
@@ -1540,7 +1381,7 @@
       "governed_hymn_opening": "*Glory... Tone 6, Idiomelon:* Having preserved that which is according..."
     },
     {
-      "index": 28,
+      "index": 27,
       "tone": 8,
       "locus": "p140",
       "leaf": "p140",
@@ -1554,7 +1395,7 @@
       "governed_hymn_opening": "*Glory... Tone 6, Idiomelon:* Having preserved that which is according..."
     },
     {
-      "index": 29,
+      "index": 28,
       "tone": 8,
       "locus": "p143",
       "leaf": "p143",
@@ -1568,7 +1409,7 @@
       "governed_hymn_opening": "*Then, \"Now lettest Thou Thy servant depart...\" (Luke 2:29–32). Troparion,..."
     },
     {
-      "index": 30,
+      "index": 29,
       "tone": 8,
       "locus": "p146",
       "leaf": "p146",
@@ -1582,7 +1423,7 @@
       "governed_hymn_opening": ""
     },
     {
-      "index": 31,
+      "index": 30,
       "tone": 8,
       "locus": "p146",
       "leaf": "p146",
@@ -1596,7 +1437,7 @@
       "governed_hymn_opening": ""
     },
     {
-      "index": 32,
+      "index": 31,
       "tone": 8,
       "locus": "p147",
       "leaf": "p147",
@@ -1610,8 +1451,8 @@
       "governed_hymn_opening": "*Glory... the same. Both now... Theotokion, Tone 4:* By the..."
     },
     {
-      "index": 33,
-      "tone": 4,
+      "index": 32,
+      "tone": 8,
       "locus": "p147",
       "leaf": "p147",
       "office": "Cheesefare Saturday at Matins",
@@ -1619,12 +1460,12 @@
       "verbatim_1630_slavonic": "Свирѣ́лей па́стырскихъ",
       "verbatim_slavonic_witness": "Свирѣ́лей па́стырскихъ",
       "normalized_rubric": "*After the 2nd Stichology, Sessional Hymn, Tone 4, Podoben: \"The pastoral reed-pipe\" (Свирѣ́лей па́стырскихъ):*[^338] Anthony together with Euthymius let us all [hymn] with the other God-bearing fathers, let us praise in hymns, celebrating their memory! For these pray unto the Lord for the whole world, that we may be delivered from the ancient curse, being freed from torment!",
-      "prescribed_model": "The pastoral reed-pipe",
-      "model_id": "POD.T4.EXT_THE_PASTORAL_REEDPIPE",
+      "prescribed_model": "The shepherds' pipes",
+      "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
       "governed_hymn_opening": "*Glory... the same. Both now... Theotokion, Tone 4:* By the..."
     },
     {
-      "index": 34,
+      "index": 33,
       "tone": 8,
       "locus": "p147",
       "leaf": "p147",
@@ -1638,7 +1479,7 @@
       "governed_hymn_opening": "*And we read in Saint Ephrem, 3: Discourses on the..."
     },
     {
-      "index": 35,
+      "index": 34,
       "tone": 8,
       "locus": "p147",
       "leaf": "p147",
@@ -1652,7 +1493,7 @@
       "governed_hymn_opening": "*And we read in Saint Ephrem, 3: Discourses on the..."
     },
     {
-      "index": 36,
+      "index": 35,
       "tone": 4,
       "locus": "p152",
       "leaf": "p152",
@@ -1666,7 +1507,7 @@
       "governed_hymn_opening": "*Glory... in the same Tone and Podoben (Гла́съ и҆ подо́бенъ..."
     },
     {
-      "index": 37,
+      "index": 36,
       "tone": 8,
       "locus": "p152",
       "leaf": "p152",
@@ -1680,7 +1521,7 @@
       "governed_hymn_opening": "*Glory... in the same Tone and Podoben (Гла́съ и҆ подо́бенъ..."
     },
     {
-      "index": 38,
+      "index": 37,
       "tone": 8,
       "locus": "p156",
       "leaf": "p156",
@@ -1694,7 +1535,7 @@
       "governed_hymn_opening": "*Ikos:* I looked upon the good things of this life,..."
     },
     {
-      "index": 39,
+      "index": 38,
       "tone": 2,
       "locus": "p161",
       "leaf": "p161",
@@ -1704,11 +1545,11 @@
       "verbatim_slavonic_witness": "Жены ᲂу҆слы́шите",
       "normalized_rubric": "*Exapostilarion of the Fathers, Tone 2, Podoben: \"Give ear, ye women\" (Жены ᲂу҆слы́шите):*[^436] Ye who renounced the world and took up the Cross, O multitude of venerable fathers, with the choirs of martyrs, the assembly of hierarchs, and the congregation of women: make us joyful, that we may worthily hymn your all-praised memory! (Matt. 16:24).",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": ""
     },
     {
-      "index": 40,
+      "index": 39,
       "tone": 2,
       "locus": "p161",
       "leaf": "p161",
@@ -1717,12 +1558,12 @@
       "verbatim_1630_slavonic": "Съ ᲂу҆чн҃ки взы́иди",
       "verbatim_slavonic_witness": "Съ ᲂу҆чн҃ки взы́иди",
       "normalized_rubric": "*Glory... Both now... Tone 2, Podoben: \"Let us assemble with the disciples\" (Съ ᲂу҆чн҃ки взы́иди):*[^437] Those who shone forth in fasting, the God-bearing fathers and hierarchs, together with the choirs of venerable women and hieromartyrs, let us praise with all manner of joy, that we may be sanctified, and through their supplications and the prayers of the Mother of God, may easily accomplish the course of the Fast!",
-      "prescribed_model": "Let us assemble with the disciples",
-      "model_id": "POD.T2.EXT_LET_US_ASSEMBLE",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "*Sticheron 1:* All ye faithful, let us magnify in hymns..."
     },
     {
-      "index": 41,
+      "index": 40,
       "tone": 8,
       "locus": "p161",
       "leaf": "p161",
@@ -1731,12 +1572,12 @@
       "verbatim_1630_slavonic": "Въ є҆де́мѣ ра́и",
       "verbatim_slavonic_witness": "Въ є҆де́мѣ ра́и",
       "normalized_rubric": "*At the Praises: Every breath... Stichera of the Fathers on 4. Tone 8, Podoben: \"In Eden of old\" (Въ є҆де́мѣ ра́и):*[^438]",
-      "prescribed_model": "In Eden of old",
-      "model_id": "POD.T8.EXT_IN_EDEN_OF",
+      "prescribed_model": "The Paradise in Eden",
+      "model_id": "POD.T8.V_EDEME_RAI",
       "governed_hymn_opening": "*Sticheron 1:* All ye faithful, let us magnify in hymns..."
     },
     {
-      "index": 42,
+      "index": 41,
       "tone": 6,
       "locus": "p164",
       "leaf": "p164",
@@ -1750,7 +1591,7 @@
       "governed_hymn_opening": "*Sticheron 1:* My Creator and Lord, having taken dust from..."
     },
     {
-      "index": 43,
+      "index": 42,
       "tone": 4,
       "locus": "p170",
       "leaf": "p170",
@@ -1760,11 +1601,11 @@
       "verbatim_slavonic_witness": "Ꙋди́вися І҆ѡ́сифъ",
       "normalized_rubric": "*Sessional Hymn, Tone 4, Podoben: \"Joseph was amazed\" (Ꙋди́вися І҆ѡ́сифъ):*[^458] Adam was driven out from the delight of Paradise through bitter food in intemperance, having failed to keep the commandment of the Master, and was condemned to work the earth from whence he was taken, and in much toil to eat his bread! Therefore let us love abstinence, that we may not weep outside Paradise like him, but may enter therein! (Gen. 3:17–19, 23).",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "*Both now... Theotokion, in the same Tone:* Never shall we,..."
     },
     {
-      "index": 44,
+      "index": 43,
       "tone": 4,
       "locus": "p170",
       "leaf": "p170",
@@ -1778,7 +1619,7 @@
       "governed_hymn_opening": "*Both now... Theotokion, in the same Tone:* Never shall we,..."
     },
     {
-      "index": 45,
+      "index": 44,
       "tone": 2,
       "locus": "p179",
       "leaf": "p179",
@@ -1788,11 +1629,11 @@
       "verbatim_slavonic_witness": "Же́ны внꙋ́шите",
       "normalized_rubric": "*Resurrectional Exapostilarion. And the present [Exapostilarion]. Tone 2, Podoben: \"Give ear, ye women\" (Же́ны внꙋ́шите):*[^478]",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "*Glory...:* I transgressed Thy commandment, O Lord, wretched that I..."
     },
     {
-      "index": 46,
+      "index": 45,
       "tone": 2,
       "locus": "p179",
       "leaf": "p179",
@@ -1801,12 +1642,12 @@
       "verbatim_1630_slavonic": "Съ ᲂу҆чн҃ки и҆де́мъ",
       "verbatim_slavonic_witness": "Съ ᲂу҆чн҃ки и҆де́мъ",
       "normalized_rubric": "*Both now... Another [Exapostilarion], Tone 2, Podoben: \"Let us assemble with the disciples\" (Съ ᲂу҆чн҃ки и҆де́мъ):*[^479] Him who was cast out of Paradise of old, O Lord, because of the eating of the tree, Thou didst lead back again by Thy Cross and Passion, O my Savior and God. Therefore strengthen us to accomplish the Fast in holy manner, and to worship Thy divine Resurrection, the saving Pascha, through the prayers of her who bore Thee!",
-      "prescribed_model": "Let us assemble with the disciples",
-      "model_id": "POD.T2.EXT_LET_US_ASSEMBLE",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "*At the Praises: Resurrectional Stichera, 4; and Anatolian, 1; and..."
     },
     {
-      "index": 47,
+      "index": 46,
       "tone": 2,
       "locus": "p182",
       "leaf": "p182",
@@ -1820,7 +1661,7 @@
       "governed_hymn_opening": "*The composition of Lord Joseph:*[^487]"
     },
     {
-      "index": 48,
+      "index": 47,
       "tone": 2,
       "locus": "p182",
       "leaf": "p182",
@@ -1830,11 +1671,11 @@
       "verbatim_slavonic_witness": "Па́че (*ᲂу҆ма̀*",
       "normalized_rubric": "*Another, of Lord Theodore the Studite. Tone the same, Podoben: \"Surpassing understanding\" (Па́че (*ᲂу҆ма̀*)):*[^488]",
       "prescribed_model": "Surpassing understanding",
-      "model_id": "POD.T2.EXT_SURPASSING_UNDERSTANDING",
+      "model_id": "POD.T2.PACHE_UMA",
       "governed_hymn_opening": "*Sticheron 3:* Let us begin the season of the Fast..."
     },
     {
-      "index": 49,
+      "index": 48,
       "tone": 4,
       "locus": "p183",
       "leaf": "p183",
@@ -1848,7 +1689,7 @@
       "governed_hymn_opening": "*Theotokion:* The angelic ranks glorify thee, O Mother of God;..."
     },
     {
-      "index": 50,
+      "index": 49,
       "tone": 2,
       "locus": "p188",
       "leaf": "p188",
@@ -1862,7 +1703,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* With the divine beginning of the Fast, let..."
     },
     {
-      "index": 51,
+      "index": 50,
       "tone": 2,
       "locus": "p188",
       "leaf": "p188",
@@ -1871,12 +1712,12 @@
       "verbatim_1630_slavonic": "Пречи́стомꙋ ти ѻ҆́бразꙋ покланя́емся",
       "verbatim_slavonic_witness": "Пречи́стомꙋ ти ѻ҆́бразꙋ покланя́емся",
       "normalized_rubric": "*After the 3rd Kathisma: Sessional Hymn of Lord Theodore the Studite, Tone 2, Podoben: \"We venerate Thine all-pure icon\" (Пречи́стомꙋ ти ѻ҆́бразꙋ покланя́емся):*[^509]",
-      "prescribed_model": "We venerate Thine all-pure icon",
-      "model_id": "POD.T2.EXT_WE_VENERATE_THINE",
+      "prescribed_model": "Unto Thy most pure icon",
+      "model_id": "POD.T2.PRECHISTOMU_TVOEMU_OBRAZU",
       "governed_hymn_opening": "*Sessional Hymn:* Let us begin the all-honorable abstinence with brightness,..."
     },
     {
-      "index": 52,
+      "index": 51,
       "tone": 2,
       "locus": "p203",
       "leaf": "p203",
@@ -1886,11 +1727,11 @@
       "verbatim_slavonic_witness": "Всѣ́хъ пре́йдꙋ",
       "normalized_rubric": "*Tone 2, Podoben: \"Surpassing all\" (Всѣ́хъ пре́йдꙋ):*[^544]",
       "prescribed_model": "Surpassing all",
-      "model_id": "POD.T2.EXT_SURPASSING_ALL",
+      "model_id": "POD.T2.VSEKH_PREIDU",
       "governed_hymn_opening": "*Sticheron 1:* I have committed every sin, I have surpassed..."
     },
     {
-      "index": 53,
+      "index": 52,
       "tone": 5,
       "locus": "p203",
       "leaf": "p203",
@@ -1904,7 +1745,7 @@
       "governed_hymn_opening": "*Sticheron 3:* Come ye fervently, O faithful! Having the firm..."
     },
     {
-      "index": 54,
+      "index": 53,
       "tone": 6,
       "locus": "p216",
       "leaf": "p216",
@@ -1913,12 +1754,12 @@
       "verbatim_1630_slavonic": "Оу҆пова́ніе",
       "verbatim_slavonic_witness": "Оу҆пова́ніе",
       "normalized_rubric": "*Tone 6, Podoben: \"Hope of the world\" (Оу҆пова́ніе):*[^582]",
-      "prescribed_model": "Hope of the world",
-      "model_id": "POD.T6.EXT_HOPE_OF_THE",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "*Sessional Hymn:* The tempest of passions and the fierce storm..."
     },
     {
-      "index": 55,
+      "index": 54,
       "tone": 2,
       "locus": "p220",
       "leaf": "p220",
@@ -1927,12 +1768,12 @@
       "verbatim_1630_slavonic": "Преблгⷭ҇ве́ннаѧ",
       "verbatim_slavonic_witness": "Преблгⷭ҇ве́ннаѧ",
       "normalized_rubric": "*Tone 2, Podoben: \"Most blessed\" (Преблгⷭ҇ве́ннаѧ):*[^598]",
-      "prescribed_model": "Most blessed",
-      "model_id": "POD.T2.EXT_MOST_BLESSED",
+      "prescribed_model": "Most blessed art thou",
+      "model_id": "POD.T2.PREBLAGOSLOVENNA_ESI",
       "governed_hymn_opening": "*Sessional Hymn 1:* Most blessed is the grace of the..."
     },
     {
-      "index": 56,
+      "index": 55,
       "tone": 2,
       "locus": "p220",
       "leaf": "p220",
@@ -1941,12 +1782,12 @@
       "verbatim_1630_slavonic": "Млⷭ҇рді́а две́ри",
       "verbatim_slavonic_witness": "Млⷭ҇рді́а две́ри",
       "normalized_rubric": "*Tone 2, Podoben: \"The doors of compassion\" (Млⷭ҇рді́а две́ри):*[^599]",
-      "prescribed_model": "The doors of compassion",
-      "model_id": "POD.T2.EXT_THE_DOORS_OF",
+      "prescribed_model": "Being the wellspring of loving-kindness",
+      "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
       "governed_hymn_opening": "*Sessional Hymn 2:* The time of repentance has arrived, to..."
     },
     {
-      "index": 57,
+      "index": 56,
       "tone": 5,
       "locus": "p221",
       "leaf": "p221",
@@ -1956,11 +1797,11 @@
       "verbatim_slavonic_witness": "Гдⷭ҇и, ча́шу му́ки",
       "normalized_rubric": "*Tone 5, Podoben: \"O Lord, the cup of torment\" (Гдⷭ҇и, ча́шу му́ки):*[^600]",
       "prescribed_model": "O Lord, the cup of torment",
-      "model_id": "POD.T5.EXT_O_LORD_THE",
+      "model_id": "POD.T5.GOSPODI_CHASHU_MUKI",
       "governed_hymn_opening": "*Sessional Hymn:* Today, as we keep the second day of..."
     },
     {
-      "index": 58,
+      "index": 57,
       "tone": 5,
       "locus": "p221",
       "leaf": "p221",
@@ -1974,7 +1815,7 @@
       "governed_hymn_opening": "*Theotokion:* Divine flower that sprouted from the root, Ark, and..."
     },
     {
-      "index": 59,
+      "index": 58,
       "tone": 2,
       "locus": "p228",
       "leaf": "p228",
@@ -1984,11 +1825,11 @@
       "verbatim_slavonic_witness": "Ꙗ҆́кѡ ꙗ҆ви́сѧ",
       "normalized_rubric": "*Tone 2, Podoben: \"When Thou didst appear\" (Ꙗ҆́кѡ ꙗ҆ви́сѧ):*[^618]",
       "prescribed_model": "When Thou didst appear",
-      "model_id": "POD.T2.EXT_WHEN_THOU_DIDST",
+      "model_id": "POD.T2.YAKO_YAVISYA",
       "governed_hymn_opening": "*Sticheron 1:* Cast out of Paradise of old through bitter..."
     },
     {
-      "index": 60,
+      "index": 59,
       "tone": 2,
       "locus": "p228",
       "leaf": "p228",
@@ -1998,12 +1839,12 @@
       "verbatim_slavonic_witness": "Съдѣ́ланныхъ ми",
       "normalized_rubric": "*Tone 2, Podoben: \"For the deeds done by me\" (Съдѣ́ланныхъ ми):*[^619]",
       "prescribed_model": "For the deeds done by me",
-      "model_id": "POD.T2.EXT_FOR_THE_DEEDS",
+      "model_id": "POD.T2.SDELANNYKH_MI",
       "governed_hymn_opening": "*Sticheron 3:* Grant also unto me, O Word, the enjoyment..."
     },
     {
-      "index": 61,
-      "tone": 4,
+      "index": 60,
+      "tone": 6,
       "locus": "p237",
       "leaf": "p237",
       "office": "Tuesday of the First Week of the Fast, at Vespers",
@@ -2011,12 +1852,12 @@
       "verbatim_1630_slavonic": "Оу҆пова́нїе мі́рꙋ",
       "verbatim_slavonic_witness": "Оу҆пова́нїе мі́рꙋ",
       "normalized_rubric": "*Tone 4, Podoben: \"Hope of the world\" (Оу҆пова́нїе мі́рꙋ):*[^635]",
-      "prescribed_model": "Hope of the world",
-      "model_id": "POD.T4.EXT_HOPE_OF_THE",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "*Sessional Hymn:* When I ponder the fearful day of Thy..."
     },
     {
-      "index": 62,
+      "index": 61,
       "tone": 2,
       "locus": "p241",
       "leaf": "p241",
@@ -2026,11 +1867,11 @@
       "verbatim_slavonic_witness": "Благоѡбра́зный І҆ѡ́сифъ",
       "normalized_rubric": "*Tone 2, Podoben: \"The noble Joseph\" (Благоѡбра́зный І҆ѡ́сифъ):*",
       "prescribed_model": "The noble Joseph",
-      "model_id": "POD.T2.EXT_THE_NOBLE_JOSEPH",
+      "model_id": "POD.T2.BLAGOOBRAZNYI_IOSIF",
       "governed_hymn_opening": "Thou Who by Thy Passions didst grant passionlessness unto all,..."
     },
     {
-      "index": 63,
+      "index": 62,
       "tone": 2,
       "locus": "p241",
       "leaf": "p241",
@@ -2044,7 +1885,7 @@
       "governed_hymn_opening": "When the Virgin and Thy Mother beheld Thee, O Christ,..."
     },
     {
-      "index": 64,
+      "index": 63,
       "tone": 2,
       "locus": "p242",
       "leaf": "p242",
@@ -2054,11 +1895,11 @@
       "verbatim_slavonic_witness": "Животворѧ́щему Крестꙋ̀",
       "normalized_rubric": "*After the third Kathisma Stikhologia, Sessional Hymn, Tone 2, Podoben: \"Unto the Life-giving Cross\" (Животворѧ́щему Крестꙋ̀):*",
       "prescribed_model": "Unto the Life-giving Cross",
-      "model_id": "POD.T2.EXT_UNTO_THE_LIFEGIVING",
+      "model_id": "POD.T2.ZHIVOTVORYASHCHEMU_KRESTU",
       "governed_hymn_opening": "The light-creating season of abstinence which Thou hast now sanctified..."
     },
     {
-      "index": 65,
+      "index": 64,
       "tone": 2,
       "locus": "p249",
       "leaf": "p249",
@@ -2072,7 +1913,7 @@
       "governed_hymn_opening": "*Sticheron 1:* Sending you forth into the whole world like..."
     },
     {
-      "index": 66,
+      "index": 65,
       "tone": 5,
       "locus": "p249",
       "leaf": "p249",
@@ -2086,7 +1927,7 @@
       "governed_hymn_opening": "*Sticheron 1:* O divine Apostles, fervent intercessors for the world..."
     },
     {
-      "index": 67,
+      "index": 66,
       "tone": 6,
       "locus": "p261",
       "leaf": "p261",
@@ -2095,12 +1936,12 @@
       "verbatim_1630_slavonic": "Оу҆пова́нїе",
       "verbatim_slavonic_witness": "Оу҆пова́нїе",
       "normalized_rubric": "*Sessional Hymn, Tone 6, Podoben: \"Hope of the hopeless\" (Оу҆пова́нїе):*[^699]",
-      "prescribed_model": "Hope of the hopeless",
-      "model_id": "POD.T6.EXT_HOPE_OF_THE",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "The tempest of passions and the fierce surging billows of..."
     },
     {
-      "index": 68,
+      "index": 67,
       "tone": 2,
       "locus": "p264",
       "leaf": "p264",
@@ -2110,11 +1951,11 @@
       "verbatim_slavonic_witness": "Оу҆́мрщвы́й па́че",
       "normalized_rubric": "*After the second stichology, Sessional Hymn, Tone 2, Podoben: \"Thou Who didst put to death\" (Оу҆́мрщвы́й па́че):*[^709]",
       "prescribed_model": "Thou Who didst put to death",
-      "model_id": "POD.T2.EXT_THOU_WHO_DIDST",
+      "model_id": "POD.T2.UMERSHCHVYI_PACHE",
       "governed_hymn_opening": "O Word of God, Who by preaching didst show forth..."
     },
     {
-      "index": 69,
+      "index": 68,
       "tone": 5,
       "locus": "p264",
       "leaf": "p264",
@@ -2123,12 +1964,12 @@
       "verbatim_1630_slavonic": "Ст҃ѣ́йшаѧ херꙋ́:",
       "verbatim_slavonic_witness": "Ст҃ѣ́йшаѧ херꙋ́:",
       "normalized_rubric": "*After the third stichology, Sessional Hymn, Tone 5, Podoben: \"More holy than the Cherubim\" (Ст҃ѣ́йшаѧ херꙋ́:). By Theodore:*[^710]",
-      "prescribed_model": "More holy than the Cherubim",
-      "model_id": "POD.T5.EXT_MORE_HOLY_THAN",
+      "prescribed_model": "Brighter than the Cherubim",
+      "model_id": "POD.T5.SVETLEISHAYA_KHERUVIM",
       "governed_hymn_opening": "We pray you, O twelvefold company of the Apostles, that..."
     },
     {
-      "index": 70,
+      "index": 69,
       "tone": 2,
       "locus": "p270",
       "leaf": "p270",
@@ -2138,11 +1979,11 @@
       "verbatim_slavonic_witness": "Просвѣти́телѧ на́ше",
       "normalized_rubric": "*Stichera, Tone 2, Podoben: \"Our Enlightener\" (Просвѣти́телѧ на́ше). By Joseph:*[^733]",
       "prescribed_model": "Our Enlightener",
-      "model_id": "POD.T2.EXT_OUR_ENLIGHTENER",
+      "model_id": "POD.T2.PROSVETITELYA_NASHEGO",
       "governed_hymn_opening": "*Sticheron 1:* Enlighten me, who am darkened by the deceits..."
     },
     {
-      "index": 71,
+      "index": 70,
       "tone": 2,
       "locus": "p270",
       "leaf": "p270",
@@ -2152,11 +1993,11 @@
       "verbatim_slavonic_witness": "Ѽ вели́кагѡ та́инства",
       "normalized_rubric": "*Another Sticheron, by Master Theodore, in the same Tone, Podoben: \"O the great mystery\" (Ѽ вели́кагѡ та́инства):*[^734]",
       "prescribed_model": "O the great mystery",
-      "model_id": "POD.T2.EXT_O_THE_GREAT",
+      "model_id": "POD.T2.O_VELIKAGO_TAINSTVA",
       "governed_hymn_opening": "O the power of Thy Cross! It has blossomed forth..."
     },
     {
-      "index": 72,
+      "index": 71,
       "tone": 4,
       "locus": "p274",
       "leaf": "p274",
@@ -2170,7 +2011,7 @@
       "governed_hymn_opening": "When she beheld Thee nailed upon the Cross, O Lord,..."
     },
     {
-      "index": 73,
+      "index": 72,
       "tone": 6,
       "locus": "p279",
       "leaf": "p279",
@@ -2179,12 +2020,12 @@
       "verbatim_1630_slavonic": "Оу҆пова́нїе",
       "verbatim_slavonic_witness": "Оу҆пова́нїе",
       "normalized_rubric": "*Sessional Hymn, Tone 6, Podoben: \"Hope of the hopeless\" (Оу҆пова́нїе):*[^761]",
-      "prescribed_model": "Hope of the hopeless",
-      "model_id": "POD.T6.EXT_HOPE_OF_THE",
+      "prescribed_model": "The hope of the world",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "The terrible day of Thy coming and Thine inexorable judgment..."
     },
     {
-      "index": 74,
+      "index": 73,
       "tone": 2,
       "locus": "p282",
       "leaf": "p282",
@@ -2193,12 +2034,12 @@
       "verbatim_1630_slavonic": "Бл҃гоѡ́бразный І҆ѡ́сифъ",
       "verbatim_slavonic_witness": "Бл҃гоѡ́бразный І҆ѡ́сифъ",
       "normalized_rubric": "*Tone 2, Podoben: \"Noble Joseph\" (Бл҃гоѡ́бразный І҆ѡ́сифъ):*",
-      "prescribed_model": "Noble Joseph",
-      "model_id": "POD.T2.EXT_NOBLE_JOSEPH",
+      "prescribed_model": "The noble Joseph",
+      "model_id": "POD.T2.BLAGOOBRAZNYI_IOSIF",
       "governed_hymn_opening": "By Thy sufferings grant dispassion unto all, O Lover of..."
     },
     {
-      "index": 75,
+      "index": 74,
       "tone": 2,
       "locus": "p283",
       "leaf": "p283",
@@ -2207,12 +2048,12 @@
       "verbatim_1630_slavonic": "Млⷭ҇рдїа сꙋ́щи и҆сто́чни",
       "verbatim_slavonic_witness": "Млⷭ҇рдїа сꙋ́щи и҆сто́чни",
       "normalized_rubric": "*Tone 2, Podoben: \"Since thou art a well-spring\" (Млⷭ҇рдїа сꙋ́щи и҆сто́чни):*",
-      "prescribed_model": "Since thou art a well-spring",
-      "model_id": "POD.T2.EXT_SINCE_THOU_ART",
+      "prescribed_model": "Being the wellspring of loving-kindness",
+      "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
       "governed_hymn_opening": "Being the fountain of purity, preserve us through fasting, O..."
     },
     {
-      "index": 76,
+      "index": 75,
       "tone": 8,
       "locus": "p287",
       "leaf": "p287",
@@ -2226,7 +2067,7 @@
       "governed_hymn_opening": "When she saw Thee crucified upon the Place of the..."
     },
     {
-      "index": 77,
+      "index": 76,
       "tone": 3,
       "locus": "p302",
       "leaf": "p302",
@@ -2240,7 +2081,7 @@
       "governed_hymn_opening": "*Troparion:* By the cause of faith through Orthodoxy, thou didst..."
     },
     {
-      "index": 78,
+      "index": 77,
       "tone": 8,
       "locus": "p306",
       "leaf": "p306",
@@ -2254,8 +2095,8 @@
       "governed_hymn_opening": "*Sessional Hymn:* Having received the divine armor, and having overthrown..."
     },
     {
-      "index": 79,
-      "tone": 8,
+      "index": 78,
+      "tone": 2,
       "locus": "p314",
       "leaf": "p314",
       "office": "On the First Saturday of the Fast",
@@ -2263,12 +2104,12 @@
       "verbatim_1630_slavonic": "Съ оу҆ченикѝ взы́демъ",
       "verbatim_slavonic_witness": "Съ оу҆ченикѝ взы́демъ",
       "normalized_rubric": "*Exapostilarion. Podoben: \"With the Disciples\" (Съ оу҆ченикѝ взы́демъ):*[^832]",
-      "prescribed_model": "With the Disciples",
-      "model_id": "POD.T8.EXT_WITH_THE_DISCIPLES",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "O holy crown-bearer, standing now with the Angels before the..."
     },
     {
-      "index": 80,
+      "index": 79,
       "tone": 1,
       "locus": "p315",
       "leaf": "p315",
@@ -2282,7 +2123,7 @@
       "governed_hymn_opening": "Having assembled in concord, O ye faithful, let us praise..."
     },
     {
-      "index": 81,
+      "index": 80,
       "tone": 1,
       "locus": "p318",
       "leaf": "p318",
@@ -2296,7 +2137,7 @@
       "governed_hymn_opening": "Now has the brightness of piety spread forth unto all,..."
     },
     {
-      "index": 82,
+      "index": 81,
       "tone": 2,
       "locus": "p319",
       "leaf": "p319",
@@ -2306,11 +2147,11 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳ",
       "normalized_rubric": "*On the Aposticha, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳ):*[^847]",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "Having escaped the corrupting ruin of the evil-minded, let us..."
     },
     {
-      "index": 83,
+      "index": 82,
       "tone": 6,
       "locus": "p320",
       "leaf": "p320",
@@ -2324,7 +2165,7 @@
       "governed_hymn_opening": "The Prophets, O Lord, inspired by Thy Spirit, foretold that..."
     },
     {
-      "index": 84,
+      "index": 83,
       "tone": 6,
       "locus": "p321",
       "leaf": "p321",
@@ -2338,7 +2179,7 @@
       "governed_hymn_opening": "Uncircumscribable in Thy divine nature, O Son, at the last,..."
     },
     {
-      "index": 85,
+      "index": 84,
       "tone": 6,
       "locus": "p321",
       "leaf": "p321",
@@ -2352,7 +2193,7 @@
       "governed_hymn_opening": "A most honorable adornment hath the Church of Christ received..."
     },
     {
-      "index": 86,
+      "index": 85,
       "tone": 1,
       "locus": "p324",
       "leaf": "p324",
@@ -2362,12 +2203,12 @@
       "verbatim_slavonic_witness": "Ли́къ А҆́гг҃лскїй",
       "normalized_rubric": "*Sessional Hymn: Tone 1, Podoben: \"The angelic choir\" (Ли́къ А҆́гг҃лскїй):*[^864]",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "Depicting Thy divine likeness upon the Icon, O Christ, we..."
     },
     {
-      "index": 87,
-      "tone": 8,
+      "index": 86,
+      "tone": 2,
       "locus": "p335",
       "leaf": "p335",
       "office": "First Sunday of the Holy Fast: The Sunday of Orthodoxy[^843]",
@@ -2375,12 +2216,12 @@
       "verbatim_1630_slavonic": "Съ Оу҆чени́ки вни́демъ",
       "verbatim_slavonic_witness": "Съ Оу҆чени́ки вни́демъ",
       "normalized_rubric": "*Exapostilarion: Resurrectional. And another. Podoben: \"With the disciples let us go up\" (Съ Оу҆чени́ки вни́демъ):*[^893]",
-      "prescribed_model": "With the disciples let us go up",
-      "model_id": "POD.T8.EXT_WITH_THE_DISCIPLES",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "Leap for joy, clap your hands, sing with rejoicing, crying:..."
     },
     {
-      "index": 88,
+      "index": 87,
       "tone": 4,
       "locus": "p335",
       "leaf": "p335",
@@ -2394,7 +2235,7 @@
       "governed_hymn_opening": "In Thee now rejoices the Church, O Lover of mankind,..."
     },
     {
-      "index": 89,
+      "index": 88,
       "tone": 4,
       "locus": "p366",
       "leaf": "p366",
@@ -2408,7 +2249,7 @@
       "governed_hymn_opening": "Grant me compunction, and estrangement from evils, and complete correction,..."
     },
     {
-      "index": 90,
+      "index": 89,
       "tone": 6,
       "locus": "p366",
       "leaf": "p366",
@@ -2422,7 +2263,7 @@
       "governed_hymn_opening": "Let us now brightly begin the second week of the..."
     },
     {
-      "index": 91,
+      "index": 90,
       "tone": 1,
       "locus": "p371",
       "leaf": "p371",
@@ -2436,7 +2277,7 @@
       "governed_hymn_opening": "*Sticheron 1:* O all-glorious Prophets, ye reproved kings, and opposed..."
     },
     {
-      "index": 92,
+      "index": 91,
       "tone": 4,
       "locus": "p372",
       "leaf": "p372",
@@ -2446,11 +2287,11 @@
       "verbatim_slavonic_witness": "Оудиви́ся Іѡ́сифъ",
       "normalized_rubric": "*After the 1st Stichologia, Sessional Hymn, Tone 4, Podoben: \"Joseph was amazed\" (Оудиви́ся Іѡ́сифъ):*[^1089]",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Slain in soul by the fruit of transgression, make me..."
     },
     {
-      "index": 93,
+      "index": 92,
       "tone": 6,
       "locus": "p373",
       "leaf": "p373",
@@ -2460,11 +2301,11 @@
       "verbatim_slavonic_witness": "Поми́луй на́съ, Го́споди, поми́луй",
       "normalized_rubric": "*After the 2nd Stichologia, Sessional Hymn, Tone 6, Podoben: \"Have mercy on us, O Lord, have mercy on us\" (Поми́луй на́съ, Го́споди, поми́луй):*[^1090]",
       "prescribed_model": "Have mercy on us, O Lord, have mercy on us",
-      "model_id": "POD.T6.EXT_HAVE_MERCY_ON",
+      "model_id": "POD.T6.POMILUI_NAS_GOSPODI",
       "governed_hymn_opening": "O Lord, direct us who keep the fast of the..."
     },
     {
-      "index": 94,
+      "index": 93,
       "tone": 8,
       "locus": "p379",
       "leaf": "p379",
@@ -2478,7 +2319,7 @@
       "governed_hymn_opening": "*Sticheron 1:* Unto whom hast thou likened thyself, O wretched,..."
     },
     {
-      "index": 95,
+      "index": 94,
       "tone": 8,
       "locus": "p380",
       "leaf": "p380",
@@ -2487,12 +2328,12 @@
       "verbatim_1630_slavonic": "Въ Е҆де́мѣ ра́й",
       "verbatim_slavonic_witness": "Въ Е҆де́мѣ ра́й",
       "normalized_rubric": "*Another Sticheron, by Sir Theodore, Same Tone [Tone 8], Podoben: \"In Eden of old\" (Въ Е҆де́мѣ ра́й):*[^1106]",
-      "prescribed_model": "In Eden of old",
-      "model_id": "POD.T8.EXT_IN_EDEN_OF",
+      "prescribed_model": "The Paradise in Eden",
+      "model_id": "POD.T8.V_EDEME_RAI",
       "governed_hymn_opening": "O God, Who hast brought us also now to accomplish..."
     },
     {
-      "index": 96,
+      "index": 95,
       "tone": 8,
       "locus": "p383",
       "leaf": "p383",
@@ -2502,11 +2343,11 @@
       "verbatim_slavonic_witness": "Въскр҃съ и҆з̾ мр҃твы",
       "normalized_rubric": "*After the 2nd Stichologia, Sessional Hymn, Tone 8, Podoben: \"Having risen from the dead\" (Въскр҃съ и҆з̾ мр҃твы):*[^1113]",
       "prescribed_model": "Having risen from the dead",
-      "model_id": "POD.T8.EXT_HAVING_RISEN_FROM",
+      "model_id": "POD.T8.VOSKRES_IZ_MERTVYKH",
       "governed_hymn_opening": "Restraining the passions with the bridle of undefiled fasting, [and..."
     },
     {
-      "index": 97,
+      "index": 96,
       "tone": 8,
       "locus": "p384",
       "leaf": "p384",
@@ -2515,12 +2356,12 @@
       "verbatim_1630_slavonic": "Па́стырскїй сопль",
       "verbatim_slavonic_witness": "Па́стырскїй сопль",
       "normalized_rubric": "*After the 3rd Stichologia, Sessional Hymn, Tone 8, Podoben: \"The shepherd's pipe\" (Па́стырскїй сопль):*[^1114]",
-      "prescribed_model": "The shepherd's pipe",
-      "model_id": "POD.T8.EXT_THE_SHEPHERDS_PIPE",
+      "prescribed_model": "The shepherds' pipes",
+      "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
       "governed_hymn_opening": "Setting forth the fast as a mystical table, He commands..."
     },
     {
-      "index": 98,
+      "index": 97,
       "tone": 1,
       "locus": "p390",
       "leaf": "p390",
@@ -2534,7 +2375,7 @@
       "governed_hymn_opening": "*Sticheron 1:* Having stretched out Thy most pure hands upon..."
     },
     {
-      "index": 99,
+      "index": 98,
       "tone": 3,
       "locus": "p391",
       "leaf": "p391",
@@ -2544,11 +2385,11 @@
       "verbatim_slavonic_witness": "До́блїи му́ченицы",
       "normalized_rubric": "*Another Sticheron, Tone 3, Podoben: \"O valiant martyrs\" (До́блїи му́ченицы):*[^1135]",
       "prescribed_model": "O valiant martyrs",
-      "model_id": "POD.T3.EXT_O_VALIANT_MARTYRS",
+      "model_id": "POD.T3.DOBLII_MUCHENITSY",
       "governed_hymn_opening": "The joyous time of the fast is come; therefore, having..."
     },
     {
-      "index": 100,
+      "index": 99,
       "tone": 3,
       "locus": "p393",
       "leaf": "p393",
@@ -2562,8 +2403,8 @@
       "governed_hymn_opening": "Beholding Him Who was born of thee hanging upon the..."
     },
     {
-      "index": 101,
-      "tone": 4,
+      "index": 100,
+      "tone": 1,
       "locus": "p394",
       "leaf": "p394",
       "office": "Wednesday of the Second Week of Great Lent",
@@ -2576,7 +2417,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Stretched out upon the Cross, O Christ, Thou..."
     },
     {
-      "index": 102,
+      "index": 101,
       "tone": 3,
       "locus": "p394",
       "leaf": "p394",
@@ -2590,7 +2431,7 @@
       "governed_hymn_opening": "*Sessional Hymn (twice):* Let us sound the trumpet with the..."
     },
     {
-      "index": 103,
+      "index": 102,
       "tone": 7,
       "locus": "p399",
       "leaf": "p399",
@@ -2604,7 +2445,7 @@
       "governed_hymn_opening": "When the all-immaculate one beheld Thee nailed of Thine own..."
     },
     {
-      "index": 104,
+      "index": 103,
       "tone": 3,
       "locus": "p401",
       "leaf": "p401",
@@ -2618,7 +2459,7 @@
       "governed_hymn_opening": "*Sticheron 1:* By the prayers of the divine Apostles, O..."
     },
     {
-      "index": 105,
+      "index": 104,
       "tone": 6,
       "locus": "p401",
       "leaf": "p401",
@@ -2632,7 +2473,7 @@
       "governed_hymn_opening": "*Sticheron 3:* Apostles of Christ, luminaries unto those on earth,..."
     },
     {
-      "index": 106,
+      "index": 105,
       "tone": 3,
       "locus": "p403",
       "leaf": "p403",
@@ -2646,7 +2487,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* The vine of Christ hath brought you forth..."
     },
     {
-      "index": 107,
+      "index": 106,
       "tone": 6,
       "locus": "p404",
       "leaf": "p404",
@@ -2655,12 +2496,12 @@
       "verbatim_1630_slavonic": "Го́споди престоя́ще",
       "verbatim_slavonic_witness": "Го́споди престоя́ще",
       "normalized_rubric": "*After the third stichology, Sessional Hymn, Tone 6, Podoben: \"O Lord, standing before\" (Го́споди престоя́ще):*[^1168]",
-      "prescribed_model": "O Lord, standing before",
-      "model_id": "POD.T6.EXT_O_LORD_STANDING",
+      "prescribed_model": "O Lord, standing at the tomb",
+      "model_id": "POD.T6.GOSPODI_NA_GROBE",
       "governed_hymn_opening": "*Sessional Hymn (twice):* O Lord, be Thou favorable unto us..."
     },
     {
-      "index": 108,
+      "index": 107,
       "tone": 4,
       "locus": "p410",
       "leaf": "p410",
@@ -2674,7 +2515,7 @@
       "governed_hymn_opening": "*Sticheron 1:* Pierced in the ribs, and hanged upon the..."
     },
     {
-      "index": 109,
+      "index": 108,
       "tone": 5,
       "locus": "p411",
       "leaf": "p411",
@@ -2684,11 +2525,11 @@
       "verbatim_slavonic_witness": "Го́споди при Мѡѷсе́и",
       "normalized_rubric": "*Another Sticheron, of Kyr Theodore, Tone 5, Podoben: \"O Lord, at the time of Moses\" (Го́споди при Мѡѷсе́и):*[^1181]",
       "prescribed_model": "O Lord, at the time of Moses",
-      "model_id": "POD.T5.EXT_O_LORD_AT",
+      "model_id": "POD.T5.GOSPODI_PRI_MOISEI",
       "governed_hymn_opening": "*Sticheron 3:* O Lord, we hymn Thy life-creating Cross: for..."
     },
     {
-      "index": 110,
+      "index": 109,
       "tone": 5,
       "locus": "p415",
       "leaf": "p415",
@@ -2702,7 +2543,7 @@
       "governed_hymn_opening": "The ewe-lamb, once beholding her Lamb hastening unto slaughter, eagerly..."
     },
     {
-      "index": 111,
+      "index": 110,
       "tone": 4,
       "locus": "p415",
       "leaf": "p415",
@@ -2716,7 +2557,7 @@
       "governed_hymn_opening": "*Sessional Hymn (twice):* Having become higher through fasting from creeping..."
     },
     {
-      "index": 112,
+      "index": 111,
       "tone": 5,
       "locus": "p416",
       "leaf": "p416",
@@ -2726,11 +2567,11 @@
       "verbatim_slavonic_witness": "Сїѧ́етъ дне́сь",
       "normalized_rubric": "*After the third stichology, Sessional Hymn, of Kyr Theodore, Tone 5, Podoben: \"Today shines forth\" (Сїѧ́етъ дне́сь):*[^1191]",
       "prescribed_model": "Today shines forth",
-      "model_id": "POD.T5.EXT_TODAY_SHINES_FORTH",
+      "model_id": "POD.T5.SIYAET_DNES",
       "governed_hymn_opening": "*Sessional Hymn (twice):* O Lord, the grace of Thy Cross..."
     },
     {
-      "index": 113,
+      "index": 112,
       "tone": 5,
       "locus": "p416",
       "leaf": "p416",
@@ -2744,7 +2585,7 @@
       "governed_hymn_opening": "When Thy Mother, who bore Thee without pain, beheld Thee..."
     },
     {
-      "index": 114,
+      "index": 113,
       "tone": 2,
       "locus": "p434",
       "leaf": "p434",
@@ -2754,11 +2595,11 @@
       "verbatim_slavonic_witness": "Коими похвалными пѣсньми",
       "normalized_rubric": "*Tone 2, Podoben: \"With what crowns of praise\" (Коими похвалными пѣсньми):*[^1222]",
       "prescribed_model": "With what crowns of praise",
-      "model_id": "POD.T2.EXT_WITH_WHAT_CROWNS",
+      "model_id": "POD.T2.KIIMI_POKHVALNYMI",
       "governed_hymn_opening": "*Sticheron:* With what songs of laudation shall we hymn the..."
     },
     {
-      "index": 115,
+      "index": 114,
       "tone": 4,
       "locus": "p438",
       "leaf": "p438",
@@ -2772,7 +2613,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Thou didst burn up the deceit of the..."
     },
     {
-      "index": 116,
+      "index": 115,
       "tone": 8,
       "locus": "p442",
       "leaf": "p442",
@@ -2782,11 +2623,11 @@
       "verbatim_slavonic_witness": "Взбра́нной",
       "normalized_rubric": "*To the Saint, Kontakion, Tone 8, Podoben: \"To thee, the Champion Leader\" (Взбра́нной):* As the sacred and divine instrument of wisdom, and the harmonious, luminous trumpet of theology, we praise thee, O Gregory, theologian. But as a mind standing before the First Mind, direct our mind unto Him, that we may cry: Rejoice, O preacher of grace!",
       "prescribed_model": "To thee, the Champion Leader",
-      "model_id": "POD.T8.EXT_TO_THEE_THE",
+      "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
       "governed_hymn_opening": "Rejoice, through whom darkness was hidden!"
     },
     {
-      "index": 117,
+      "index": 116,
       "tone": 8,
       "locus": "p442",
       "leaf": "p442",
@@ -2795,12 +2636,12 @@
       "verbatim_1630_slavonic": "А҆́гг҃лъ предста́тель",
       "verbatim_slavonic_witness": "А҆́гг҃лъ предста́тель",
       "normalized_rubric": "*Ikos, Tone 8, Podoben: \"An Angel of the First Rank\" (А҆́гг҃лъ предста́тель):* An Angel didst thou appear upon earth, proclaiming ineffable divine things unto men; for uttering the voices of the bodiless while being from among mortals and clothed in flesh, thou didst amaze us and persuade us to cry out unto thee, O speaker of God, these things:",
-      "prescribed_model": "An Angel of the First Rank",
-      "model_id": "POD.T8.EXT_AN_ANGEL_OF",
+      "prescribed_model": "An Angel of the first rank",
+      "model_id": "POD.T8.ANGEL_PREDSTATEL",
       "governed_hymn_opening": "Rejoice, through whom darkness was hidden!"
     },
     {
-      "index": 118,
+      "index": 117,
       "tone": 2,
       "locus": "p453",
       "leaf": "p453",
@@ -2809,13 +2650,13 @@
       "verbatim_1630_slavonic": "Оу҆чн҃кѡ́мъ",
       "verbatim_slavonic_witness": "Оу҆чн҃кѡ́мъ",
       "normalized_rubric": "*Exapostilarion of the Resurrection. Glory to the Saint, Tone 2, Podoben: \"Let us assemble with the disciples\" (Оу҆чн҃кѡ́мъ):* Rejoice, boast of the Fathers; rejoice, mouth of the Theologians, habitation of hesychia,[^1257] house of wisdom, listener unto the highest things, abyss of the words of the Word, instrument of action, auditor of the vision of God, healer of human sicknesses; rejoice, chiefest dwelling of the Spirit, and Father of the dead and the living! *Both now: Theotokion: Sovereign Lady of all:*[^1258]",
-      "prescribed_model": "Let us assemble with the disciples",
-      "model_id": "POD.T2.EXT_LET_US_ASSEMBLE",
+      "prescribed_model": "While the disciples looked on",
+      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
       "governed_hymn_opening": "*Sticheron 1:* Having passed a blessed life in the world,..."
     },
     {
-      "index": 119,
-      "tone": 4,
+      "index": 118,
+      "tone": 1,
       "locus": "p453",
       "leaf": "p453",
       "office": "Second Sunday of Great Lent",
@@ -2828,7 +2669,7 @@
       "governed_hymn_opening": "*Sticheron 1:* Having passed a blessed life in the world,..."
     },
     {
-      "index": 120,
+      "index": 119,
       "tone": 8,
       "locus": "p454",
       "leaf": "p454",
@@ -2838,11 +2679,11 @@
       "verbatim_slavonic_witness": "Неисче́тенъ",
       "normalized_rubric": "*By Kyr Joseph, Tone 8, Podoben: \"Innumerable\" (Неисче́тенъ):*[^1262]",
       "prescribed_model": "Innumerable",
-      "model_id": "POD.T8.EXT_INNUMERABLE",
+      "model_id": "POD.T8.NEISCHETEN",
       "governed_hymn_opening": "*Sticheron 1:* Having sinned innumerably against Thee, I await innumerable..."
     },
     {
-      "index": 121,
+      "index": 120,
       "tone": 8,
       "locus": "p454",
       "leaf": "p454",
@@ -2856,7 +2697,7 @@
       "governed_hymn_opening": "*Sticheron 3:* Having begun the third week of the Fast,..."
     },
     {
-      "index": 122,
+      "index": 121,
       "tone": 8,
       "locus": "p455",
       "leaf": "p455",
@@ -2870,7 +2711,7 @@
       "governed_hymn_opening": "With the fire of abstinence, let us burn up all..."
     },
     {
-      "index": 123,
+      "index": 122,
       "tone": 8,
       "locus": "p456",
       "leaf": "p456",
@@ -2884,7 +2725,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* O holy and precious Trinity, preserve whole and..."
     },
     {
-      "index": 124,
+      "index": 123,
       "tone": 1,
       "locus": "p462",
       "leaf": "p462",
@@ -2898,7 +2739,7 @@
       "governed_hymn_opening": "Let us love the Fast, O souls, withering away the..."
     },
     {
-      "index": 125,
+      "index": 124,
       "tone": 3,
       "locus": "p463",
       "leaf": "p463",
@@ -2908,11 +2749,11 @@
       "verbatim_slavonic_witness": "Пріидите вси",
       "normalized_rubric": "*Tone 3, Podoben: \"Come, all ye\" (Пріидите вси):*[^1276]",
       "prescribed_model": "Come, all ye",
-      "model_id": "POD.T3.EXT_COME_ALL_YE",
+      "model_id": "POD.T3.PRIIDITE_VSI",
       "governed_hymn_opening": "Come, all ye, embracing honorable abstinence, let us make proclamation..."
     },
     {
-      "index": 126,
+      "index": 125,
       "tone": 1,
       "locus": "p466",
       "leaf": "p466",
@@ -2926,7 +2767,7 @@
       "governed_hymn_opening": "By fasting and supplications let us cleanse ourselves, and by..."
     },
     {
-      "index": 127,
+      "index": 126,
       "tone": 3,
       "locus": "p467",
       "leaf": "p467",
@@ -2936,11 +2777,11 @@
       "verbatim_slavonic_witness": "Да веселя́тся",
       "normalized_rubric": "*Tone 3, Podoben: \"Let the heavens rejoice\" (Да веселя́тся):*[^1280]",
       "prescribed_model": "Let the heavens rejoice",
-      "model_id": "POD.T3.EXT_LET_THE_HEAVENS",
+      "model_id": "POD.T3.DA_VESELYATSYA",
       "governed_hymn_opening": "Rejoicing in the Fast, delighting in hymns, and surrounding all..."
     },
     {
-      "index": 128,
+      "index": 127,
       "tone": 3,
       "locus": "p474",
       "leaf": "p474",
@@ -2954,7 +2795,7 @@
       "governed_hymn_opening": "O Lord, Who by the Cross didst slay the deceitful..."
     },
     {
-      "index": 129,
+      "index": 128,
       "tone": 2,
       "locus": "p474",
       "leaf": "p474",
@@ -2964,11 +2805,11 @@
       "verbatim_slavonic_witness": "Да распнется",
       "normalized_rubric": "*Tone 2, Podoben: \"Let Him be crucified\" (Да распнется):*[^1291]",
       "prescribed_model": "Let Him be crucified",
-      "model_id": "POD.T2.EXT_LET_HIM_BE",
+      "model_id": "POD.T2.DA_RASPNETSYA",
       "governed_hymn_opening": "Having enlightened our souls by fasting, O Lord, may we..."
     },
     {
-      "index": 130,
+      "index": 129,
       "tone": 2,
       "locus": "p477",
       "leaf": "p477",
@@ -2982,7 +2823,7 @@
       "governed_hymn_opening": "When the lawless people hanged Thee upon the Tree, O..."
     },
     {
-      "index": 131,
+      "index": 130,
       "tone": 3,
       "locus": "p477",
       "leaf": "p477",
@@ -2996,7 +2837,7 @@
       "governed_hymn_opening": "By the Tree Thou hast quenched the flame of transgression,..."
     },
     {
-      "index": 132,
+      "index": 131,
       "tone": 2,
       "locus": "p478",
       "leaf": "p478",
@@ -3006,11 +2847,11 @@
       "verbatim_slavonic_witness": "Воскресъ от гроба",
       "normalized_rubric": "*After the 3rd Stichology: Sessional Hymn, Tone 2, Podoben: \"Having risen from the tomb\" (Воскресъ от гроба):*[^1298]",
       "prescribed_model": "Having risen from the tomb",
-      "model_id": "POD.T2.EXT_HAVING_RISEN_FROM",
+      "model_id": "POD.T2.VOSKRES_OT_GROBA",
       "governed_hymn_opening": "Passing through the radiant feast of the Fast, we cry..."
     },
     {
-      "index": 133,
+      "index": 132,
       "tone": 2,
       "locus": "p478",
       "leaf": "p478",
@@ -3024,7 +2865,7 @@
       "governed_hymn_opening": "The Virgin and Thy Mother, O Christ, beholding Thee stretched..."
     },
     {
-      "index": 134,
+      "index": 133,
       "tone": 6,
       "locus": "p484",
       "leaf": "p484",
@@ -3038,7 +2879,7 @@
       "governed_hymn_opening": "Ye were shown forth as rays of the noetic Sun,..."
     },
     {
-      "index": 135,
+      "index": 134,
       "tone": 6,
       "locus": "p485",
       "leaf": "p485",
@@ -3047,12 +2888,12 @@
       "verbatim_1630_slavonic": "Ѡдесную Спаса",
       "verbatim_slavonic_witness": "Ѡдесную Спаса",
       "normalized_rubric": "*Tone 6, Podoben: \"On the right hand of the Savior\" (Ѡдесную Спаса):*[^1306]",
-      "prescribed_model": "On the right hand of the Savior",
-      "model_id": "POD.T6.EXT_ON_THE_RIGHT",
+      "prescribed_model": "At the right hand of the Savior",
+      "model_id": "POD.T6.ODESNUYU_SPASA",
       "governed_hymn_opening": "Apostles of the Savior, luminaries of the universe, and benefactors..."
     },
     {
-      "index": 136,
+      "index": 135,
       "tone": 6,
       "locus": "p488",
       "leaf": "p488",
@@ -3066,7 +2907,7 @@
       "governed_hymn_opening": "Undeluded luminaries of the world, disciples of the Savior enlighten..."
     },
     {
-      "index": 137,
+      "index": 136,
       "tone": 6,
       "locus": "p489",
       "leaf": "p489",
@@ -3080,7 +2921,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Most radiant luminaries, godly Apostles: enlighten your singers,..."
     },
     {
-      "index": 138,
+      "index": 137,
       "tone": 5,
       "locus": "p495",
       "leaf": "p495",
@@ -3094,7 +2935,7 @@
       "governed_hymn_opening": "O Savior, true Sweetness, Who of old didst sweeten the..."
     },
     {
-      "index": 139,
+      "index": 138,
       "tone": 1,
       "locus": "p496",
       "leaf": "p496",
@@ -3103,12 +2944,12 @@
       "verbatim_1630_slavonic": "Ѡ́блакъ тя",
       "verbatim_slavonic_witness": "Ѡ́блакъ тя",
       "normalized_rubric": "*Another Sticheron, of Kyr Theodore. Tone 1, Podoben: \"A cloud of light\" (Ѡ́блакъ тя):*[^1321]",
-      "prescribed_model": "A cloud of light",
-      "model_id": "POD.T1.EXT_A_CLOUD_OF",
+      "prescribed_model": "Thee, the cloud of light",
+      "model_id": "POD.T1.OBLAK_TYA_SVETA",
       "governed_hymn_opening": "Having traversed the third week of the precious fasts, O..."
     },
     {
-      "index": 140,
+      "index": 139,
       "tone": 6,
       "locus": "p500",
       "leaf": "p500",
@@ -3122,7 +2963,7 @@
       "governed_hymn_opening": "Seeing Thee crucified, O Christ, she who bare Thee cried..."
     },
     {
-      "index": 141,
+      "index": 140,
       "tone": 5,
       "locus": "p501",
       "leaf": "p501",
@@ -3136,8 +2977,8 @@
       "governed_hymn_opening": "We who died of old through the eating from the..."
     },
     {
-      "index": 142,
-      "tone": 4,
+      "index": 141,
+      "tone": 1,
       "locus": "p501",
       "leaf": "p501",
       "office": "ON FRIDAY OF THE THIRD WEEK OF THE HOLY FAST",
@@ -3150,7 +2991,7 @@
       "governed_hymn_opening": "Having cleansed our flesh through abstinence, and having enlightened our..."
     },
     {
-      "index": 143,
+      "index": 142,
       "tone": 6,
       "locus": "p506",
       "leaf": "p506",
@@ -3164,7 +3005,7 @@
       "governed_hymn_opening": "When the all-immaculate Virgin beheld Thee suspended upon the Cross,..."
     },
     {
-      "index": 144,
+      "index": 143,
       "tone": 6,
       "locus": "p518",
       "leaf": "p518",
@@ -3178,7 +3019,7 @@
       "governed_hymn_opening": "*Sticheron:* Now the angelic hosts stand round the honorable Tree,..."
     },
     {
-      "index": 145,
+      "index": 144,
       "tone": 2,
       "locus": "p519",
       "leaf": "p519",
@@ -3188,11 +3029,11 @@
       "verbatim_slavonic_witness": "До́ме Еѵфра́",
       "normalized_rubric": "*At the Aposticha: Stichera. Tone 2, Podoben: \"O House of Ephratha\" (До́ме Еѵфра́):*[^1369]",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Sticheron:* Having been released from the bonds of ancient condemnation..."
     },
     {
-      "index": 146,
+      "index": 145,
       "tone": 5,
       "locus": "p520",
       "leaf": "p520",
@@ -3206,8 +3047,8 @@
       "governed_hymn_opening": "*Sticheron:* Rejoice, O life-bearing Cross, fair Paradise of the Church,..."
     },
     {
-      "index": 147,
-      "tone": 1,
+      "index": 146,
+      "tone": 4,
       "locus": "p523",
       "leaf": "p523",
       "office": "THE THIRD SUNDAY OF THE HOLY FAST: OF THE ADORATION OF THE PRECIOUS CROSS",
@@ -3215,12 +3056,12 @@
       "verbatim_1630_slavonic": "Ꙗ҆́кѡ до́блѧ",
       "verbatim_slavonic_witness": "Ꙗ҆́кѡ до́блѧ",
       "normalized_rubric": "*At the Litiya: Stichera of the Feast: idiomela, 3, Tone 1; and Stichera of the Cross, 3, Tone 4, Podoben: \"As noble among Martyrs\" (Ꙗ҆́кѡ до́блѧ) (written at the Praises); Glory: Tone 2: \"Gabriel announces the glad tidings\"; Now and ever: of the Cross, Tone 5: \"All creation, seeing Thee.\" At the Aposticha: Resurrectional, which are alphabetical; Glory: of the Cross: \"O Lord, Who didst help\"; Now and ever: of the Feast: \"Today is the joy of the Annunciation.\" At the Blessing of the Loaves: Troparion of the Feast, twice; and of the Cross, once. Reading from the Apostolic Epistles, and the other readings of the Feast.*",
-      "prescribed_model": "As noble among Martyrs",
-      "model_id": "POD.T1.EXT_AS_NOBLE_AMONG",
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "*At Matins. At \"God is the Lord\": Troparion: Resurrectional, twice;..."
     },
     {
-      "index": 148,
+      "index": 147,
       "tone": 1,
       "locus": "p524",
       "leaf": "p524",
@@ -3229,12 +3070,12 @@
       "verbatim_1630_slavonic": "Нб҃нымъ чи́нѡмъ",
       "verbatim_slavonic_witness": "Нб҃нымъ чи́нѡмъ",
       "normalized_rubric": "*The Blameless (Kathisma 17). Hypakoe of the Tone, and a reading from the Gospel. Polyeleos, and the Sessional Hymns of the Feast all once; Glory, and now and ever: of the Feast, and reading 1. Gradual Antiphons of the Tone. Prokeimenon, and Gospel of the Feast. \"Having beheld the Resurrection of Christ.\" Psalm 50. Sticheron of the Feast. Canon: Resurrectional on 4; and of the Cross on 4; and of the Feast on 6. But if the Canon of the Cross has a Resurrectional Troparion in every Ode, then the Resurrectional Canon of the Tone is omitted; and the Heirmos of the Canon of the Cross is sung twice, and the Resurrectional Troparion twice that is in the Canon of the Cross, and the remaining Troparia of the Cross on 4, and of the Feast on 6. Katavasia of the Feast: Heirmos: \"I shall open my mouth,\" both choirs together. After Ode 3: Kontakion of the Cross, and Ikos, and Sessional Hymn of the Cross; Glory, and now and ever: of the Feast; Reading of the Feast. After Ode 6: Kontakion of the Feast, and Ikos, and the Prologue. At Ode 9: we sing: \"More honorable than the Cherubim.\" Exapostilarion: Resurrectional; Glory: of the Cross; Now and ever: of the Feast. At the Praises: Stichera: Resurrectional, 4; and of the Feast, 5, Tone 1, Podoben: \"Joy of the celestial ranks\" (Нб҃нымъ чи́нѡмъ); and idiomela, Tone 2: \"The mystery hidden from the ages,\" with their verses: Verse 1: \"Proclaim from day to day\"; Verse 2: \"Sing unto the Lord a new song.\" Then the verse: \"Arise, O Lord my God\" (of David); and we sing the idiomelon Sticheron of the day; Glory: the same; Now and ever: \"Most blessed art thou.\" Great Doxology. And the service of the Veneration of the Cross as customary, as shall be told in course. And after the prayers of the Cross: Resurrectional Prokeimenon of the Tone, and Resurrection Gospel. And we chant the Litanies: \"Let us all say,\" and \"Let us complete our prayer unto the Lord,\" and the Dismissal. Procession into the Narthex: Glory, and now and ever: Gospel Sticheron; Studite Catechesis. First Hour. At the First Hour: Troparion: Resurrectional; Glory: of the Cross; Now and ever: Theotokion of the Hours. After \"Our Father\": Kontakion of the Cross. And complete Dismissal.*",
-      "prescribed_model": "Joy of the celestial ranks",
-      "model_id": "POD.T1.EXT_JOY_OF_THE",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "*And at the second hour of the day, we go..."
     },
     {
-      "index": 149,
+      "index": 148,
       "tone": 8,
       "locus": "p525",
       "leaf": "p525",
@@ -3248,8 +3089,8 @@
       "governed_hymn_opening": "*Of old in Paradise the enemy stripped us by the..."
     },
     {
-      "index": 150,
-      "tone": 3,
+      "index": 149,
+      "tone": 2,
       "locus": "p535",
       "leaf": "p535",
       "office": "THE THIRD SUNDAY OF THE HOLY FAST: OF THE ADORATION OF THE PRECIOUS CROSS",
@@ -3258,11 +3099,11 @@
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Glory: of the Cross. Tone 3, Podoben: \"Having adorned heaven with stars\" (Не́бо ѕвѣзда́ми):*",
       "prescribed_model": "Having adorned heaven with stars",
-      "model_id": "POD.T3.EXT_HAVING_ADORNED_HEAVEN",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "Beholding the Precious Cross of Christ set forth today, let..."
     },
     {
-      "index": 151,
+      "index": 150,
       "tone": 4,
       "locus": "p535",
       "leaf": "p535",
@@ -3276,8 +3117,8 @@
       "governed_hymn_opening": "With voices let us shout aloud, in songs let us..."
     },
     {
-      "index": 152,
-      "tone": 2,
+      "index": 151,
+      "tone": 8,
       "locus": "p539",
       "leaf": "p539",
       "office": "On the Same Third Sunday of the Holy Fast, at Vespers",
@@ -3290,7 +3131,7 @@
       "governed_hymn_opening": "O Lord, Who didst willingly stretch forth Thy hands upon..."
     },
     {
-      "index": 153,
+      "index": 152,
       "tone": 3,
       "locus": "p539",
       "leaf": "p539",
@@ -3299,12 +3140,12 @@
       "verbatim_1630_slavonic": "Ве́лїе чꙋ́до",
       "verbatim_slavonic_witness": "Ве́лїе чꙋ́до",
       "normalized_rubric": "*Another Sticheron. Tone 3. By Kyr Theodore, Podoben: \"A great wonder\" (Ве́лїе чꙋ́до):*",
-      "prescribed_model": "Great is the power of Thy martyrs",
-      "model_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
+      "prescribed_model": "A great wonder",
+      "model_id": "POD.T3.VELIE_CHUDO",
       "governed_hymn_opening": "A great wonder is the Tree seen to be, whereon..."
     },
     {
-      "index": 154,
+      "index": 153,
       "tone": 8,
       "locus": "p541",
       "leaf": "p541",
@@ -3313,12 +3154,12 @@
       "verbatim_1630_slavonic": "Воскре́слъ є҆сѝ",
       "verbatim_slavonic_witness": "Воскре́слъ є҆сѝ",
       "normalized_rubric": "*At Matins, after the Six Psalms, Alleluia in the Tone of the Oktoechos; then the Trinity Hymns. After the 1st Kathisma, Sessional Hymns in the Oktoechos. After the 2nd Kathisma, Sessional Hymn, Tone 8. By Kyr Joseph. Podoben: \"Thou art risen from the tomb\" (Воскре́слъ є҆сѝ):*[^1424]",
-      "prescribed_model": "Thou art risen from the tomb",
-      "model_id": "POD.T8.EXT_THOU_ART_RISEN",
+      "prescribed_model": "Having risen from the dead",
+      "model_id": "POD.T8.VOSKRES_IZ_MERTVYKH",
       "governed_hymn_opening": "*Sessional Hymn:* Let us the faithful bow down in worship..."
     },
     {
-      "index": 155,
+      "index": 154,
       "tone": 3,
       "locus": "p541",
       "leaf": "p541",
@@ -3332,7 +3173,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Having reached the midpoint of abstinence today, and..."
     },
     {
-      "index": 156,
+      "index": 155,
       "tone": 8,
       "locus": "p548",
       "leaf": "p548",
@@ -3346,7 +3187,7 @@
       "governed_hymn_opening": "*Sticheron:* Passing today through the middle days of abstinence, by..."
     },
     {
-      "index": 157,
+      "index": 156,
       "tone": 8,
       "locus": "p548",
       "leaf": "p548",
@@ -3356,11 +3197,11 @@
       "verbatim_slavonic_witness": "Бг҃оро́дицꙋ",
       "normalized_rubric": "*Another Sticheron, Tone 8, Podoben: \"The Mother of God\" (Бг҃оро́дицꙋ):*[^1446]",
       "prescribed_model": "The Mother of God",
-      "model_id": "POD.T8.EXT_THE_MOTHER_OF",
+      "model_id": "POD.T8.BOGORODITSU",
       "governed_hymn_opening": "*Sticheron:* Now bowing down in worship before the Cross, let..."
     },
     {
-      "index": 158,
+      "index": 157,
       "tone": 8,
       "locus": "p552",
       "leaf": "p552",
@@ -3369,12 +3210,12 @@
       "verbatim_1630_slavonic": "Непоколѣби́мое ᲂу҆тверже́нїе",
       "verbatim_slavonic_witness": "Непоколѣби́мое ᲂу҆тверже́нїе",
       "normalized_rubric": "*At Matins, Trinity Hymns in the Tone of the Oktoechos. After the 1st Kathisma, Sessional Hymns in the Oktoechos. After the 2nd Kathisma, Sessional Hymn, Tone 8, Podoben: \"The unshakable confirmation\" (Непоколѣби́мое ᲂу҆тверже́нїе):*[^1451]",
-      "prescribed_model": "The unshakable confirmation",
-      "model_id": "POD.T8.EXT_THE_UNSHAKABLE_CONFIRMATION",
+      "prescribed_model": "An unshakable foundation",
+      "model_id": "POD.T8.NEPOKOLEBIMOE_UTVERZHDENIE",
       "governed_hymn_opening": "*Sessional Hymn:* Having enlightened our souls by abstinence, let us..."
     },
     {
-      "index": 159,
+      "index": 158,
       "tone": 8,
       "locus": "p552",
       "leaf": "p552",
@@ -3388,7 +3229,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Even as the life of creation, the world..."
     },
     {
-      "index": 160,
+      "index": 159,
       "tone": 6,
       "locus": "p559",
       "leaf": "p559",
@@ -3402,8 +3243,8 @@
       "governed_hymn_opening": "*Sticheron:* In the midst of the earth Thou didst endure..."
     },
     {
-      "index": 161,
-      "tone": 4,
+      "index": 160,
+      "tone": 1,
       "locus": "p559",
       "leaf": "p559",
       "office": "On the Same Tuesday Evening, at \"Lord, I Have Cried\"",
@@ -3412,11 +3253,11 @@
       "verbatim_slavonic_witness": "Дре́вле Мѡѷсе́й",
       "normalized_rubric": "*Other Stichera, Tone 4, Podoben: \"Of old Moses\" (Дре́вле Мѡѷсе́й):*[^1472]",
       "prescribed_model": "Of old Moses",
-      "model_id": "POD.T4.EXT_OF_OLD_MOSES",
+      "model_id": "POD.T1.DREVLE_MOISEI",
       "governed_hymn_opening": "*Sticheron:* Beholding today before our eyes the great Cross lying..."
     },
     {
-      "index": 162,
+      "index": 161,
       "tone": 4,
       "locus": "p560",
       "leaf": "p560",
@@ -3430,7 +3271,7 @@
       "governed_hymn_opening": "*Sticheron:* Come, let us bow down in worship before the..."
     },
     {
-      "index": 163,
+      "index": 162,
       "tone": 6,
       "locus": "p563",
       "leaf": "p563",
@@ -3440,11 +3281,11 @@
       "verbatim_slavonic_witness": "Оу҆пова́нїе мі́рꙋ",
       "normalized_rubric": "*At Matins, the Trinity Hymns. After the first Stichology, Sessional Hymn from the Octoechos. After the second Stichology, Sessional Hymn by Kyr Joseph, Tone 6, Podoben: \"The hope of the world\" (Оу҆пова́нїе мі́рꙋ):*[^1484]",
       "prescribed_model": "The hope of the world",
-      "model_id": "POD.T6.EXT_THE_HOPE_OF",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "*Sessional Hymn:* Shining forth with the time of abstinence, the..."
     },
     {
-      "index": 164,
+      "index": 163,
       "tone": 1,
       "locus": "p564",
       "leaf": "p564",
@@ -3458,8 +3299,8 @@
       "governed_hymn_opening": "*Sessional Hymn:* Having been enlightened by virtues, let us draw..."
     },
     {
-      "index": 165,
-      "tone": 1,
+      "index": 164,
+      "tone": 2,
       "locus": "p574",
       "leaf": "p574",
       "office": "On Wednesday of the Fourth Week of the Holy Fast",
@@ -3467,12 +3308,12 @@
       "verbatim_1630_slavonic": "Дх҃омъ",
       "verbatim_slavonic_witness": "Дх҃омъ",
       "normalized_rubric": "*Exapostilarion of the Tone, and the present hymn. Podoben: \"In the Spirit\" (Дх҃омъ):*[^1520]",
-      "prescribed_model": "In the Spirit",
-      "model_id": "POD.T1.EXT_IN_THE_SPIRIT",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "*Exapostilarion:* At the mid-point of the Fast, the All-honorable Tree..."
     },
     {
-      "index": 166,
+      "index": 165,
       "tone": 4,
       "locus": "p587",
       "leaf": "p587",
@@ -3486,7 +3327,7 @@
       "governed_hymn_opening": "*Sticheron:* Having been vouchsafed, O ye faithful, to kiss Thine..."
     },
     {
-      "index": 167,
+      "index": 166,
       "tone": 4,
       "locus": "p587",
       "leaf": "p587",
@@ -3495,12 +3336,12 @@
       "verbatim_1630_slavonic": "Раꙁꙋ́мнаѧ",
       "verbatim_slavonic_witness": "Раꙁꙋ́мнаѧ",
       "normalized_rubric": "*Tone 4, Another Sticheron by Kyr Theodore, Podoben: \"The spiritual diamond\" (Раꙁꙋ́мнаѧ):*[^1570]",
-      "prescribed_model": "The spiritual diamond",
-      "model_id": "POD.T4.EXT_THE_SPIRITUAL_DIAMOND",
+      "prescribed_model": "Of the spiritual adamant",
+      "model_id": "POD.T4.UMNAGO_ADAMANTA",
       "governed_hymn_opening": "*Sticheron:* Having been vouchsafed joyfully to behold and to bow..."
     },
     {
-      "index": 168,
+      "index": 167,
       "tone": 6,
       "locus": "p590",
       "leaf": "p590",
@@ -3514,7 +3355,7 @@
       "governed_hymn_opening": "*Cross-Theotokion:* When the All-immaculate one beheld Thee hanging upon the..."
     },
     {
-      "index": 169,
+      "index": 168,
       "tone": 4,
       "locus": "p590",
       "leaf": "p590",
@@ -3528,7 +3369,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Sanctifying the season of abstinence, the all-honorable Cross..."
     },
     {
-      "index": 170,
+      "index": 169,
       "tone": 4,
       "locus": "p591",
       "leaf": "p591",
@@ -3542,7 +3383,7 @@
       "governed_hymn_opening": "*Sessional Hymn:* Beholding Thy precious Cross today as the light..."
     },
     {
-      "index": 171,
+      "index": 170,
       "tone": 8,
       "locus": "p614",
       "leaf": "p614",
@@ -3556,21 +3397,21 @@
       "governed_hymn_opening": "*Sticheron 1:* O venerable Father John, thou didst truly bear..."
     },
     {
-      "index": 172,
-      "tone": 4,
+      "index": 171,
+      "tone": 8,
       "locus": "p617",
       "leaf": "p617",
       "office": "THE FOURTH SUNDAY OF THE HOLY FAST",
       "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "Зва́ный свы́шше",
-      "verbatim_slavonic_witness": "Зва́ный свы́шше",
+      "verbatim_1630_slavonic": "Ѡ҆ пресла́вное",
+      "verbatim_slavonic_witness": "Ѡ҆ пресла́вное",
       "normalized_rubric": "*On Saturday evening, at Small Vespers: At \"Lord, I have cried\": Stichera of the feast, on 4, Tone 4, Podoben: \"Being called from on high\" (Зва́ный свы́шше):[^1669] Sticheron 1: \"Having mercy on creation\"; twice. Sticheron 2: \"A strange thing it is\"; Sticheron 3: \"In Nazareth now.\" Glory, both now: Tone 4: \"In the sixth month.\" At the Aposticha: stichera of the feast, Tone 2, Podoben: \"O most marvelous wonder\" (Ѡ҆ пресла́вное): Sticheron 1: \"The Prince of the heavenly powers\"; verse or refrain: \"Proclaim the good tidings from day to day of the salvation of God\" [Ps. 95:2 LXX]. Sticheron 2: \"What is this fiery vision of thine?\"; Refrain 2: \"Sing unto the Lord a new song\" [Ps. 95:1 LXX]. Sticheron 3: \"The Holy Spirit of God.\" Glory, both now: Tone 4: \"In the sixth month.\" After the Trisagion: Troparion of the feast, Tone 4: \"Today is the fountainhead of our salvation.\" Little Litany, and Dismissal.*",
-      "prescribed_model": "Being called from on high",
-      "model_id": "POD.T4.ZVANNYI_SVYSHE",
+      "prescribed_model": "O most marvelous wonder",
+      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "governed_hymn_opening": "*At Great Vespers: After the Evening Psalm [Psalm 103]: \"Blessed..."
     },
     {
-      "index": 173,
+      "index": 172,
       "tone": 5,
       "locus": "p621",
       "leaf": "p621",
@@ -3580,11 +3421,11 @@
       "verbatim_slavonic_witness": "Стра́нное",
       "normalized_rubric": "*Sessional Hymn [of the Cross], Tone 5, Podoben: \"Strange wonder\" (Стра́нное):*[^1680]",
       "prescribed_model": "Strange wonder",
-      "model_id": "POD.T5.EXT_STRANGE_WONDER",
+      "model_id": "POD.T5.STRANNOE",
       "governed_hymn_opening": "Holding Thy most holy Cross, O our Savior, as a..."
     },
     {
-      "index": 174,
+      "index": 173,
       "tone": 4,
       "locus": "p621",
       "leaf": "p621",
@@ -3598,7 +3439,7 @@
       "governed_hymn_opening": "Having shone forth with virtues, holding them fixed toward heaven,..."
     },
     {
-      "index": 175,
+      "index": 174,
       "tone": 4,
       "locus": "p621",
       "leaf": "p621",
@@ -3612,7 +3453,7 @@
       "governed_hymn_opening": "He Who sits upon the Cherubic throne and abides in..."
     },
     {
-      "index": 176,
+      "index": 175,
       "tone": 4,
       "locus": "p624",
       "leaf": "p624",
@@ -3626,7 +3467,7 @@
       "governed_hymn_opening": "Upon the height of abstinence hath the Lord truly placed..."
     },
     {
-      "index": 177,
+      "index": 176,
       "tone": 2,
       "locus": "p633",
       "leaf": "p633",
@@ -3636,11 +3477,11 @@
       "verbatim_slavonic_witness": "Же́ны ᲂу҆слы́шите",
       "normalized_rubric": "*To the Venerable One, Tone 2, Podoben: \"Give ear, ye women\" (Же́ны ᲂу҆слы́шите):*[^1716]",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "From the possessions of the world, as from something harmful,..."
     },
     {
-      "index": 178,
+      "index": 177,
       "tone": 3,
       "locus": "p633",
       "leaf": "p633",
@@ -3654,7 +3495,7 @@
       "governed_hymn_opening": "*(fol. 621)*"
     },
     {
-      "index": 179,
+      "index": 178,
       "tone": 7,
       "locus": "p634",
       "leaf": "p634",
@@ -3663,13 +3504,13 @@
       "verbatim_1630_slavonic": "Покро́въ тво́й",
       "verbatim_slavonic_witness": "Покро́въ тво́й",
       "normalized_rubric": "*Another Sticheron, by Lord Theodore, Tone 7, Podoben: \"Thy protection\" (Покро́въ тво́й):*[^1723]",
-      "prescribed_model": "Thy protection",
-      "model_id": "POD.T7.EXT_THY_PROTECTION",
+      "prescribed_model": "Beneath thy protection",
+      "model_id": "POD.T7.POD_KROV_TVOI",
       "governed_hymn_opening": "Having passed the midpoint of this sacred course of fasting,..."
     },
     {
-      "index": 180,
-      "tone": 2,
+      "index": 179,
+      "tone": 4,
       "locus": "p635",
       "leaf": "p635",
       "office": "On the Same Sunday Evening of the Holy Fast: Vespers",
@@ -3682,7 +3523,7 @@
       "governed_hymn_opening": "*At the Refectory we eat cooked food with oil. After..."
     },
     {
-      "index": 181,
+      "index": 180,
       "tone": 3,
       "locus": "p636",
       "leaf": "p636",
@@ -3696,7 +3537,7 @@
       "governed_hymn_opening": "The most fair season hath arrived, the praiseworthy day of..."
     },
     {
-      "index": 182,
+      "index": 181,
       "tone": 7,
       "locus": "p636",
       "leaf": "p636",
@@ -3705,12 +3546,12 @@
       "verbatim_1630_slavonic": "Рцы̀ мы є҆мы̀",
       "verbatim_slavonic_witness": "Рцы̀ мы є҆мы̀",
       "normalized_rubric": "*After the 3rd Sticherology, Sessional Hymn, Tone 7, Podoben: \"Tell us\" (Рцы̀ мы є҆мы̀):*[^1731]",
-      "prescribed_model": "Tell us",
-      "model_id": "POD.T7.EXT_TELL_US",
+      "prescribed_model": "Lord, we are Thy people",
+      "model_id": "POD.T7.GOSPODI_MY_ESMY",
       "governed_hymn_opening": "Grant us, O Lord, from this present day, having passed..."
     },
     {
-      "index": 183,
+      "index": 182,
       "tone": 3,
       "locus": "p643",
       "leaf": "p643",
@@ -3719,12 +3560,12 @@
       "verbatim_1630_slavonic": "Крⷭ҇та ѡ҆́бразъ",
       "verbatim_slavonic_witness": "Крⷭ҇та ѡ҆́бразъ",
       "normalized_rubric": "*By Lord Joseph. Tone 3, Podoben: \"The Sign of the Cross\" (Крⷭ҇та ѡ҆́бразъ):*[^1754]",
-      "prescribed_model": "The Sign of the Cross",
-      "model_id": "POD.T3.EXT_THE_SIGN_OF",
+      "prescribed_model": "In the likeness of the Cross",
+      "model_id": "POD.T3.KRESTOOBRAZNO",
       "governed_hymn_opening": "O Word of God, Who hast granted unto us the..."
     },
     {
-      "index": 184,
+      "index": 183,
       "tone": 2,
       "locus": "p643",
       "leaf": "p643",
@@ -3734,11 +3575,11 @@
       "verbatim_slavonic_witness": "Бг҃озванныѧ м҃",
       "normalized_rubric": "*Another Sticheron, by Lord Theodore. Tone 2, Podoben: \"Divinely summoned martyrs\" (Бг҃озванныѧ м҃):*[^1755]",
       "prescribed_model": "Divinely summoned martyrs",
-      "model_id": "POD.T2.EXT_DIVINELY_SUMMONED_MARTYRS",
+      "model_id": "POD.T2.BOGOZVANNYYA_MUCHENITSY",
       "governed_hymn_opening": "The divinely radiant grace of abstinence, having dawned upon us..."
     },
     {
-      "index": 185,
+      "index": 184,
       "tone": 3,
       "locus": "p646",
       "leaf": "p646",
@@ -3752,7 +3593,7 @@
       "governed_hymn_opening": "With the warmth of the faith of abstinence, let us..."
     },
     {
-      "index": 186,
+      "index": 185,
       "tone": 2,
       "locus": "p647",
       "leaf": "p647",
@@ -3762,11 +3603,11 @@
       "verbatim_slavonic_witness": "Пребл҃гослове́на є҆сѝ",
       "normalized_rubric": "*Sessional Hymn by Lord Theodore, Tone 2, Podoben: \"Most blessed art thou\" (Пребл҃гослове́на є҆сѝ):*[^1766]",
       "prescribed_model": "Most blessed art thou",
-      "model_id": "POD.T2.EXT_MOST_BLESSED_ART",
+      "model_id": "POD.T2.PREBLAGOSLOVENNA_ESI",
       "governed_hymn_opening": "All-blessed is the grace of the all-honorable fast! For by..."
     },
     {
-      "index": 187,
+      "index": 186,
       "tone": 8,
       "locus": "p653",
       "leaf": "p653",
@@ -3780,7 +3621,7 @@
       "governed_hymn_opening": "Making love our food, let us, the faithful, restrain our..."
     },
     {
-      "index": 188,
+      "index": 187,
       "tone": 2,
       "locus": "p653",
       "leaf": "p653",
@@ -3789,13 +3630,13 @@
       "verbatim_1630_slavonic": "Па́че ꙋ҆ма́",
       "verbatim_slavonic_witness": "Па́че ꙋ҆ма́",
       "normalized_rubric": "*Another Sticheron, by Lord Theodore. Tone 2, Podoben: \"Higher than the mind\" (Па́че ꙋ҆ма́):*[^1788]",
-      "prescribed_model": "Higher than the mind",
-      "model_id": "POD.T2.EXT_HIGHER_THAN_THE",
+      "prescribed_model": "Surpassing understanding",
+      "model_id": "POD.T2.PACHE_UMA",
       "governed_hymn_opening": "We praise Thy life-giving Cross, O Lord, and the Sufferings..."
     },
     {
-      "index": 189,
-      "tone": 4,
+      "index": 188,
+      "tone": 8,
       "locus": "p658",
       "leaf": "p658",
       "office": "ON WEDNESDAY OF THE FIFTH WEEK OF THE HOLY FAST[^1802]",
@@ -3808,7 +3649,7 @@
       "governed_hymn_opening": "Adam, having tasted of the tree, bitterly reaped the fruits..."
     },
     {
-      "index": 190,
+      "index": 189,
       "tone": 1,
       "locus": "p658",
       "leaf": "p658",
@@ -3818,11 +3659,11 @@
       "verbatim_slavonic_witness": "Пре́чⷭ҇томꙋ ти ѡ҆́бразꙋ",
       "normalized_rubric": "*Sessional Hymn by Lord Theodore. Tone 1, Podoben: \"Unto Thine all-pure icon\" (Пре́чⷭ҇томꙋ ти ѡ҆́бразꙋ):*[^1806]",
       "prescribed_model": "Unto Thine all-pure icon",
-      "model_id": "POD.T1.EXT_UNTO_THINE_ALLPURE",
+      "model_id": "POD.T1.PRECHISTOMU_TI_OBRAZU",
       "governed_hymn_opening": "Let us hymn the all-holy Tree of the Cross, ever..."
     },
     {
-      "index": 191,
+      "index": 190,
       "tone": 8,
       "locus": "p666",
       "leaf": "p666",
@@ -3836,7 +3677,7 @@
       "governed_hymn_opening": "*Sticheron 1:* O Lord, Thou didst reveal Thy sacred disciples..."
     },
     {
-      "index": 192,
+      "index": 191,
       "tone": 4,
       "locus": "p666",
       "leaf": "p666",
@@ -3850,7 +3691,7 @@
       "governed_hymn_opening": "*Sticheron 1 [Alpha]:* All my life have I spent with..."
     },
     {
-      "index": 193,
+      "index": 192,
       "tone": 8,
       "locus": "p685",
       "leaf": "p685",
@@ -3859,12 +3700,12 @@
       "verbatim_1630_slavonic": "Воскреслъ еси ѿ гроба",
       "verbatim_slavonic_witness": "Воскреслъ еси ѿ гроба",
       "normalized_rubric": "*Sessional Hymn of Kyr Joseph, Tone 8, Podoben: \"Thou didst arise from the tomb\" (Воскреслъ еси ѿ гроба):*[^1910][^1911]",
-      "prescribed_model": "Thou didst arise from the tomb",
-      "model_id": "POD.T8.EXT_THOU_DIDST_ARISE",
+      "prescribed_model": "Having risen from the dead",
+      "model_id": "POD.T8.VOSKRES_IZ_MERTVYKH",
       "governed_hymn_opening": "O light-bearing luminaries, Apostles of the Savior: enlighten us who..."
     },
     {
-      "index": 194,
+      "index": 193,
       "tone": 8,
       "locus": "p685",
       "leaf": "p685",
@@ -3878,7 +3719,7 @@
       "governed_hymn_opening": "O apostolic twelve, chosen of God: offer supplication, that all..."
     },
     {
-      "index": 195,
+      "index": 194,
       "tone": 1,
       "locus": "p717",
       "leaf": "p717",
@@ -3892,7 +3733,7 @@
       "governed_hymn_opening": "Nailed unto the Cross, O Lord, Thou didst tear up..."
     },
     {
-      "index": 196,
+      "index": 195,
       "tone": 6,
       "locus": "p717",
       "leaf": "p717",
@@ -3901,12 +3742,12 @@
       "verbatim_1630_slavonic": "А҆рха́ггельски воспое́мъ вѣ́рніи",
       "verbatim_slavonic_witness": "А҆рха́ггельски воспое́мъ вѣ́рніи",
       "normalized_rubric": "*Tone 6, Podoben: \"Archangelically let us sing, ye faithful\" (А҆рха́ггельски воспое́мъ вѣ́рніи):*",
-      "prescribed_model": "Archangelically let us sing, ye faithful",
-      "model_id": "POD.T6.EXT_ARCHANGELICALLY_LET_US",
+      "prescribed_model": "Archangelically let us hymn",
+      "model_id": "POD.T6.ARKHANGELSKI_VOSPOIM",
       "governed_hymn_opening": "*(fol. 706)*"
     },
     {
-      "index": 197,
+      "index": 196,
       "tone": 1,
       "locus": "p723",
       "leaf": "p723",
@@ -3920,7 +3761,7 @@
       "governed_hymn_opening": "Thou didst stretch forth Thy palms upon the Tree, O..."
     },
     {
-      "index": 198,
+      "index": 197,
       "tone": 6,
       "locus": "p723",
       "leaf": "p723",
@@ -3930,11 +3771,11 @@
       "verbatim_slavonic_witness": "Оу҆пова́нїе мі́рꙋ",
       "normalized_rubric": "*After the 3rd Stichology, Sessional Hymn, Tone 6, Podoben: \"The hope of the world\" (Оу҆пова́нїе мі́рꙋ):*",
       "prescribed_model": "The hope of the world",
-      "model_id": "POD.T6.EXT_THE_HOPE_OF",
+      "model_id": "POD.T6.UPOVANIE_MIRA",
       "governed_hymn_opening": "O Cross, guardian of the world, driver away of demons,..."
     },
     {
-      "index": 199,
+      "index": 198,
       "tone": 8,
       "locus": "p728",
       "leaf": "p728",
@@ -3948,7 +3789,7 @@
       "governed_hymn_opening": "O most marvelous wonder and new mystery! O fearful undertaking!..."
     },
     {
-      "index": 200,
+      "index": 199,
       "tone": 6,
       "locus": "p730",
       "leaf": "p730",
@@ -3962,7 +3803,7 @@
       "governed_hymn_opening": "*(fol. 719)*"
     },
     {
-      "index": 201,
+      "index": 200,
       "tone": 4,
       "locus": "p737",
       "leaf": "p737",
@@ -3976,7 +3817,7 @@
       "governed_hymn_opening": "*Glory... Both now... Tone 8: \"Let the heavens rejoice.\" Great..."
     },
     {
-      "index": 202,
+      "index": 201,
       "tone": 4,
       "locus": "p737",
       "leaf": "p737",
@@ -3990,8 +3831,8 @@
       "governed_hymn_opening": "*At the Divine Liturgy, the Beatitudes of the Akathist, Ode..."
     },
     {
-      "index": 203,
-      "tone": 4,
+      "index": 202,
+      "tone": 1,
       "locus": "p758",
       "leaf": "p758",
       "office": "ON SATURDAY OF THE FIFTH WEEK OF THE HOLY FAST (THE AKATHIST SATURDAY)",
@@ -4004,7 +3845,7 @@
       "governed_hymn_opening": "*Glory... Kontakion. Both now... Sessional Hymn. And again a reading,..."
     },
     {
-      "index": 204,
+      "index": 203,
       "tone": 2,
       "locus": "p774",
       "leaf": "p774",
@@ -4014,11 +3855,11 @@
       "verbatim_slavonic_witness": "Жены оуслышите",
       "normalized_rubric": "*Exapostilarion, Tone 2, Podoben: \"Give ear, ye women\" (Жены оуслышите):* The mystery which was from the ages is made known today: God the Word, the Son of the Virgin Mary, out of compassion becomes man, and Gabriel announces the joy of the Annunciation. With him let us all cry aloud: Rejoice, O Mother of the Lord![^2434]",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "*Sticheron 1:* The hidden mystery and unknown unto Angels, Gabriel..."
     },
     {
-      "index": 205,
+      "index": 204,
       "tone": 4,
       "locus": "p774",
       "leaf": "p774",
@@ -4032,7 +3873,7 @@
       "governed_hymn_opening": "*Sticheron 1:* The hidden mystery and unknown unto Angels, Gabriel..."
     },
     {
-      "index": 206,
+      "index": 205,
       "tone": 6,
       "locus": "p776",
       "leaf": "p776",
@@ -4046,7 +3887,7 @@
       "governed_hymn_opening": "*Sticheron 1:* The corruption of defilements previously contracted hindered thee..."
     },
     {
-      "index": 207,
+      "index": 206,
       "tone": 8,
       "locus": "p780",
       "leaf": "p780",
@@ -4060,7 +3901,7 @@
       "governed_hymn_opening": "Having bridled all wanton fleshly stirrings by ascetic labors, thou..."
     },
     {
-      "index": 208,
+      "index": 207,
       "tone": 3,
       "locus": "p784",
       "leaf": "p784",
@@ -4074,8 +3915,8 @@
       "governed_hymn_opening": "Having formerly been filled with all manner of harlotry, she..."
     },
     {
-      "index": 209,
-      "tone": 3,
+      "index": 208,
+      "tone": 2,
       "locus": "p789",
       "leaf": "p789",
       "office": "FIFTH SUNDAY OF THE HOLY FAST",
@@ -4084,11 +3925,11 @@
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Then of the Venerable Mother, Tone 3, Podoben: \"Having adorned heaven with stars\" (Не́бо ѕвѣзда́ми):*",
       "prescribed_model": "Having adorned heaven with stars",
-      "model_id": "POD.T3.EXT_HAVING_ADORNED_HEAVEN",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "Having thee as a pattern of repentance, O all-venerable Mary,..."
     },
     {
-      "index": 210,
+      "index": 209,
       "tone": 1,
       "locus": "p790",
       "leaf": "p790",
@@ -4102,7 +3943,7 @@
       "governed_hymn_opening": "Becoming poor though Thou wast rich, O Christ, Thou hast..."
     },
     {
-      "index": 211,
+      "index": 210,
       "tone": 1,
       "locus": "p790",
       "leaf": "p790",
@@ -4111,12 +3952,12 @@
       "verbatim_1630_slavonic": "О҆́блакъ тѧ̀ ле́гкїй",
       "verbatim_slavonic_witness": "О҆́блакъ тѧ̀ ле́гкїй",
       "normalized_rubric": "*Other Stichera. Tone 1, Podoben: \"A light cloud\" (О҆́блакъ тѧ̀ ле́гкїй):*",
-      "prescribed_model": "A light cloud",
-      "model_id": "POD.T1.EXT_A_LIGHT_CLOUD",
+      "prescribed_model": "Thee, the cloud of light",
+      "model_id": "POD.T1.OBLAK_TYA_SVETA",
       "governed_hymn_opening": "Diligently beginning the sixth week of the honorable fasts, O..."
     },
     {
-      "index": 212,
+      "index": 211,
       "tone": 1,
       "locus": "p791",
       "leaf": "p791",
@@ -4130,7 +3971,7 @@
       "governed_hymn_opening": "Thou hast rolled away the stone of ignorance, O Lord,..."
     },
     {
-      "index": 213,
+      "index": 212,
       "tone": 1,
       "locus": "p792",
       "leaf": "p792",
@@ -4144,7 +3985,7 @@
       "governed_hymn_opening": "Having the sixth week of the fast, let us offer..."
     },
     {
-      "index": 214,
+      "index": 213,
       "tone": 6,
       "locus": "p798",
       "leaf": "p798",
@@ -4158,7 +3999,7 @@
       "governed_hymn_opening": "With many transgressions and the pleasures of life diseased, wretched..."
     },
     {
-      "index": 215,
+      "index": 214,
       "tone": 5,
       "locus": "p798",
       "leaf": "p798",
@@ -4167,12 +4008,12 @@
       "verbatim_1630_slavonic": "Гдⷭ҇и при Мѡѵсе́ин",
       "verbatim_slavonic_witness": "Гдⷭ҇и при Мѡѵсе́ин",
       "normalized_rubric": "*Another Sticheron of Sir Theodore, Tone 5, Podoben: \"Lord, in the days of Moses\" (Гдⷭ҇и при Мѡѵсе́ин):*",
-      "prescribed_model": "Lord, in the days of Moses",
-      "model_id": "POD.T5.EXT_LORD_IN_THE",
+      "prescribed_model": "O Lord, at the time of Moses",
+      "model_id": "POD.T5.GOSPODI_PRI_MOISEI",
       "governed_hymn_opening": "O Lord, journeying in the flesh beyond the Jordan, Thou..."
     },
     {
-      "index": 216,
+      "index": 215,
       "tone": 6,
       "locus": "p804",
       "leaf": "p804",
@@ -4186,7 +4027,7 @@
       "governed_hymn_opening": "*Glory... Both now... Theotokion:* The beginning of salvation was Gabriel's..."
     },
     {
-      "index": 217,
+      "index": 216,
       "tone": 5,
       "locus": "p804",
       "leaf": "p804",
@@ -4196,12 +4037,12 @@
       "verbatim_slavonic_witness": "Сїѧ́етъ дне́сь",
       "normalized_rubric": "*After the 3rd Stichology, Sessional Hymn of Sir Theodore, Tone 5, Podoben: \"Today shines forth\" (Сїѧ́етъ дне́сь):* Yesterday and today is the sickness of Lazarus, for his kinsfolk announce this unto Christ: make ready the abode with joy to entertain the Giver of life and the King, and to cry with us: Lord, glory to Thee![^2697]",
       "prescribed_model": "Today shines forth",
-      "model_id": "POD.T5.EXT_TODAY_SHINES_FORTH",
+      "model_id": "POD.T5.SIYAET_DNES",
       "governed_hymn_opening": "*Glory... Both now... Theotokion:* All-holy Mother of God, rampart of..."
     },
     {
-      "index": 218,
-      "tone": 1,
+      "index": 217,
+      "tone": 2,
       "locus": "p810",
       "leaf": "p810",
       "office": "TUESDAY OF PALM WEEK (THE SIXTH WEEK OF THE FAST)[^2694]",
@@ -4214,7 +4055,7 @@
       "governed_hymn_opening": "By all the assaults of the crafty one, my much-suffering..."
     },
     {
-      "index": 219,
+      "index": 218,
       "tone": 3,
       "locus": "p810",
       "leaf": "p810",
@@ -4228,7 +4069,7 @@
       "governed_hymn_opening": "Today Lazarus dies, and Bethany weeps for him, whom Thou,..."
     },
     {
-      "index": 220,
+      "index": 219,
       "tone": 1,
       "locus": "p814",
       "leaf": "p814",
@@ -4242,7 +4083,7 @@
       "governed_hymn_opening": ""
     },
     {
-      "index": 221,
+      "index": 220,
       "tone": 2,
       "locus": "p814",
       "leaf": "p814",
@@ -4252,11 +4093,11 @@
       "verbatim_slavonic_witness": "Ка́мень гро́бный",
       "normalized_rubric": "*After Alleluia, the Hymns to the Trinity of the Tone. After the 1st Stichology, the Sessional Hymn in the Oktoechos. After the 2nd Stichology, Sessional Hymn of Sir Joseph, Tone 2, Podoben: \"The stone of the tomb\" (Ка́мень гро́бный):* As weighed down by a stone with many sins, I lie in the tomb of negligence, O Compassionate One: deliver me therefrom, O merciful Lord![^2793]",
       "prescribed_model": "The stone of the tomb",
-      "model_id": "POD.T2.EXT_THE_STONE_OF",
+      "model_id": "POD.T2.KAMEN_GROBNYI",
       "governed_hymn_opening": ""
     },
     {
-      "index": 222,
+      "index": 221,
       "tone": 2,
       "locus": "p815",
       "leaf": "p815",
@@ -4270,7 +4111,7 @@
       "governed_hymn_opening": "*Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ,..."
     },
     {
-      "index": 223,
+      "index": 222,
       "tone": 2,
       "locus": "p815",
       "leaf": "p815",
@@ -4279,12 +4120,12 @@
       "verbatim_1630_slavonic": "Красотѣ̀",
       "verbatim_slavonic_witness": "Красотѣ̀",
       "normalized_rubric": "*After the 3rd Stichology, Sessional Hymn of Sir Theodore, Tone 2, Podoben: \"Beholding the beauty of thy virginity\" (Красотѣ̀):* Today Lazarus having died is buried, and a lamentation[^2795] sing his kinsfolk; but as Foreseer and God, having beforehand declared His Passion, Thou didst proclaim unto the Disciples: Lazarus is fallen asleep, but now I go to raise up him whom I created! Therefore we all cry unto Thee: Glory to the dominion of Thy might!",
-      "prescribed_model": "Beholding the beauty of thy virginity",
-      "model_id": "POD.T3.KRASOTE_DEVSTVA",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "*Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ,..."
     },
     {
-      "index": 224,
+      "index": 223,
       "tone": 1,
       "locus": "p820",
       "leaf": "p820",
@@ -4298,7 +4139,7 @@
       "governed_hymn_opening": "*Troparion of the Prophecy, Tone 5:* Work Thy mercies with..."
     },
     {
-      "index": 225,
+      "index": 224,
       "tone": 5,
       "locus": "p822",
       "leaf": "p822",
@@ -4312,7 +4153,7 @@
       "governed_hymn_opening": "Walking in the flesh on the other side of the..."
     },
     {
-      "index": 226,
+      "index": 225,
       "tone": 6,
       "locus": "p823",
       "leaf": "p823",
@@ -4321,12 +4162,12 @@
       "verbatim_1630_slavonic": "Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*",
       "verbatim_slavonic_witness": "Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*",
       "normalized_rubric": "*Another [Sticheron], by Sir Theodore. Tone 6, Podoben: \"Lord, [standing] at the tomb of Lazarus\" (Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*)):*",
-      "prescribed_model": "Lord, [standing] at the tomb of Lazarus",
-      "model_id": "POD.T6.EXT_LORD_STANDING_AT",
+      "prescribed_model": "O Lord, standing at the tomb",
+      "model_id": "POD.T6.GOSPODI_NA_GROBE",
       "governed_hymn_opening": "Lazarus has spent two days in the tomb; he sees..."
     },
     {
-      "index": 227,
+      "index": 226,
       "tone": 5,
       "locus": "p827",
       "leaf": "p827",
@@ -4340,7 +4181,7 @@
       "governed_hymn_opening": "Having yoked contemplation and action together, let us make haste..."
     },
     {
-      "index": 228,
+      "index": 227,
       "tone": 6,
       "locus": "p827",
       "leaf": "p827",
@@ -4354,7 +4195,7 @@
       "governed_hymn_opening": "Lazarus who died has spent two days [in the tomb]..."
     },
     {
-      "index": 229,
+      "index": 228,
       "tone": 4,
       "locus": "p834",
       "leaf": "p834",
@@ -4368,7 +4209,7 @@
       "governed_hymn_opening": "Knowing Thee, O Christ, as the One of the Trinity,..."
     },
     {
-      "index": 230,
+      "index": 229,
       "tone": 8,
       "locus": "p835",
       "leaf": "p835",
@@ -4377,12 +4218,12 @@
       "verbatim_1630_slavonic": "И҆́же въ є҆де́мѣ",
       "verbatim_slavonic_witness": "И҆́же въ є҆де́мѣ",
       "normalized_rubric": "*Another [Sticheron], by Sir Theodore. Tone 8, Podoben: \"In Eden of old\" (И҆́же въ є҆де́мѣ):*",
-      "prescribed_model": "In Eden of old",
-      "model_id": "POD.T8.EXT_IN_EDEN_OF",
+      "prescribed_model": "The Paradise in Eden",
+      "model_id": "POD.T8.V_EDEME_RAI",
       "governed_hymn_opening": "Borne in the heights upon the awesome Seraphim, O Christ,..."
     },
     {
-      "index": 231,
+      "index": 230,
       "tone": 8,
       "locus": "p838",
       "leaf": "p838",
@@ -4396,7 +4237,7 @@
       "governed_hymn_opening": "O most marvelous wonder! O awesome mystery! O fearful undertaking!..."
     },
     {
-      "index": 232,
+      "index": 231,
       "tone": 4,
       "locus": "p839",
       "leaf": "p839",
@@ -4410,8 +4251,8 @@
       "governed_hymn_opening": "A pair of disciples is sent to bring the colt,..."
     },
     {
-      "index": 233,
-      "tone": 4,
+      "index": 232,
+      "tone": 8,
       "locus": "p839",
       "leaf": "p839",
       "office": "ON FRIDAY OF THE SIXTH WEEK OF THE HOLY FAST[^2976]",
@@ -4420,7 +4261,7 @@
       "verbatim_slavonic_witness": "Въскрⷭ҇съ и҆ме́:",
       "normalized_rubric": "*After the 3rd Stichology, Sessional Hymn of Sir Theodore. Tone 4, Podoben: \"Having risen from the dead\" (Въскрⷭ҇съ и҆ме́:):*",
       "prescribed_model": "Having risen from the dead",
-      "model_id": "POD.T4.EXT_HAVING_RISEN_FROM",
+      "model_id": "POD.T8.VOSKRES_IZ_MERTVYKH",
       "governed_hymn_opening": "A pair of disciples is sent today to bring the..."
     }
   ]

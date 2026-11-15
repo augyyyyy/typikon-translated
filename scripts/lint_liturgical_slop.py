@@ -111,7 +111,7 @@ def lint_slop(filepath: Path) -> Dict[str, Any]:
         is_footnote = s.startswith("[^")
 
         # Strip quoted strings inside footnotes or scripture quotations when checking archaic verb drift or meta-commentary
-        unquoted = re.sub(r'\"[^\"]*\"|“[^”]*”|\*\*"[^\*"]*"\*\*|\*[^*\r\n]+\*', '', s)
+        unquoted = re.sub(r'\"[^\"]*\"|“[^”]*”|\*\*"[^\*"]*"\*\*', '', s)
 
         for category, patterns in PROHIBITED_CATEGORIES.items():
             check_text = unquoted if (category == "archaic_rubrical_verb_drift" or is_footnote) else s

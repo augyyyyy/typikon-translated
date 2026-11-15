@@ -12,9 +12,9 @@
     ],
     "families": [
       {
-        "model_id": "POD.T8.EXT_IT_IS_TRULY",
+        "model_id": "POD.T8.DOSTOINO_EST",
         "tone": 8,
-        "prescribed_model": "It Is Truly Meet",
+        "prescribed_model": "It is truly meet",
         "total_invocations": 1,
         "first_locus": "f. 40r (p63)",
         "attested_loci": [
@@ -54,8 +54,8 @@
       "verbatim_1630_slavonic": "Достойно есть",
       "verbatim_slavonic_witness": "Достойно есть",
       "normalized_rubric": "*Tone 8, Podoben: \"It Is Truly Meet\" (Достойно есть):*",
-      "prescribed_model": "It Is Truly Meet",
-      "model_id": "POD.T8.EXT_IT_IS_TRULY",
+      "prescribed_model": "It is truly meet",
+      "model_id": "POD.T8.DOSTOINO_EST",
       "governed_hymn_opening": "It is truly meet in a manner worthy of God..."
     },
     {

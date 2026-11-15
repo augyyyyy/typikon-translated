@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1761_pochaiv_minea_08_apr",
     "total_podoben_invocations": 108,
-    "distinct_model_families": 31,
+    "distinct_model_families": 26,
     "tones_represented": [
       1,
       2,
@@ -68,13 +68,14 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_O_UNVARYING_LIGHT",
-        "tone": 4,
-        "prescribed_model": "O Unvarying Light",
-        "total_invocations": 1,
+        "model_id": "POD.T2.SVETE_NEIZMENNYI",
+        "tone": 2,
+        "prescribed_model": "O Light immutable",
+        "total_invocations": 2,
         "first_locus": "p8 (p8)",
         "attested_loci": [
-          "p8 (p8)"
+          "p8 (p8)",
+          "f. 67r (p135)"
         ]
       },
       {
@@ -95,13 +96,14 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+        "model_id": "POD.T1.LIK_ANGELSKII",
         "tone": 1,
-        "prescribed_model": "The Angelic Choir",
-        "total_invocations": 1,
+        "prescribed_model": "The angelic choir",
+        "total_invocations": 2,
         "first_locus": "p10 (p10)",
         "attested_loci": [
-          "p10 (p10)"
+          "p10 (p10)",
+          "f. 62v (p126)"
         ]
       },
       {
@@ -163,14 +165,15 @@
       },
       {
         "model_id": "POD.T1.NEBESNYKH_CHINOV",
-        "tone": 4,
+        "tone": 1,
         "prescribed_model": "Joy of the heavenly ranks",
-        "total_invocations": 4,
+        "total_invocations": 5,
         "first_locus": "p19 (p19)",
         "attested_loci": [
           "p19 (p19)",
           "p27 (p27)",
           "p64 (p64)",
+          "f. 59v (p120)",
           "f. 72v (p146)"
         ]
       },
@@ -201,7 +204,7 @@
       },
       {
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 4,
+        "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
         "total_invocations": 5,
         "first_locus": "p37 (p37)",
@@ -217,7 +220,7 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 7,
+        "total_invocations": 8,
         "first_locus": "p41 (p41)",
         "attested_loci": [
           "p41 (p41)",
@@ -226,22 +229,24 @@
           "p106 (p106)",
           "f. 70r (p141)",
           "p153 (p153)",
-          "p158 (p158)"
+          "p158 (p158)",
+          "p180 (p180)"
         ]
       },
       {
         "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
         "tone": 8,
         "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "p46 (p46)",
         "attested_loci": [
-          "p46 (p46)"
+          "p46 (p46)",
+          "p163 (p163)"
         ]
       },
       {
         "model_id": "POD.T1.GROB_TVOI_SPASE",
-        "tone": 2,
+        "tone": 1,
         "prescribed_model": "While the soldiers were guarding Thy tomb",
         "total_invocations": 9,
         "first_locus": "p47 (p47)",
@@ -258,7 +263,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_IN_PRAYERS",
+        "model_id": "POD.T2.V_MOLITVAKH",
         "tone": 2,
         "prescribed_model": "In prayers",
         "total_invocations": 1,
@@ -311,16 +316,6 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_OF_THE_CELESTIAL",
-        "tone": 4,
-        "prescribed_model": "Of the celestial ranks",
-        "total_invocations": 1,
-        "first_locus": "f. 59v (p120)",
-        "attested_loci": [
-          "f. 59v (p120)"
-        ]
-      },
-      {
         "model_id": "POD.T4.ZVANNYI_SVYSHE",
         "tone": 4,
         "prescribed_model": "Being called from on high",
@@ -331,17 +326,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_THE_ANGELIC_CHOIR",
-        "tone": 4,
-        "prescribed_model": "The angelic choir",
-        "total_invocations": 1,
-        "first_locus": "f. 62v (p126)",
-        "attested_loci": [
-          "f. 62v (p126)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 1,
@@ -351,8 +336,8 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_WHILE_THE_DISCIPLES",
-        "tone": 4,
+        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+        "tone": 2,
         "prescribed_model": "While the disciples looked on",
         "total_invocations": 1,
         "first_locus": "f. 66v (p134)",
@@ -361,17 +346,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_O_UNWANING_LIGHT",
-        "tone": 4,
-        "prescribed_model": "O unwaning Light",
-        "total_invocations": 1,
-        "first_locus": "f. 67r (p135)",
-        "attested_loci": [
-          "f. 67r (p135)"
-        ]
-      },
-      {
-        "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+        "model_id": "POD.T2.ZHENY_USLYSHITE",
         "tone": 2,
         "prescribed_model": "Give ear, ye women",
         "total_invocations": 2,
@@ -379,26 +354,6 @@
         "attested_loci": [
           "p152 (p152)",
           "p189 (p189)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_THY_MARTYRS_O",
-        "tone": 2,
-        "prescribed_model": "Thy martyrs, O Lord",
-        "total_invocations": 1,
-        "first_locus": "p163 (p163)",
-        "attested_loci": [
-          "p163 (p163)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.EXT_AS_NOBLE",
-        "tone": 4,
-        "prescribed_model": "As noble",
-        "total_invocations": 1,
-        "first_locus": "p180 (p180)",
-        "attested_loci": [
-          "p180 (p180)"
         ]
       }
     ]
@@ -448,7 +403,7 @@
     },
     {
       "index": 4,
-      "tone": 4,
+      "tone": 2,
       "locus": "p8",
       "leaf": "p8",
       "office": "MONTH OF APRIL",
@@ -456,8 +411,8 @@
       "verbatim_1630_slavonic": "Свѣ́те неизмѣ́нный",
       "verbatim_slavonic_witness": "Свѣ́те неизмѣ́нный",
       "normalized_rubric": "*Exapostilarion, Podoben: \"O Unvarying Light\" (Свѣ́те неизмѣ́нный):*",
-      "prescribed_model": "O Unvarying Light",
-      "model_id": "POD.T4.EXT_O_UNVARYING_LIGHT",
+      "prescribed_model": "O Light immutable",
+      "model_id": "POD.T2.SVETE_NEIZMENNYI",
       "governed_hymn_opening": "An example of repentance was given unto us, O Mary;..."
     },
     {
@@ -484,8 +439,8 @@
       "verbatim_1630_slavonic": "Ли́къ а́гг҃льскій",
       "verbatim_slavonic_witness": "Ли́къ а́гг҃льскій",
       "normalized_rubric": "*Sessional Hymn, Tone 1, Podoben: \"The Angelic Choir\" (Ли́къ а́гг҃льскій):*",
-      "prescribed_model": "The Angelic Choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "prescribed_model": "The angelic choir",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "Having fasted upon earth as one without a body, O..."
     },
     {
@@ -560,7 +515,7 @@
     },
     {
       "index": 12,
-      "tone": 4,
+      "tone": 1,
       "locus": "p19",
       "leaf": "p19",
       "office": "MONTH OF APRIL",
@@ -616,7 +571,7 @@
     },
     {
       "index": 16,
-      "tone": 4,
+      "tone": 1,
       "locus": "p27",
       "leaf": "p27",
       "office": "MONTH OF APRIL",
@@ -672,7 +627,7 @@
     },
     {
       "index": 20,
-      "tone": 4,
+      "tone": 1,
       "locus": "p37",
       "leaf": "p37",
       "office": "MONTH OF APRIL",
@@ -756,7 +711,7 @@
     },
     {
       "index": 26,
-      "tone": 2,
+      "tone": 1,
       "locus": "p47",
       "leaf": "p47",
       "office": "MONTH OF APRIL",
@@ -807,7 +762,7 @@
       "verbatim_slavonic_witness": "Въ мл҃твахъ",
       "normalized_rubric": "*Kontakion, Tone 2, Podoben: \"In prayers\" (Въ мл҃твахъ):*",
       "prescribed_model": "In prayers",
-      "model_id": "POD.T2.EXT_IN_PRAYERS",
+      "model_id": "POD.T2.V_MOLITVAKH",
       "governed_hymn_opening": "The honorable memory of the martyrs has arrived today, gladdening..."
     },
     {
@@ -1232,7 +1187,7 @@
     },
     {
       "index": 60,
-      "tone": 2,
+      "tone": 5,
       "locus": "f. 57r",
       "leaf": "p115",
       "office": "MONTH OF APRIL",
@@ -1274,7 +1229,7 @@
     },
     {
       "index": 63,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 59v",
       "leaf": "p120",
       "office": "MONTH OF APRIL",
@@ -1282,8 +1237,8 @@
       "verbatim_1630_slavonic": "Ю́ныхъ чинѡ́въ",
       "verbatim_slavonic_witness": "Ю́ныхъ чинѡ́въ",
       "normalized_rubric": "*At Little Vespers, at \"Lord, I have cried,\" Stichera, Tone 4, Podoben: \"Of the celestial ranks\" (Ю́ныхъ чинѡ́въ):*[^101]",
-      "prescribed_model": "Of the celestial ranks",
-      "model_id": "POD.T4.EXT_OF_THE_CELESTIAL",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "*Sticheron:*"
     },
     {
@@ -1302,7 +1257,7 @@
     },
     {
       "index": 65,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 62v",
       "leaf": "p126",
       "office": "MONTH OF APRIL",
@@ -1316,7 +1271,7 @@
     },
     {
       "index": 66,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 62v",
       "leaf": "p126",
       "office": "MONTH OF APRIL",
@@ -1325,12 +1280,12 @@
       "verbatim_slavonic_witness": "Ли́къ а̓́гг҃лскїй",
       "normalized_rubric": "*Glory, in the same tone, Podoben: \"The angelic choir\" (Ли́къ а̓́гг҃лскїй):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T4.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "*Sessional Hymn:*"
     },
     {
       "index": 67,
-      "tone": 4,
+      "tone": 3,
       "locus": "f. 62v",
       "leaf": "p126",
       "office": "MONTH OF APRIL",
@@ -1353,7 +1308,7 @@
       "verbatim_slavonic_witness": "Оу̓диви́сѧ",
       "normalized_rubric": "*Glory, Tone 4, Podoben: \"Joseph was amazed\" (Оу̓диви́сѧ):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "*Sessional Hymn:*"
     },
     {
@@ -1400,7 +1355,7 @@
     },
     {
       "index": 72,
-      "tone": 4,
+      "tone": 2,
       "locus": "f. 66v",
       "leaf": "p134",
       "office": "MONTH OF APRIL",
@@ -1409,12 +1364,12 @@
       "verbatim_slavonic_witness": "Оу҆чн҃кѡ́мъ зря́щымъ",
       "normalized_rubric": "*Exapostilarion. Podoben: \"While the disciples looked on\" (Оу҆чн҃кѡ́мъ зря́щымъ):*[^133]",
       "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T4.EXT_WHILE_THE_DISCIPLES",
+      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
       "governed_hymn_opening": "The spring of God is for us the bright shining..."
     },
     {
       "index": 73,
-      "tone": 4,
+      "tone": 2,
       "locus": "f. 67r",
       "leaf": "p135",
       "office": "MONTH OF APRIL",
@@ -1422,8 +1377,8 @@
       "verbatim_1630_slavonic": "Свѣ́те неизмѣ́нный",
       "verbatim_slavonic_witness": "Свѣ́те неизмѣ́нный",
       "normalized_rubric": "*Glory... Podoben: \"O unwaning Light\" (Свѣ́те неизмѣ́нный):*",
-      "prescribed_model": "O unwaning Light",
-      "model_id": "POD.T4.EXT_O_UNWANING_LIGHT",
+      "prescribed_model": "O Light immutable",
+      "model_id": "POD.T2.SVETE_NEIZMENNYI",
       "governed_hymn_opening": "As a light-bearing sun, by the beams of miracles thou..."
     },
     {
@@ -1498,7 +1453,7 @@
     },
     {
       "index": 79,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 72v",
       "leaf": "p146",
       "office": "MONTH OF APRIL",
@@ -1526,7 +1481,7 @@
     },
     {
       "index": 81,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 73r",
       "leaf": "p147",
       "office": "MONTH OF APRIL",
@@ -1568,7 +1523,7 @@
     },
     {
       "index": 84,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 74r",
       "leaf": "p149",
       "office": "MONTH OF APRIL",
@@ -1605,7 +1560,7 @@
       "verbatim_slavonic_witness": "Жены услышите",
       "normalized_rubric": "*Exapostilarion. Podoben: \"Give ear, ye women\" (Жены услышите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Having been instructed in heavenly wisdom, O apostle, thou didst..."
     },
     {
@@ -1652,7 +1607,7 @@
     },
     {
       "index": 90,
-      "tone": 2,
+      "tone": 4,
       "locus": "p156",
       "leaf": "p156",
       "office": "MONTH OF APRIL",
@@ -1708,7 +1663,7 @@
     },
     {
       "index": 94,
-      "tone": 2,
+      "tone": 8,
       "locus": "p163",
       "leaf": "p163",
       "office": "MONTH OF APRIL",
@@ -1716,8 +1671,8 @@
       "verbatim_1630_slavonic": "Мученицы твои Господи",
       "verbatim_slavonic_witness": "Мученицы твои Господи",
       "normalized_rubric": "*At \"Lord, I have cried,\" stichera of the apostles, Tone 2. Podoben: \"Thy martyrs, O Lord\" (Мученицы твои Господи):*",
-      "prescribed_model": "Thy martyrs, O Lord",
-      "model_id": "POD.T2.EXT_THY_MARTYRS_O",
+      "prescribed_model": "Martyrs of the Lord",
+      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
       "governed_hymn_opening": "The blessed Jason, flowing as a saving stream unto the..."
     },
     {
@@ -1750,7 +1705,7 @@
     },
     {
       "index": 97,
-      "tone": 4,
+      "tone": 1,
       "locus": "p166",
       "leaf": "p166",
       "office": "MONTH OF APRIL",
@@ -1778,7 +1733,7 @@
     },
     {
       "index": 99,
-      "tone": 2,
+      "tone": 8,
       "locus": "p171",
       "leaf": "p171",
       "office": "MONTH OF APRIL",
@@ -1842,13 +1797,13 @@
       "verbatim_1630_slavonic": "Ꙗ҆́кѡ до́блѧ",
       "verbatim_slavonic_witness": "Ꙗ҆́кѡ до́блѧ",
       "normalized_rubric": "*At Vespers, we sing \"Blessed is the man,\" 1st antiphon. At \"Lord, I have cried,\" Stichera on 8: of the feast, 3; and of the Apostle, 5, Tone 4, Podoben: \"As noble\" (Ꙗ҆́кѡ до́блѧ):*",
-      "prescribed_model": "As noble",
-      "model_id": "POD.T4.EXT_AS_NOBLE",
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "With the rod of grace, from the depth of vanity..."
     },
     {
       "index": 104,
-      "tone": 2,
+      "tone": 8,
       "locus": "p182",
       "leaf": "p182",
       "office": "MONTH OF APRIL",
@@ -1899,7 +1854,7 @@
       "verbatim_slavonic_witness": "Жены̀ ᲂу҆слы́шите",
       "normalized_rubric": "*Exapostilarion, Podoben: \"Give ear, ye women\" (Жены̀ ᲂу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Let us all hymn James the son of Zebedee; for..."
     },
     {

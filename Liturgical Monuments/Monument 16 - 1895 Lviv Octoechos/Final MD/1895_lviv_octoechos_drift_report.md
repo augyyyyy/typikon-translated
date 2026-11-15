@@ -212,7 +212,7 @@
 | `PODOBEN_NORMALIZED` | `C98:p974` | `POD.T8.CHTO_VAS_NARECHEM` | `SCRIBAL_INCIPIT_TRUNCATION` | *Что̀ ва́съ нарече́мъ* | Podoben: What shall we call you, O holy ones | **What shall we call you, O holy ones** |
 | `PODOBEN_NORMALIZED` | `C98:p980` | `POD.T8.PREMUDROSTI_NASTAVNICHE` | `TIER_0_EXACT` | *Премꙋ́дрости наста́вниче* | Podoben: Guiding unto wisdom | **Guiding unto wisdom** |
 | `PODOBEN_NORMALIZED` | `C99:p990` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_0_EXACT` | *Ѡ пресла́внагѡ чꙋдесѐ* | Podoben: O most marvelous wonder | **O most marvelous wonder** |
-| `PODOBEN_NORMALIZED` | `C101:p1006` | `POD.EXAP.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
-| `PODOBEN_NORMALIZED` | `C101:p1006` | `POD.EXAP.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Thou Who didst adorn heaven with stars | **Give ear, ye women** |
-| `PODOBEN_NORMALIZED` | `C101:p1007` | `POD.EXAP.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
-| `PODOBEN_NORMALIZED` | `C101:p1007` | `POD.EXAP.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
+| `PODOBEN_NORMALIZED` | `C101:p1006` | `POD.T2.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
+| `PODOBEN_NORMALIZED` | `C101:p1006` | `POD.T2.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Thou Who didst adorn heaven with stars | **Give ear, ye women** |
+| `PODOBEN_NORMALIZED` | `C101:p1007` | `POD.T2.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
+| `PODOBEN_NORMALIZED` | `C101:p1007` | `POD.T2.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |

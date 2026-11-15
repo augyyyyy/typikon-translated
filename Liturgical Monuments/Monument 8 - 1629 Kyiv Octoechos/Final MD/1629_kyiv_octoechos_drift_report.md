@@ -52,7 +52,7 @@
 | `PODOBEN_NORMALIZED` | `C18:p178` | `POD.T8.POVELENNOE_TAINSTVENNO` | `SCRIBAL_INCIPIT_TRUNCATION` | *Повеле́нное* | Model melody: That which was commanded secretly | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C18:p180` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повеле́нное та́инство* | Model melody: That which was commanded secretly | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C20:p196` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Гдⷭ҇и а҆́ще на сꙋди́щи* | Model melody: O Lord, though before the judgment seat | **O Lord, though Thou didst stand before the tribunal** |
-| `PODOBEN_NORMALIZED` | `C21:p208` | `POD.EXAP.ZHENY_USLYSHITE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Же́ны оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
+| `PODOBEN_NORMALIZED` | `C21:p208` | `POD.T2.ZHENY_USLYSHITE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Же́ны оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
 | `PODOBEN_NORMALIZED` | `C22:p211` | `POD.T2.EGDA_OT_DREVA` | `TIER_3_LEXICAL_RECENSIONAL` | *Е҆гда̀ ѿ дре́ва тя̀* | Podoben: When from the Tree | **When from the Tree** |
 | `PODOBEN_NORMALIZED` | `C22:p213` | `POD.T2.MILOSERDIA_SUSHCHI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Милосе́рдія сꙋ́щи и҆сто́чникъ* | Podoben: Being tenderly compassionate | **Being the wellspring of loving-kindness** |
 | `PODOBEN_NORMALIZED` | `C23:p226` | `POD.T3.VELIA_MUCHENIK_TVOIKH` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ве́лія мꙋ́ченикъ твои́хъ* | Podoben: The great martyrs | **Great is the power of Thy martyrs** |

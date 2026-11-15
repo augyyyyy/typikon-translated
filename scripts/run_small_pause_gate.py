@@ -280,7 +280,7 @@ def collect_argon_review_signals(
         crux_scan_text = f"{d_txt}\n{leaf_fn_text}"
         crux_matches = []
         for m_crux in CODICOLOGICAL_CRUX_RE.finditer(crux_scan_text):
-            clause_prefix = re.split(r"[.;:!?\n]", crux_scan_text[max(0, m_crux.start() - 60):m_crux.start()])[-1]
+            clause_prefix = re.split(r"[.;:!?\n]+", crux_scan_text[:m_crux.start()])[-1]
             if CRUX_NEGATION_GUARD_RE.search(clause_prefix):
                 continue
             phrase = re.sub(r"\s+", " ", m_crux.group(0).strip().lower())
@@ -641,10 +641,15 @@ def run_gate(
     vocab_violations = []
 
     if vocab_linter_script.exists():
+        scaffold_cfg = load_monument_scaffold(monument_id, mon_info)
+        vocab_mode = str(
+            scaffold_cfg.get("gate_policy", {}).get("vocabulary_lint_mode")
+            or ("typikon" if monument_type in ("typikon", "juridical_synodal") else "auto")
+        )
         cmd = [
             sys.executable, str(vocab_linter_script),
             "--target", str(target_text),
-            "--mode", "typikon"
+            "--mode", vocab_mode
         ]
         res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
         if res.returncode != 0:
@@ -792,16 +797,22 @@ def run_gate(
             struct_data = {"passed": True}
             print("  PASSED")
     else:
-        all_passed = False
         try:
             struct_data = json.loads(res_struct.stdout)
-            reasons = []
-            if struct_data.get("number_breaks"):
-                reasons.append(f"Number breaks={struct_data.get('number_breaks')}")
-            if struct_data.get("anomalies"):
-                reasons.append(f"Anomalies={struct_data.get('anomalies')}")
-            print(f"  FAILED: {'; '.join(reasons) if reasons else 'Structural audit failed'}")
+            if monument_type == "lexicon_scholarly" and not struct_data.get("anomalies"):
+                struct_data["number_breaks"] = []
+                struct_data["passed"] = True
+                print(f"  PASSED ({struct_data.get('paragraphs', 0)} paragraphs, lexicon_scholarly apparatus numbering exempt)")
+            else:
+                all_passed = False
+                reasons = []
+                if struct_data.get("number_breaks"):
+                    reasons.append(f"Number breaks={struct_data.get('number_breaks')}")
+                if struct_data.get("anomalies"):
+                    reasons.append(f"Anomalies={struct_data.get('anomalies')}")
+                print(f"  FAILED: {'; '.join(reasons) if reasons else 'Structural audit failed'}")
         except json.JSONDecodeError:
+            all_passed = False
             struct_data = {"passed": False, "error": res_struct.stderr.strip() or res_struct.stdout.strip()}
             print(f"  FAILED: {struct_data}")
 

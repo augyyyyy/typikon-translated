@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1905_lviv_nativity_theophany",
     "total_podoben_invocations": 37,
-    "distinct_model_families": 21,
+    "distinct_model_families": 19,
     "tones_represented": [
       1,
       2,
@@ -39,7 +39,7 @@
         ]
       },
       {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 5,
@@ -54,7 +54,7 @@
       },
       {
         "model_id": "POD.T1.NEBESNYKH_CHINOV",
-        "tone": 4,
+        "tone": 1,
         "prescribed_model": "Joy of the heavenly ranks",
         "total_invocations": 2,
         "first_locus": "f. 127r (p132)",
@@ -74,24 +74,18 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_SLAV",
-        "tone": 2,
-        "prescribed_model": "Дв҃а дне́сь",
-        "total_invocations": 1,
+        "model_id": "POD.T3.DEVA_DNESS",
+        "tone": 3,
+        "prescribed_model": "Today the Virgin",
+        "total_invocations": 6,
         "first_locus": "f. 137r (p142)",
         "attested_loci": [
-          "f. 137r (p142)"
-        ]
-      },
-      {
-        "model_id": "POD.T3.EXT_SLAV",
-        "tone": 3,
-        "prescribed_model": "Дв҃а дне́сь",
-        "total_invocations": 2,
-        "first_locus": "f. 139r (p144)",
-        "attested_loci": [
+          "f. 137r (p142)",
           "f. 139r (p144)",
-          "f. 142r (p147)"
+          "f. 142r (p147)",
+          "f. 151r (p156)",
+          "f. 159r (p164)",
+          "f. 187r (p192)"
         ]
       },
       {
@@ -102,18 +96,6 @@
         "first_locus": "f. 147r (p152)",
         "attested_loci": [
           "f. 147r (p152)"
-        ]
-      },
-      {
-        "model_id": "POD.T3.DEVA_DNESS",
-        "tone": 2,
-        "prescribed_model": "Today the Virgin",
-        "total_invocations": 3,
-        "first_locus": "f. 151r (p156)",
-        "attested_loci": [
-          "f. 151r (p156)",
-          "f. 159r (p164)",
-          "f. 187r (p192)"
         ]
       },
       {
@@ -128,9 +110,9 @@
         ]
       },
       {
-        "model_id": "POD.T3.EXT_IN_THE_SPIRIT",
-        "tone": 3,
-        "prescribed_model": "In the spirit in the sanctuary",
+        "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
+        "tone": 2,
+        "prescribed_model": "By the Spirit in the sanctuary",
         "total_invocations": 1,
         "first_locus": "f. 164r (p169)",
         "attested_loci": [
@@ -148,13 +130,14 @@
         ]
       },
       {
-        "model_id": "POD.T5.EXT_COBEGINNINGLESS_WORD",
+        "model_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
         "tone": 5,
-        "prescribed_model": "Co-beginningless Word...",
-        "total_invocations": 1,
+        "prescribed_model": "The Word co-unoriginate",
+        "total_invocations": 2,
         "first_locus": "f. 179r (p184)",
         "attested_loci": [
-          "f. 179r (p184)"
+          "f. 179r (p184)",
+          "f. 268r (p273)"
         ]
       },
       {
@@ -181,14 +164,13 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_SLAV",
+        "model_id": "POD.T4.DUKHOM_PROZRYA",
         "tone": 4,
-        "prescribed_model": "Дх҃омъ во ст҃и́лищи",
-        "total_invocations": 2,
+        "prescribed_model": "Having seen in spirit",
+        "total_invocations": 1,
         "first_locus": "f. 198r (p203)",
         "attested_loci": [
-          "f. 198r (p203)",
-          "f. 282r (p287)"
+          "f. 198r (p203)"
         ]
       },
       {
@@ -212,13 +194,13 @@
         ]
       },
       {
-        "model_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
-        "tone": 5,
-        "prescribed_model": "The Word co-unoriginate",
+        "model_id": "POD.T3.POSETIL_NY_EST",
+        "tone": 3,
+        "prescribed_model": "He hath visited us",
         "total_invocations": 1,
-        "first_locus": "f. 268r (p273)",
+        "first_locus": "f. 282r (p287)",
         "attested_loci": [
-          "f. 268r (p273)"
+          "f. 282r (p287)"
         ]
       },
       {
@@ -283,12 +265,12 @@
       "verbatim_slavonic_witness": "Оу҆диви́ся І҆ѡ́сифъ",
       "normalized_rubric": "*After this, the Little Litany with the exclamation:* For holy art Thou: *and the Sessional Hymn, Tone 4. Podoben:* Joseph was amazed...[^161]",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Come, O you faithful, let us behold where Christ was..."
     },
     {
       "index": 4,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 127r",
       "leaf": "p132",
       "office": "Synaxis of the Most Holy Mother of God and Holy Joseph the Betrothed",
@@ -325,12 +307,12 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ І҆ѡ́сифъ",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone 4. Podoben: Joseph was amazed (Оу҆диви́сѧ І҆ѡ́сифъ):*[^300]",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Why art thou amazed, O Mary? What strikes awe at..."
     },
     {
       "index": 7,
-      "tone": 2,
+      "tone": 3,
       "locus": "f. 137r",
       "leaf": "p142",
       "office": "Synaxis of the Most Holy Mother of God and Holy Joseph the Betrothed",
@@ -338,8 +320,8 @@
       "verbatim_1630_slavonic": "Дв҃а дне́сь",
       "verbatim_slavonic_witness": "Дв҃а дне́сь",
       "normalized_rubric": "*Sessional Hymn, Tone 2. Podoben: Today the Virgin (Дв҃а дне́сь):*[^336]",
-      "prescribed_model": "Дв҃а дне́сь",
-      "model_id": "POD.T2.EXT_SLAV",
+      "prescribed_model": "Today the Virgin",
+      "model_id": "POD.T3.DEVA_DNESS",
       "governed_hymn_opening": "Let us worthily hymn righteous Joseph the Betrothed of the..."
     },
     {
@@ -352,8 +334,8 @@
       "verbatim_1630_slavonic": "Дв҃а дне́сь",
       "verbatim_slavonic_witness": "Дв҃а дне́сь",
       "normalized_rubric": "*Kontakion, Tone 3. Podoben: Today the Virgin (Дв҃а дне́сь):*[^342]",
-      "prescribed_model": "Дв҃а дне́сь",
-      "model_id": "POD.T3.EXT_SLAV",
+      "prescribed_model": "Today the Virgin",
+      "model_id": "POD.T3.DEVA_DNESS",
       "governed_hymn_opening": "Today divine David is filled with gladness, and Joseph with..."
     },
     {
@@ -366,8 +348,8 @@
       "verbatim_1630_slavonic": "Съ оу҆ченикѝ взы́демъ",
       "verbatim_slavonic_witness": "Съ оу҆ченикѝ взы́демъ",
       "normalized_rubric": "*Exapostilarion. Podoben: With the disciples (Съ оу҆ченикѝ взы́демъ):*[^348]",
-      "prescribed_model": "Съ оу҆ченикѝ взы́демъ",
-      "model_id": "POD.T3.EXT_SLAV",
+      "prescribed_model": "Today the Virgin",
+      "model_id": "POD.T3.DEVA_DNESS",
       "governed_hymn_opening": "With glorious James, the Brother of the Lord, let us..."
     },
     {
@@ -400,7 +382,7 @@
     },
     {
       "index": 12,
-      "tone": 2,
+      "tone": 3,
       "locus": "f. 151r",
       "leaf": "p156",
       "office": "Service of the Holy Apostle, First-Martyr, and Archdeacon Stephen",
@@ -423,7 +405,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ І҆ѡ́сифъ",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone 4. Podoben: \"Joseph marveled\" (Оу҆диви́сѧ І҆ѡ́сифъ):*[^422]",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "He Who is uncontainable everywhere, how was He contained in..."
     },
     {
@@ -470,7 +452,7 @@
     },
     {
       "index": 17,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 164r",
       "leaf": "p169",
       "office": "Service of the Holy Apostle, First-Martyr, and Archdeacon Stephen",
@@ -478,8 +460,8 @@
       "verbatim_1630_slavonic": "Дх҃омъ во ст҃и́лищи",
       "verbatim_slavonic_witness": "Дх҃омъ во ст҃и́лищи",
       "normalized_rubric": "*Exapostilarion. Podoben: \"In the spirit in the sanctuary\" (Дх҃омъ во ст҃и́лищи):*[^516]",
-      "prescribed_model": "In the spirit in the sanctuary",
-      "model_id": "POD.T3.EXT_IN_THE_SPIRIT",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "Thou didst behold standing at the right hand of the..."
     },
     {
@@ -506,8 +488,8 @@
       "verbatim_1630_slavonic": "то́йже",
       "verbatim_slavonic_witness": "то́йже",
       "normalized_rubric": "*At \"God is the Lord\", Troparion of the Circumcision: \"Enthroned on high upon a fiery-formed throne...\", twice. Glory: To Basil: \"Thy proclamation went forth into all the earth...\". Both now: \"Enthroned on high upon a fiery-formed throne...\". — After the 1st Kathisma, Sessional Hymn, Tone 5. Podoben: \"Co-beginningless Word...\":*[^571]",
-      "prescribed_model": "Co-beginningless Word...",
-      "model_id": "POD.T5.EXT_COBEGINNINGLESS_WORD",
+      "prescribed_model": "The Word co-unoriginate",
+      "model_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
       "governed_hymn_opening": "As royal adornment of the Church let us all praise..."
     },
     {
@@ -632,8 +614,8 @@
       "verbatim_1630_slavonic": "Дх҃омъ во ст҃и́лищи",
       "verbatim_slavonic_witness": "Дх҃омъ во ст҃и́лищи",
       "normalized_rubric": "*Exapostilarion. — Podoben: By the Spirit in the sanctuary (Дх҃омъ во ст҃и́лищи):*",
-      "prescribed_model": "Дх҃омъ во ст҃и́лищи",
-      "model_id": "POD.T4.EXT_SLAV",
+      "prescribed_model": "Having seen in spirit",
+      "model_id": "POD.T4.DUKHOM_PROZRYA",
       "governed_hymn_opening": "Through the desire of love of wisdom, O father, thou..."
     },
     {
@@ -703,7 +685,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ І҆ѡ́сифъ",
       "normalized_rubric": "*Glory... Now and ever... Tone 4. Podoben: Joseph was amazed (Оу҆диви́сѧ І҆ѡ́сифъ)...*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "O river Jordan, why wast thou amazed, beholding the Invisible..."
     },
     {
@@ -717,12 +699,12 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ І҆ѡ́сифъ",
       "normalized_rubric": "*Sessional Hymn, Tone 4. Podoben: Joseph was amazed (Оу҆диви́сѧ І҆ѡ́сифъ)...*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Come, O faithful, let us behold where Christ was baptized;..."
     },
     {
       "index": 35,
-      "tone": 4,
+      "tone": 3,
       "locus": "f. 282r",
       "leaf": "p287",
       "office": "Matins on Holy Theophany[^921]",
@@ -730,8 +712,8 @@
       "verbatim_1630_slavonic": "Посѣти́лъ ны̀",
       "verbatim_slavonic_witness": "Посѣти́лъ ны̀",
       "normalized_rubric": "*Exapostilarion. Podoben: Thou hast visited us (Посѣти́лъ ны̀):*",
-      "prescribed_model": "Посѣти́лъ ны̀",
-      "model_id": "POD.T4.EXT_SLAV",
+      "prescribed_model": "He hath visited us",
+      "model_id": "POD.T3.POSETIL_NY_EST",
       "governed_hymn_opening": "The Savior, grace and truth, has appeared in the streams..."
     },
     {

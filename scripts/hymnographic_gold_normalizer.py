@@ -165,11 +165,12 @@ def normalize_slavonic_tier2(s: str) -> str:
     spelling and phonological reflexes (vowels, yers, iotation).
     """
     t1 = normalize_slavonic_tier1(s)
-    t2 = t1.replace("\u1c82у", "у").replace("\u1c82", "о").replace("оу", "у")
-    t2 = t2.replace("ѡ", "о").replace("ѻ", "о").replace("ꙋ", "у").replace("ѧ", "я")
-    t2 = t2.replace("ѣ", "е").replace("є", "е")
-    t2 = t2.replace("ї", "и").replace("і", "и").replace("ѵ", "и").replace("ы", "и")
-    t2 = t2.replace("ѿ", "от").replace("ѳ", "ф").replace("ѯ", "кс").replace("ѱ", "пс")
+    t2 = t1.replace("\u1c82у", "у").replace("\u1c82", "о").replace("\u1c8a", "у").replace("оу", "у")
+    t2 = t2.replace("ѡ", "о").replace("ѻ", "о").replace("ꙋ", "у").replace("ѹ", "у").replace("ѫ", "у")
+    t2 = t2.replace("ѧ", "я").replace("ѩ", "я").replace("ꙗ", "я").replace("ѭ", "ю")
+    t2 = t2.replace("ѣ", "е").replace("є", "е").replace("ѥ", "е")
+    t2 = t2.replace("ї", "и").replace("і", "и").replace("ѵ", "и").replace("ꙑ", "и").replace("ы", "и")
+    t2 = t2.replace("ѿ", "от").replace("ѳ", "ф").replace("ѯ", "кс").replace("ѱ", "пс").replace("ѕ", "з").replace("ґ", "г")
     words = t2.split()
     harmonized = []
     for w in words:
@@ -308,8 +309,20 @@ class HymnographicNormalizer:
         self.registry = json.loads(registry_path.read_text(encoding="utf-8-sig"))
         self.stichoi = self.registry.get("psalm_stichoi", [])
         self.podobens = self.registry.get("podoben_models", [])
+        self.pod_dict: Dict[str, Dict[str, Any]] = {p["id"]: p for p in self.podobens}
         self.heirmoi = self.registry.get("sunday_heirmoi", [])
         self.rubrics = self.registry.get("rubrical_calls", {})
+        self.office_last_by_tone: Dict[int, Dict[str, Any]] = {}
+        self.office_last_active: Optional[Dict[str, Any]] = None
+        self.part_last_by_tone: Dict[int, Dict[str, Any]] = {}
+        self.part_last_active: Optional[Dict[str, Any]] = None
+
+    def reset_office_state(self, reset_part: bool = False) -> None:
+        self.office_last_by_tone.clear()
+        self.office_last_active = None
+        if reset_part:
+            self.part_last_by_tone.clear()
+            self.part_last_active = None
 
     def normalize_podoben_line(
         self,
@@ -401,11 +414,20 @@ class HymnographicNormalizer:
                 rep = f'*Podoben: "The same" (то́йже):*{fn_suffix}'
                 canon_same = "The same (то́йже)"
             final_str = f"*{prefix}.*\n\n{rep}" if prefix else rep
+            ant = (
+                self.office_last_by_tone.get(current_tone)
+                or self.office_last_active
+                or self.part_last_by_tone.get(current_tone)
+                or self.part_last_active
+            )
+            resolved_pid = ant["id"] if ant else f"POD.T{current_tone}.SAME"
+            resolved_tone = ant["tone"] if ant else current_tone
             return final_str, {
                 "type": "PODOBEN_SAME_NORMALIZED",
-                "primitive_id": f"POD.T{current_tone}.SAME",
+                "primitive_id": resolved_pid,
+                "resolved_via_backref": bool(ant is not None),
                 "locus": f"C{c_idx:02d}:p{leaf_num}",
-                "tone": current_tone,
+                "tone": resolved_tone,
                 "slavonic_source": "то́йже",
                 "raw_cohort_english": stripped_no_fn,
                 "canonical_english": canon_same,
@@ -474,8 +496,21 @@ class HymnographicNormalizer:
                 if matched_model:
                     break
 
+        # 4c. Diachronic 5-stratum matcher fallback via generate_podoben_grid
+        if not matched_model:
+            from scripts.generate_podoben_grid import match_podoben_model
+            slav_probe = existing_slav or (re.sub(r"^\[Подо́бенъ:\]\s*", "", s_pods[0]) if len(s_pods) == 1 else "")
+            m_id, _, _ = match_podoben_model(stripped_no_fn, slav_probe, current_tone, self.pod_dict)
+            if m_id in self.pod_dict:
+                matched_model = self.pod_dict[m_id]
+
         if not matched_model:
             return line, None
+
+        self.office_last_by_tone[matched_model["tone"]] = matched_model
+        self.office_last_active = matched_model
+        self.part_last_by_tone[matched_model["tone"]] = matched_model
+        self.part_last_active = matched_model
 
         canonical_eng = matched_model["english_canonical"]
 
@@ -1962,6 +1997,7 @@ def generate_propers_corpus(
     slavonic_stanzas_by_leaf: Optional[Dict[int, List[str]]] = None,
     folio_to_leaf_map: Optional[Dict[str, int]] = None,
     normalizer: Optional[HymnographicNormalizer] = None,
+    write_outputs: bool = True,
 ) -> Dict[str, Any]:
     """
     Delegates propers corpus generation to the canonical v4.0.0 Tabula Rasa
@@ -1974,11 +2010,17 @@ def generate_propers_corpus(
         extract_monument_atomic_corpus,
     )
 
-    extract_monument_atomic_corpus(monument_id, sync_hub=False)
+    atomic_payload = extract_monument_atomic_corpus(
+        monument_id,
+        sync_hub=False,
+        write_outputs=write_outputs,
+    )
     if mon_meta is None:
         reg = json.loads(REGISTRY_FILE.read_text(encoding="utf-8"))
         mon_meta = reg.get("monuments", {}).get(monument_id, {})
     ws_rel = mon_meta.get("workspace_dir", f"Liturgical Monuments/{monument_id}")
+    if not write_outputs and isinstance(atomic_payload, dict) and "_propers_payload" in atomic_payload:
+        return atomic_payload["_propers_payload"]
     propers_path = PROJECT_ROOT / ws_rel / "Final MD" / f"{monument_id}_propers_corpus.json"
     if propers_path.exists():
         return json.loads(propers_path.read_text(encoding="utf-8"))

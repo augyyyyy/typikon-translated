@@ -83,6 +83,9 @@ from orchestrator_state import (
     resume_monument,
     resolve_monument_type,
     load_monument_scaffold,
+    load_epoch_pin,
+    resolve_worker_subagent_model,
+    set_epoch_pre_invocation_pin,
 )
 from chronicle_manager import ChronicleManager
 
@@ -170,7 +173,7 @@ def get_current_context(monument_override: Optional[str] = None) -> Tuple[Dict[s
         curr_ep = min(total_pages, curr_cohort * cohort_size)
         state["current_cohort_range"] = f"pp. {curr_sp}-{curr_ep} (leaves p{curr_sp}-p{curr_ep})"
         state["routing_phase"] = "PHASE_1_FLASH_SPRINT"
-        state["active_subagent_model"] = "flash"
+        state["active_subagent_model"] = resolve_worker_subagent_model()
         q_file = ws / "Audit_Reports" / "argon_review_queue.json"
         if q_file.exists():
             try:
@@ -431,13 +434,18 @@ def unlock_flash_sprint(monument_id: Optional[str] = None) -> Dict[str, Any]:
     switches the Main Window UI dropdown to Gemini 3.8 Flash.
     """
     state, mon_info, resolved_id = get_current_context(monument_id)
+    worker_model = resolve_worker_subagent_model()
+    pin_cfg = load_epoch_pin()
+    if pin_cfg.get("pinned_model_id"):
+        state["google_model_epoch"] = pin_cfg["pinned_model_id"]
     state["status"] = "in_progress"
     state["active_lease"] = True
     state["routing_phase"] = "PHASE_1_FLASH_SPRINT"
-    state["active_subagent_model"] = "flash"
+    state["active_subagent_model"] = worker_model
     if state.get("small_pause_gate_status") in ("PHASE_0_ARGON_PLANNING_LOCKED", "READY_FOR_STARTUP_PROMPT", "UNKNOWN"):
         state["small_pause_gate_status"] = "READY_FOR_NEXT_COHORT"
     save_state(state, monument_id=resolved_id)
+    set_epoch_pre_invocation_pin(True)
 
     def _lease_in_registry(reg: Dict[str, Any]) -> None:
         if resolved_id in reg.get("monuments", {}):
@@ -451,8 +459,8 @@ def unlock_flash_sprint(monument_id: Optional[str] = None) -> Dict[str, Any]:
             pass
 
     print("=" * 70)
-    print(f"  PHASE 1 FLASH SPRINT UNLOCKED: {mon_info.get('short_title', resolved_id)}")
-    print("  Worker Subagent Lock: subagent_type='ephemeral_translator', Model='flash'")
+    print(f"  PHASE 1 SPRINT UNLOCKED: {mon_info.get('short_title', resolved_id)}")
+    print(f"  Worker Subagent Lock: subagent_type='ephemeral_translator', Model='{worker_model}'")
     print("=" * 70)
     return {
         "status": "PHASE_1_FLASH_SPRINT_UNLOCKED",
@@ -494,7 +502,7 @@ def claim_next_monument() -> Dict[str, Any]:
         "current_cohort": 1,
         "current_cohort_range": f"pp. 1-{first_end} (leaves p1-p{first_end})",
         "routing_phase": "PHASE_0_ARGON_PLANNING",
-        "active_subagent_model": "flash",
+        "active_subagent_model": resolve_worker_subagent_model(),
         "argon_review_queue_count": 0,
         "unresolved_quarantines": 0,
         "cohort_retry_counts": {},
@@ -584,14 +592,19 @@ def prepare_cohort(
         print_prompt=False,
     )
 
-    # 3. Update telemetry state (Strict Phase 1 Flash lock — zero silent 'pro' overrides)
+    # 3. Update telemetry state (Epoch-pinned worker model — zero silent 'flash' overrides under Hydrogen pin)
+    worker_model = resolve_worker_subagent_model()
+    pin_cfg = load_epoch_pin()
+    if pin_cfg.get("pinned_model_id"):
+        state["google_model_epoch"] = pin_cfg["pinned_model_id"]
     state["current_cohort"] = cohort_num
     state["current_cohort_range"] = f"pp. {start_page}-{end_page} (leaves p{start_page}-p{end_page})"
     state["routing_phase"] = "PHASE_1_FLASH_SPRINT"
-    state["active_subagent_model"] = "flash"
+    state["active_subagent_model"] = worker_model
     state["small_pause_gate_status"] = "AWAITING_SUBAGENT_EXECUTION"
     state.setdefault("cohort_prepared_timestamps", {})[str(cohort_num)] = datetime.now(timezone.utc).isoformat()
     save_state(state, monument_id=resolved_id)
+    set_epoch_pre_invocation_pin(True)
 
     rel_ws = mon_info.get("workspace_dir", resolved_id).replace("\\", "/")
     scaffold = load_monument_scaffold(resolved_id, mon_info)
@@ -603,7 +616,7 @@ def prepare_cohort(
     manifest: Dict[str, Any] = {
         "action": "INVOKE_SUBAGENT",
         "subagent_type": "ephemeral_translator",
-        "model": "flash",
+        "model": worker_model,
         "define_subagent_if_missing": EPHEMERAL_TRANSLATOR_DEFINITION,
         "role": f"Liturgical Translator ({mon_info.get('short_title')} Cohort {cohort_num})",
         "target_pages": f"{start_page}..{end_page}",
@@ -621,11 +634,11 @@ def prepare_cohort(
         ),
     }
 
-    print("  -> Cohort preparation complete. Subagent manifest generated (Model='flash', subagent_type='ephemeral_translator').")
+    print(f"  -> Cohort preparation complete. Subagent manifest generated (Model='{worker_model}', subagent_type='ephemeral_translator').")
     print("=" * 70)
     print("  [ORCHESTRATOR DIRECTIVE — DO NOT STOP OR ASK USER FOR CONFIRMATION]")
     print("  1. Define subagent 'ephemeral_translator' (EnableWriteTools=True, EnableSubagentTools=False, EnableMCPTools=False) if not yet defined.")
-    print(f"  2. Immediately call invoke_subagent(TypeName='ephemeral_translator', Model='flash') for Cohort #{cohort_num}:")
+    print(f"  2. Immediately call invoke_subagent(TypeName='ephemeral_translator', Model='{worker_model}') for Cohort #{cohort_num}:")
     print(f"     - Work Order : {manifest['work_order_path']}")
     print(f"     - Images Dir : {manifest['images_dir']}")
     print(f"     - Leaves     : p{start_page}..p{end_page}")
@@ -643,7 +656,7 @@ def _normalize_leaf_banners(text: str) -> Tuple[str, bool]:
     modified = False
     out_lines: List[str] = []
     for line in text.splitlines():
-        m = re.match(r"^\s*={3,}\s*LEAF\s+p?(\d+)\s*={3,}\s*$", line, re.IGNORECASE)
+        m = re.match(r"^\s*={3,}\s*LEAF\s+p?(\d+)(?:\s*\([^=\n]*\))?\s*={3,}(?:\s*\([^\n]*\))?\s*$", line, re.IGNORECASE)
         if m:
             canonical = f"=== LEAF p{int(m.group(1))} ==="
             if line != canonical:
@@ -1426,12 +1439,15 @@ def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Opt
                 )
                 target_pages_str = f"{delta_start}..{end_page}"
             else:
+                worker_model = resolve_worker_subagent_model()
+                pin_id = str(load_epoch_pin().get("pinned_model_id", "")).lower()
+                retry_label = "HYDROGEN" if pin_id.startswith("gemini-4-hydrogen") else "FLASH"
                 print(
-                    f"  -> [Flash Retry 1/1] Dispatching 1 targeted Flash subagent retry for Cohort #{cohort_num} "
+                    f"  -> [{retry_label.title()} Retry 1/1] Dispatching 1 targeted Model='{worker_model}' subagent retry for Cohort #{cohort_num} "
                     f"(reasons={reasons}, leaves={leaves})..."
                 )
                 retry_prompt = (
-                    f"TARGETED FLASH RETRY (Attempt 1/1) for {mon_info.get('title')} — Cohort {cohort_num} (leaves p{start_page}..p{end_page}).\n"
+                    f"TARGETED {retry_label} RETRY (Attempt 1/1) for {mon_info.get('title')} — Cohort {cohort_num} (leaves p{start_page}..p{end_page}).\n"
                     f"Inspect the gate failure report at: {rel_ws}/Audit_Reports/cohort{cohort_num}_small_pause_report.json\n"
                     f"Failed gates: {reasons} on leaves {leaves}.\n"
                     f"Repair the files in '{rel_ws}/Source Text/', '{rel_ws}/Draft/' and '{rel_ws}/Draft/{resolved_id}_cohort{cohort_num}_footnotes.txt' "
@@ -1439,13 +1455,14 @@ def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Opt
                 )
                 target_pages_str = f"{start_page}..{end_page}"
 
+            worker_model = resolve_worker_subagent_model()
             retry_manifest = {
                 "status": "RETRY_ON_FLASH_DELTA" if is_tail_truncation else "RETRY_ON_FLASH",
                 "cohort": cohort_num,
                 "retry_attempt": 1,
                 "action": "INVOKE_SUBAGENT",
                 "subagent_type": "ephemeral_translator",
-                "model": "flash",
+                "model": worker_model,
                 "define_subagent_if_missing": EPHEMERAL_TRANSLATOR_DEFINITION,
                 "role": f"Liturgical Translator Retry ({mon_info.get('short_title')} Cohort {cohort_num})",
                 "target_pages": target_pages_str,
@@ -1540,6 +1557,7 @@ def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Opt
         state["routing_phase"] = "PHASE_2_AWAITING_ARGON_AUDIT"
         state["small_pause_gate_status"] = "AWAITING_ARGON_POST_SPRINT_AUDIT"
         save_state(state, monument_id=resolved_id)
+        set_epoch_pre_invocation_pin(False)
 
         print("\n" + "=" * 70)
         print("  PHASE 1 FLASH COHORT SPRINT 100% COMPLETE!")
@@ -1586,6 +1604,7 @@ def run_argon_post_sprint_audit(monument_id: Optional[str] = None) -> Dict[str, 
     state["routing_phase"] = "PHASE_2_ARGON_DEEP_AUDIT"
     state["active_subagent_model"] = "inherit"
     save_state(state, monument_id=resolved_id)
+    set_epoch_pre_invocation_pin(False)
 
     active_items: List[Dict[str, Any]] = []
     if queue_file.exists():
@@ -2395,6 +2414,8 @@ def approve_grand_pause(
     state["active_monument"] = f"{short_title} (SEALED)"
     state["remaining_pages"] = 0
     save_state(state, monument_id=resolved_id)
+    if not get_active_leased_monuments():
+        set_epoch_pre_invocation_pin(False)
 
     def _mark_completed(reg: Dict[str, Any]) -> None:
         if resolved_id in reg.get("monuments", {}):
@@ -2511,6 +2532,8 @@ def defer_monument_to_back_of_queue(
     if reason:
         state["deferral_reason"] = reason
     save_state(state, monument_id=resolved_id)
+    if not get_active_leased_monuments():
+        set_epoch_pre_invocation_pin(False)
 
     # 2. Atomically reorder codex_registry.json
     def _defer_in_registry(reg: Dict[str, Any]) -> None:

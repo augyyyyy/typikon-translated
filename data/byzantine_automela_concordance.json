@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "2.0.0",
   "description": "Byzantine Greek Automelon, Sunday Heirmos, and LXX Stichos Reference Concordance for Primary-Source Extraction",
   "rubrical_calls": {
     "Слава, и нынѣ": "*Glory... Both now...*",
@@ -36,407 +36,2786 @@
     {
       "id": "POD.T1.NEBESNYKH_CHINOV",
       "tone": 1,
+      "subtype": "automelon",
       "slavonic_canonical": "Небе́сныхъ чинѡ́въ",
-      "slavonic_patterns": ["небесных чинов", "небным чином", "небесным чином"],
+      "slavonic_patterns": [
+        "небесных чинов",
+        "небным чином",
+        "небесным чином",
+        "небных чинов",
+        "небны чино",
+        "юных чинов",
+        "небесных чинов радование",
+        "небесных чинов радосте"
+      ],
+      "ukrainian_aliases": [
+        "небесних чинів",
+        "небесних чинів радосте"
+      ],
       "greek": "Τῶν οὐρανίων ταγμάτων",
       "english_canonical": "Joy of the heavenly ranks",
-      "english_aliases": ["joy of the heavenly ranks", "of the heavenly ranks"]
+      "english_aliases": [
+        "joy of the heavenly ranks",
+        "of the heavenly ranks",
+        "joy of the ranks of heaven",
+        "joy of the celestial ranks",
+        "joy of the heavenly hosts",
+        "of the celestial orders",
+        "of the heavenly hosts",
+        "of the celestial ranks",
+        "o heavenly orders"
+      ]
     },
     {
       "id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "tone": 1,
+      "subtype": "automelon",
       "slavonic_canonical": "Прехва́льніи мꙋ́ченицы",
-      "slavonic_patterns": ["прехвалнии мученици", "всехвалнии мученици", "прехвалнии мчнци", "прехвалнии мунци"],
+      "slavonic_patterns": [
+        "прехвалнии мученици",
+        "всехвалнии мученици",
+        "прехвалнии мчнци",
+        "прехвалнии мунци",
+        "прихвалнии мученици",
+        "восхвалении мунци",
+        "восхвалении мученици",
+        "похвалнии мученици"
+      ],
+      "ukrainian_aliases": [
+        "всехвальні мученики",
+        "прехвальні мученики"
+      ],
       "greek": "Πανεύφημοι μάρτυρες",
       "english_canonical": "O all-lauded martyrs",
-      "english_aliases": ["o all-lauded martyrs", "all-praised martyrs", "all-lauded martyrs"]
+      "english_aliases": [
+        "o all-lauded martyrs",
+        "all-praised martyrs",
+        "all-lauded martyrs",
+        "o all-laudable martyrs",
+        "o praised martyrs"
+      ]
     },
     {
       "id": "POD.T1.KAMENI_ZAPECHATLENU",
       "tone": 1,
+      "subtype": "automelon",
       "slavonic_canonical": "Ка́мени запеча́танꙋ",
-      "slavonic_patterns": ["камени запечатану", "камени запечат"],
+      "slavonic_patterns": [
+        "камени запечатану",
+        "камени запечат",
+        "камени знаменану"
+      ],
+      "ukrainian_aliases": [
+        "коли камінь запечатано",
+        "каменеві запечатаному"
+      ],
       "greek": "Τοῦ λίθου σφραγισθέντος",
       "english_canonical": "When the stone had been sealed",
-      "english_aliases": ["when the stone had been sealed", "the stone being sealed"]
+      "english_aliases": [
+        "when the stone had been sealed",
+        "the stone being sealed",
+        "while the stone was sealed"
+      ]
     },
     {
       "id": "POD.T1.GROB_TVOI_SPASE",
       "tone": 1,
+      "subtype": "automelon",
       "slavonic_canonical": "Гро́бъ тво́й Сп҃се",
-      "slavonic_patterns": ["гроб твой спасе", "гроб твои спсе", "воином стрегущым"],
+      "slavonic_patterns": [
+        "гроб твой спасе",
+        "гроб твои спсе",
+        "воином стрегущым",
+        "воином стрегущим"
+      ],
+      "ukrainian_aliases": [
+        "гріб твій спасе"
+      ],
       "greek": "Τὸν τάφον σου Σωτήρ",
       "english_canonical": "While the soldiers were guarding Thy tomb",
-      "english_aliases": ["while the soldiers were guarding thy tomb", "thy tomb, o savior", "thy tomb o savior"]
+      "english_aliases": [
+        "while the soldiers were guarding thy tomb",
+        "thy tomb, o savior",
+        "thy tomb o savior",
+        "while thy tomb, o savior"
+      ]
     },
     {
       "id": "POD.T1.EGDA_PRIIDESHI",
       "tone": 1,
+      "subtype": "automelon",
       "slavonic_canonical": "Е҆гда̀ прі́йдеши",
-      "slavonic_patterns": ["егда приидеши", "егда пріидеши"],
+      "slavonic_patterns": [
+        "егда приидеши",
+        "егда пріидеши"
+      ],
+      "ukrainian_aliases": [
+        "коли прийдеш боже"
+      ],
       "greek": "Ὅταν ἔλθῃς ὁ Θεός",
       "english_canonical": "When Thou shalt come",
-      "english_aliases": ["when thou shalt come"]
+      "english_aliases": [
+        "when thou shalt come"
+      ]
+    },
+    {
+      "id": "POD.T1.LIK_ANGELSKII",
+      "tone": 1,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Ли́къ а҆́гг҃льскій",
+      "slavonic_patterns": [
+        "лик ангельский",
+        "лик агглский",
+        "лик аггльский",
+        "лик аггелский"
+      ],
+      "ukrainian_aliases": [
+        "лик ангельський",
+        "хор ангельський"
+      ],
+      "greek": "Χορὸς Ἀγγελικός",
+      "english_canonical": "The angelic choir",
+      "english_aliases": [
+        "the angelic choir",
+        "the choir of angels"
+      ]
+    },
+    {
+      "id": "POD.T1.O_DIVNOE_CHUDO",
+      "tone": 1,
+      "subtype": "automelon",
+      "slavonic_canonical": "Ѡ ди́вное чꙋ́до",
+      "slavonic_patterns": [
+        "о дивное чудо",
+        "дивное чудо"
+      ],
+      "ukrainian_aliases": [
+        "о дивне чудо"
+      ],
+      "greek": "Ὢ τοῦ παραδόξου θαύματος",
+      "english_canonical": "O marvelous wonder",
+      "english_aliases": [
+        "o marvelous wonder",
+        "a marvelous wonder"
+      ]
+    },
+    {
+      "id": "POD.T1.OBLAK_TYA_SVETA",
+      "tone": 1,
+      "subtype": "automelon",
+      "slavonic_canonical": "Ѻ҆́блакъ тя̀ свѣ́та",
+      "slavonic_patterns": [
+        "облак тя света",
+        "облак тя светлый",
+        "облак тя легкий",
+        "облак тя"
+      ],
+      "ukrainian_aliases": [
+        "хмару тебе світла"
+      ],
+      "greek": "Νεφέλην σε φωτός",
+      "english_canonical": "Thee, the cloud of light",
+      "english_aliases": [
+        "thee, the cloud of light",
+        "a cloud of light",
+        "a radiant cloud",
+        "a light cloud"
+      ]
+    },
+    {
+      "id": "POD.T1.DREVLE_MOISEI",
+      "tone": 1,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Дре́вле Мѡѷсе́й",
+      "slavonic_patterns": [
+        "древле моисей"
+      ],
+      "greek": "Πάλαι Μωϋσῆς",
+      "english_canonical": "Of old Moses",
+      "english_aliases": [
+        "of old moses"
+      ]
+    },
+    {
+      "id": "POD.T1.V_UTROBE",
+      "tone": 1,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Во оу҆тро́бѣ",
+      "slavonic_patterns": [
+        "в утробе",
+        "во утробе"
+      ],
+      "greek": "Ἐν μήτρᾳ",
+      "english_canonical": "In the womb",
+      "english_aliases": [
+        "in the womb"
+      ]
+    },
+    {
+      "id": "POD.T1.VOSKRESENIYA_DEN",
+      "tone": 1,
+      "subtype": "automelon",
+      "slavonic_canonical": "Воскрⷭ҇нія де́нь",
+      "slavonic_patterns": [
+        "воскресения день",
+        "воскресниа день",
+        "въскрниа днь"
+      ],
+      "greek": "Ἀναστάσεως ἡμέρα",
+      "english_canonical": "The Day of Resurrection",
+      "english_aliases": [
+        "the day of resurrection"
+      ]
+    },
+    {
+      "id": "POD.T1.PRECHISTOMU_TI_OBRAZU",
+      "tone": 1,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Пречи́стомꙋ ти ѡ҆́бразꙋ",
+      "slavonic_patterns": [
+        "пречистому ти образу",
+        "пречтому ти образу"
+      ],
+      "greek": "Τὴν ἄχραντον εἰκόνα σου",
+      "english_canonical": "Unto Thine all-pure icon",
+      "english_aliases": [
+        "unto thine all-pure icon"
+      ]
     },
     {
       "id": "POD.T2.EGDA_OT_DREVA",
       "tone": 2,
+      "subtype": "automelon",
       "slavonic_canonical": "Е҆гда̀ ѿ дре́ва",
-      "slavonic_patterns": ["егда от древа", "егда о древа"],
+      "slavonic_patterns": [
+        "егда от древа",
+        "егда о древа"
+      ],
+      "ukrainian_aliases": [
+        "коли з дерева"
+      ],
       "greek": "Ὅτε ἐκ τοῦ ξύλου",
       "english_canonical": "When from the Tree",
-      "english_aliases": ["when from the tree"]
+      "english_aliases": [
+        "when from the tree"
+      ]
     },
     {
       "id": "POD.T2.VYSHNIKH_ISHCHA",
       "tone": 2,
+      "subtype": "kontakion_prooimion",
       "slavonic_canonical": "Вы́шнихъ и҆щѧ̀",
-      "slavonic_patterns": ["вышних ищя", "вышних ища"],
+      "slavonic_patterns": [
+        "вышних ищя",
+        "вышних ища"
+      ],
+      "ukrainian_aliases": [
+        "вишніх шукаючи"
+      ],
       "greek": "Τὰ ἄνω ζητῶν",
       "english_canonical": "Seeking the highest",
-      "english_aliases": ["seeking the highest"]
+      "english_aliases": [
+        "seeking the highest"
+      ]
     },
     {
       "id": "POD.T2.MILOSERDIA_SUSHCHI",
       "tone": 2,
+      "subtype": "automelon",
       "slavonic_canonical": "Милосе́рдія сꙋ́щи и҆сто́чникъ",
-      "slavonic_patterns": ["милосердия сущи", "милосердиа сущи"],
+      "slavonic_patterns": [
+        "милосердия сущи",
+        "милосердиа сущи",
+        "млрдиа сущи",
+        "благоутробия сущи",
+        "благоутробиа сущи"
+      ],
+      "ukrainian_aliases": [
+        "милосердя сучи джерело"
+      ],
       "greek": "Εὐσπλαγχνίας ὑπάρχουσα πηγή",
       "english_canonical": "Being the wellspring of loving-kindness",
-      "english_aliases": ["being the wellspring of loving-kindness", "being full of compassion"]
+      "english_aliases": [
+        "being the wellspring of loving-kindness",
+        "being full of compassion",
+        "being compassionate",
+        "being tenderly compassionate",
+        "since thou art compassionate",
+        "since thou art a well-spring"
+      ]
     },
     {
       "id": "POD.T2.DOM_EVFRATOV",
       "tone": 2,
+      "subtype": "automelon",
       "slavonic_canonical": "До́ме Е҆ѵфра́ѳовъ",
-      "slavonic_patterns": ["доме евфрафов"],
+      "slavonic_patterns": [
+        "доме евфрафов",
+        "доме евфратов",
+        "доме евфраф"
+      ],
+      "ukrainian_aliases": [
+        "доме євфратів"
+      ],
       "greek": "Οἶκος τοῦ Εὐφραθᾶ",
       "english_canonical": "O House of Ephratha",
-      "english_aliases": ["o house of ephratha", "house of ephratha"]
+      "english_aliases": [
+        "o house of ephratha",
+        "house of ephratha",
+        "o house of ephrathah"
+      ]
+    },
+    {
+      "id": "POD.T2.ZHENY_USLYSHITE",
+      "tone": 2,
+      "subtype": "exapostilarion",
+      "legacy_id_aliases": [
+        "POD.EXAP.ZHENY_USLYSHITE"
+      ],
+      "slavonic_canonical": "Же́ны оу҆слы́шите",
+      "slavonic_patterns": [
+        "жены услышите",
+        "жени услышите",
+        "жены внушите"
+      ],
+      "ukrainian_aliases": [
+        "жони почуйте",
+        "жони услышіте"
+      ],
+      "greek": "Γυναῖκες ἀκουτίσθητε",
+      "english_canonical": "Give ear, ye women",
+      "english_aliases": [
+        "give ear, ye women",
+        "hearken, o ye women",
+        "hear, ye women"
+      ]
+    },
+    {
+      "id": "POD.T2.NEBO_ZVEZDAMI",
+      "tone": 2,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Не́бо ѕвѣзда́ми",
+      "slavonic_patterns": [
+        "небо звездами",
+        "нбо звездами",
+        "иже небо звездами",
+        "яко звездами"
+      ],
+      "ukrainian_aliases": [
+        "небо зорями",
+        "небо звіздами"
+      ],
+      "greek": "Ὁ οὐρανὸν τοῖς ἄστροις",
+      "english_canonical": "Having adorned heaven with stars",
+      "english_aliases": [
+        "having adorned heaven with stars",
+        "having adorned the heavens with stars",
+        "having adorned the heaven",
+        "having adorned the heavens",
+        "having adorned the sky with stars",
+        "thou who didst adorn heaven with stars",
+        "thou who hast adorned heaven with stars",
+        "thou who hast adorned the heaven with stars",
+        "o thou who hast adorned the heaven with stars",
+        "o thou who hast adorned heaven with stars",
+        "he who adorned the heaven with stars",
+        "he who adorned the heaven",
+        "he that adorned the heavens with stars",
+        "the heaven with stars",
+        "the heavens with stars",
+        "heaven with stars",
+        "heavens with stars",
+        "o heaven with stars",
+        "the sky with stars"
+      ]
+    },
+    {
+      "id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
+      "tone": 2,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Дꙋ́хомъ во ст҃и́лищи",
+      "slavonic_patterns": [
+        "духом во святилищи",
+        "дхом во стлищи",
+        "духом во стлищи",
+        "духом во святилище",
+        "духом"
+      ],
+      "ukrainian_aliases": [
+        "духом у святилищі"
+      ],
+      "greek": "Πνεύματι ἐν τῷ ἱερῷ",
+      "english_canonical": "By the Spirit in the sanctuary",
+      "english_aliases": [
+        "by the spirit in the sanctuary",
+        "in the spirit in the sanctuary",
+        "in spirit in the sanctuary",
+        "in the spirit",
+        "by the spirit"
+      ]
+    },
+    {
+      "id": "POD.T2.SVETE_NEIZMENNYI",
+      "tone": 2,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Свѣ́те неизмѣ́нный",
+      "slavonic_patterns": [
+        "свете неизменный",
+        "свете неизменне"
+      ],
+      "ukrainian_aliases": [
+        "світло незмінне"
+      ],
+      "greek": "Φῶς ἀναλλοίωτον",
+      "english_canonical": "O Light immutable",
+      "english_aliases": [
+        "o light immutable",
+        "o changeless light",
+        "o unchangeable light",
+        "o light unchangeable",
+        "o unwaning light",
+        "o unvarying light",
+        "o unchanging light"
+      ]
+    },
+    {
+      "id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "tone": 2,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Оу҆ченикѡ́мъ зря́щымъ",
+      "slavonic_patterns": [
+        "учеником зрящим",
+        "учнком зрящим",
+        "учеником",
+        "ученикам"
+      ],
+      "ukrainian_aliases": [
+        "коли учні дивилися"
+      ],
+      "greek": "Τῶν μαθητῶν ὁρώντων",
+      "english_canonical": "While the disciples looked on",
+      "english_aliases": [
+        "while the disciples looked on",
+        "as the disciples looked on",
+        "as the disciples were beholding",
+        "as the disciples were looking on",
+        "unto the disciples"
+      ]
+    },
+    {
+      "id": "POD.T2.SO_UCHENIKI_VZYDEM",
+      "tone": 2,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Со оу҆ченикѝ взы́демъ",
+      "slavonic_patterns": [
+        "со ученики взыдем",
+        "с ученики взыдем",
+        "с ученики внидем",
+        "со ученики",
+        "с ученики",
+        "соучеником",
+        "с ученики взыиди"
+      ],
+      "ukrainian_aliases": [
+        "з учнями зійдімо"
+      ],
+      "greek": "Τοῖς μαθηταῖς συνέλθωμεν",
+      "english_canonical": "Let us go up with the disciples",
+      "english_aliases": [
+        "let us go up with the disciples",
+        "with the disciples let us go up",
+        "let us assemble with the disciples",
+        "with the disciples let us assemble",
+        "with the disciples let us come together",
+        "with the disciples"
+      ]
+    },
+    {
+      "id": "POD.T2.TVERDYYA",
+      "tone": 2,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Тве́рдыя и҆ бг҃овѣща́нныя",
+      "slavonic_patterns": [
+        "твердыя и боговещанныя",
+        "твердыя"
+      ],
+      "ukrainian_aliases": [
+        "твердих і боговісних"
+      ],
+      "greek": "Τοὺς ἀσφαλεῖς καὶ θεοφθόγγους",
+      "english_canonical": "The firm and God-proclaiming preachers",
+      "english_aliases": [
+        "the firm and god-proclaiming preachers",
+        "the firm and god-proclaimed preachers",
+        "the firm and god-proclaiming",
+        "the firm and divinely-bearing",
+        "firm and god-bearing",
+        "firm [and god-bearing]",
+        "firm in soul",
+        "the firm",
+        "the steadfast"
+      ]
+    },
+    {
+      "id": "POD.T2.V_MOLITVAKH",
+      "tone": 2,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Въ моли́твахъ неꙋсыпа́ющꙋю",
+      "slavonic_patterns": [
+        "в молитвах неусыпающую",
+        "в молитвах"
+      ],
+      "ukrainian_aliases": [
+        "в молитвах невсипущу"
+      ],
+      "greek": "Τὴν ἐν πρεσβείαις ἀκοίμητον",
+      "english_canonical": "In prayers",
+      "english_aliases": [
+        "in prayers",
+        "in prayer",
+        "in supplications"
+      ]
+    },
+    {
+      "id": "POD.T2.KIIMI_POKHVALNYMI",
+      "tone": 2,
+      "subtype": "automelon",
+      "slavonic_canonical": "Кі́ими похва́льными вѣнцы̑",
+      "slavonic_patterns": [
+        "киими похвалными",
+        "кими похвалными",
+        "коими похвалными",
+        "кыими похвалными"
+      ],
+      "ukrainian_aliases": [
+        "якими похвальними вінцями"
+      ],
+      "greek": "Ποίοις εὐφημιῶν στέμμασιν",
+      "english_canonical": "With what crowns of praise",
+      "english_aliases": [
+        "with what crowns of praise",
+        "with what laudatory crowns",
+        "with what praiseworthy crowns",
+        "with what praises"
+      ]
+    },
+    {
+      "id": "POD.T2.BLAGOOBRAZNYI_IOSIF",
+      "tone": 2,
+      "subtype": "automelon",
+      "slavonic_canonical": "Благоѡбра́зный І҆ѡ́сифъ",
+      "slavonic_patterns": [
+        "благообразный иосиф",
+        "благообразный"
+      ],
+      "ukrainian_aliases": [
+        "благообразний йосиф"
+      ],
+      "greek": "Ὁ εὐσχήμων Ἰωσήφ",
+      "english_canonical": "The noble Joseph",
+      "english_aliases": [
+        "the noble joseph",
+        "noble joseph"
+      ]
+    },
+    {
+      "id": "POD.T2.PREBLAGOSLOVENNA_ESI",
+      "tone": 2,
+      "subtype": "automelon",
+      "slavonic_canonical": "Пребл҃гослове́нна е҆сѝ",
+      "slavonic_patterns": [
+        "преблагословенна еси",
+        "преблагословена еси",
+        "преблагословенна",
+        "преблагословенная"
+      ],
+      "greek": "Ὑπερευλογημένη ὑπάρχεις",
+      "english_canonical": "Most blessed art thou",
+      "english_aliases": [
+        "most blessed art thou",
+        "exceedingly blessed",
+        "most blessed"
+      ]
+    },
+    {
+      "id": "POD.T2.PRECHISTOMU_TVOEMU_OBRAZU",
+      "tone": 2,
+      "subtype": "automelon",
+      "slavonic_canonical": "Пречи́стомꙋ твоемꙋ̀ ѡ҆́бразꙋ",
+      "slavonic_patterns": [
+        "пречистому твоему образу",
+        "пречистому ти образу покланяемся",
+        "пречистому"
+      ],
+      "greek": "Τὴν ἄχραντον εἰκόνα σου",
+      "english_canonical": "Unto Thy most pure icon",
+      "english_aliases": [
+        "unto thy most pure icon",
+        "we venerate thine all-pure icon"
+      ]
+    },
+    {
+      "id": "POD.T2.PACHE_UMA",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Па́че оу҆ма̀ благи́хъ",
+      "slavonic_patterns": [
+        "паче ума благих",
+        "паче ума"
+      ],
+      "greek": "Ὑπὲρ νοῦν τῶν ἀγαθῶν",
+      "english_canonical": "Surpassing understanding",
+      "english_aliases": [
+        "surpassing understanding",
+        "higher than the mind",
+        "higher than mind of the good things"
+      ]
+    },
+    {
+      "id": "POD.T2.BLAGODAT_PRIEMSHE",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Благода́ть пріе́мше",
+      "slavonic_patterns": [
+        "благодать приемше",
+        "благодать приимше"
+      ],
+      "greek": "",
+      "english_canonical": "Having received grace",
+      "english_aliases": [
+        "having received grace"
+      ]
+    },
+    {
+      "id": "POD.T2.KROVEI_TVOIKH",
+      "tone": 2,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Крове́й твои́хъ",
+      "slavonic_patterns": [
+        "кровей твоих"
+      ],
+      "greek": "Τῶν αἱμάτων σου",
+      "english_canonical": "In the streams of thy blood",
+      "english_aliases": [
+        "in the streams of thy blood",
+        "the shedding of thy blood"
+      ]
+    },
+    {
+      "id": "POD.T2.PROSVETITELYA_NASHEGO",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Просвѣти́теля на́шего",
+      "slavonic_patterns": [
+        "просветителя нашего",
+        "просветителя наше"
+      ],
+      "greek": "",
+      "english_canonical": "Our Enlightener",
+      "english_aliases": [
+        "our enlightener"
+      ]
+    },
+    {
+      "id": "POD.T2.O_VELIKAGO_TAINSTVA",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Ѡ вели́кагѡ та́инства",
+      "slavonic_patterns": [
+        "о великаго таинства"
+      ],
+      "greek": "Ὢ τοῦ μεγάλου μυστηρίου",
+      "english_canonical": "O the great mystery",
+      "english_aliases": [
+        "o the great mystery"
+      ]
+    },
+    {
+      "id": "POD.T2.KAMEN_GROBNYI",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Ка́мень гро́бный",
+      "slavonic_patterns": [
+        "камень гробный"
+      ],
+      "greek": "",
+      "english_canonical": "The stone of the tomb",
+      "english_aliases": [
+        "the stone of the tomb"
+      ]
+    },
+    {
+      "id": "POD.T2.BOZHESTVENNAGO_BYKHOM",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Бж҃е́ственнагѡ бы́хомъ",
+      "slavonic_patterns": [
+        "божественнаго быхом",
+        "божию быхом"
+      ],
+      "greek": "",
+      "english_canonical": "We have become partakers of the divine",
+      "english_aliases": [
+        "we have become partakers of the divine"
+      ]
+    },
+    {
+      "id": "POD.T2.V_VYSHNIKH_ZHIVYI",
+      "tone": 2,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Въ вы́шнихъ живы́й",
+      "slavonic_patterns": [
+        "в вышних живый",
+        "в вышних"
+      ],
+      "greek": "Ὁ ἐν ὑψίστοις κατοικῶν",
+      "english_canonical": "Living in the highest",
+      "english_aliases": [
+        "living in the highest",
+        "in the highest"
+      ]
+    },
+    {
+      "id": "POD.T2.VOSKRES_OT_GROBA",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Воскре́съ ѿ гро́ба",
+      "slavonic_patterns": [
+        "воскрес от гроба"
+      ],
+      "greek": "",
+      "english_canonical": "Having risen from the tomb",
+      "english_aliases": [
+        "having risen from the tomb"
+      ]
+    },
+    {
+      "id": "POD.T2.DA_RASPNETSYA",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Да распне́тся",
+      "slavonic_patterns": [
+        "да распнется"
+      ],
+      "greek": "",
+      "english_canonical": "Let Him be crucified",
+      "english_aliases": [
+        "let him be crucified"
+      ]
+    },
+    {
+      "id": "POD.T2.SDELANNYKH_MI",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Съдѣ́ланныхъ ми",
+      "slavonic_patterns": [
+        "сделанных ми"
+      ],
+      "greek": "",
+      "english_canonical": "For the deeds done by me",
+      "english_aliases": [
+        "for the deeds done by me"
+      ]
+    },
+    {
+      "id": "POD.T2.UMUDRIVYI_PACHE",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Оу҆мꙋдри́вый па́че",
+      "slavonic_patterns": [
+        "умудривый паче"
+      ],
+      "greek": "",
+      "english_canonical": "Having made wiser",
+      "english_aliases": [
+        "having made wiser"
+      ]
+    },
+    {
+      "id": "POD.T2.UMERSHCHVYI_PACHE",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Оу҆мерщвы́й па́че",
+      "slavonic_patterns": [
+        "умерщвый паче",
+        "умрщвый паче"
+      ],
+      "greek": "",
+      "english_canonical": "Thou Who didst put to death",
+      "english_aliases": [
+        "thou who didst put to death"
+      ]
+    },
+    {
+      "id": "POD.T2.VSEKH_PREIDU",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Всѣ́хъ пре́йдꙋ",
+      "slavonic_patterns": [
+        "всех прейду"
+      ],
+      "greek": "",
+      "english_canonical": "Surpassing all",
+      "english_aliases": [
+        "surpassing all"
+      ]
+    },
+    {
+      "id": "POD.T2.BOGOZVANNYYA_MUCHENITSY",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Бг҃озва́нныя мч҃ницы",
+      "slavonic_patterns": [
+        "богозванныя м",
+        "богозванный мученик"
+      ],
+      "greek": "",
+      "english_canonical": "Divinely summoned martyrs",
+      "english_aliases": [
+        "divinely summoned martyrs",
+        "the god-called martyr"
+      ]
+    },
+    {
+      "id": "POD.T2.STRASTOTERPTSY_GOSPODNI",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Страстоте́рпцы Гдⷭ҇ни",
+      "slavonic_patterns": [
+        "страстотерпцы господни"
+      ],
+      "greek": "",
+      "english_canonical": "O passion-bearers of the Lord",
+      "english_aliases": [
+        "o passion-bearers of the lord"
+      ]
+    },
+    {
+      "id": "POD.T2.PREIDE_SEN_ZAKONNAYA",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Пре́йде сѣ́нь зако́нная",
+      "slavonic_patterns": [
+        "прейде сень законная"
+      ],
+      "greek": "Παρῆλθεν ἡ σκιὰ τοῦ νόμου",
+      "english_canonical": "The shadow of the Law has passed",
+      "english_aliases": [
+        "the shadow of the law has passed"
+      ]
+    },
+    {
+      "id": "POD.T2.ANGELI_TVOI_PRIIDUT",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "А҆́гг҃ли твоѝ пріи́дꙋтъ",
+      "slavonic_patterns": [
+        "ангели твои приидут"
+      ],
+      "greek": "",
+      "english_canonical": "Thine Angels shall go forth, O Savior",
+      "english_aliases": [
+        "thine angels shall go forth, o savior"
+      ]
+    },
+    {
+      "id": "POD.T2.ZHIVOTVORYASHCHEMU_KRESTU",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Животворя́щемꙋ Крⷭ҇тꙋ̀",
+      "slavonic_patterns": [
+        "животворящему кресту"
+      ],
+      "greek": "",
+      "english_canonical": "Unto the Life-giving Cross",
+      "english_aliases": [
+        "unto the life-giving cross"
+      ]
+    },
+    {
+      "id": "POD.T2.MIRONOSITSAM_ZHENAM",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Мѵроно́сицамъ жена́мъ",
+      "slavonic_patterns": [
+        "мироносицам женам",
+        "мироносица жена"
+      ],
+      "greek": "",
+      "english_canonical": "Unto the Myrrh-bearing women",
+      "english_aliases": [
+        "unto the myrrh-bearing women",
+        "when the myrrh-bearing women"
+      ]
+    },
+    {
+      "id": "POD.T2.YAKO_YAVISYA",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Я҆́кѡ я҆ви́ся",
+      "slavonic_patterns": [
+        "яко явися"
+      ],
+      "greek": "",
+      "english_canonical": "When Thou didst appear",
+      "english_aliases": [
+        "when thou didst appear"
+      ]
     },
     {
       "id": "POD.T3.KRASOTE_DEVSTVA",
       "tone": 3,
+      "subtype": "automelon",
       "slavonic_canonical": "Красотѣ̀ дѣ́вства твоегѡ̀",
-      "slavonic_patterns": ["красоте девства", "красоте дтва", "красоте девтва"],
+      "slavonic_patterns": [
+        "красоте девства",
+        "красоте дтва",
+        "красоте девтва"
+      ],
+      "ukrainian_aliases": [
+        "красі дівства твого"
+      ],
       "greek": "Τὴν ὡραιότητα τῆς παρθενίας σου",
       "english_canonical": "Beholding the beauty of thy virginity",
-      "english_aliases": ["beholding the beauty of thy virginity", "at the beauty of virginity", "the beauty of virginity"]
+      "english_aliases": [
+        "beholding the beauty of thy virginity",
+        "seeing the beauty of thy virginity",
+        "at the beauty of virginity",
+        "the beauty of virginity"
+      ]
     },
     {
       "id": "POD.T3.DELA_DNIA",
       "tone": 3,
+      "subtype": "automelon",
       "slavonic_canonical": "Дѣла̀ дні́а",
-      "slavonic_patterns": ["дела дниа", "дела дня"],
+      "slavonic_patterns": [
+        "дела дниа",
+        "дела дня"
+      ],
       "greek": "Τὰ ἔργα τῆς ἡμέρας",
       "english_canonical": "The works of the day",
-      "english_aliases": ["the works of the day"]
+      "english_aliases": [
+        "the works of the day"
+      ]
     },
     {
       "id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
       "tone": 3,
+      "subtype": "automelon",
       "slavonic_canonical": "Ве́лія мꙋ́ченикъ твои́хъ",
-      "slavonic_patterns": ["велия мученик", "велиа мчник", "велиа мунк", "велиа муник"],
+      "slavonic_patterns": [
+        "велия мученик",
+        "велиа мчник",
+        "велиа мунк",
+        "велиа муник"
+      ],
       "greek": "Μεγάλη τῶν Μαρτύρων σου",
       "english_canonical": "Great is the power of Thy martyrs",
-      "english_aliases": ["great is the power of thy martyrs", "great is the martyr"]
+      "english_aliases": [
+        "great is the power of thy martyrs",
+        "great is the martyr"
+      ]
     },
     {
       "id": "POD.T3.VELIA_KRESTA_TVOEGO",
       "tone": 3,
+      "subtype": "automelon",
       "slavonic_canonical": "Ве́лія Крⷭ҇та̀ твоегѡ̀ Гдⷭ҇и",
-      "slavonic_patterns": ["велия креста твоего", "велиа крта твоего"],
+      "slavonic_patterns": [
+        "велия креста твоего",
+        "велиа крта твоего"
+      ],
       "greek": "Μεγάλη τοῦ Σταυροῦ σου, Κύριε",
       "english_canonical": "Great is the power of Thy Cross, O Lord",
-      "english_aliases": ["great is the power of thy cross, o lord", "great is the power of thy cross"]
+      "english_aliases": [
+        "great is the power of thy cross, o lord",
+        "great is the power of thy cross"
+      ]
     },
     {
       "id": "POD.T3.KRESTOOBRAZNO",
       "tone": 3,
+      "subtype": "automelon",
       "slavonic_canonical": "Крⷭ҇тоѡбра́зно",
-      "slavonic_patterns": ["крестообразно", "кртаобразно"],
+      "slavonic_patterns": [
+        "крестообразно",
+        "кртаобразно",
+        "креста образ"
+      ],
       "greek": "Σταυροφανῶς Μωϋσῆς",
       "english_canonical": "In the likeness of the Cross",
-      "english_aliases": ["in the likeness of the cross"]
+      "english_aliases": [
+        "in the likeness of the cross",
+        "the sign of the cross"
+      ]
     },
     {
       "id": "POD.T3.BOZHESTVENNYYA_VERY",
       "tone": 3,
+      "subtype": "automelon",
       "slavonic_canonical": "Бж҃е́ственныя вѣ́ры",
-      "slavonic_patterns": ["божественныя веры", "бжтвенныя веры"],
+      "slavonic_patterns": [
+        "божественныя веры",
+        "бжтвенныя веры",
+        "божия вере",
+        "к божественней вере"
+      ],
+      "ukrainian_aliases": [
+        "божественної віри"
+      ],
       "greek": "Θείας πίστεως",
       "english_canonical": "Of the divine faith",
-      "english_aliases": ["of the divine faith"]
+      "english_aliases": [
+        "of the divine faith",
+        "of divine faith",
+        "toward the divine faith"
+      ]
     },
     {
       "id": "POD.T3.POSTAVISHA_TRIDESYATE",
       "tone": 3,
+      "subtype": "automelon",
       "slavonic_canonical": "Поста́виша три́десѧте",
-      "slavonic_patterns": ["поставиша тридесяте"],
+      "slavonic_patterns": [
+        "поставиша тридесяте"
+      ],
       "greek": "Ἔστησαν τὰ τριάκοντα ἀργύρια",
       "english_canonical": "They weighed thirty pieces of silver",
-      "english_aliases": ["they weighed thirty pieces of silver"]
+      "english_aliases": [
+        "they weighed thirty pieces of silver"
+      ]
+    },
+    {
+      "id": "POD.T3.DEVA_DNESS",
+      "tone": 3,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Дѣ́ва дне́сь",
+      "slavonic_patterns": [
+        "дева днесь",
+        "дѣва днесь",
+        "дева",
+        "дѣва",
+        "дваа",
+        "дв҃аа"
+      ],
+      "ukrainian_aliases": [
+        "діва днесь"
+      ],
+      "greek": "Ἡ Παρθένος σήμερον",
+      "english_canonical": "Today the Virgin",
+      "english_aliases": [
+        "today the virgin",
+        "the virgin today",
+        "the virgin"
+      ]
+    },
+    {
+      "id": "POD.T3.POSETIL_NY_EST",
+      "tone": 3,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Посѣти́лъ ны̀ е҆́сть",
+      "slavonic_patterns": [
+        "посетил ны есть",
+        "посетил ны ест",
+        "посетил ны"
+      ],
+      "ukrainian_aliases": [
+        "відвідав нас єси",
+        "посітив нас"
+      ],
+      "greek": "Ἐπεσκέψατο ἡμᾶς",
+      "english_canonical": "He hath visited us",
+      "english_aliases": [
+        "he hath visited us",
+        "he has visited us",
+        "thou hast visited us",
+        "thou hast visited us from on high",
+        "visited us",
+        "our savior has visited us",
+        "our savior, the grace and truth, hath visited us"
+      ]
+    },
+    {
+      "id": "POD.T3.DA_VESELYATSYA",
+      "tone": 3,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Да веселя́тся",
+      "slavonic_patterns": [
+        "да веселятся"
+      ],
+      "greek": "Εὐφραινέσθω τὰ οὐράνια",
+      "english_canonical": "Let the heavens rejoice",
+      "english_aliases": [
+        "let the heavens rejoice",
+        "let [the heavens] rejoice"
+      ]
+    },
+    {
+      "id": "POD.T3.DOBLII_MUCHENITSY",
+      "tone": 3,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "До́бліи мꙋ́ченицы",
+      "slavonic_patterns": [
+        "доблии мученици"
+      ],
+      "greek": "",
+      "english_canonical": "O valiant martyrs",
+      "english_aliases": [
+        "o valiant martyrs"
+      ]
+    },
+    {
+      "id": "POD.T3.PRIIDITE_VSI",
+      "tone": 3,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Пріиди́те всѝ",
+      "slavonic_patterns": [
+        "приидите вси"
+      ],
+      "greek": "",
+      "english_canonical": "Come, all ye",
+      "english_aliases": [
+        "come, all ye"
+      ]
+    },
+    {
+      "id": "POD.T3.ORUZHIE_NEPOBEDIMOE",
+      "tone": 3,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "О҆рꙋ́жіе непобѣди́мое",
+      "slavonic_patterns": [
+        "оружие непобедимое"
+      ],
+      "greek": "",
+      "english_canonical": "An invincible weapon",
+      "english_aliases": [
+        "an invincible weapon"
+      ]
+    },
+    {
+      "id": "POD.T3.VSYAKO_ESTESTVO",
+      "tone": 3,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Вся́ко е҆стество̀",
+      "slavonic_patterns": [
+        "всяко естество"
+      ],
+      "greek": "",
+      "english_canonical": "Every nature bends the knee",
+      "english_aliases": [
+        "every nature bends the knee"
+      ]
+    },
+    {
+      "id": "POD.T3.PREDUGOTOVISYA",
+      "tone": 3,
+      "subtype": "automelon",
+      "slavonic_canonical": "Предꙋгото́вися Виѳлее́ме",
+      "slavonic_patterns": [
+        "предуготовися"
+      ],
+      "greek": "Προευτρεπίζου Βηθλεέμ",
+      "english_canonical": "Make ready beforehand",
+      "english_aliases": [
+        "make ready beforehand"
+      ]
+    },
+    {
+      "id": "POD.T3.PREDSTOYASHCHI_U_KRESTA",
+      "tone": 3,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Предстоя́щи оу҆ Крⷭ҇та̀",
+      "slavonic_patterns": [
+        "предстоящи у креста"
+      ],
+      "greek": "",
+      "english_canonical": "Standing by the Cross",
+      "english_aliases": [
+        "standing by the cross"
+      ]
+    },
+    {
+      "id": "POD.T3.TROITSA_ESI",
+      "tone": 3,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Трⷪ҇ца е҆сѝ",
+      "slavonic_patterns": [
+        "троица еси"
+      ],
+      "greek": "",
+      "english_canonical": "Thou art the Trinity",
+      "english_aliases": [
+        "thou art the trinity"
+      ]
     },
     {
       "id": "POD.T4.ZVANNYI_SVYSHE",
       "tone": 4,
+      "subtype": "automelon",
       "slavonic_canonical": "Зва́нный свы́ше",
-      "slavonic_patterns": ["званный свыше", "званый свышше", "званный бывше", "званый свыше"],
+      "slavonic_patterns": [
+        "званный свыше",
+        "званый свышше",
+        "званный бывше",
+        "званый свыше"
+      ],
+      "ukrainian_aliases": [
+        "званий звище"
+      ],
       "greek": "Ὁ κληθεὶς ἄνωθεν",
       "english_canonical": "Being called from on high",
-      "english_aliases": ["being called from on high", "called from on high"]
+      "english_aliases": [
+        "being called from on high",
+        "called from on high"
+      ]
     },
     {
       "id": "POD.T4.YAKO_DOBLYA",
       "tone": 4,
+      "subtype": "automelon",
       "slavonic_canonical": "Я҆́кѡ до́бля",
-      "slavonic_patterns": ["яко добля", "яко добла"],
+      "slavonic_patterns": [
+        "яко добля",
+        "яко добла"
+      ],
+      "ukrainian_aliases": [
+        "як доброго в мучениках",
+        "як мужнього"
+      ],
       "greek": "Ὡς γενναῖον ἐν Μάρτυσιν",
       "english_canonical": "As one valiant among martyrs",
-      "english_aliases": ["as a valiant one among martyrs", "as one valiant", "as one noble"]
+      "english_aliases": [
+        "as a valiant one among martyrs",
+        "as one valiant",
+        "as one noble",
+        "as noble",
+        "as a noble one",
+        "as noble among martyrs",
+        "as noble among the martyrs"
+      ]
     },
     {
       "id": "POD.T4.DALS_ESI_ZNAMENIE",
       "tone": 4,
+      "subtype": "automelon",
       "slavonic_canonical": "Да́лъ е҆сѝ зна́меніе",
-      "slavonic_patterns": ["дал еси знамение", "дал еси знаме"],
+      "slavonic_patterns": [
+        "дал еси знамение",
+        "дал еси знаме"
+      ],
+      "ukrainian_aliases": [
+        "дав єси знамення"
+      ],
       "greek": "Ἔδωκας σημείωσιν",
       "english_canonical": "Thou hast given a sign",
-      "english_aliases": ["thou hast given a sign"]
+      "english_aliases": [
+        "thou hast given a sign"
+      ]
     },
     {
       "id": "POD.T4.VOZNESYISYA_NA_KREST",
       "tone": 4,
-      "slavonic_canonical": "Вознесы́йся на Крⷭ҇тъ",
-      "slavonic_patterns": ["вознесыйся на крест", "вознесыися на крт"],
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Вознесы́йся на Крⷭ҇тъ во́лею",
+      "slavonic_patterns": [
+        "вознесыйся на крест",
+        "вознесыися на крт",
+        "вознесый",
+        "вознесыйся",
+        "господи возшед на крест",
+        "господь вшед на крест",
+        "господь взоше"
+      ],
+      "ukrainian_aliases": [
+        "вознісся ти на хрест"
+      ],
       "greek": "Ὁ ὑψωθεὶς ἐν τῷ Σταυρῷ",
       "english_canonical": "Thou Who wast lifted up upon the Cross",
-      "english_aliases": ["thou who wast lifted up upon the cross", "lifted up upon the cross"]
+      "english_aliases": [
+        "thou who wast lifted up upon the cross",
+        "thou who wast lifted up on the cross",
+        "lifted up upon the cross",
+        "thou who didst willingly ascend",
+        "o lord, having ascended the cross",
+        "the lord having ascended the cross",
+        "the lord ascended"
+      ]
     },
     {
       "id": "POD.T4.SKORO_PREDVARI",
       "tone": 4,
+      "subtype": "automelon",
       "slavonic_canonical": "Ско́рѡ предварѝ",
-      "slavonic_patterns": ["скоро предвари"],
+      "slavonic_patterns": [
+        "скоро предвари"
+      ],
+      "ukrainian_aliases": [
+        "скоро предвари"
+      ],
       "greek": "Ταχὺ προκατάλαβε",
       "english_canonical": "Speedily anticipate",
-      "english_aliases": ["speedily anticipate"]
+      "english_aliases": [
+        "speedily anticipate"
+      ]
     },
     {
       "id": "POD.T4.YAVILSYA_ESI_DNESS",
       "tone": 4,
+      "subtype": "kontakion_prooimion",
       "slavonic_canonical": "Я҆ви́лся е҆сѝ дне́сь",
-      "slavonic_patterns": ["явился еси днесь"],
+      "slavonic_patterns": [
+        "явился еси днесь",
+        "явися днесь",
+        "явился еси"
+      ],
+      "ukrainian_aliases": [
+        "явився ти днесь"
+      ],
       "greek": "Ἐπεφάνης σήμερον",
       "english_canonical": "Thou hast appeared today",
-      "english_aliases": ["thou hast appeared today"]
+      "english_aliases": [
+        "thou hast appeared today",
+        "thou didst appear today",
+        "thou wast shown forth"
+      ]
     },
     {
       "id": "POD.T4.KHOTEKH_SLEZAMI",
       "tone": 4,
+      "subtype": "automelon",
       "slavonic_canonical": "Хотѣ́хъ слеза́ми",
-      "slavonic_patterns": ["хотех слезами"],
+      "slavonic_patterns": [
+        "хотех слезами"
+      ],
       "greek": "Ἤθελον δάκρυσιν ἐξαλεῖψαι",
       "english_canonical": "With tears I desired",
-      "english_aliases": ["with tears i desired"]
+      "english_aliases": [
+        "with tears i desired"
+      ]
     },
     {
       "id": "POD.T4.UDIVISYA_IOSIF",
       "tone": 4,
+      "subtype": "automelon",
+      "legacy_id_aliases": [
+        "POD.T4.UDIVISIA_IOSIF"
+      ],
       "slavonic_canonical": "Оу҆диви́ся І҆ѡ́сифъ",
-      "slavonic_patterns": ["удивися иосиф"],
+      "slavonic_patterns": [
+        "удивися иосиф",
+        "удивися"
+      ],
+      "ukrainian_aliases": [
+        "здивувався йосиф"
+      ],
       "greek": "Κατεπλάγη Ἰωσήφ",
       "english_canonical": "Joseph was amazed",
-      "english_aliases": ["joseph was amazed", "joseph marveled"]
+      "english_aliases": [
+        "joseph was amazed",
+        "joseph marveled",
+        "thou wast amazed"
+      ]
+    },
+    {
+      "id": "POD.T4.O_DIVNAGO_CHUDESE",
+      "tone": 4,
+      "subtype": "automelon",
+      "slavonic_canonical": "Ѡ ди́внагѡ чꙋдесѐ",
+      "slavonic_patterns": [
+        "о дивнаго чудесе"
+      ],
+      "greek": "Ὢ τοῦ παραδόξου θαύματος",
+      "english_canonical": "O marvelous wonder",
+      "english_aliases": [
+        "o marvelous wonder"
+      ]
+    },
+    {
+      "id": "POD.T4.PRESLAVNAYA_DNES",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Пресла́вная дне́сь",
+      "slavonic_patterns": [
+        "преславная днесь"
+      ],
+      "greek": "",
+      "english_canonical": "A marvel today",
+      "english_aliases": [
+        "a marvel today"
+      ]
+    },
+    {
+      "id": "POD.T4.PREZHDE_CHESTNAGO_KRESTA",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Пре́жде честна́гѡ твоегѡ̀ Крⷭ҇та̀",
+      "slavonic_patterns": [
+        "прежде честнаго твоего креста"
+      ],
+      "greek": "Πρὸ τοῦ τιμίου σου Σταυροῦ",
+      "english_canonical": "Before Thy Precious Cross",
+      "english_aliases": [
+        "before thy precious cross"
+      ]
+    },
+    {
+      "id": "POD.T4.VOSKHVALENII",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Восхвале́ніи",
+      "slavonic_patterns": [
+        "восхвалении"
+      ],
+      "greek": "",
+      "english_canonical": "In praise",
+      "english_aliases": [
+        "in praise"
+      ]
+    },
+    {
+      "id": "POD.T4.DUKHOM_PROZRYA",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Дꙋ́хомъ прозря̀",
+      "slavonic_patterns": [
+        "духом прозря"
+      ],
+      "greek": "",
+      "english_canonical": "Having seen in spirit",
+      "english_aliases": [
+        "having seen in spirit"
+      ]
+    },
+    {
+      "id": "POD.T4.UMNAGO_ADAMANTA",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Оу҆́мнагѡ а҆дама́нта",
+      "slavonic_patterns": [
+        "умнаго адаманта",
+        "разумная"
+      ],
+      "greek": "",
+      "english_canonical": "Of the spiritual adamant",
+      "english_aliases": [
+        "of the spiritual adamant",
+        "the spiritual diamond"
+      ]
+    },
+    {
+      "id": "POD.T4.BEZNEVESTNAYA",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Безневѣ́стная",
+      "slavonic_patterns": [
+        "безневестная",
+        "безневесная"
+      ],
+      "greek": "",
+      "english_canonical": "O unwedded Virgin",
+      "english_aliases": [
+        "o unwedded virgin"
+      ]
+    },
+    {
+      "id": "POD.T4.KREST_KHRANITEL",
+      "tone": 4,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Крⷭ҇тъ храни́тель",
+      "slavonic_patterns": [
+        "крест хранитель"
+      ],
+      "greek": "Ὁ Σταυρὸς ὁ φύλαξ",
+      "english_canonical": "The Cross is the preserver",
+      "english_aliases": [
+        "the cross is the preserver"
+      ]
+    },
+    {
+      "id": "POD.T4.SAM_UCHENIKI",
+      "tone": 4,
+      "subtype": "exapostilarion",
+      "slavonic_canonical": "Са́мъ оу҆чени́ки",
+      "slavonic_patterns": [
+        "сам ученики"
+      ],
+      "greek": "",
+      "english_canonical": "The disciples themselves",
+      "english_aliases": [
+        "the disciples themselves"
+      ]
+    },
+    {
+      "id": "POD.T4.DNES_ANGELIYA",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Дне́сь а҆́ггелія",
+      "slavonic_patterns": [
+        "днесь ангелия",
+        "днесь аггелия"
+      ],
+      "greek": "",
+      "english_canonical": "Today the tidings",
+      "english_aliases": [
+        "today the tidings"
+      ]
+    },
+    {
+      "id": "POD.T4.NE_RYDAI_MENE_MATI",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Не рыда́й менѐ Ма́ти",
+      "slavonic_patterns": [
+        "не рыдай мене мати"
+      ],
+      "greek": "Μὴ ἐποδύρου μου Μῆτερ",
+      "english_canonical": "Weep not for Me, O Mother",
+      "english_aliases": [
+        "weep not for me, o mother"
+      ]
     },
     {
       "id": "POD.T5.RADUISYA_POSTNIKOV",
       "tone": 5,
+      "subtype": "automelon",
       "slavonic_canonical": "Ра́дꙋйся по́стникѡвъ",
-      "slavonic_patterns": ["радуйся постников", "радуися постников", "радуйся постником", "радуйся постничком", "радуйся постнико"],
+      "slavonic_patterns": [
+        "радуйся постников",
+        "радуися постников",
+        "радуйся постником",
+        "радуйся постничком",
+        "радуйся постнико",
+        "радуйся постнических",
+        "радуйся постнический"
+      ],
+      "ukrainian_aliases": [
+        "радуйся постників"
+      ],
       "greek": "Χαίροις ἀσκητικῶν",
       "english_canonical": "Rejoice, O container of ascetics",
-      "english_aliases": ["rejoice, o container of ascetics", "rejoice o container of ascetics"]
+      "english_aliases": [
+        "rejoice, o container of ascetics",
+        "rejoice o container of ascetics",
+        "rejoice, o habitation of the ascetics",
+        "rejoice, thou bearer of the ascetic life"
+      ]
     },
     {
       "id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "tone": 5,
+      "subtype": "automelon",
       "slavonic_canonical": "Ра́дꙋйся живоно́сный Крⷭ҇те",
-      "slavonic_patterns": ["радуйся живоносный кресте", "радуйся живоносный"],
+      "slavonic_patterns": [
+        "радуйся живоносный кресте",
+        "радуйся живоносный"
+      ],
       "greek": "Χαίροις ὁ ζωηφόρος Σταυρός",
       "english_canonical": "Rejoice, O life-bearing Cross",
-      "english_aliases": ["rejoice, o life-bearing cross", "rejoice, life-bearing [cross]", "rejoice, life-bearing"]
+      "english_aliases": [
+        "rejoice, o life-bearing cross",
+        "rejoice, life-bearing [cross]",
+        "rejoice, life-bearing"
+      ]
     },
     {
       "id": "POD.T5.SLOVO_SOBEZNACHALNOE",
       "tone": 5,
+      "subtype": "automelon",
       "slavonic_canonical": "Собезнача́льное Сло́во",
-      "slavonic_patterns": ["собезначальное слово", "слово собезначальное", "собезначално слово"],
+      "slavonic_patterns": [
+        "собезначальное слово",
+        "слово собезначальное",
+        "собезначално слово",
+        "събезначалное слово",
+        "собезначальное"
+      ],
+      "ukrainian_aliases": [
+        "співбезначальне слово"
+      ],
       "greek": "Τὸν συνάναρχον Λόγον",
       "english_canonical": "The Word co-unoriginate",
-      "english_aliases": ["the word co-unoriginate", "co-unoriginate word", "the word co-beginningless"]
+      "english_aliases": [
+        "the word co-unoriginate",
+        "co-unoriginate word",
+        "the word co-beginningless",
+        "co-beginningless word",
+        "co-beginning with the father",
+        "the word who is pre-unoriginate"
+      ]
     },
     {
       "id": "POD.T5.PREPODOBNE_OTCHE",
       "tone": 5,
+      "subtype": "automelon",
       "slavonic_canonical": "Преподо́бне ѻ҆́тче",
-      "slavonic_patterns": ["преподобне отче", "преподобне оче"],
+      "slavonic_patterns": [
+        "преподобне отче",
+        "преподобне оче"
+      ],
+      "ukrainian_aliases": [
+        "преподобний отче"
+      ],
       "greek": "Ὅσιε Πάτερ",
       "english_canonical": "O venerable father",
-      "english_aliases": ["o venerable father"]
+      "english_aliases": [
+        "o venerable father"
+      ]
+    },
+    {
+      "id": "POD.T5.VOSTRUBIM_TRUBOYU",
+      "tone": 5,
+      "subtype": "automelon",
+      "slavonic_canonical": "Вострꙋ́бимъ трꙋбо́ю пѣ́сней",
+      "slavonic_patterns": [
+        "вострубим трубою песней",
+        "вострубим"
+      ],
+      "greek": "Σαλπίσωμεν ἐν σάλπιγγι ᾀσμάτων",
+      "english_canonical": "Let us sound the trumpet of song",
+      "english_aliases": [
+        "let us sound the trumpet of song",
+        "let us sound the trumpet"
+      ]
+    },
+    {
+      "id": "POD.T5.GOSPODI_PRI_MOISEI",
+      "tone": 5,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Гдⷭ҇и, при Мѡѷсе́и",
+      "slavonic_patterns": [
+        "господи при моисеи",
+        "господи при моисеин"
+      ],
+      "greek": "",
+      "english_canonical": "O Lord, at the time of Moses",
+      "english_aliases": [
+        "o lord, at the time of moses",
+        "lord, in the days of moses"
+      ]
+    },
+    {
+      "id": "POD.T5.SVETLEISHAYA_KHERUVIM",
+      "tone": 5,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Свѣтлѣ́йшая Херꙋві́мъ",
+      "slavonic_patterns": [
+        "светлейшая херувим",
+        "святейшая херу",
+        "стейшая херу"
+      ],
+      "greek": "",
+      "english_canonical": "Brighter than the Cherubim",
+      "english_aliases": [
+        "brighter than the cherubim",
+        "more holy than the cherubim"
+      ]
+    },
+    {
+      "id": "POD.T5.STRANNOE",
+      "tone": 5,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Стра́нное",
+      "slavonic_patterns": [
+        "странное"
+      ],
+      "greek": "",
+      "english_canonical": "Strange wonder",
+      "english_aliases": [
+        "strange wonder"
+      ]
+    },
+    {
+      "id": "POD.T5.SIYAET_DNES",
+      "tone": 5,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Сія́етъ дне́сь",
+      "slavonic_patterns": [
+        "сияет днесь",
+        "свет днесь"
+      ],
+      "greek": "",
+      "english_canonical": "Today shines forth",
+      "english_aliases": [
+        "today shines forth",
+        "today the light"
+      ]
+    },
+    {
+      "id": "POD.T5.BLAGODATNAYA",
+      "tone": 5,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Бл҃года́тная",
+      "slavonic_patterns": [
+        "благодатная"
+      ],
+      "greek": "",
+      "english_canonical": "O full of grace",
+      "english_aliases": [
+        "o full of grace"
+      ]
+    },
+    {
+      "id": "POD.T5.GOSPODI_CHASHU_MUKI",
+      "tone": 5,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Гдⷭ҇и, ча́шꙋ мꙋ́ки",
+      "slavonic_patterns": [
+        "господи чашу муки"
+      ],
+      "greek": "",
+      "english_canonical": "O Lord, the cup of torment",
+      "english_aliases": [
+        "o lord, the cup of torment"
+      ]
     },
     {
       "id": "POD.T6.VSE_OTLOZHSHE",
       "tone": 6,
+      "subtype": "automelon",
       "slavonic_canonical": "Всѐ ѿло́жше",
-      "slavonic_patterns": ["все отложше", "всю отложивше", "все упование"],
+      "slavonic_patterns": [
+        "все отложше",
+        "всю отложивше",
+        "все упование",
+        "все упова"
+      ],
+      "ukrainian_aliases": [
+        "все відклавши",
+        "всю надію поклавши"
+      ],
       "greek": "Ὅλην ἀποθέμενοι",
       "english_canonical": "Having laid aside all earthly hope",
-      "english_aliases": ["having laid aside all earthly hope", "having laid all their hope", "having laid aside all", "having set aside all", "all my hope", "all our hope is in heaven"]
+      "english_aliases": [
+        "having laid aside all earthly hope",
+        "having laid all their hope",
+        "having laid aside all",
+        "having laid all aside",
+        "having laid up all hope",
+        "having set aside all",
+        "all my hope",
+        "all our hope is in heaven",
+        "all the hope"
+      ]
     },
     {
       "id": "POD.T6.EZHE_O_NAS",
       "tone": 6,
+      "subtype": "kontakion_prooimion",
       "slavonic_canonical": "Е҆́же ѡ҆ на́съ",
-      "slavonic_patterns": ["еже о нас"],
+      "slavonic_patterns": [
+        "еже о нас",
+        "иже о нас"
+      ],
+      "ukrainian_aliases": [
+        "діло нашого спасіння сповнивши"
+      ],
       "greek": "Τὴν ὑπὲρ ἡμῶν πληρώσας οἰκονομίαν",
       "english_canonical": "Fulfilling the dispensation for our sake",
-      "english_aliases": ["fulfilling the dispensation", "fulfilling the dispensation for our sake"]
+      "english_aliases": [
+        "fulfilling the dispensation",
+        "fulfilling the dispensation for our sake",
+        "he who fulfilled the dispensation for us"
+      ]
     },
     {
       "id": "POD.T6.ANGELSKIYA_SILY",
       "tone": 6,
+      "subtype": "automelon",
       "slavonic_canonical": "А҆́гг҃льскія си́лы",
-      "slavonic_patterns": ["ангельския силы", "агглския силы", "агглския предыдут силы"],
+      "slavonic_patterns": [
+        "ангельския силы",
+        "агглския силы",
+        "ангельския предыдут силы",
+        "ангельския предыдите силы",
+        "ангельския предыдите",
+        "ангельския предидите",
+        "ангельстии",
+        "ангельския"
+      ],
+      "ukrainian_aliases": [
+        "ангельські сили"
+      ],
       "greek": "Αἱ Ἀγγελικαὶ δυνάμεις",
       "english_canonical": "The Angelic Powers",
-      "english_aliases": ["the angelic powers", "the angelic hosts", "the angelic hosts shall go before"]
+      "english_aliases": [
+        "the angelic powers",
+        "the angelic hosts",
+        "the angelic hosts shall go before",
+        "ye angelic hosts",
+        "ye angelic hosts, go before",
+        "go before, ye angelic hosts",
+        "ye angelic powers, go before",
+        "ye angelic forces",
+        "angel-like"
+      ]
     },
     {
       "id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
       "tone": 6,
+      "subtype": "automelon",
       "slavonic_canonical": "Тридне́вно воскре́слъ е҆сѝ",
-      "slavonic_patterns": ["тридневно воскресл еси", "тридневен воскресл еси", "тридневно воскресл"],
+      "slavonic_patterns": [
+        "тридневно воскресл еси",
+        "тридневен воскресл еси",
+        "тридневно воскресл"
+      ],
       "greek": "Τριήμερος ἀνέστης",
       "english_canonical": "Having risen on the third day",
-      "english_aliases": ["on the third day thou didst arise", "having risen on the third day"]
+      "english_aliases": [
+        "on the third day thou didst arise",
+        "having risen on the third day"
+      ]
     },
     {
       "id": "POD.T6.YAKO_POSUKHU_KHODIV",
       "tone": 6,
+      "subtype": "automelon",
       "slavonic_canonical": "Я҆́кѡ посꙋ́хꙋ ходи́въ",
-      "slavonic_patterns": ["яко посуху ходив"],
+      "slavonic_patterns": [
+        "яко посуху ходив"
+      ],
       "greek": "Ὡς ἐν ἠπείρῳ πεζεύσας",
       "english_canonical": "Having walked as on dry land",
-      "english_aliases": ["having walked as on dry land"]
+      "english_aliases": [
+        "having walked as on dry land"
+      ]
     },
     {
       "id": "POD.T6.OGNYA_OSTROV",
       "tone": 6,
+      "subtype": "automelon",
       "slavonic_canonical": "О҆гня̀ ѡ҆стро́въ",
-      "slavonic_patterns": ["огня остров", "огня остро"],
+      "slavonic_patterns": [
+        "огня остров",
+        "огня остро"
+      ],
       "greek": "Πυρὸς σβέσαντες δύναμιν",
       "english_canonical": "The island of fire",
-      "english_aliases": ["the island of fire"]
+      "english_aliases": [
+        "the island of fire"
+      ]
+    },
+    {
+      "id": "POD.T6.OTCHAYANNAYA",
+      "tone": 6,
+      "subtype": "automelon",
+      "slavonic_canonical": "Ѿча́янная житія̀ ра́ди",
+      "slavonic_patterns": [
+        "отчаянная жития ради",
+        "отчаянная",
+        "не спасаемаа"
+      ],
+      "ukrainian_aliases": [
+        "відчаяна задля життя"
+      ],
+      "greek": "Ἀπεγνωσμένη διὰ τὸν βίον",
+      "english_canonical": "Despairing on account of her life",
+      "english_aliases": [
+        "despairing on account of her life",
+        "despaired of on account of her life",
+        "despaired of",
+        "despairing of salvation",
+        "o hope of the despairing"
+      ]
+    },
+    {
+      "id": "POD.T6.UPOVANIE_MIRA",
+      "tone": 6,
+      "subtype": "automelon",
+      "slavonic_canonical": "Оу҆пова́ніе мі́ра",
+      "slavonic_patterns": [
+        "упование мира",
+        "упование миру",
+        "упование",
+        "надежда мира",
+        "надежде мира",
+        "надеждо мира"
+      ],
+      "ukrainian_aliases": [
+        "уповання світу",
+        "надія світу"
+      ],
+      "greek": "Ἡ ἐλπὶς τοῦ κόσμου",
+      "english_canonical": "The hope of the world",
+      "english_aliases": [
+        "the hope of the world",
+        "hope of the world",
+        "o hope of the world",
+        "the hope",
+        "hope of the hopeless"
+      ]
+    },
+    {
+      "id": "POD.T6.MILOSERDIYA_DVERI",
+      "tone": 6,
+      "subtype": "automelon",
+      "slavonic_canonical": "Милосе́рдія две́ри",
+      "slavonic_patterns": [
+        "милосердия двери",
+        "млрдиа двери"
+      ],
+      "ukrainian_aliases": [
+        "милосердя двері"
+      ],
+      "greek": "Τῆς εὐσπλαγχνίας τὴν πύλην",
+      "english_canonical": "The doors of compassion",
+      "english_aliases": [
+        "the doors of compassion",
+        "the gates of compassion"
+      ]
+    },
+    {
+      "id": "POD.T6.POMILUI_NAS_GOSPODI",
+      "tone": 6,
+      "subtype": "automelon",
+      "slavonic_canonical": "Поми́лꙋй на́съ, Гдⷭ҇и, поми́лꙋй на́съ",
+      "slavonic_patterns": [
+        "помилуй нас господи помилуй",
+        "господи помилуй нас"
+      ],
+      "greek": "Ἐλέησον ἡμᾶς, Κύριε, ἐλέησον ἡμᾶς",
+      "english_canonical": "Have mercy on us, O Lord, have mercy on us",
+      "english_aliases": [
+        "have mercy on us, o lord, have mercy on us",
+        "lord, have mercy on us"
+      ]
+    },
+    {
+      "id": "POD.T6.ARKHANGELSKI_VOSPOIM",
+      "tone": 6,
+      "subtype": "automelon",
+      "slavonic_canonical": "А҆рха́гг҃льски воспои́мъ",
+      "slavonic_patterns": [
+        "архангельски воспоим",
+        "архангельски воспоем вернии",
+        "архангельски"
+      ],
+      "greek": "Ἀρχαγγελικῶς ἀνυμνήσωμεν",
+      "english_canonical": "Archangelically let us hymn",
+      "english_aliases": [
+        "archangelically let us hymn",
+        "archangelically let us sing, ye faithful",
+        "in archangelic manner"
+      ]
+    },
+    {
+      "id": "POD.T6.ODESNUYU_SPASA",
+      "tone": 6,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Ѡ҆деснꙋ́ю Сп҃са",
+      "slavonic_patterns": [
+        "одесную спаса"
+      ],
+      "greek": "",
+      "english_canonical": "At the right hand of the Savior",
+      "english_aliases": [
+        "at the right hand of the savior",
+        "on the right hand of the savior"
+      ]
+    },
+    {
+      "id": "POD.T6.GOSPODI_NA_GROBE",
+      "tone": 6,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Гдⷭ҇и, на гро́бѣ Ла́заревѣ",
+      "slavonic_patterns": [
+        "господи на гробе",
+        "господи на гро",
+        "господи предстояше",
+        "господи престояще"
+      ],
+      "greek": "",
+      "english_canonical": "O Lord, standing at the tomb",
+      "english_aliases": [
+        "o lord, standing at the tomb",
+        "lord, [standing] at the tomb of lazarus",
+        "o lord, standing before",
+        "the lord stood before"
+      ]
+    },
+    {
+      "id": "POD.T6.RUKOPISANNAGO_OBRAZA",
+      "tone": 6,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Рꙋкопи́саннагѡ ѡ҆́браза",
+      "slavonic_patterns": [
+        "рукописаннаго"
+      ],
+      "greek": "Χειρόγραφον εἰκόνα",
+      "english_canonical": "Disdaining the image made by hands",
+      "english_aliases": [
+        "disdaining the image made by hands"
+      ]
+    },
+    {
+      "id": "POD.T6.NA_SPASENIYA_STEZI",
+      "tone": 6,
+      "subtype": "automelon",
+      "slavonic_canonical": "На спасе́нія стезѝ",
+      "slavonic_patterns": [
+        "на спасения стези"
+      ],
+      "greek": "Τῆς σωτηρίας εὔθυνόν μοι τρίβους",
+      "english_canonical": "Guide me onto the paths of salvation",
+      "english_aliases": [
+        "guide me onto the paths of salvation"
+      ]
+    },
+    {
+      "id": "POD.T6.VKOPNENNAGO",
+      "tone": 6,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Вкопне́ннаго",
+      "slavonic_patterns": [
+        "вкопненнаго"
+      ],
+      "greek": "",
+      "english_canonical": "He who closed the abyss",
+      "english_aliases": [
+        "he who closed the abyss"
+      ]
+    },
+    {
+      "id": "POD.T6.TVORETS_I_IZBAVITEL",
+      "tone": 6,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Творе́цъ и҆ и҆зба́витель мо́й",
+      "slavonic_patterns": [
+        "творец и избавитель мой"
+      ],
+      "greek": "Ὁ Πλάστης καὶ Λυτρωτής μου",
+      "english_canonical": "My Maker and Redeemer",
+      "english_aliases": [
+        "my maker and redeemer"
+      ]
+    },
+    {
+      "id": "POD.T6.ZASTUPNITSE_KHRISTIAN",
+      "tone": 6,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Застꙋ́пнице хрⷭ҇тіа́нъ",
+      "slavonic_patterns": [
+        "заступнице"
+      ],
+      "greek": "Προστασία τῶν Χριστιανῶν",
+      "english_canonical": "Protection of Christians",
+      "english_aliases": [
+        "protection of christians"
+      ]
     },
     {
       "id": "POD.T7.NE_KTOMU_VOZBRANENI",
       "tone": 7,
+      "subtype": "automelon",
       "slavonic_canonical": "Не ктомꙋ̀ возбране́ни е҆смы̀",
-      "slavonic_patterns": ["не ктому возбранени", "не ктому возбраняеми", "никтому возбраняеми"],
+      "slavonic_patterns": [
+        "не ктому возбранени",
+        "не ктому возбраняеми",
+        "никтому возбраняеми",
+        "уже не возбранни",
+        "уже не възбранни"
+      ],
+      "ukrainian_aliases": [
+        "вже не возбранені"
+      ],
       "greek": "Οὐκέτι κωλυόμεθα",
       "english_canonical": "No longer are we forbidden",
-      "english_aliases": ["we are no longer forbidden", "no longer are we forbidden"]
+      "english_aliases": [
+        "we are no longer forbidden",
+        "no longer are we forbidden",
+        "no longer am i hindered"
+      ]
     },
     {
       "id": "POD.T7.DNES_BDIT_IUDA",
       "tone": 7,
+      "subtype": "automelon",
       "slavonic_canonical": "Дне́сь бди́тъ І҆ю́да",
-      "slavonic_patterns": ["днесь бдит іюда", "днесь бдит иуда", "днесь иуда"],
+      "slavonic_patterns": [
+        "днесь бдит іюда",
+        "днесь бдит иуда",
+        "днесь иуда"
+      ],
       "greek": "Σήμερον γρηγορεῖ ὁ Ἰούδας",
       "english_canonical": "Today Judas watcheth",
-      "english_aliases": ["today judas watcheth", "today judas"]
+      "english_aliases": [
+        "today judas watcheth",
+        "today judas"
+      ]
     },
     {
       "id": "POD.T7.PLOD_CHREVA",
       "tone": 7,
+      "subtype": "automelon",
       "slavonic_canonical": "Пло́дъ чре́ва твоегѡ̀",
-      "slavonic_patterns": ["плод чрева"],
+      "slavonic_patterns": [
+        "плод чрева"
+      ],
       "greek": "Καρπὸς κοιλίας",
       "english_canonical": "Fruit of thy womb",
-      "english_aliases": ["fruit of the womb", "fruit of thy womb", "the fruit of thy womb"]
+      "english_aliases": [
+        "fruit of the womb",
+        "fruit of thy womb",
+        "the fruit of thy womb"
+      ]
     },
     {
       "id": "POD.T7.RADUISYA",
       "tone": 7,
+      "subtype": "automelon",
       "slavonic_canonical": "Ра́дꙋйся",
-      "slavonic_patterns": ["радуйся"],
+      "slavonic_patterns": [
+        "радуйся"
+      ],
       "greek": "Χαῖρε",
       "english_canonical": "Rejoice",
-      "english_aliases": ["rejoice"]
+      "english_aliases": [
+        "rejoice"
+      ]
+    },
+    {
+      "id": "POD.T7.IZHE_MENE_RADI",
+      "tone": 7,
+      "subtype": "automelon",
+      "slavonic_canonical": "И҆́же менѐ ра́ди",
+      "slavonic_patterns": [
+        "иже мене ради",
+        "иже менеради",
+        "иже мене"
+      ],
+      "greek": "Ὁ δι' ἐμὲ",
+      "english_canonical": "He Who for my sake",
+      "english_aliases": [
+        "he who for my sake",
+        "who for my sake"
+      ]
+    },
+    {
+      "id": "POD.T7.OGNYA_SVETLEE",
+      "tone": 7,
+      "subtype": "automelon",
+      "slavonic_canonical": "О҆гня̀ свѣтлѣ́е",
+      "slavonic_patterns": [
+        "огня светлее",
+        "огня светлейши",
+        "огня свѣтлѣе"
+      ],
+      "greek": "Πυρὸς τηλαυγέστερον",
+      "english_canonical": "Brighter than fire",
+      "english_aliases": [
+        "brighter than fire"
+      ]
+    },
+    {
+      "id": "POD.T7.GOSPODI_MY_ESMY",
+      "tone": 7,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Гдⷭ҇и, мы̀ е҆смы̀",
+      "slavonic_patterns": [
+        "господи мы есмы",
+        "рцы мы емы"
+      ],
+      "greek": "Κύριε, ἡμεῖς ἐσμεν",
+      "english_canonical": "Lord, we are Thy people",
+      "english_aliases": [
+        "lord, we are thy people",
+        "lord, we are [thy people]",
+        "tell us"
+      ]
+    },
+    {
+      "id": "POD.T7.POD_KROV_TVOI",
+      "tone": 7,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "По́дъ кро́въ тво́й",
+      "slavonic_patterns": [
+        "под кров твой",
+        "покров твой"
+      ],
+      "greek": "",
+      "english_canonical": "Beneath thy protection",
+      "english_aliases": [
+        "beneath thy protection",
+        "thy protection"
+      ]
     },
     {
       "id": "POD.T8.POVELENNOE_TAINSTVENNO",
       "tone": 8,
+      "subtype": "automelon",
       "slavonic_canonical": "Повелѣ́нное та́инственно",
-      "slavonic_patterns": ["повеленное таинственно", "повеленное таинство"],
+      "slavonic_patterns": [
+        "повеленное таинственно",
+        "повеленное таинство",
+        "повеленное тайно"
+      ],
+      "ukrainian_aliases": [
+        "повелінне таємно"
+      ],
       "greek": "Τὸ προσταχθὲν μυστικῶς",
       "english_canonical": "That which was commanded mystically",
-      "english_aliases": ["that which was commanded mystically", "the commanded mystery", "having received mystically"]
+      "english_aliases": [
+        "that which was commanded mystically",
+        "the commanded mystery",
+        "having received mystically",
+        "being commanded mystically",
+        "sent forth secretly"
+      ]
     },
     {
       "id": "POD.T8.YAKO_NACHATKI_ESTESTVA",
       "tone": 8,
+      "subtype": "kontakion_prooimion",
       "slavonic_canonical": "Я҆́кѡ нача́тки е҆стества̀",
-      "slavonic_patterns": ["яко начатки естества"],
+      "slavonic_patterns": [
+        "яко начатки естества",
+        "яко начатки",
+        "яко паткы"
+      ],
+      "ukrainian_aliases": [
+        "як початки єства"
+      ],
       "greek": "Ὡς ἀπαρχὰς τῆς φύσεως",
       "english_canonical": "As first-fruits of nature",
-      "english_aliases": ["as first-fruits of nature"]
+      "english_aliases": [
+        "as first-fruits of nature",
+        "as the first-fruits of nature",
+        "as the first-fruits",
+        "as the first fruits",
+        "the first-fruits"
+      ]
     },
     {
       "id": "POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI",
       "tone": 8,
+      "subtype": "automelon",
       "slavonic_canonical": "Гдⷭ҇и, а҆́ще и҆ на сꙋди́щи",
-      "slavonic_patterns": ["господи аще и на судищи", "гди аще и на судищи"],
+      "slavonic_patterns": [
+        "господи аще и на судищи",
+        "гди аще и на судищи"
+      ],
       "greek": "Κύριε, εἰ καὶ κριτηρίῳ παρέστης",
       "english_canonical": "O Lord, though Thou didst stand before the tribunal",
-      "english_aliases": ["o lord, though thou didst stand before the tribunal"]
+      "english_aliases": [
+        "o lord, though thou didst stand before the tribunal"
+      ]
     },
     {
       "id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "tone": 8,
+      "subtype": "automelon",
       "slavonic_canonical": "Ѡ пресла́внагѡ чꙋдесѐ",
-      "slavonic_patterns": ["о преславнаго чудесе", "о преславное чудо"],
+      "slavonic_patterns": [
+        "о преславнаго чудесе",
+        "о преславное чудо",
+        "преславнаго чудесе",
+        "покидно жество"
+      ],
+      "ukrainian_aliases": [
+        "о преславного чуда"
+      ],
       "greek": "Ὢ τοῦ παραδόξου θαύματος",
       "english_canonical": "O most marvelous wonder",
-      "english_aliases": ["o most marvelous wonder", "o most glorious wonder"]
+      "english_aliases": [
+        "o most marvelous wonder",
+        "o most marvellous wonder",
+        "o most marvelous miracle",
+        "o most glorious wonder",
+        "o marvelous wonder",
+        "what a marvelous wonder"
+      ]
     },
     {
       "id": "POD.T8.MUCHENITSY_GOSPODNI",
       "tone": 8,
+      "subtype": "automelon",
       "slavonic_canonical": "Мч҃ницы Гдⷭ҇ни",
-      "slavonic_patterns": ["мученицы господни", "мчнци гдни"],
+      "slavonic_patterns": [
+        "мученицы господни",
+        "мученици господни",
+        "мчнци гдни",
+        "мученици твои господи",
+        "мучници твои господи",
+        "мученици твои"
+      ],
+      "ukrainian_aliases": [
+        "мученики господні",
+        "мученики твої господи"
+      ],
       "greek": "Οἱ Μάρτυρές σου Κύριε",
       "english_canonical": "Martyrs of the Lord",
-      "english_aliases": ["martyrs of the lord"]
+      "english_aliases": [
+        "martyrs of the lord",
+        "thy martyrs, o lord",
+        "o lord, thy martyrs",
+        "o thy martyrs"
+      ]
     },
     {
       "id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
       "tone": 8,
+      "subtype": "automelon",
       "slavonic_canonical": "Премꙋ́дрости наста́вниче",
-      "slavonic_patterns": ["премудрости наставниче", "премудрости напутл", "премудрости настла"],
+      "slavonic_patterns": [
+        "премудрости наставниче",
+        "премудрости напутл",
+        "премудрости настла"
+      ],
+      "ukrainian_aliases": [
+        "премудрості наставнику"
+      ],
       "greek": "Τῆς σοφίας ὁδηγέ",
       "english_canonical": "Guiding unto wisdom",
-      "english_aliases": ["guiding unto wisdom", "o guide of wisdom"]
+      "english_aliases": [
+        "guiding unto wisdom",
+        "o guide of wisdom"
+      ]
     },
     {
       "id": "POD.T8.CHTO_VAS_NARECHEM",
       "tone": 8,
+      "subtype": "automelon",
       "slavonic_canonical": "Что̀ вы нарече́мъ ст҃і́и",
-      "slavonic_patterns": ["что вас наречем", "что вы наречем"],
+      "slavonic_patterns": [
+        "что вас наречем",
+        "что вы наречем"
+      ],
+      "ukrainian_aliases": [
+        "що вас наречемо святії"
+      ],
       "greek": "Τί ὑμᾶς καλέσωμεν ἅγιοι",
       "english_canonical": "What shall we call you, O holy ones",
-      "english_aliases": ["what shall we call you, o holy ones", "what shall we call you, o holy ones?"]
+      "english_aliases": [
+        "what shall we call you, o holy ones",
+        "what shall we call you, o holy ones?"
+      ]
+    },
+    {
+      "id": "POD.T8.VOZBRANNOI_VOEVODE",
+      "tone": 8,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Взбра́нной воево́дѣ",
+      "slavonic_patterns": [
+        "возбранной воеводе",
+        "взбранной воеводе",
+        "возбранной",
+        "взбранной",
+        "в избраннои"
+      ],
+      "ukrainian_aliases": [
+        "непереможній воєводі",
+        "возбранній воєводі"
+      ],
+      "greek": "Τῇ ὑπερμάχῳ στρατηγῷ",
+      "english_canonical": "To thee, the Champion Leader",
+      "english_aliases": [
+        "to thee, the champion leader",
+        "to thee the champion leader",
+        "to thee, champion leader",
+        "to the chosen"
+      ]
+    },
+    {
+      "id": "POD.T8.SVIRELEI_PASTYRSKIKH",
+      "tone": 8,
+      "subtype": "automelon",
+      "slavonic_canonical": "Свирѣ́лей па́стырскихъ",
+      "slavonic_patterns": [
+        "свирелей пастырских",
+        "в свирелей пастырских",
+        "пастырская свирель",
+        "пастырский сопль",
+        "овчелей пастирских",
+        "окровлей пастирских",
+        "обновив пастирску"
+      ],
+      "ukrainian_aliases": [
+        "сопілок пастирських"
+      ],
+      "greek": "Αὐλῶν ποιμενικῶν",
+      "english_canonical": "The shepherds' pipes",
+      "english_aliases": [
+        "the shepherds' pipes",
+        "the shepherd's pipe",
+        "of the shepherd's pipes",
+        "from the sheepfolds of the shepherds",
+        "having renewed the pastoral",
+        "the shepherd's pipe of thy preaching",
+        "the pastoral pipes",
+        "the pastoral reed-pipe",
+        "the shepherd flutes",
+        "overcome by the pastoral pipes"
+      ]
+    },
+    {
+      "id": "POD.T8.V_EDEME_RAI",
+      "tone": 8,
+      "subtype": "automelon",
+      "slavonic_canonical": "И҆́же во Е҆де́мѣ ра́й",
+      "slavonic_patterns": [
+        "в едеме рай",
+        "иже во едеме",
+        "иже в едеме"
+      ],
+      "greek": "Ὁ ἐν Ἐδὲμ παράδεισος",
+      "english_canonical": "The Paradise in Eden",
+      "english_aliases": [
+        "the paradise in eden",
+        "in eden of old",
+        "he who in eden",
+        "those in eden"
+      ]
+    },
+    {
+      "id": "POD.T8.VOSKRES_IZ_MERTVYKH",
+      "tone": 8,
+      "subtype": "automelon",
+      "slavonic_canonical": "Воскре́съ и҆зъ ме́ртвыхъ",
+      "slavonic_patterns": [
+        "воскрес из мертвых",
+        "воскресе из мертвых",
+        "воскрес из гроба",
+        "воскресе из гроба",
+        "воскресл еси от гроба",
+        "воскресл еси",
+        "воскрес еси",
+        "воскресе",
+        "въскрс име"
+      ],
+      "ukrainian_aliases": [
+        "воскрес із мертвих"
+      ],
+      "greek": "Ἀνέστης ἐκ νεκρῶν",
+      "english_canonical": "Having risen from the dead",
+      "english_aliases": [
+        "having risen from the dead",
+        "risen from the dead",
+        "he is risen from the dead",
+        "he is risen",
+        "christ is risen",
+        "having risen from the tomb",
+        "thou hast risen from the tomb",
+        "thou didst arise from the tomb",
+        "thou art risen from the tomb",
+        "thou hast risen",
+        "having arisen"
+      ]
+    },
+    {
+      "id": "POD.T8.VODU_PROSHED",
+      "tone": 8,
+      "subtype": "automelon",
+      "slavonic_canonical": "Во́дꙋ проше́дъ",
+      "slavonic_patterns": [
+        "воду прошед"
+      ],
+      "greek": "Ὑγράν διοδεύσας",
+      "english_canonical": "Having traversed the water",
+      "english_aliases": [
+        "having traversed the water"
+      ]
+    },
+    {
+      "id": "POD.T8.DOSTOINO_EST",
+      "tone": 8,
+      "subtype": "automelon",
+      "slavonic_canonical": "Досто́йно е҆́сть",
+      "slavonic_patterns": [
+        "достойно есть"
+      ],
+      "greek": "Ἄξιόν ἐστιν",
+      "english_canonical": "It is truly meet",
+      "english_aliases": [
+        "it is truly meet"
+      ]
+    },
+    {
+      "id": "POD.T8.ANGEL_PREDSTATEL",
+      "tone": 8,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "А҆́гг҃лъ предста́тель",
+      "slavonic_patterns": [
+        "ангел предстатель"
+      ],
+      "greek": "Ἄγγελος πρωτοστάτης",
+      "english_canonical": "An Angel of the first rank",
+      "english_aliases": [
+        "an angel of the first rank"
+      ]
+    },
+    {
+      "id": "POD.T8.NEPOKOLEBIMOE_UTVERZHDENIE",
+      "tone": 8,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Непоколеби́мое оу҆твержде́ніе",
+      "slavonic_patterns": [
+        "непоколебимое утверждение",
+        "непоколебимое утвержение"
+      ],
+      "greek": "",
+      "english_canonical": "An unshakable foundation",
+      "english_aliases": [
+        "an unshakable foundation",
+        "the unshakable confirmation"
+      ]
+    },
+    {
+      "id": "POD.T8.V_OBRAZ",
+      "tone": 8,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Въ ѡ҆́бразъ",
+      "slavonic_patterns": [
+        "в образ"
+      ],
+      "greek": "",
+      "english_canonical": "In the image",
+      "english_aliases": [
+        "in the image"
+      ]
+    },
+    {
+      "id": "POD.T8.NA_NEBO_TEKUSHCHEE",
+      "tone": 8,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "На не́бо текꙋ́щее",
+      "slavonic_patterns": [
+        "на небо текущее"
+      ],
+      "greek": "",
+      "english_canonical": "Running unto heaven",
+      "english_aliases": [
+        "running unto heaven"
+      ]
+    },
+    {
+      "id": "POD.T8.STRADALCHESKUYU_CHESTNUYU",
+      "tone": 8,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Страда́льческꙋю честнꙋ́ю",
+      "slavonic_patterns": [
+        "страдальческую честную"
+      ],
+      "greek": "",
+      "english_canonical": "Thine honored Passion",
+      "english_aliases": [
+        "thine honored passion"
+      ]
+    },
+    {
+      "id": "POD.T8.SLAVNUYU_I_PRECHISTUYU",
+      "tone": 8,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Сла́внꙋю и҆ Пречи́стꙋю",
+      "slavonic_patterns": [
+        "славную и пречистую"
+      ],
+      "greek": "",
+      "english_canonical": "The glorious and most pure",
+      "english_aliases": [
+        "the glorious and most pure"
+      ]
+    },
+    {
+      "id": "POD.T8.BOGORODITSU",
+      "tone": 8,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Бг҃оро́дицꙋ",
+      "slavonic_patterns": [
+        "богородицу"
+      ],
+      "greek": "",
+      "english_canonical": "The Mother of God",
+      "english_aliases": [
+        "the mother of god"
+      ]
+    },
+    {
+      "id": "POD.T8.VOZLEG_NA_PERSI",
+      "tone": 8,
+      "subtype": "automelon",
+      "slavonic_canonical": "Возле́гъ на пе́рси",
+      "slavonic_patterns": [
+        "возлег на перси"
+      ],
+      "greek": "Ἀναπεσὼν ἐπὶ τὸ στῆθος",
+      "english_canonical": "Leaning upon the breast",
+      "english_aliases": [
+        "leaning upon the breast"
+      ]
+    },
+    {
+      "id": "POD.T8.NEIZRECHEN",
+      "tone": 8,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Неизрече́нъ",
+      "slavonic_patterns": [
+        "неизречен"
+      ],
+      "greek": "",
+      "english_canonical": "Ineffable",
+      "english_aliases": [
+        "ineffable"
+      ]
+    },
+    {
+      "id": "POD.T8.NEISCHETEN",
+      "tone": 8,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Неисче́тенъ",
+      "slavonic_patterns": [
+        "неисчетен"
+      ],
+      "greek": "",
+      "english_canonical": "Innumerable",
+      "english_aliases": [
+        "innumerable"
+      ]
+    },
+    {
+      "id": "POD.T1.UTROBU_DEVICHU",
+      "tone": 1,
+      "subtype": "kontakion_prooimion",
+      "slavonic_canonical": "Оу҆тро́бꙋ Дѣви́чꙋ ѡ҆ст҃и́вый",
+      "slavonic_patterns": [
+        "утробу девичу",
+        "утробу двчу"
+      ],
+      "ukrainian_aliases": [
+        "утробу дівичу"
+      ],
+      "greek": "Ὁ μήτραν παρθενικὴν ἁγιάσας",
+      "english_canonical": "Thou Who didst sanctify the virginal womb",
+      "english_aliases": [
+        "thou who didst sanctify the virginal womb",
+        "the virginal womb"
+      ]
+    },
+    {
+      "id": "POD.T2.VELITSYI_MUCHENITSY",
+      "tone": 2,
+      "subtype": "automelon",
+      "slavonic_canonical": "Вели́цыи мч҃ницы",
+      "slavonic_patterns": [
+        "велиции мученици",
+        "великии мученици"
+      ],
+      "ukrainian_aliases": [
+        "великі мученики"
+      ],
+      "greek": "",
+      "english_canonical": "The great martyrs",
+      "english_aliases": [
+        "the great martyrs",
+        "o great martyrs"
+      ]
+    },
+    {
+      "id": "POD.T2.EGDA_SNIZSHEL_ESI",
+      "tone": 2,
+      "subtype": "automelon",
+      "slavonic_canonical": "Е҆гда̀ снизше́лъ є҆сѝ къ сме́рти",
+      "slavonic_patterns": [
+        "егда снизшел еси"
+      ],
+      "ukrainian_aliases": [
+        "коли зійшов ти до смерті"
+      ],
+      "greek": "Ὅτε κατῆλθες πρὸς τὸν θάνατον",
+      "english_canonical": "When Thou didst descend unto death",
+      "english_aliases": [
+        "when thou didst descend unto death",
+        "when thou didst descend"
+      ]
+    },
+    {
+      "id": "POD.T2.V_DNES",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Въ дне́сь",
+      "slavonic_patterns": [
+        "в днесь",
+        "в днес"
+      ],
+      "greek": "",
+      "english_canonical": "Today",
+      "english_aliases": [
+        "today"
+      ]
+    },
+    {
+      "id": "POD.T3.VELIE_CHUDO",
+      "tone": 3,
+      "subtype": "automelon",
+      "slavonic_canonical": "Ве́лїе чꙋ́до",
+      "slavonic_patterns": [
+        "велие чудо"
+      ],
+      "ukrainian_aliases": [
+        "велике чудо"
+      ],
+      "greek": "Μέγα θαῦμα",
+      "english_canonical": "A great wonder",
+      "english_aliases": [
+        "a great wonder",
+        "o great wonder",
+        "great wonder"
+      ]
+    },
+    {
+      "id": "POD.T4.DAZHD_MI_SLEZNY",
+      "tone": 4,
+      "subtype": "automelon",
+      "slavonic_canonical": "Да́ждь ми́ сле́зныя тꙋ́чи",
+      "slavonic_patterns": [
+        "дажд ми слезния",
+        "дажд нам"
+      ],
+      "ukrainian_aliases": [
+        "дай мені слізні хмари",
+        "дай нам"
+      ],
+      "greek": "Δός μοι δακρύων ὄμβρους",
+      "english_canonical": "Grant me clouds of tears",
+      "english_aliases": [
+        "grant me clouds of tears",
+        "give us"
+      ]
+    },
+    {
+      "id": "POD.T4.MOISEI_RUTSE_RASPROSTER",
+      "tone": 4,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Моисе́й рꙋ́цѣ распросте́ръ",
+      "slavonic_patterns": [
+        "моисей руце распростер"
+      ],
+      "greek": "",
+      "english_canonical": "Moses stretched forth his hands",
+      "english_aliases": [
+        "moses stretched forth his hands",
+        "moses stretched forth his hands unto the height of heaven"
+      ]
+    },
+    {
+      "id": "POD.T7.NERADIVSHE",
+      "tone": 7,
+      "subtype": "automelon",
+      "slavonic_canonical": "Неради́вше ѡ҆ вре́менныхъ",
+      "slavonic_patterns": [
+        "нерадивше о временних",
+        "нерадивше"
+      ],
+      "ukrainian_aliases": [
+        "знехтувавши дочасним"
+      ],
+      "greek": "Καταφρονήσαντες πάντων τῶν ἐπὶ γῆς",
+      "english_canonical": "Having disregarded temporal things",
+      "english_aliases": [
+        "having disregarded temporal things",
+        "taking no heed",
+        "disregarding earthly things"
+      ]
     }
   ],
   "psalm_stichoi_catalog": [
@@ -444,127 +2823,195 @@
       "id": "PRIM.VERSE.PS92_1A",
       "lxx_ref": "Ps. 92:1a",
       "slavonic_canonical": "Госпо́дь воцари́ся, въ лѣ́потꙋ ѡ҆блече́ся",
-      "slavonic_patterns": ["господь воцарися", "гдь воцарися"],
+      "slavonic_patterns": [
+        "господь воцарися",
+        "гдь воцарися"
+      ],
       "greek": "Ὁ Κύριος ἐβασίλευσεν, εὐπρέπειαν ἐνεδύσατο",
       "english_canonical": "*Verse: The Lord is King, He is robed in majesty.*",
-      "english_patterns": ["the lord is king"]
+      "english_patterns": [
+        "the lord is king"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS92_1B",
       "lxx_ref": "Ps. 92:1b",
       "slavonic_canonical": "И҆́бо оу҆твердѝ вселе́ннꙋю, я҆́же не подви́жится",
-      "slavonic_patterns": ["ибо утверди вселенную"],
+      "slavonic_patterns": [
+        "ибо утверди вселенную"
+      ],
       "greek": "καὶ γὰρ ἐστερέωσε τὴν οἰκουμένην, ἥτις οὐ σαλευθήσεται",
       "english_canonical": "*Verse: For He has established the world, so that it cannot be moved.*",
-      "english_patterns": ["for he has established the world", "for he hath established the world", "for he established the world", "for he established the universe"]
+      "english_patterns": [
+        "for he has established the world",
+        "for he hath established the world",
+        "for he established the world",
+        "for he established the universe"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS92_5",
       "lxx_ref": "Ps. 92:5",
       "slavonic_canonical": "До́мꙋ твоемꙋ̀ подоба́етъ святы́ня Го́споди, въ долготꙋ̀ дні́й",
-      "slavonic_patterns": ["дому твоему подобает"],
+      "slavonic_patterns": [
+        "дому твоему подобает"
+      ],
       "greek": "τῷ οἴκῳ σου πρέπει ἁγίασμα, Κύριε, εἰς μακρότητα ἡμερῶν",
       "english_canonical": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
-      "english_patterns": ["holiness befits", "holiness becometh"]
+      "english_patterns": [
+        "holiness befits",
+        "holiness becometh"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS9_33",
       "lxx_ref": "Ps. 9:33",
       "slavonic_canonical": "Воскреснѝ Го́споди Бо́же мо́й, да вознесе́тся рꙋка̀ твоя̀, не забꙋ́ди оу҆бо́гихъ твои́хъ до конца̀",
-      "slavonic_patterns": ["воскресни господи боже мой", "воскресни гди бже мой"],
+      "slavonic_patterns": [
+        "воскресни господи боже мой",
+        "воскресни гди бже мой"
+      ],
       "greek": "ἀνάστηθι, Κύριε ὁ Θεός μου, ὑψωθήτω ἡ χείρ σου, μὴ ἐπιλάθῃ τῶν πενήτων σου εἰς τέλος",
       "english_canonical": "*Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the end.*",
-      "english_patterns": ["arise, o lord my god, let thy hand be lifted up"]
+      "english_patterns": [
+        "arise, o lord my god, let thy hand be lifted up"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS9_2",
       "lxx_ref": "Ps. 9:2",
       "slavonic_canonical": "И҆сповѣ́мся тебѣ̀ Го́споди всѣ́мъ се́рдцемъ мои́мъ, повѣ́мъ вся̑ чꙋдеса̀ твоя̑",
-      "slavonic_patterns": ["исповемся тебе господи", "исповемся тебе гди"],
+      "slavonic_patterns": [
+        "исповемся тебе господи",
+        "исповемся тебе гди"
+      ],
       "greek": "Ἐξομολογήσομαί σοι, Κύριε, ἐν ὅλῃ καρδίᾳ μου, διηγήσομαι πάντα τὰ θαυμάσιά σου",
       "english_canonical": "*Verse: I will give thanks unto Thee, O Lord, with my whole heart; I will speak of all Thy marvelous works.*",
-      "english_patterns": ["with my whole heart"]
+      "english_patterns": [
+        "with my whole heart"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS122_1",
       "lxx_ref": "Ps. 122:1",
       "slavonic_canonical": "Къ тебѣ̀ возведо́хъ ѻ҆́чи мои́, живꙋ́щемꙋ на небесѝ",
-      "slavonic_patterns": ["к тебе возведох очи мои"],
+      "slavonic_patterns": [
+        "к тебе возведох очи мои"
+      ],
       "greek": "Πρὸς σὲ ἦρα τοὺς ὀφθαλμούς μου τὸν κατοικοῦντα ἐν τῷ οὐρανῷ",
       "english_canonical": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "english_patterns": ["unto thee have i lifted up mine eyes"]
+      "english_patterns": [
+        "unto thee have i lifted up mine eyes"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS122_3",
       "lxx_ref": "Ps. 122:3",
       "slavonic_canonical": "Поми́лꙋй на́съ Го́споди, поми́лꙋй на́съ, я҆́ко помно́гꙋ и҆спо́лнихомся оу҆ничиже́нія",
-      "slavonic_patterns": ["помилуй нас господи помилуй нас"],
+      "slavonic_patterns": [
+        "помилуй нас господи помилуй нас"
+      ],
       "greek": "ἐλέησον ἡμᾶς, Κύριε, ἐλέησον ἡμᾶς, ὅτι ἐπὶ πολὺ ἐπλήσθημεν ἐξουδενώσεως",
       "english_canonical": "*Verse: Have mercy on us, O Lord, have mercy on us, for we are utterly filled with contempt.*",
-      "english_patterns": ["have mercy on us, o lord, have mercy on us"]
+      "english_patterns": [
+        "have mercy on us, o lord, have mercy on us"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS64_5A",
       "lxx_ref": "Ps. 64:5a",
       "slavonic_canonical": "Блаже́ни, я҆̀же и҆збра́лъ и҆ прія́лъ е҆сѝ, Го́споди",
-      "slavonic_patterns": ["блажени яже избрал", "блажени иже избрал"],
+      "slavonic_patterns": [
+        "блажени яже избрал",
+        "блажени иже избрал"
+      ],
       "greek": "μακάριοι οὓς ἐξελέξω καὶ προσελάβου, Κύριε",
       "english_canonical": "*Verse: Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.*",
-      "english_patterns": ["blessed are they whom thou hast chosen"]
+      "english_patterns": [
+        "blessed are they whom thou hast chosen"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS24_13A",
       "lxx_ref": "Ps. 24:13a",
       "slavonic_canonical": "Дꙋ́шы и҆́хъ во благи́хъ водворя́тся",
-      "slavonic_patterns": ["душы их во благих", "душа их во благих"],
+      "slavonic_patterns": [
+        "душы их во благих",
+        "душа их во благих"
+      ],
       "greek": "ἡ ψυχὴ αὐτοῦ ἐν ἀγαθοῖς αὐλισθήσεται",
       "english_canonical": "*Verse: Their souls shall dwell among good things.*",
-      "english_patterns": ["their souls shall dwell", "their souls shall abide"]
+      "english_patterns": [
+        "their souls shall dwell",
+        "their souls shall abide"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS44_11",
       "lxx_ref": "Ps. 44:11",
       "slavonic_canonical": "Слы́ши дщѝ и҆ ви́ждь, и҆ приклонѝ оу҆́хо твоѐ",
-      "slavonic_patterns": ["слыши дщи и виждь"],
+      "slavonic_patterns": [
+        "слыши дщи и виждь"
+      ],
       "greek": "Ἄκουσον, θύγατερ, καὶ ἴδε, καὶ κλῖνον τὸ οὖς σου",
       "english_canonical": "*Verse: Hear, O daughter, and see, and incline thine ear.*",
-      "english_patterns": ["hear, o daughter, and see"]
+      "english_patterns": [
+        "hear, o daughter, and see"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS44_13",
       "lxx_ref": "Ps. 44:13",
       "slavonic_canonical": "Лицꙋ̀ твоемꙋ̀ помоля́тся бога́тіи лю́дстіи",
-      "slavonic_patterns": ["лицу твоему помолятся"],
+      "slavonic_patterns": [
+        "лицу твоему помолятся"
+      ],
       "greek": "τὸ πρόσωπόν σου λιτανεύσουσιν οἱ πλούσιοι τοῦ λαοῦ",
       "english_canonical": "*Verse: The rich among the people shall entreat thy countenance.*",
-      "english_patterns": ["the rich among the people shall entreat"]
+      "english_patterns": [
+        "the rich among the people shall entreat"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS44_15",
       "lxx_ref": "Ps. 44:15",
       "slavonic_canonical": "Приведꙋ́тся Царе́ви дѣ́вы въ слѣ́дъ е҆я̀, и҆скренняѧ е҆я̀ приведꙋ́тся тебѣ̀",
-      "slavonic_patterns": ["приведутся цареви девы", "помянутся слца двы"],
+      "slavonic_patterns": [
+        "приведутся цареви девы",
+        "помянутся слца двы"
+      ],
       "greek": "ἀπενεχθήσονται τῷ Βασιλεῖ παρθένοι ὀπίσω αὐτῆς",
       "english_canonical": "*Verse: Virgins shall be brought unto the King after her, her companions shall be brought unto Thee.*",
-      "english_patterns": ["virgins shall be brought unto the king", "the virgins that follow her"]
+      "english_patterns": [
+        "virgins shall be brought unto the king",
+        "the virgins that follow her"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS44_18",
       "lxx_ref": "Ps. 44:18",
       "slavonic_canonical": "Помянꙋ̀ и҆́мя твоѐ во вся́комъ ро́дѣ и҆ ро́дѣ",
-      "slavonic_patterns": ["помяну имя твое"],
+      "slavonic_patterns": [
+        "помяну имя твое"
+      ],
       "greek": "μνησθήσομαι τοῦ ὀνόματός σου ἐν πάσῃ γενεᾷ καὶ γενεᾷ",
       "english_canonical": "*Verse: I will remember thy name in every generation and generation.*",
-      "english_patterns": ["remember thy name in every generation"]
+      "english_patterns": [
+        "remember thy name in every generation"
+      ]
     },
     {
       "id": "PRIM.VERSE.PS150_1",
       "lxx_ref": "Ps. 150:1",
       "slavonic_canonical": "Хвали́те Бо́га во святы́хъ е҆гѡ̀, хвали́те е҆го̀ во оу҆тверже́ніи си́лы е҆гѡ̀",
-      "slavonic_patterns": ["хвалите бога во святых"],
+      "slavonic_patterns": [
+        "хвалите бога во святых"
+      ],
       "greek": "Αἰνεῖτε τὸν Θεὸν ἐν τοῖς ἁγίοις αὐτοῦ",
       "english_canonical": "*Verse: Praise God in His saints; praise Him in the firmament of His power.*",
-      "english_patterns": ["praise god in his saints"]
+      "english_patterns": [
+        "praise god in his saints"
+      ]
     }
   ],
   "sunday_heirmoi_greek": {

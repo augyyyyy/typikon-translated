@@ -1,29 +1,50 @@
 {
-  "schema_version": "4.1.0",
+  "schema_version": "4.2.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-11-10T19:32:02.285483+00:00",
-  "total_deliverables_indexed": 3,
+  "generated_at_utc": "2026-11-15T23:05:14.538044+00:00",
+  "total_deliverables_indexed": 6,
   "deliverables": [
     {
       "deliverable_id": "CODEX_REGISTRY",
       "path": "Liturgical Monuments/codex_registry.json",
-      "description": "Master 132-Monument Historical Liturgical Translation Registry (41 Sealed Monuments)",
-      "sha256": "33aa01dcc38bcee0a8127be2c26603bd65ca002741e960e447875982b4947ccc",
-      "size_bytes": 332769
+      "description": "Master 132-Monument Historical Liturgical Translation Registry (40 Sealed DR1 Monuments + #41 Phase-0 Vaulted)",
+      "sha256": "61a2904da9ff756e0056a7001f83a2dcf708b1ffacf8e6b38252cc36b4e4d430",
+      "size_bytes": 325091
     },
     {
       "deliverable_id": "ATOMIC_CORPUS_LEDGER",
       "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.md",
-      "description": "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger",
-      "sha256": "264d0691711294ff61422c059f81b0decf42c7f38e90d735521b745ea6682431",
-      "size_bytes": 5603
+      "description": "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger (40 Monuments, 183,087 Units, 0 EXT_*/SAME Orphans)",
+      "sha256": "f858fdac06b29c5d885a634ac92c408bddb25ccc09d77f3d7b6808826a0f6fc3",
+      "size_bytes": 5512
     },
     {
       "deliverable_id": "CROSS_MONUMENT_TELEMETRY_LEDGER",
       "path": "Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.md",
       "description": "3-Phase Bookend Hybrid Routing & Quality Gate Telemetry Ledger",
-      "sha256": "87df32a5be8f1dcd9442f99fe7e931ca4d7065d55d08013e9530ab20898b1eb5",
-      "size_bytes": 5629
+      "sha256": "e05fa7eb7d19817784957415d40fc2a1813031f25c31fd522f886951640feb1e",
+      "size_bytes": 5522
+    },
+    {
+      "deliverable_id": "LITURGICAL_PRIMITIVES_REGISTRY",
+      "path": "data/liturgical_primitives_registry.json",
+      "description": "Canonical POD.T1..8.* Diachronic Primitives Registry v2.2.0 (153 100% Attested Podoben Models, 64 Sunday Heirmoi, 14 Stichoi)",
+      "sha256": "ea759f0ec4e8e22d8833988ca6fd0f15f96057b7fa5c5adb7289c836019c5f1c",
+      "size_bytes": 401837
+    },
+    {
+      "deliverable_id": "EPOCH_PIN",
+      "path": "_brain/EPOCH_PIN.json",
+      "description": "SME-01..05 Sovereign Model Epoch Pin (gemini-4-hydrogen-high, Model=inherit)",
+      "sha256": "2feb0f72426b6553d63f1e8a2952a06aa5df871f529843004a89cd70c4ca9d19",
+      "size_bytes": 646
+    },
+    {
+      "deliverable_id": "RUNTIME_HOOKS",
+      "path": ".agents/hooks.json",
+      "description": "Ecosystem & Spoke Runtime Governance Hooks (PreInvocation, PreToolUse, Stop)",
+      "sha256": "ed93a2e08c3b6e3f3df635c682091c93cb87112eb8dadde9304b628520074a78",
+      "size_bytes": 943
     }
   ]
 }

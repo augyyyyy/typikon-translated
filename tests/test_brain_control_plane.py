@@ -260,9 +260,10 @@ def test_governance_gate_line0_prevents_false_positive_sandboxing(tmp_path: Path
         f"/boost reviewer subagent quoting WORKER_DISPATCH_SIGNATURES in <prior_attempt> must NOT be sandboxed (got {out_boost})"
     )
 
-    # Case 4: Flash Retry subagent (TARGETED FLASH RETRY and DELTA-ONLY CONTINUATION RETRY) -> MUST be sandboxed!
+    # Case 4: Flash / Hydrogen Retry subagent (TARGETED FLASH/HYDROGEN RETRY and DELTA-ONLY CONTINUATION RETRY) -> MUST be sandboxed!
     for idx, retry_header in enumerate((
         "TARGETED FLASH RETRY (Attempt 1/1) for 1630 Lviv Octoechos — Cohort 1 (leaves p1..p10).",
+        "TARGETED HYDROGEN RETRY (Attempt 1/1) for 1895 Dmitrievsky Vol 1 — Cohort 1 (leaves p1..p10).",
         "DELTA-ONLY CONTINUATION RETRY (Attempt 1/1) for 1630 Lviv Octoechos — Cohort 1.",
     )):
         retry_cid = f"subagent-flash-retry-00{idx + 4}"
@@ -289,6 +290,45 @@ def test_governance_gate_line0_prevents_false_positive_sandboxing(tmp_path: Path
         )
         out_retry = json.loads(proc_retry.stdout.strip())
         assert out_retry["decision"] == "deny", (
-            f"Flash retry worker ({retry_header[:30]}...) MUST be sandboxed against search_web (got {out_retry})"
+            f"Retry worker ({retry_header[:30]}...) MUST be sandboxed against search_web (got {out_retry})"
         )
+
+
+def test_runtime_hooks_and_epoch_pin_schema() -> None:
+    hooks_path = AGENTS_DIR / "hooks.json"
+    assert hooks_path.is_file(), ".agents/hooks.json must exist"
+    hooks_cfg = json.loads(hooks_path.read_text(encoding="utf-8"))
+    hooks_map = hooks_cfg.get("translation-governance") or hooks_cfg.get("hooks") or {}
+    assert {"PreInvocation", "PreToolUse", "Stop"} <= set(hooks_map.keys())
+
+    # PreInvocation and Stop must use flat action lists mounting ecosystem_runtime_hook.py
+    for lifecycle_key in ("PreInvocation", "Stop"):
+        entries = hooks_map[lifecycle_key]
+        assert isinstance(entries, list) and entries
+        for entry in entries:
+            assert "matcher" not in entry, f"{lifecycle_key} entries must be flat (no matcher wrapper)"
+            assert "hooks" not in entry, f"{lifecycle_key} entries must be flat (no nested hooks list)"
+        assert any("ecosystem_runtime_hook.py" in str(e.get("command", "")) for e in entries)
+
+    # PreToolUse must mount both ecosystem_runtime_hook.py and local governance_gate.py
+    pre_tool = hooks_map["PreToolUse"]
+    assert isinstance(pre_tool, list) and len(pre_tool) >= 2
+    cmds = [
+        h.get("command", "")
+        for grp in pre_tool
+        for h in grp.get("hooks", [])
+    ]
+    assert any("ecosystem_runtime_hook.py" in c for c in cmds)
+    assert any("governance_gate.py" in c for c in cmds)
+
+    # _brain/EPOCH_PIN.json must enforce gemini-4-hydrogen-high and forbid flash
+    epoch_pin_path = PROJECT_ROOT / "_brain" / "EPOCH_PIN.json"
+    assert epoch_pin_path.is_file(), "_brain/EPOCH_PIN.json must exist"
+    pin = json.loads(epoch_pin_path.read_text(encoding="utf-8"))
+    assert pin["spoke"] == "Translation"
+    assert pin["pinned_model_id"] == "gemini-4-hydrogen-high"
+    assert pin["thinking_tier"] == "high"
+    assert pin["subagent_model_parameter"] == "inherit"
+    assert "flash" in pin["forbidden_subagent_models"]
+    assert isinstance(pin["enforce_pre_invocation_pin"], bool)
 

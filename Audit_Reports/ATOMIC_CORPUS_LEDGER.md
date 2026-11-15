@@ -1,6 +1,6 @@
 # Universal Atomic Liturgical Corpus Ledger (Propers + Non-Propers)
 
-- **Generated At**: `2026-11-10T23:44:36.484394+00:00`
+- **Generated At**: `2026-11-15T23:05:14.538044+00:00`
 - **Corpus Schema**: `4.0.0`
 - **Total Monuments Extracted**: `40`
 - **Total Atomic Units Extracted**: `183,087`
@@ -9,18 +9,18 @@
 
 | Unit Class | Total Atomic Units | Target `Shared_Lexicon` Shard(s) |
 | :--- | :---: | :--- |
-| **`PROPER_HYMN`** | `80,592` | `02_sticherarion.json`, `03_irmologion.json`, `04_kanonnik.json` |
+| **`PROPER_HYMN`** | `80,590` | `02_sticherarion.json`, `03_irmologion.json`, `04_kanonnik.json` |
 | **`SACERDOTAL_PRAYER`** | `803` | `01_ordinarium_primitives.json` |
 | **`LITANY_OR_DIALOGUE`** | `3,932` | `01_ordinarium_primitives.json` |
 | **`FIXED_ORDINARY_OR_LECTION`** | `17,850` | `01_ordinarium_primitives.json` |
-| **`RUBRIC_OR_STATUTE`** | `79,910` | `01_ordinarium_primitives.json` |
+| **`RUBRIC_OR_STATUTE`** | `79,912` | `01_ordinarium_primitives.json` |
 
 ## Global Distribution by `Shared_Lexicon` 4-Shard Routing
 
 | Target Shard | Domain | Total Atomic Units |
 | :--- | :--- | :---: |
-| `01_ordinarium_primitives.json` | `ORDINARIUM_PRIMITIVES` | `102,495` |
-| `02_sticherarion.json` | `STICHERARION` | `31,436` |
+| `01_ordinarium_primitives.json` | `ORDINARIUM_PRIMITIVES` | `102,497` |
+| `02_sticherarion.json` | `STICHERARION` | `31,434` |
 | `03_irmologion.json` | `IRMOLOGION` | `9,660` |
 | `04_kanonnik.json` | `KANONNIK` | `39,496` |
 
@@ -35,11 +35,11 @@
 | `1852_doskovsky_typikon` | `typikon` | 141 | 0 | **2,477** | 0 | 0 | 85 | 15 | 2,377 |
 | `1888_violakis_typikon` | `typikon` | 1170 | 1 | **7,671** | 0 | 2 | 57 | 314 | 7,298 |
 | `1910_skaballanovich_typikon` | `lexicon_scholarly` | 954 | 625 | **5,704** | 0 | 0 | 12 | 24 | 5,668 |
-| `1630_lviv_octoechos` | `octoechos` | 267 | 91 | **9,026** | 5,024 | 0 | 0 | 227 | 3,775 |
+| `1630_lviv_octoechos` | `octoechos` | 267 | 91 | **9,026** | 5,021 | 0 | 0 | 227 | 3,778 |
 | `1629_kyiv_octoechos` | `octoechos` | 295 | 147 | **2,808** | 2,059 | 0 | 0 | 180 | 569 |
 | `1905_lviv_nativity_theophany` | `anthologion` | 294 | 71 | **2,834** | 793 | 9 | 191 | 934 | 907 |
 | `1906_lviv_triodion_lenten` | `lenten_triodion` | 532 | 56 | **8,840** | 4,087 | 0 | 137 | 1,328 | 3,288 |
-| `1907_lviv_pentecostarion` | `pentecostarion` | 668 | 65 | **10,522** | 4,273 | 18 | 221 | 1,947 | 4,063 |
+| `1907_lviv_pentecostarion` | `pentecostarion` | 668 | 65 | **10,522** | 4,274 | 18 | 221 | 1,947 | 4,062 |
 | `1642_lviv_slozka_pentecostarion` | `pentecostarion` | 439 | 179 | **8,131** | 4,210 | 11 | 211 | 1,287 | 2,412 |
 | `1640_kyiv_triodion` | `lenten_triodion` | 891 | 300 | **8,874** | 4,135 | 1 | 76 | 1,589 | 3,073 |
 | `1895_lviv_octoechos` | `octoechos` | 1029 | 383 | **13,916** | 9,344 | 3 | 41 | 1,531 | 2,997 |

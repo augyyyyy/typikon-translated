@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1600s_prykarpattia_ms_octoechos`
 - **Total Physical Podoben Invocations**: `20`
-- **Distinct Model Families Prescribed**: `15` across Tones 1–8
+- **Distinct Model Families Prescribed**: `14` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -19,6 +19,7 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 1 | `p9 (p9)` | p9 (p9) |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 1 | `p11 (p11)` | p11 (p11) |
+| Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 2 | `p157 (p157)` | p157 (p157) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 1 | `p169 (p169)` | p169 (p169) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `p183 (p183)` | p183 (p183) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 1 | `p70 (p70)` | p70 (p70) |
@@ -28,8 +29,6 @@
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 2 | `p133 (p133)` | p133 (p133), p201 (p201) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 2 | `p199 (p199)` | p199 (p199), p207 (p207) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 1 | `p146 (p146)` | p146 (p146) |
-| Tone 8 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 1 | `p157 (p157)` | p157 (p157) |
-| Tone 8 | `POD.T8.SAME` | **The same (то́йже)** | 1 | `p157 (p157)` | p157 (p157) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 1 | `p202 (p202)` | p202 (p202) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 1 | `p208 (p208)` | p208 (p208) |
 
@@ -49,8 +48,8 @@
 | 8 | `p133` (p133) | T8 | SUNDAY MATINS (TONE 8) — *Hymnographic Propers* | *Премудрости* | **Guiding unto wisdom** | "Having truly risen from the tomb, Thou didst command the..." |
 | 9 | `p146` (p146) | T8 | SUNDAY EVENING VESPERS (TONE 8) — *Hymnographic Propers* | *Господи, аще и на судищи* | **O Lord, though Thou didst stand before the tribunal** | "*Sticheron 1:*" |
 | 10 | `p147` (p147) | T8 | MONDAY MATINS: REPENTANCE AND THE BODILESS POWERS (TONE 8) — *Hymnographic Propers* | *Повеленное тайно* | **That which was commanded mystically** | "*Theotokion:*" |
-| 11 | `p157` (p157) | T8 | MONDAY EVENING VESPERS (FOR TUESDAY) (TONE 8) — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "*Sticheron 1:*" |
-| 12 | `p157` (p157) | T8 | MONDAY EVENING VESPERS (FOR TUESDAY) (TONE 8) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The same (то́йже)** | "*Sticheron 4:*" |
+| 11 | `p157` (p157) | T2 | MONDAY EVENING VESPERS (FOR TUESDAY) (TONE 8) — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "*Sticheron 1:*" |
+| 12 | `p157` (p157) | T2 | MONDAY EVENING VESPERS (FOR TUESDAY) (TONE 8) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **When from the Tree** | "*Sticheron 4:*" |
 | 13 | `p169` (p169) | T3 | TUESDAY EVENING VESPERS (FOR WEDNESDAY) (TONE 8) — *Hymnographic Propers* | *Велїа крта твоего* | **Great is the power of Thy Cross, O Lord** | "*Sticheron 1:*" |
 | 14 | `p179` (p179) | T4 | WEDNESDAY EVENING VESPERS (FOR THURSDAY) (TONE 8) — *Hymnographic Propers* | *Ꙗко добля* | **As one valiant among martyrs** | "*Sticheron 1:*" |
 | 15 | `p183` (p183) | T3 | THURSDAY MATINS: THE HOLY APOSTLES AND ST. NICHOLAS (TONE 8) — *Hymnographic Propers* | *Дѣвая днесь* | **Today the Virgin** | "In Myra, O holy Nicholas, thou wast shown forth as..." |

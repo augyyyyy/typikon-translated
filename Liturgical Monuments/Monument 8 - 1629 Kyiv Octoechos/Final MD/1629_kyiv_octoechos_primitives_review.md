@@ -54,7 +54,7 @@
 | `POD.T4.VOZNESYISYA_NA_KREST` | Tone 4 | *Вознесы́йсѧ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | `C09:p81` (1x) |
 | `POD.T7.IZHE_MENE_RADI` | Tone 7 | *И҆́же менѐ ра́ди* | **He Who for my sake** | `C16:p154` (1x) |
 | `POD.T7.OGNYA_SVETLEE` | Tone 7 | *Огнѧ свѣтлѣе* | **Brighter than fire** | `C16:p155` (1x) |
-| `POD.EXAP.ZHENY_USLYSHITE` | Tone 1 | *Же́ны оу҆слы́шите* | **Give ear, ye women** | `C21:p208` (1x) |
+| `POD.T2.ZHENY_USLYSHITE` | Tone 1 | *Же́ны оу҆слы́шите* | **Give ear, ye women** | `C21:p208` (1x) |
 | `POD.SAME.TOIZHE` | Tones 1–8 | *то́йже / Гла́съ и҆ подо́бенъ то́йже* | **The same / The same Tone and Podoben** | `C03:p27, C05:p50, C13:p123, C26:p254 (+1 more)` (5x) |
 
 ---

@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1761_pochaiv_minea_06_feb",
     "total_podoben_invocations": 170,
-    "distinct_model_families": 52,
+    "distinct_model_families": 40,
     "tones_represented": [
       1,
       2,
@@ -17,9 +17,9 @@
     "families": [
       {
         "model_id": "POD.T4.YAKO_DOBLYA",
-        "tone": 1,
+        "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 9,
+        "total_invocations": 10,
         "first_locus": "f. 1r (p3)",
         "attested_loci": [
           "f. 1r (p3)",
@@ -28,6 +28,7 @@
           "p128 (p128)",
           "p133 (p133)",
           "p134 (p134)",
+          "p145 (p145)",
           "p160 (p160)",
           "f. 195r (p191)",
           "f. 216v (p234)"
@@ -35,7 +36,7 @@
       },
       {
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 4,
+        "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
         "total_invocations": 1,
         "first_locus": "f. 1r (p3)",
@@ -44,7 +45,7 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_O_HOUSE_OF",
+        "model_id": "POD.T2.DOM_EVFRATOV",
         "tone": 2,
         "prescribed_model": "O House of Ephratha",
         "total_invocations": 10,
@@ -63,14 +64,20 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_THE_CHOIR_OF",
-        "tone": 4,
-        "prescribed_model": "The choir of angels",
-        "total_invocations": 2,
+        "model_id": "POD.T1.LIK_ANGELSKII",
+        "tone": 1,
+        "prescribed_model": "The angelic choir",
+        "total_invocations": 8,
         "first_locus": "f. 2r (p5)",
         "attested_loci": [
           "f. 2r (p5)",
-          "f. 186r (p173)"
+          "f. 12r (p25)",
+          "p55 (p55)",
+          "f. 41v (p84)",
+          "f. 50r (p101)",
+          "p113 (p113)",
+          "f. 186r (p173)",
+          "f. 199r (p199)"
         ]
       },
       {
@@ -89,13 +96,16 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_THE_PASTORAL_PIPES",
+        "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
         "tone": 8,
-        "prescribed_model": "The pastoral pipes",
-        "total_invocations": 1,
+        "prescribed_model": "The shepherds' pipes",
+        "total_invocations": 4,
         "first_locus": "f. 2r (p5)",
         "attested_loci": [
-          "f. 2r (p5)"
+          "f. 2r (p5)",
+          "p65 (p65)",
+          "f. 43r (p87)",
+          "p98 (p98)"
         ]
       },
       {
@@ -140,41 +150,37 @@
         ]
       },
       {
-        "model_id": "POD.T6.EXT_IN_SPIRIT_IN",
-        "tone": 6,
-        "prescribed_model": "In spirit in the sanctuary",
-        "total_invocations": 1,
+        "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
+        "tone": 2,
+        "prescribed_model": "By the Spirit in the sanctuary",
+        "total_invocations": 2,
         "first_locus": "f. 5v (p12)",
         "attested_loci": [
-          "f. 5v (p12)"
+          "f. 5v (p12)",
+          "f. 54r (p109)"
         ]
       },
       {
-        "model_id": "POD.T1.EXT_OF_THE_HEAVENLY",
+        "model_id": "POD.T1.NEBESNYKH_CHINOV",
         "tone": 1,
-        "prescribed_model": "Of the heavenly hosts",
-        "total_invocations": 1,
+        "prescribed_model": "Joy of the heavenly ranks",
+        "total_invocations": 11,
         "first_locus": "f. 8v (p18)",
         "attested_loci": [
-          "f. 8v (p18)"
+          "f. 8v (p18)",
+          "p42 (p42)",
+          "p43 (p43)",
+          "p62 (p62)",
+          "f. 36r (p73)",
+          "f. 40v (p82)",
+          "p128 (p128)",
+          "p150 (p150)",
+          "p155 (p155)",
+          "f. 197v (p196)"
         ]
       },
       {
-        "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
-        "tone": 1,
-        "prescribed_model": "The angelic choir",
-        "total_invocations": 5,
-        "first_locus": "f. 12r (p25)",
-        "attested_loci": [
-          "f. 12r (p25)",
-          "p55 (p55)",
-          "f. 41v (p84)",
-          "p113 (p113)",
-          "f. 199r (p199)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.UDIVISIA_IOSIF",
+        "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
         "total_invocations": 5,
@@ -191,33 +197,15 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 7,
+        "total_invocations": 6,
         "first_locus": "f. 14v (p30)",
         "attested_loci": [
           "f. 14v (p30)",
           "p43 (p43)",
           "p53 (p53)",
           "p63 (p63)",
-          "p145 (p145)",
           "f. 205r (p211)",
           "f. 219r (p239)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.NEBESNYKH_CHINOV",
-        "tone": 1,
-        "prescribed_model": "Joy of the heavenly ranks",
-        "total_invocations": 9,
-        "first_locus": "p42 (p42)",
-        "attested_loci": [
-          "p42 (p42)",
-          "p43 (p43)",
-          "p62 (p62)",
-          "f. 36r (p73)",
-          "f. 40v (p82)",
-          "p128 (p128)",
-          "p155 (p155)",
-          "f. 197v (p196)"
         ]
       },
       {
@@ -250,8 +238,8 @@
         ]
       },
       {
-        "model_id": "POD.EXAP.ZHENY_USLYSHITE",
-        "tone": 1,
+        "model_id": "POD.T2.ZHENY_USLYSHITE",
+        "tone": 2,
         "prescribed_model": "Give ear, ye women",
         "total_invocations": 4,
         "first_locus": "p51 (p51)",
@@ -263,13 +251,12 @@
       },
       {
         "model_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
-        "tone": 2,
+        "tone": 6,
         "prescribed_model": "Having risen on the third day",
-        "total_invocations": 7,
+        "total_invocations": 6,
         "first_locus": "p52 (p52)",
         "attested_loci": [
           "p52 (p52)",
-          "p57 (p57)",
           "p64 (p64)",
           "f. 36r (p73)",
           "f. 41r (p83)",
@@ -295,13 +282,13 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_OVERCOME_BY_THE",
-        "tone": 4,
-        "prescribed_model": "Overcome by the Pastoral Pipes",
+        "model_id": "POD.T8.VOSKRES_IZ_MERTVYKH",
+        "tone": 8,
+        "prescribed_model": "Having risen from the dead",
         "total_invocations": 1,
-        "first_locus": "p65 (p65)",
+        "first_locus": "p57 (p57)",
         "attested_loci": [
-          "p65 (p65)"
+          "p57 (p57)"
         ]
       },
       {
@@ -362,18 +349,8 @@
         ]
       },
       {
-        "model_id": "POD.T8.EXT_OVERCOME_BY_THE",
-        "tone": 8,
-        "prescribed_model": "Overcome by the pastoral pipes",
-        "total_invocations": 1,
-        "first_locus": "f. 43r (p87)",
-        "attested_loci": [
-          "f. 43r (p87)"
-        ]
-      },
-      {
         "model_id": "POD.T8.CHTO_VAS_NARECHEM",
-        "tone": 2,
+        "tone": 8,
         "prescribed_model": "What shall we call you, O holy ones",
         "total_invocations": 3,
         "first_locus": "p96 (p96)",
@@ -381,26 +358,6 @@
           "p96 (p96)",
           "p166 (p166)",
           "f. 194v (p182)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.EXT_THE_SHEPHERDS_PIPES",
-        "tone": 8,
-        "prescribed_model": "The shepherds' pipes",
-        "total_invocations": 1,
-        "first_locus": "p98 (p98)",
-        "attested_loci": [
-          "p98 (p98)"
-        ]
-      },
-      {
-        "model_id": "POD.T6.ANGELSKIYA_SILY",
-        "tone": 4,
-        "prescribed_model": "The Angelic Powers",
-        "total_invocations": 1,
-        "first_locus": "f. 50r (p101)",
-        "attested_loci": [
-          "f. 50r (p101)"
         ]
       },
       {
@@ -418,19 +375,9 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_IN_SPIRIT_IN",
-        "tone": 2,
-        "prescribed_model": "In Spirit in the Sanctuary",
-        "total_invocations": 1,
-        "first_locus": "f. 54r (p109)",
-        "attested_loci": [
-          "f. 54r (p109)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.EXT_IN_PRAISE",
+        "model_id": "POD.T4.VOSKHVALENII",
         "tone": 4,
-        "prescribed_model": "In Praise",
+        "prescribed_model": "In praise",
         "total_invocations": 1,
         "first_locus": "f. 54v (p110)",
         "attested_loci": [
@@ -454,29 +401,23 @@
         ]
       },
       {
-        "model_id": "POD.T3.EXT_HE_WHO_ADORNED",
-        "tone": 3,
-        "prescribed_model": "He Who adorned the heaven with stars",
-        "total_invocations": 1,
-        "first_locus": "p118 (p118)",
-        "attested_loci": [
-          "p118 (p118)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_HAVING_ADORNED_HEAVEN",
+        "model_id": "POD.T2.NEBO_ZVEZDAMI",
         "tone": 2,
         "prescribed_model": "Having adorned heaven with stars",
-        "total_invocations": 1,
-        "first_locus": "p133 (p133)",
+        "total_invocations": 6,
+        "first_locus": "p118 (p118)",
         "attested_loci": [
-          "p133 (p133)"
+          "p118 (p118)",
+          "p133 (p133)",
+          "p145 (p145)",
+          "p165 (p165)",
+          "f. 185r (p171)"
         ]
       },
       {
-        "model_id": "POD.T2.EXT_FIRM_AND_GODBEARING",
+        "model_id": "POD.T2.TVERDYYA",
         "tone": 2,
-        "prescribed_model": "Firm and God-bearing",
+        "prescribed_model": "The firm and God-proclaiming preachers",
         "total_invocations": 1,
         "first_locus": "p143 (p143)",
         "attested_loci": [
@@ -484,29 +425,20 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_HE_WHO_ADORNED",
-        "tone": 2,
-        "prescribed_model": "He Who adorned the heaven with stars",
-        "total_invocations": 2,
-        "first_locus": "p145 (p145)",
-        "attested_loci": [
-          "p145 (p145)"
-        ]
-      },
-      {
         "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
         "tone": 8,
         "prescribed_model": "O most marvelous wonder",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "p146 (p146)",
         "attested_loci": [
           "p146 (p146)",
           "p161 (p161)",
-          "f. 194v (p182)"
+          "f. 194v (p182)",
+          "f. 214r (p229)"
         ]
       },
       {
-        "model_id": "POD.T2.EXT_IN_PRAYERS",
+        "model_id": "POD.T2.V_MOLITVAKH",
         "tone": 2,
         "prescribed_model": "In prayers",
         "total_invocations": 1,
@@ -516,39 +448,9 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_JOY_OF_THE",
-        "tone": 1,
-        "prescribed_model": "Joy of the celestial ranks",
-        "total_invocations": 1,
-        "first_locus": "p150 (p150)",
-        "attested_loci": [
-          "p150 (p150)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.EXT_THE_HEAVEN_WITH",
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
         "tone": 8,
-        "prescribed_model": "The heaven with stars",
-        "total_invocations": 1,
-        "first_locus": "p165 (p165)",
-        "attested_loci": [
-          "p165 (p165)"
-        ]
-      },
-      {
-        "model_id": "POD.T3.EXT_HEAVEN_WITH_STARS",
-        "tone": 3,
-        "prescribed_model": "Heaven with stars",
-        "total_invocations": 1,
-        "first_locus": "f. 185r (p171)",
-        "attested_loci": [
-          "f. 185r (p171)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.EXT_THY_MARTYRS_O",
-        "tone": 8,
-        "prescribed_model": "Thy martyrs, O Lord",
+        "prescribed_model": "Martyrs of the Lord",
         "total_invocations": 1,
         "first_locus": "f. 185v (p172)",
         "attested_loci": [
@@ -576,9 +478,9 @@
         ]
       },
       {
-        "model_id": "POD.T4.EXT_WEEP_NOT_FOR",
+        "model_id": "POD.T4.NE_RYDAI_MENE_MATI",
         "tone": 4,
-        "prescribed_model": "Weep Not for Me, O Mother",
+        "prescribed_model": "Weep not for Me, O Mother",
         "total_invocations": 1,
         "first_locus": "f. 195r (p191)",
         "attested_loci": [
@@ -587,7 +489,7 @@
       },
       {
         "model_id": "POD.T1.GROB_TVOI_SPASE",
-        "tone": 4,
+        "tone": 1,
         "prescribed_model": "While the soldiers were guarding Thy tomb",
         "total_invocations": 1,
         "first_locus": "f. 195v (p192)",
@@ -596,9 +498,9 @@
         ]
       },
       {
-        "model_id": "POD.T1.EXT_THOU_HAST_VISITED",
-        "tone": 1,
-        "prescribed_model": "Thou hast visited us",
+        "model_id": "POD.T3.POSETIL_NY_EST",
+        "tone": 3,
+        "prescribed_model": "He hath visited us",
         "total_invocations": 1,
         "first_locus": "f. 200r (p201)",
         "attested_loci": [
@@ -627,23 +529,13 @@
         ]
       },
       {
-        "model_id": "POD.T2.EXT_WITH_THE_DISCIPLES",
+        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
         "tone": 2,
-        "prescribed_model": "With the disciples let us assemble",
+        "prescribed_model": "While the disciples looked on",
         "total_invocations": 1,
         "first_locus": "f. 205r (p211)",
         "attested_loci": [
           "f. 205r (p211)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.EXT_O_MARVELOUS_WONDER",
-        "tone": 2,
-        "prescribed_model": "O marvelous wonder!",
-        "total_invocations": 1,
-        "first_locus": "f. 214r (p229)",
-        "attested_loci": [
-          "f. 214r (p229)"
         ]
       }
     ]
@@ -651,7 +543,7 @@
   "invocations": [
     {
       "index": 1,
-      "tone": 1,
+      "tone": 4,
       "locus": "f. 1r",
       "leaf": "p3",
       "office": "MONTH OF FEBRUARY",
@@ -665,7 +557,7 @@
     },
     {
       "index": 2,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 1r",
       "leaf": "p3",
       "office": "MONTH OF FEBRUARY",
@@ -688,12 +580,12 @@
       "verbatim_slavonic_witness": "*До́ме Є҆ѵфра́ѳовъ*",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2. Podoben: \"O House of Ephratha\" (*До́ме Є҆ѵфра́ѳовъ*):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Receive, O Symeon, the Lord of glory, even as it..."
     },
     {
       "index": 4,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 2r",
       "leaf": "p5",
       "office": "MONTH OF FEBRUARY",
@@ -701,8 +593,8 @@
       "verbatim_1630_slavonic": "*Ли́къ а҆́гг҃льскїй*",
       "verbatim_slavonic_witness": "*Ли́къ а҆́гг҃льскїй*",
       "normalized_rubric": "*Glory... Both now... Troparion of the Forefeast, Tone 4. Podoben: \"The choir of angels\" (*Ли́къ а҆́гг҃льскїй*):*",
-      "prescribed_model": "The choir of angels",
-      "model_id": "POD.T4.EXT_THE_CHOIR_OF",
+      "prescribed_model": "The angelic choir",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "*The heavenly choir of the heavenly angels, stooping down unto..."
     },
     {
@@ -729,8 +621,8 @@
       "verbatim_1630_slavonic": "*Свирѣ́лей па́стырскихъ*",
       "verbatim_slavonic_witness": "*Свирѣ́лей па́стырскихъ*",
       "normalized_rubric": "*After the Second Kathisma, Sessional Hymn, Tone 8. Podoben: \"The pastoral pipes\" (*Свирѣ́лей па́стырскихъ*):*[^12]",
-      "prescribed_model": "The pastoral pipes",
-      "model_id": "POD.T8.EXT_THE_PASTORAL_PIPES",
+      "prescribed_model": "The shepherds' pipes",
+      "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
       "governed_hymn_opening": "*Thou wast born on earth, Who art co-unoriginate with the..."
     },
     {
@@ -777,7 +669,7 @@
     },
     {
       "index": 10,
-      "tone": 6,
+      "tone": 2,
       "locus": "f. 5v",
       "leaf": "p12",
       "office": "MONTH OF FEBRUARY",
@@ -785,8 +677,8 @@
       "verbatim_1630_slavonic": "*Дх҃омъ во ст҃и́лище*",
       "verbatim_slavonic_witness": "*Дх҃омъ во ст҃и́лище*",
       "normalized_rubric": "*Exapostilarion. Podoben: \"In spirit in the sanctuary\" (*Дх҃омъ во ст҃и́лище*):*",
-      "prescribed_model": "In spirit in the sanctuary",
-      "model_id": "POD.T6.EXT_IN_SPIRIT_IN",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "*Delighting in glorious and divine nourishment, thou becamest a fellow-dweller..."
     },
     {
@@ -800,7 +692,7 @@
       "verbatim_slavonic_witness": "*До́ме є҆ѵфра́ѳовъ*",
       "normalized_rubric": "*At the Aposticha, Stichera of the Forefeast, Tone 2. Podoben: \"O House of Ephratha\" (*До́ме є҆ѵфра́ѳовъ*):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Without defilement, Christ is born of a Virgin even as..."
     },
     {
@@ -813,8 +705,8 @@
       "verbatim_1630_slavonic": "*Нб҃ныхъ чинѡ́въ*",
       "verbatim_slavonic_witness": "*Нб҃ныхъ чинѡ́въ*",
       "normalized_rubric": "*At Small Vespers, Stichera, Tone 1. Podoben: \"Of the heavenly hosts\" (*Нб҃ныхъ чинѡ́въ*):*",
-      "prescribed_model": "Of the heavenly hosts",
-      "model_id": "POD.T1.EXT_OF_THE_HEAVENLY",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "*The uncircumscribed and super-essential Word, Who is borne with glory..."
     },
     {
@@ -828,7 +720,7 @@
       "verbatim_slavonic_witness": "*До́ме є҆ѵфра́ѳовъ*",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2. Podoben: \"O House of Ephratha\" (*До́ме є҆ѵфра́ѳовъ*):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "*Today the Savior is brought as an infant into the..."
     },
     {
@@ -842,7 +734,7 @@
       "verbatim_slavonic_witness": "*Ли́къ а҆́гглскїй*",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone 1. Podoben: \"The angelic choir\" (*Ли́къ а҆́гглскїй*):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "*Thou Who sittest with the Father upon the holy throne,..."
     },
     {
@@ -856,7 +748,7 @@
       "verbatim_slavonic_witness": "*Оу҆диви́сѧ і҆ѡ́сифъ*",
       "normalized_rubric": "*After the Polyeleos, Sessional Hymn, Tone 4. Podoben: \"Joseph marveled\" (*Оу҆диви́сѧ і҆ѡ́сифъ*):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "*Thou dost become an infant for my sake, O Ancient..."
     },
     {
@@ -870,7 +762,7 @@
       "verbatim_slavonic_witness": "*Оу҆диви́сѧ і҆ѡ́сифъ*",
       "normalized_rubric": "*Sessional Hymn, Tone 4. Podoben: \"Joseph marveled\" (*Оу҆диви́сѧ і҆ѡ́сифъ*):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "*On Mount Sinai of old Moses saw the back parts..."
     },
     {
@@ -987,7 +879,7 @@
     },
     {
       "index": 25,
-      "tone": 1,
+      "tone": 2,
       "locus": "p51",
       "leaf": "p51",
       "office": "MONTH OF FEBRUARY",
@@ -996,12 +888,12 @@
       "verbatim_slavonic_witness": "Же́ны ᲂу҆слы́шите",
       "normalized_rubric": "*Exapostilarion, Podoben: \"Give ear, ye women\" (Же́ны ᲂу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Inalterably according to hypostasis, the Word was seedlessly united with..."
     },
     {
       "index": 26,
-      "tone": 2,
+      "tone": 6,
       "locus": "p52",
       "leaf": "p52",
       "office": "MONTH OF FEBRUARY",
@@ -1052,7 +944,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "Receive, O Symeon, the Lord of glory, as it was..."
     },
     {
@@ -1066,7 +958,7 @@
       "verbatim_slavonic_witness": "Ли́къ а҆́гглскїй",
       "normalized_rubric": "*Podoben: \"The angelic choir\" (Ли́къ а҆́гглскїй):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "Being with the Father on the holy throne, having come..."
     },
     {
@@ -1121,8 +1013,8 @@
       "verbatim_1630_slavonic": "Воскре́съ",
       "verbatim_slavonic_witness": "Воскре́съ",
       "normalized_rubric": "*Sessional Hymn of the Feast, Tone 8, Podoben: \"Having risen\" (Воскре́съ):*",
-      "prescribed_model": "Having risen on the third day",
-      "model_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
+      "prescribed_model": "Having risen from the dead",
+      "model_id": "POD.T8.VOSKRES_IZ_MERTVYKH",
       "governed_hymn_opening": "Thou Who art co-unoriginate with the Father wast born upon..."
     },
     {
@@ -1136,7 +1028,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera of the Feast, Tone 2. Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "Without defilement * Christ is born * of the Virgin,..."
     },
     {
@@ -1183,7 +1075,7 @@
     },
     {
       "index": 39,
-      "tone": 4,
+      "tone": 8,
       "locus": "p65",
       "leaf": "p65",
       "office": "MONTH OF FEBRUARY",
@@ -1191,8 +1083,8 @@
       "verbatim_1630_slavonic": "Свирѣ́лей па́стырскихъ",
       "verbatim_slavonic_witness": "Свирѣ́лей па́стырскихъ",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone 4. Podoben: \"Overcome by the Pastoral Pipes\" (Свирѣ́лей па́стырскихъ):*",
-      "prescribed_model": "Overcome by the Pastoral Pipes",
-      "model_id": "POD.T4.EXT_OVERCOME_BY_THE",
+      "prescribed_model": "The shepherds' pipes",
+      "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
       "governed_hymn_opening": "Thou wast born upon earth, Who art co-unoriginate with the..."
     },
     {
@@ -1225,7 +1117,7 @@
     },
     {
       "index": 42,
-      "tone": 1,
+      "tone": 2,
       "locus": "f. 35v",
       "leaf": "p72",
       "office": "MONTH OF FEBRUARY",
@@ -1234,7 +1126,7 @@
       "verbatim_slavonic_witness": "Жєны̀ оу҆слы́шите",
       "normalized_rubric": "*Exapostilarion of the Martyr, Podoben: \"Give ear, ye women\" (Жєны̀ оу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Thou didst endure the cutting off of thy breasts, O..."
     },
     {
@@ -1248,7 +1140,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "With fear and joy holding the Master in his arms,..."
     },
     {
@@ -1267,7 +1159,7 @@
     },
     {
       "index": 45,
-      "tone": 2,
+      "tone": 6,
       "locus": "f. 36r",
       "leaf": "p73",
       "office": "MONTH OF FEBRUARY",
@@ -1290,7 +1182,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "The pure one, the all-immaculate Virgin, bearing the Creator and..."
     },
     {
@@ -1346,7 +1238,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ їѡ́сифъ",
       "normalized_rubric": "*Glory..., both now... of the Feast, the same Tone, Podoben: \"Joseph was amazed\" (Оу҆диви́сѧ їѡ́сифъ):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Thou art become an infant for my sake, O Ancient..."
     },
     {
@@ -1360,7 +1252,7 @@
       "verbatim_slavonic_witness": "До́ме є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2. Podoben: \"O House of Ephratha\" (До́ме є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "Today the Savior * was brought as an infant *..."
     },
     {
@@ -1416,7 +1308,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ їѡ́сифъ",
       "normalized_rubric": "*After the 1st Kathisma, Sessional Hymn, Tone 4. Podoben: \"Joseph was amazed\" (Оу҆диви́сѧ їѡ́сифъ):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Thou becomest an infant for my sake, O Ancient of..."
     },
     {
@@ -1430,7 +1322,7 @@
       "verbatim_slavonic_witness": "Ли́къ а҆́гг҃льскїй",
       "normalized_rubric": "*After the 2nd Kathisma, Sessional Hymn, Tone 1. Podoben: \"The angelic choir\" (Ли́къ а҆́гг҃льскїй):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "He Who sits with the Father upon the holy throne,..."
     },
     {
@@ -1485,8 +1377,8 @@
       "verbatim_1630_slavonic": "Свирѣ́лей па́стырскихъ",
       "verbatim_slavonic_witness": "Свирѣ́лей па́стырскихъ",
       "normalized_rubric": "*Both now... of the Feast, the same Tone. Podoben: \"Overcome by the pastoral pipes\" (Свирѣ́лей па́стырскихъ):*",
-      "prescribed_model": "Overcome by the pastoral pipes",
-      "model_id": "POD.T8.EXT_OVERCOME_BY_THE",
+      "prescribed_model": "The shepherds' pipes",
+      "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
       "governed_hymn_opening": "Thou wast born on earth co-unoriginate with the Father, and..."
     },
     {
@@ -1500,7 +1392,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "Bearing the Creator and Master as an infant in her..."
     },
     {
@@ -1519,7 +1411,7 @@
     },
     {
       "index": 63,
-      "tone": 2,
+      "tone": 8,
       "locus": "p96",
       "leaf": "p96",
       "office": "MONTH OF FEBRUARY",
@@ -1542,7 +1434,7 @@
       "verbatim_slavonic_witness": "До́ме Є҆ѵфра́ѳовъ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"O House of Ephratha\" (До́ме Є҆ѵфра́ѳовъ):*",
       "prescribed_model": "O House of Ephratha",
-      "model_id": "POD.T2.EXT_O_HOUSE_OF",
+      "model_id": "POD.T2.DOM_EVFRATOV",
       "governed_hymn_opening": "Today the heavenly gates are opened: for Christ, as an..."
     },
     {
@@ -1570,7 +1462,7 @@
       "verbatim_slavonic_witness": "Свирѣ́лей па́стырскихъ",
       "normalized_rubric": "*After the second Kathisma, Sessional Hymn, Tone 8, Podoben: \"The shepherds' pipes\" (Свирѣ́лей па́стырскихъ):*",
       "prescribed_model": "The shepherds' pipes",
-      "model_id": "POD.T8.EXT_THE_SHEPHERDS_PIPES",
+      "model_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
       "governed_hymn_opening": "Thou wast born on earth, Who art co-unoriginate with the..."
     },
     {
@@ -1603,7 +1495,7 @@
     },
     {
       "index": 69,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 50r",
       "leaf": "p101",
       "office": "MONTH OF FEBRUARY",
@@ -1611,8 +1503,8 @@
       "verbatim_1630_slavonic": "Ли́къ а҆́ггелскїй",
       "verbatim_slavonic_witness": "Ли́къ а҆́ггелскїй",
       "normalized_rubric": "*Both now... of the Feast, Tone 4, Podoben: \"The Angelic Host\" (Ли́къ а҆́ггелскїй):*",
-      "prescribed_model": "The Angelic Powers",
-      "model_id": "POD.T6.ANGELSKIYA_SILY",
+      "prescribed_model": "The angelic choir",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "He Who is with the Father upon the holy throne,..."
     },
     {
@@ -1639,8 +1531,8 @@
       "verbatim_1630_slavonic": "Дꙋ́хомъ во ст҃и́лищи",
       "verbatim_slavonic_witness": "Дꙋ́хомъ во ст҃и́лищи",
       "normalized_rubric": "*Exapostilarion of the Martyr, Podoben: \"In Spirit in the Sanctuary\" (Дꙋ́хомъ во ст҃и́лищи):*",
-      "prescribed_model": "In Spirit in the Sanctuary",
-      "model_id": "POD.T2.EXT_IN_SPIRIT_IN",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "The regiments of the enemies and the insolence of demons..."
     },
     {
@@ -1653,8 +1545,8 @@
       "verbatim_1630_slavonic": "Восхвале́нїи",
       "verbatim_slavonic_witness": "Восхвале́нїи",
       "normalized_rubric": "*At the Aposticha, Stichera of the Feast, Tone 4, Podoben: \"In Praise\" (Восхвале́нїи):*",
-      "prescribed_model": "In Praise",
-      "model_id": "POD.T4.EXT_IN_PRAISE",
+      "prescribed_model": "In praise",
+      "model_id": "POD.T4.VOSKHVALENII",
       "governed_hymn_opening": "As truly the all-radiant ark of God, the pure Virgin,..."
     },
     {
@@ -1696,7 +1588,7 @@
       "verbatim_slavonic_witness": "Ли́къ а҆́гг҃льскїй",
       "normalized_rubric": "*Kontakion, Tone 1, Podoben: \"The angelic choir\" (Ли́къ а҆́гг҃льскїй):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "Bound by the bond of love, O Nikephoros, thou didst..."
     },
     {
@@ -1729,7 +1621,7 @@
     },
     {
       "index": 78,
-      "tone": 3,
+      "tone": 2,
       "locus": "p118",
       "leaf": "p118",
       "office": "MONTH OF FEBRUARY",
@@ -1737,8 +1629,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Exapostilarion, Podoben: \"He Who adorned the heaven with stars\" (Не́бо ѕвѣзда́ми):*[^303]",
-      "prescribed_model": "He Who adorned the heaven with stars",
-      "model_id": "POD.T3.EXT_HE_WHO_ADORNED",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "Thou hast shown thyself true to thy name of victory,..."
     },
     {
@@ -1771,7 +1663,7 @@
     },
     {
       "index": 81,
-      "tone": 4,
+      "tone": 8,
       "locus": "p126",
       "leaf": "p126",
       "office": "MONTH OF FEBRUARY",
@@ -1785,7 +1677,7 @@
     },
     {
       "index": 82,
-      "tone": 4,
+      "tone": 1,
       "locus": "p128",
       "leaf": "p128",
       "office": "MONTH OF FEBRUARY",
@@ -1855,7 +1747,7 @@
     },
     {
       "index": 87,
-      "tone": 2,
+      "tone": 8,
       "locus": "p131",
       "leaf": "p131",
       "office": "MONTH OF FEBRUARY",
@@ -1878,7 +1770,7 @@
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Exapostilarion, Podoben: \"Having adorned heaven with stars\" (Не́бо ѕвѣзда́ми):*",
       "prescribed_model": "Having adorned heaven with stars",
-      "model_id": "POD.T2.EXT_HAVING_ADORNED_HEAVEN",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "A hierarch and martyr, venerable and guileless wast thou revealed,..."
     },
     {
@@ -1953,7 +1845,7 @@
     },
     {
       "index": 94,
-      "tone": 2,
+      "tone": 6,
       "locus": "p140",
       "leaf": "p140",
       "office": "MONTH OF FEBRUARY",
@@ -2017,8 +1909,8 @@
       "verbatim_1630_slavonic": "Тве́рдыѧ",
       "verbatim_slavonic_witness": "Тве́рдыѧ",
       "normalized_rubric": "*Kontakion, Tone 2, Podoben: \"Firm and God-bearing\" (Тве́рдыѧ):*",
-      "prescribed_model": "Firm and God-bearing",
-      "model_id": "POD.T2.EXT_FIRM_AND_GODBEARING",
+      "prescribed_model": "The firm and God-proclaiming preachers",
+      "model_id": "POD.T2.TVERDYYA",
       "governed_hymn_opening": "As a skilled ascetic of piety, an honorable voluntary sufferer,..."
     },
     {
@@ -2031,8 +1923,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Exapostilarion, Podoben: \"He Who adorned the heaven with stars\" (Не́бо ѕвѣзда́ми):*",
-      "prescribed_model": "He Who adorned the heaven with stars",
-      "model_id": "POD.T2.EXT_HE_WHO_ADORNED",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "Desiring the angelic life, thou didst withdraw thyself into the..."
     },
     {
@@ -2045,8 +1937,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Theotokion, Podoben: \"He Who adorned the heaven with stars\" (Не́бо ѕвѣзда́ми):*",
-      "prescribed_model": "He Who adorned the heaven with stars",
-      "model_id": "POD.T2.EXT_HE_WHO_ADORNED",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "The mountain which the divine Habakkuk foresaw of old, shadowed..."
     },
     {
@@ -2059,8 +1951,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "Thou hast given a sign",
-      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "*Sticheron:*"
     },
     {
@@ -2130,7 +2022,7 @@
       "verbatim_slavonic_witness": "Въ мл҃твахъ",
       "normalized_rubric": "*Kontakion, Tone 2, Podoben: \"In prayers\" (Въ мл҃твахъ):*",
       "prescribed_model": "In prayers",
-      "model_id": "POD.T2.EXT_IN_PRAYERS",
+      "model_id": "POD.T2.V_MOLITVAKH",
       "governed_hymn_opening": "Delighting in abstinence, O God-wise one, and having bridled the..."
     },
     {
@@ -2144,7 +2036,7 @@
       "verbatim_slavonic_witness": "Жены̀ ᲂу҆слы́шите",
       "normalized_rubric": "*Exapostilarion, Podoben: \"Give ear, ye women\" (Жены̀ ᲂу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Turning away from worldly luxury as from defilement, and having..."
     },
     {
@@ -2158,7 +2050,7 @@
       "verbatim_slavonic_witness": "Жены̀ ᲂу҆слы́шите",
       "normalized_rubric": "*Theotokion, Podoben: \"Give ear, ye women\" (Жены̀ ᲂу҆слы́шите):*",
       "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.EXAP.ZHENY_USLYSHITE",
+      "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "The Word on high unites Himself hypostatically in the flesh..."
     },
     {
@@ -2171,8 +2063,8 @@
       "verbatim_1630_slavonic": "Нбⷭ҇ныхъ чинѡ́въ",
       "verbatim_slavonic_witness": "Нбⷭ҇ныхъ чинѡ́въ",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera, Tone 1, Podoben: \"Joy of the celestial ranks\" (Нбⷭ҇ныхъ чинѡ́въ):*",
-      "prescribed_model": "Joy of the celestial ranks",
-      "model_id": "POD.T1.EXT_JOY_OF_THE",
+      "prescribed_model": "Joy of the heavenly ranks",
+      "model_id": "POD.T1.NEBESNYKH_CHINOV",
       "governed_hymn_opening": "*Sticheron:*"
     },
     {
@@ -2228,7 +2120,7 @@
       "verbatim_slavonic_witness": "Оу҆диви́сѧ і҆ѡ́сифъ",
       "normalized_rubric": "*Sessional Hymn, Tone 4, Podoben: \"Joseph was astonished\" (Оу҆диви́сѧ і҆ѡ́сифъ):*",
       "prescribed_model": "Joseph was amazed",
-      "model_id": "POD.T4.UDIVISIA_IOSIF",
+      "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "The twelve-numbered choir of divine martyrs, truly arrayed firmly against..."
     },
     {
@@ -2261,7 +2153,7 @@
     },
     {
       "index": 116,
-      "tone": 2,
+      "tone": 4,
       "locus": "p160",
       "leaf": "p160",
       "office": "MONTH OF FEBRUARY",
@@ -2317,7 +2209,7 @@
     },
     {
       "index": 120,
-      "tone": 8,
+      "tone": 2,
       "locus": "p165",
       "leaf": "p165",
       "office": "MONTH OF FEBRUARY",
@@ -2325,8 +2217,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Exapostilarion, Podoben: \"The heaven with stars\" (Не́бо ѕвѣзда́ми):*",
-      "prescribed_model": "The heaven with stars",
-      "model_id": "POD.T8.EXT_THE_HEAVEN_WITH",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "Having been tried like gold by fire and torments, thou..."
     },
     {
@@ -2387,7 +2279,7 @@
     },
     {
       "index": 125,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 185r",
       "leaf": "p171",
       "office": "MONTH OF FEBRUARY",
@@ -2395,8 +2287,8 @@
       "verbatim_1630_slavonic": "Не́бо ѕвѣзда́ми",
       "verbatim_slavonic_witness": "Не́бо ѕвѣзда́ми",
       "normalized_rubric": "*Exapostilarion, Tone 3, Podoben: \"Heaven with stars\" (Не́бо ѕвѣзда́ми):*",
-      "prescribed_model": "Heaven with stars",
-      "model_id": "POD.T3.EXT_HEAVEN_WITH_STARS",
+      "prescribed_model": "Having adorned heaven with stars",
+      "model_id": "POD.T2.NEBO_ZVEZDAMI",
       "governed_hymn_opening": "The glory of hierarchs and defender of the faithful hast..."
     },
     {
@@ -2409,13 +2301,13 @@
       "verbatim_1630_slavonic": "Мꙋ́ченицы твоѝ гдⷭ҇и",
       "verbatim_slavonic_witness": "Мꙋ́ченицы твоѝ гдⷭ҇и",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera, Tone 8, Podoben: \"Thy martyrs, O Lord\" (Мꙋ́ченицы твоѝ гдⷭ҇и):*",
-      "prescribed_model": "Thy martyrs, O Lord",
-      "model_id": "POD.T8.EXT_THY_MARTYRS_O",
+      "prescribed_model": "Martyrs of the Lord",
+      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
       "governed_hymn_opening": "With the light of words did Archippus enlighten the people,..."
     },
     {
       "index": 127,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 186r",
       "leaf": "p173",
       "office": "MONTH OF FEBRUARY",
@@ -2423,8 +2315,8 @@
       "verbatim_1630_slavonic": "Ли́къ а҆́ггелскїй",
       "verbatim_slavonic_witness": "Ли́къ а҆́ггелскїй",
       "normalized_rubric": "*Sessional Hymn, Tone 4, Podoben: \"The choir of angels\" (Ли́къ а҆́ггелскїй):*",
-      "prescribed_model": "The choir of angels",
-      "model_id": "POD.T4.EXT_THE_CHOIR_OF",
+      "prescribed_model": "The angelic choir",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "Having become a disciple of Paul, O godbearer, thou didst..."
     },
     {
@@ -2471,7 +2363,7 @@
     },
     {
       "index": 131,
-      "tone": 2,
+      "tone": 8,
       "locus": "f. 193v",
       "leaf": "p180",
       "office": "MONTH OF FEBRUARY",
@@ -2591,13 +2483,13 @@
       "verbatim_1630_slavonic": "Не рыда́й мене́ ма́ти",
       "verbatim_slavonic_witness": "Не рыда́й мене́ ма́ти",
       "normalized_rubric": "*Tone 4, Podoben: \"Weep Not for Me, O Mother\" (Не рыда́й мене́ ма́ти):*",
-      "prescribed_model": "Weep Not for Me, O Mother",
-      "model_id": "POD.T4.EXT_WEEP_NOT_FOR",
+      "prescribed_model": "Weep not for Me, O Mother",
+      "model_id": "POD.T4.NE_RYDAI_MENE_MATI",
       "governed_hymn_opening": "Weep not for Me, O Mother, beholding hanging upon the..."
     },
     {
       "index": 140,
-      "tone": 2,
+      "tone": 4,
       "locus": "f. 195v",
       "leaf": "p192",
       "office": "MONTH OF FEBRUARY",
@@ -2611,7 +2503,7 @@
     },
     {
       "index": 141,
-      "tone": 4,
+      "tone": 1,
       "locus": "f. 195v",
       "leaf": "p192",
       "office": "MONTH OF FEBRUARY",
@@ -2625,7 +2517,7 @@
     },
     {
       "index": 142,
-      "tone": 6,
+      "tone": 8,
       "locus": "f. 196v",
       "leaf": "p194",
       "office": "MONTH OF FEBRUARY",
@@ -2690,12 +2582,12 @@
       "verbatim_slavonic_witness": "Ликъ а́нгельскій",
       "normalized_rubric": "*Kontakion, Tone 1, Podoben: \"The angelic choir\" (Ликъ а́нгельскій):*",
       "prescribed_model": "The angelic choir",
-      "model_id": "POD.T1.EXT_THE_ANGELIC_CHOIR",
+      "model_id": "POD.T1.LIK_ANGELSKII",
       "governed_hymn_opening": "Offering spiritual fruits unto the Lord, O wise Polycarp, sacrifices..."
     },
     {
       "index": 147,
-      "tone": 1,
+      "tone": 3,
       "locus": "f. 200r",
       "leaf": "p201",
       "office": "MONTH OF FEBRUARY",
@@ -2703,8 +2595,8 @@
       "verbatim_1630_slavonic": "Посѣти́лъ ны̀",
       "verbatim_slavonic_witness": "Посѣти́лъ ны̀",
       "normalized_rubric": "*Exapostilarion. Podoben: \"Thou hast visited us\" (Посѣти́лъ ны̀):*",
-      "prescribed_model": "Thou hast visited us",
-      "model_id": "POD.T1.EXT_THOU_HAST_VISITED",
+      "prescribed_model": "He hath visited us",
+      "model_id": "POD.T3.POSETIL_NY_EST",
       "governed_hymn_opening": "Having become a disciple of the disciple who spoke of..."
     },
     {
@@ -2815,8 +2707,8 @@
       "verbatim_1630_slavonic": "Оу҆ченикѡ́мъ",
       "verbatim_slavonic_witness": "Оу҆ченикѡ́мъ",
       "normalized_rubric": "*Exapostilarion, Podoben: \"With the disciples let us assemble\" (Оу҆ченикѡ́мъ):*",
-      "prescribed_model": "With the disciples let us assemble",
-      "model_id": "POD.T2.EXT_WITH_THE_DISCIPLES",
+      "prescribed_model": "While the disciples looked on",
+      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
       "governed_hymn_opening": "Radiant as light, thy honorable head has shone forth from..."
     },
     {
@@ -2863,7 +2755,7 @@
     },
     {
       "index": 159,
-      "tone": 2,
+      "tone": 3,
       "locus": "f. 213r",
       "leaf": "p227",
       "office": "MONTH OF FEBRUARY",
@@ -2877,7 +2769,7 @@
     },
     {
       "index": 160,
-      "tone": 2,
+      "tone": 8,
       "locus": "f. 214r",
       "leaf": "p229",
       "office": "MONTH OF FEBRUARY",
@@ -2885,8 +2777,8 @@
       "verbatim_1630_slavonic": "Пресла́внагѡ чꙋдесѐ",
       "verbatim_slavonic_witness": "Пресла́внагѡ чꙋдесѐ",
       "normalized_rubric": "*Tone 2, Podoben: \"O marvelous wonder!\" (Пресла́внагѡ чꙋдесѐ):*",
-      "prescribed_model": "O marvelous wonder!",
-      "model_id": "POD.T2.EXT_O_MARVELOUS_WONDER",
+      "prescribed_model": "O most marvelous wonder",
+      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "governed_hymn_opening": "Venerable father Porphyrios, taking the Cross of Christ upon thy..."
     },
     {
@@ -2947,7 +2839,7 @@
     },
     {
       "index": 165,
-      "tone": 2,
+      "tone": 4,
       "locus": "f. 218r",
       "leaf": "p237",
       "office": "MONTH OF FEBRUARY",

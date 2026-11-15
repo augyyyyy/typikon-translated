@@ -60,24 +60,24 @@ def test_match_podoben_model_aliases_slavonic_and_dynamic_minting() -> None:
     assert title == "While the soldiers were guarding Thy tomb"
 
     # Extended Pan-Byzantine Automelon ('Joseph was amazed' / 'Удивися Иосиф')
-    m_id2, title2, greek2 = match_podoben_model(
+    m_id2, title2, _ = match_podoben_model(
         '*Theotokion, Tone 4, Podoben: "Joseph marveled" (Удивися Иосиф):*',
         "Удивися Иосиф",
         4,
         pod_catalog,
     )
-    assert m_id2 == "POD.T4.UDIVISIA_IOSIF"
-    assert greek2 == "Κατεπλάγη Ἰωσήφ"
+    assert m_id2 == "POD.T4.UDIVISYA_IOSIF"
+    assert title2 == "Joseph was amazed"
 
-    # Dynamic minting for custom Triodion/Pentecostarion Automelon
+    # Dynamic minting reserved strictly for unseen future hapax rubrics
     m_id3, title3, _ = match_podoben_model(
-        '*Tone 6, Podoben: "Today the grace of the Spirit" (Днесь благодать):*',
-        "Днесь благодать",
+        '*Tone 6, Podoben: "O unseen synthetic melody of testing" (Неведомая песнь тестовая):*',
+        "Неведомая песнь тестовая",
         6,
         pod_catalog,
     )
     assert m_id3.startswith("POD.T6.EXT_")
-    assert title3 == "Today the grace of the Spirit"
+    assert title3 == "O unseen synthetic melody of testing"
 
 
 def test_t1_anchor_synchronized_bilingual_leaf_aligner() -> None:
@@ -156,16 +156,18 @@ def test_t2_and_t4_procedural_detectors_and_italic_rubric_filtering() -> None:
 
 def test_universal_extractor_horologion_and_liturgikon_5_classes() -> None:
     """Verifies 5-class extraction, 4-shard routing, v4.0.0 schema, and SGC-02 dual provenance."""
-    hor_payload = extract_monument_atomic_corpus("1491_krakow_fiol_horologion", sync_hub=False)
+    hor_payload = extract_monument_atomic_corpus("1491_krakow_fiol_horologion", sync_hub=False, write_outputs=False)
     assert hor_payload["corpus_schema"] == "4.0.0"
+    assert hor_payload["google_model_epoch"]["epoch_stratum"] == "DR1_PRE_HYDROGEN_BOOKEND"
     hor_units = hor_payload["units"]
     assert len(hor_units) > 500
     hor_classes = hor_payload["summary"]["counts_by_unit_class"]
     assert hor_classes["PROPER_HYMN"] > 100
     assert hor_classes["RUBRIC_OR_STATUTE"] > 100
 
-    lit_payload = extract_monument_atomic_corpus("1604_striatyn_balaban_liturgikon", sync_hub=False)
+    lit_payload = extract_monument_atomic_corpus("1604_striatyn_balaban_liturgikon", sync_hub=False, write_outputs=False)
     assert lit_payload["corpus_schema"] == "4.0.0"
+    assert lit_payload["google_model_epoch"]["epoch_stratum"] == "DR1_PRE_HYDROGEN_BOOKEND"
     lit_units = lit_payload["units"]
     assert len(lit_units) > 500
     lit_classes = lit_payload["summary"]["counts_by_unit_class"]
@@ -207,11 +209,11 @@ def test_universal_extractor_horologion_and_liturgikon_5_classes() -> None:
 def test_t3_t5_t9_octoechos_and_typikon_tabula_rasa_purity() -> None:
     """Verifies T-3 Octoechos overwrite, T-4 Typikon zero propers, and T-5..T-9 front-matter exclusion & SGC-06 purity."""
     # T-4: Typikon produces zero PROPER_HYMN units
-    typ_payload = extract_monument_atomic_corpus("1899_dolnytsky_typikon", sync_hub=False)
+    typ_payload = extract_monument_atomic_corpus("1899_dolnytsky_typikon", sync_hub=False, write_outputs=False)
     assert typ_payload["summary"]["counts_by_unit_class"]["PROPER_HYMN"] == 0
 
     # T-3 + T-5..T-9: 1630 Lviv Octoechos propers regeneration via normalizer convergence
-    propers_payload = generate_propers_corpus("1630_lviv_octoechos")
+    propers_payload = generate_propers_corpus("1630_lviv_octoechos", write_outputs=False)
     assert propers_payload["corpus_schema"] == "4.0.0"
     items = propers_payload["items"]
     assert len(items) > 1000

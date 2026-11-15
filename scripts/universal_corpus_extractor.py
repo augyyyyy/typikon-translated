@@ -57,12 +57,16 @@ from scripts.concurrency_lock import atomic_update_registry
 from scripts.orchestrator_state import resolve_monument_type
 from scripts.generate_podoben_grid import (
     emit_podoben_grid,
+    extract_podoben_clause_and_tone,
+    is_delegated_or_pokoin_podoben,
     match_podoben_model,
     normalize_slavonic_tier2,
+    resolve_stateful_same_antecedent,
 )
 
 REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
 PRIMITIVES_FILE = PROJECT_ROOT / "data" / "liturgical_primitives_registry.json"
+EPOCH_PIN_FILE = PROJECT_ROOT / "_brain" / "EPOCH_PIN.json"
 
 MONUMENT_TYPE_TO_PREFIX: Dict[str, str] = {
     "octoechos": "OCT",
@@ -184,7 +188,7 @@ RE_PLAIN_SERVICE_RUBRIC_HEADER = re.compile(
     r"^(?:(?:ON|IN\s+THE\s+EVENING[,]?\s+ON)\s+(?:SATURDAY|SUNDAY|MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY)\b[^\n]{0,130}|(?i:(?:On\s+|In\s+the\s+evening[,]?\s+on\s+)?(?:Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday)(?:\s+evening)?[,:\s]+(?:at\s+(?:Small\s+Vespers|Little\s+Vespers|Great\s+Vespers|Vespers|Matins|Compline|the\s+Midnight\s+Office|the\s+Liturgy|\"?Lord,\s+I\s+(?:have\s+cried|call)|the\s+Aposticha|the\s+Praises|the\s+Beatitudes)|the\s+Beatitudes|Vespers|Matins)\b[^\n]{0,90})|(?:AT|ON)\s+(?:SMALL\s+VESPERS|LITTLE\s+VESPERS|GREAT\s+VESPERS|VESPERS|MATINS|COMPLINE|THE\s+MIDNIGHT\s+OFFICE|THE\s+LITURGY|\"?LORD,\s+I\s+(?:HAVE\s+CRIED|CALL)|THE\s+APOSTICHA|THE\s+PRAISES|THE\s+BEATITUDES)\b[^\n]{0,90}|(?i:After\s+the\s+(?:First|Second|Third|1st|2nd|3rd)\s+(?:Kathisma|Stichologia)\b[^:\n]{0,90}[:\.]))\s*(?:\[\^\d+\])*$"
 )
 RE_PODOBEN_HEADER = re.compile(
-    r"^\*[^*\n]*?\bPodoben:\s*(?:\"([^\"]+)\"|([^*\(\n]+))(?:\s*\(([^\)]+)\))?[^*\n]*\*",
+    r"^\*[^*\n]*?\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody):\s*(?:\"([^\"]+)\"|([^*\(\n]+))(?:\s*\(([^\)]+)\))?[^*\n]*\*",
     re.IGNORECASE,
 )
 RE_VERSE_HEADER = re.compile(
@@ -292,11 +296,12 @@ def is_pure_italic_rubric(txt: str) -> bool:
         m_role = RE_EXPLICIT_HYMN_START.match(f"*{single_inner}*")
         if m_role:
             remainder = single_inner[m_role.end() - 1 :].lstrip(" :.*")
+            first_rem_sentence = re.split(r"[.!?\n]", remainder, maxsplit=1)[0]
             if (
                 len(remainder) >= 45
                 and not re.search(
                     r"\b(?:we\s+insert|we\s+sing|we\s+chant|are\s+sung|is\s+sung|see\s+in|twice|thrice)\b",
-                    remainder[:80],
+                    first_rem_sentence,
                     re.IGNORECASE,
                 )
             ):
@@ -2344,10 +2349,73 @@ def emit_pipeline_ready_event(
     print(f"  [Pipeline Event] Emitted {event_rel}")
 
 
+def resolve_monument_model_epoch(
+    monument_id: str,
+    ws_dir: Path,
+    mon_info: Dict[str, Any],
+) -> Dict[str, Any]:
+    """
+    Stamps SME-03 'google_model_epoch' provenance distinguishing DR1 (40 pre-Hydrogen
+    bookend-sealed monuments) vs. DR2 (Hydrogen-pinned extraction from Monument #41 onward).
+    """
+    pin_cfg: Dict[str, Any] = {}
+    if EPOCH_PIN_FILE.is_file():
+        try:
+            pin_cfg = json.loads(EPOCH_PIN_FILE.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            pin_cfg = {}
+
+    orch_state: Dict[str, Any] = {}
+    orch_file = ws_dir / "orchestrator_state.json"
+    if orch_file.is_file():
+        try:
+            orch_state = json.loads(orch_file.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            orch_state = {}
+
+    extracted_ts = (
+        str(orch_state.get("updated_at") or "").strip()
+        or str(orch_state.get("completed_at") or "").strip()
+        or str(mon_info.get("completed_at") or "").strip()
+        or str((mon_info.get("pipeline_sync_state") or {}).get("last_extracted_at") or "").strip()
+    )
+    if not extracted_ts:
+        comp_f = ws_dir / "Final MD" / f"{monument_id}_complete.md"
+        ref_f = comp_f if comp_f.is_file() else orch_file
+        if ref_f.is_file():
+            extracted_ts = datetime.fromtimestamp(ref_f.stat().st_mtime, tz=timezone.utc).isoformat()
+        else:
+            extracted_ts = datetime.now(timezone.utc).isoformat()
+
+    is_dr2 = (
+        orch_state.get("epoch_stratum") == "DR2_HYDROGEN_PINNED"
+        or "hydrogen" in str(orch_state.get("pinned_model_id", "")).lower()
+        or "hydrogen" in str(orch_state.get("routing_phase", "")).lower()
+        or (mon_info.get("status") != "completed" and "hydrogen" in str(pin_cfg.get("pinned_model_id", "")).lower())
+    )
+    if is_dr2:
+        return {
+            "epoch_stratum": "DR2_HYDROGEN_PINNED",
+            "model_id": pin_cfg.get("pinned_model_id", "gemini-4-hydrogen-high"),
+            "thinking_tier": pin_cfg.get("thinking_tier", "high"),
+            "subagent_model_parameter": pin_cfg.get("subagent_model_parameter", "inherit"),
+            "calibration_bench_id": pin_cfg.get("calibration_bench_id", "BENCH_B_1895_DMITRIEVSKY_VOL1_COHORT_15"),
+            "pinned_at_utc": pin_cfg.get("pinned_at_utc", "2026-11-14T00:00:00Z"),
+            "extracted_at_utc": extracted_ts,
+        }
+    return {
+        "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
+        "model_id": "gemini-3.8-flash+gemini-4-argon-high",
+        "thinking_tier": "bookend_flash_sprint_argon_audit",
+        "extracted_at_utc": extracted_ts,
+    }
+
+
 def extract_monument_atomic_corpus(
     monument_id: str,
     sync_hub: bool = False,
     emit_event: bool = False,
+    write_outputs: bool = True,
 ) -> Dict[str, Any]:
     """
     Extracts the 5-class atomic liturgical corpus and variable propers corpus
@@ -2367,8 +2435,10 @@ def extract_monument_atomic_corpus(
     ws_rel = mon_info.get("workspace_dir", f"Liturgical Monuments/{monument_id}")
     ws_dir = PROJECT_ROOT / ws_rel
     final_md_dir = ws_dir / "Final MD"
-    final_md_dir.mkdir(parents=True, exist_ok=True)
+    if write_outputs:
+        final_md_dir.mkdir(parents=True, exist_ok=True)
     source_dir = ws_dir / "Source Text"
+    model_epoch_meta = resolve_monument_model_epoch(monument_id, ws_dir, mon_info)
 
     folio_offset = int(mon_info.get("folio_offset", 0) or 0)
     total_pages = int(mon_info.get("total_physical_pages", 0) or 0)
@@ -2449,6 +2519,10 @@ def extract_monument_atomic_corpus(
     active_podoben_id: Optional[str] = None
     active_podoben_slavonic: Optional[str] = None
     active_podoben_label_raw: Optional[str] = None
+    office_last_by_tone: Dict[int, Tuple[str, str, str]] = {}
+    office_last_active: Optional[Tuple[str, str, str]] = None
+    part_last_by_tone: Dict[int, Tuple[str, str, str]] = {}
+    part_last_active: Optional[Tuple[str, str, str]] = None
     active_stichos: Optional[str] = None
     active_doxology_tag: Optional[str] = None
     active_litany_type: Optional[str] = None
@@ -2456,6 +2530,40 @@ def extract_monument_atomic_corpus(
     active_hymn_subtype_cue: Optional[str] = None
     litany_petition_idx = 0
     section_hymn_seq = 0
+
+    def _resolve_block_podoben(
+        line_txt: str,
+        slav_txt: str,
+        fallback_tone: int,
+    ) -> Tuple[Optional[str], Optional[str], Optional[str]]:
+        nonlocal office_last_active, part_last_active
+        if is_delegated_or_pokoin_podoben(line_txt):
+            return None, None, None
+        _, local_tone, ext_eng = extract_podoben_clause_and_tone(line_txt, fallback_tone)
+        pod_slav = extract_podoben_slavonic_incipit(line_txt, slav_txt)
+        p_id, p_eng, p_slav_cat = match_podoben_model(line_txt, pod_slav or "", local_tone, pod_catalog)
+        if p_id.endswith(".SAME"):
+            ant = resolve_stateful_same_antecedent(
+                local_tone,
+                office_last_by_tone,
+                office_last_active,
+                part_last_by_tone,
+                part_last_active,
+            )
+            if ant is not None:
+                p_id = ant[0]
+                if not pod_slav:
+                    pod_slav = ant[2] or None
+        elif ".EXT_" not in p_id:
+            rec_tone = pod_catalog[p_id]["tone"] if p_id in pod_catalog else local_tone
+            ant_tuple = (p_id, p_eng, pod_slav or p_slav_cat)
+            office_last_by_tone[rec_tone] = ant_tuple
+            office_last_by_tone[local_tone] = ant_tuple
+            office_last_active = ant_tuple
+            part_last_by_tone[rec_tone] = ant_tuple
+            part_last_by_tone[local_tone] = ant_tuple
+            part_last_active = ant_tuple
+        return p_id, pod_slav, ext_eng or None
 
     word_to_num = {
         "one": 1, "two": 2, "three": 3, "four": 4,
@@ -2495,6 +2603,14 @@ def extract_monument_atomic_corpus(
             active_podoben_id = None
             active_podoben_slavonic = None
             active_podoben_label_raw = None
+            if txt.startswith("# "):
+                office_last_by_tone.clear()
+                office_last_active = None
+                part_last_by_tone.clear()
+                part_last_active = None
+            elif txt.startswith("## "):
+                office_last_by_tone.clear()
+                office_last_active = None
 
             day_h = detect_day_of_week(hdr_clean)
             if day_h:
@@ -2672,6 +2788,8 @@ def extract_monument_atomic_corpus(
             active_podoben_id = None
             active_podoben_slavonic = None
             active_podoben_label_raw = None
+            office_last_by_tone.clear()
+            office_last_active = None
             active_stichos = None
             active_doxology_tag = None
 
@@ -2782,17 +2900,27 @@ def extract_monument_atomic_corpus(
 
         paratext_flag = in_front_matter or is_paratext_or_marginalia(txt, part_h1, office_h2, current_section, leaf_num)
 
-        # Check standalone Podoben prescription line
-        if RE_PODOBEN_HEADER.match(txt) and pure_italic_rubric and len(txt) < 240:
+        # Check standalone Podoben prescription line (italic or single-line plain rubric)
+        is_plain_podoben_line = (
+            len(txt.splitlines()) == 1
+            and len(txt) < 120
+            and bool(
+                re.match(
+                    r"^(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model)\s*:\s*\S",
+                    txt,
+                    re.IGNORECASE,
+                )
+            )
+        )
+        if (RE_PODOBEN_HEADER.match(txt) and pure_italic_rubric and len(txt) < 240) or is_plain_podoben_line:
             m_pod_hdr = RE_PODOBEN_HEADER.match(txt)
             pod_label = (m_pod_hdr.group(1) or m_pod_hdr.group(2) or "").strip() if m_pod_hdr else ""
-            pod_slav = extract_podoben_slavonic_incipit(txt, slav_text)
-            p_id, _, _ = match_podoben_model(txt, pod_slav or "", current_tone or 1, pod_catalog)
+            p_id, pod_slav, ext_eng = _resolve_block_podoben(txt, slav_text, current_tone or 1)
             active_podoben_id = p_id
             active_podoben_slavonic = pod_slav
-            active_podoben_label_raw = pod_label or txt.strip("* ")
+            active_podoben_label_raw = (ext_eng or pod_label or txt.strip("* ")) if p_id else None
             unit_class = "RUBRIC_OR_STATUTE"
-            unit_subtype = "PODOBEN_PRESCRIPTION"
+            unit_subtype = "PODOBEN_PRESCRIPTION" if p_id else "CEREMONIAL_ACTION"
             active_psalm_or_lection = False
         # Check standalone Verse / Stichos line (supports both *Verse:* Text and *Verse: Text*)
         elif RE_VERSE_HEADER.match(txt) and len(txt) < 280:
@@ -2824,14 +2952,13 @@ def extract_monument_atomic_corpus(
                 active_doxology_tag = "GLORY"
             else:
                 active_doxology_tag = "BOTH_NOW"
-            if "podoben:" in txt.lower():
+            if re.search(r"\b(?:podoben|prosomoion|model\s+melody|melodic\s+model|special\s+melody)\s*:", txt, re.IGNORECASE):
                 m_pod_dox = RE_PODOBEN_HEADER.search(txt)
                 pod_lbl = (m_pod_dox.group(1) or m_pod_dox.group(2) or "").strip() if m_pod_dox else ""
-                pod_slav = extract_podoben_slavonic_incipit(txt, slav_text)
-                p_id, _, _ = match_podoben_model(txt, pod_slav or "", current_tone or 1, pod_catalog)
+                p_id, pod_slav, ext_eng = _resolve_block_podoben(txt, slav_text, current_tone or 1)
                 active_podoben_id = p_id
                 active_podoben_slavonic = pod_slav
-                active_podoben_label_raw = pod_lbl or txt.strip("* ")
+                active_podoben_label_raw = (ext_eng or pod_lbl or txt.strip("* ")) if p_id else None
             else:
                 active_podoben_id = None
                 active_podoben_slavonic = None
@@ -3160,15 +3287,25 @@ def extract_monument_atomic_corpus(
                 elif not m_in_t and mon_type == "octoechos" and part_governing_tone and current_section_slug not in ("sessionals", "kontakion_ikos", "exapostilarion"):
                     current_tone = part_governing_tone
 
-                # Check if inline Podoben is attached to the hymn's first line
-                if "podoben:" in fl_low:
-                    m_pod_in = RE_PODOBEN_HEADER.search(first_line)
+                # Check if inline Podoben is attached to the hymn's first line (using newline-preserved verbatim_source first line when rubric was joined onto stanza prose)
+                raw_verbatim_lines = (blk.get("provenance", {}).get("verbatim_source") or "").splitlines()
+                raw_rubric_ln = raw_verbatim_lines[0].strip() if raw_verbatim_lines else ""
+                pod_cue_re = re.compile(
+                    r"\b(?:podoben|prosomoion|model\s+melody|melodic\s+model|special\s+melody|same\s+(?:tone\s+and\s+)?model)\s*:",
+                    re.IGNORECASE,
+                )
+                pod_probe_ln = (
+                    raw_rubric_ln
+                    if (len(raw_verbatim_lines) >= 2 and pod_cue_re.search(raw_rubric_ln))
+                    else first_line
+                )
+                if pod_cue_re.search(pod_probe_ln):
+                    m_pod_in = RE_PODOBEN_HEADER.search(pod_probe_ln)
                     pod_lbl = (m_pod_in.group(1) or m_pod_in.group(2) or "").strip() if m_pod_in else ""
-                    pod_slav = extract_podoben_slavonic_incipit(first_line, slav_text)
-                    p_id, _, _ = match_podoben_model(first_line, pod_slav or "", current_tone or 1, pod_catalog)
+                    p_id, pod_slav, ext_eng = _resolve_block_podoben(pod_probe_ln, slav_text, current_tone or 1)
                     active_podoben_id = p_id
                     active_podoben_slavonic = pod_slav
-                    active_podoben_label_raw = pod_lbl or first_line.strip("* ")
+                    active_podoben_label_raw = (ext_eng or pod_lbl or pod_probe_ln.strip("* ")) if p_id else None
 
                 # Route to Shared_Lexicon 4-Shard Corpus
                 if unit_subtype in ("HEIRMOS", "KATAVASIA"):
@@ -3299,7 +3436,8 @@ def extract_monument_atomic_corpus(
         fn_refs = [f"[^{m}]" for m in re.findall(r"\[\^(\d+)\]", txt)]
         actors_found = [a for a in ACTOR_KEYWORDS if re.search(rf"\b{a}\b", txt, re.IGNORECASE)]
         realia_found = [r for r in REALIA_KEYWORDS if re.search(rf"\b{r}\b", txt, re.IGNORECASE)]
-        is_cond = bool(re.search(r"\b(?:if|when|whenever|unless|should)\b", txt[:80], re.IGNORECASE))
+        first_txt_sentence = re.split(r"[.!?\n]", txt, maxsplit=1)[0]
+        is_cond = bool(re.search(r"\b(?:if|when|whenever|unless|should)\b", first_txt_sentence, re.IGNORECASE))
 
         parent_heirmos_id = (
             f"HEIRMOS.T{current_tone}.ODE{current_ode}"
@@ -3471,6 +3609,7 @@ def extract_monument_atomic_corpus(
         "historical_stratum": stratum_meta["historical_stratum"],
         "stratum_witness_id": stratum_meta["stratum_witness_id"],
         "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+        "google_model_epoch": model_epoch_meta,
         "corpus_schema": "4.0.0",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_provenance": {
@@ -3487,6 +3626,43 @@ def extract_monument_atomic_corpus(
         },
         "units": atomic_units,
     }
+
+    propers_payload: Optional[Dict[str, Any]] = None
+    if propers_items:
+        propers_payload = {
+            "monument_id": monument_id,
+            "monument_type": mon_type,
+            "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
+            "canonical_recension_title": stratum_meta["canonical_recension_title"],
+            "historical_stratum": stratum_meta["historical_stratum"],
+            "stratum_witness_id": stratum_meta["stratum_witness_id"],
+            "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+            "google_model_epoch": model_epoch_meta,
+            "corpus_schema": "4.0.0",
+            "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
+            "source_provenance": {
+                "source_dir": f"{ws_rel}/Source Text",
+                "cohorts_dir": f"{ws_rel}/Cohorts",
+                "total_stanzas_extracted": len(propers_items),
+            },
+            "items": propers_items,
+        }
+
+    if not write_outputs:
+        in_memory_result = dict(atomic_payload)
+        in_memory_result["_propers_payload"] = propers_payload or {
+            "monument_id": monument_id,
+            "google_model_epoch": model_epoch_meta,
+            "corpus_schema": "4.0.0",
+            "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
+            "source_provenance": {
+                "source_dir": f"{ws_rel}/Source Text",
+                "cohorts_dir": f"{ws_rel}/Cohorts",
+                "total_stanzas_extracted": 0,
+            },
+            "items": [],
+        }
+        return in_memory_result
 
     def _atomic_json_write(p: Path, payload_obj: dict) -> None:
         raw_s = json.dumps(payload_obj, indent=2, ensure_ascii=False) + "\n"
@@ -3514,24 +3690,7 @@ def extract_monument_atomic_corpus(
 
     # Emit {monument_id}_propers_corpus.json across all monument types (Octoechos freeze guard removed — T-3)
     propers_path = final_md_dir / f"{monument_id}_propers_corpus.json"
-    if propers_items:
-        propers_payload = {
-            "monument_id": monument_id,
-            "monument_type": mon_type,
-            "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
-            "canonical_recension_title": stratum_meta["canonical_recension_title"],
-            "historical_stratum": stratum_meta["historical_stratum"],
-            "stratum_witness_id": stratum_meta["stratum_witness_id"],
-            "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
-            "corpus_schema": "4.0.0",
-            "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
-            "source_provenance": {
-                "source_dir": f"{ws_rel}/Source Text",
-                "cohorts_dir": f"{ws_rel}/Cohorts",
-                "total_stanzas_extracted": len(propers_items),
-            },
-            "items": propers_items,
-        }
+    if propers_payload is not None:
         _atomic_json_write(propers_path, propers_payload)
         print(f"  [Propers Corpus] Emitted {propers_path.relative_to(PROJECT_ROOT)} ({len(propers_items):,} proper hymns)")
     elif propers_path.exists():

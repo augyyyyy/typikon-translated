@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_08_apr`
 - **Total Physical Podoben Invocations**: `108`
-- **Distinct Model Families Prescribed**: `31` across Tones 1–8
+- **Distinct Model Families Prescribed**: `26` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -17,36 +17,31 @@
 
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| Tone 1 | `POD.T1.EXT_THE_ANGELIC_CHOIR` | **The Angelic Choir** | 1 | `p10 (p10)` | p10 (p10) |
-| Tone 2 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 9 | `p47 (p47)` | p47 (p47), p75 (p75), p85 (p85), p93 (p93), f. 62v (p126) (+4 more) |
+| Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 9 | `p47 (p47)` | p47 (p47), p75 (p75), p85 (p85), p93 (p93), f. 62v (p126) (+4 more) |
+| Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 5 | `p19 (p19)` | p19 (p19), p27 (p27), p64 (p64), f. 59v (p120), f. 72v (p146) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 5 | `p37 (p37)` | p37 (p37), p73 (p73), f. 73r (p147), p153 (p153), p163 (p163) |
+| Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 2 | `p10 (p10)` | p10 (p10), f. 62v (p126) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 6 | `p17 (p17)` | p17 (p17), p44 (p44), p63 (p63), p151 (p151), p177 (p177) (+1 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 5 | `p13 (p13)` | p13 (p13), p19 (p19), p32 (p32), f. 67r (p135), f. 67v (p136) |
-| Tone 2 | `POD.EXAP.ZHENY_USLYSHITE` | **Give ear, ye women** | 2 | `p152 (p152)` | p152 (p152), p189 (p189) |
-| Tone 2 | `POD.T2.EXT_IN_PRAYERS` | **In prayers** | 1 | `p53 (p53)` | p53 (p53) |
-| Tone 2 | `POD.T2.EXT_THY_MARTYRS_O` | **Thy martyrs, O Lord** | 1 | `p163 (p163)` | p163 (p163) |
+| Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 2 | `p8 (p8)` | p8 (p8), f. 67r (p135) |
+| Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 2 | `p152 (p152)` | p152 (p152), p189 (p189) |
+| Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 1 | `p53 (p53)` | p53 (p53) |
+| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 1 | `f. 66v (p134)` | f. 66v (p134) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 6 | `p33 (p33)` | p33 (p33), p57 (p57), p61 (p61), p86 (p86), f. 62v (p126) (+1 more) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 1 | `p21 (p21)` | p21 (p21) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `f. 59r (p119)` | f. 59r (p119) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 13 | `p6 (p6)` | p6 (p6), p24 (p24), p43 (p43), p52 (p52), p58 (p58) (+8 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 8 | `p12 (p12)` | p12 (p12), p21 (p21), p76 (p76), p104 (p104), p156 (p156) (+3 more) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 7 | `p41 (p41)` | p41 (p41), p50 (p50), p78 (p78), p106 (p106), f. 70r (p141) (+2 more) |
-| Tone 4 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 5 | `p37 (p37)` | p37 (p37), p73 (p73), f. 73r (p147), p153 (p153), p163 (p163) |
-| Tone 4 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 4 | `p19 (p19)` | p19 (p19), p27 (p27), p64 (p64), f. 72v (p146) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 8 | `p41 (p41)` | p41 (p41), p50 (p50), p78 (p78), p106 (p106), f. 70r (p141) (+3 more) |
 | Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 3 | `p55 (p55)` | p55 (p55), p82 (p82), p106 (p106) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 2 | `p15 (p15)` | p15 (p15), p65 (p65) |
-| Tone 4 | `POD.T4.EXT_O_UNVARYING_LIGHT` | **O Unvarying Light** | 1 | `p8 (p8)` | p8 (p8) |
-| Tone 4 | `POD.T4.EXT_OF_THE_CELESTIAL` | **Of the celestial ranks** | 1 | `f. 59v (p120)` | f. 59v (p120) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 1 | `f. 62r (p125)` | f. 62r (p125) |
-| Tone 4 | `POD.T4.EXT_THE_ANGELIC_CHOIR` | **The angelic choir** | 1 | `f. 62v (p126)` | f. 62v (p126) |
-| Tone 4 | `POD.T4.UDIVISIA_IOSIF` | **Joseph was amazed** | 1 | `f. 62v (p126)` | f. 62v (p126) |
-| Tone 4 | `POD.T4.EXT_WHILE_THE_DISCIPLES` | **While the disciples looked on** | 1 | `f. 66v (p134)` | f. 66v (p134) |
-| Tone 4 | `POD.T4.EXT_O_UNWANING_LIGHT` | **O unwaning Light** | 1 | `f. 67r (p135)` | f. 67r (p135) |
-| Tone 4 | `POD.T4.EXT_AS_NOBLE` | **As noble** | 1 | `p180 (p180)` | p180 (p180) |
+| Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `f. 62v (p126)` | f. 62v (p126) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `p96 (p96)` | p96 (p96), f. 57r (p115) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 1 | `p3 (p3)` | p3 (p3) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 12 | `p5 (p5)` | p5 (p5), p28 (p28), p38 (p38), p79 (p79), p98 (p98) (+6 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `p8 (p8)` | p8 (p8), p60 (p60), p83 (p83), p91 (p91), p101 (p101) (+3 more) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p46 (p46)` | p46 (p46) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 2 | `p46 (p46)` | p46 (p46), p163 (p163) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 1 | `p68 (p68)` | p68 (p68) |
 
 ---
@@ -58,29 +53,29 @@
 | 1 | `p3` (p3) | T6 | MONTH OF APRIL — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "The defilement of defilements previously contracted hindered thee from beholding..." |
 | 2 | `p5` (p5) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having bridled all carnal wantonness by fasting labors, thou didst..." |
 | 3 | `p6` (p6) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "Having fled the mist of sin, and having illuminated thy..." |
-| 4 | `p8` (p8) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O Unvarying Light** | "An example of repentance was given unto us, O Mary;..." |
+| 4 | `p8` (p8) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O Light immutable** | "An example of repentance was given unto us, O Mary;..." |
 | 5 | `p8` (p8) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Ѡ пресла́внагѡ чꋋдесѐ* | **O most marvelous wonder** | "O God-wise Titus our father, bearing thy cross, thou didst..." |
-| 6 | `p10` (p10) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Ли́къ а́гг҃льскій* | **The Angelic Choir** | "Having fasted upon earth as one without a body, O..." |
+| 6 | `p10` (p10) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Ли́къ а́гг҃льскій* | **The angelic choir** | "Having fasted upon earth as one without a body, O..." |
 | 7 | `p12` (p12) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ* | **Thou hast appeared today** | "Having forsaken the turmoil of life, and having quietly lived..." |
 | 8 | `p13` (p13) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "Guiding souls by the word, thou wast shown forth as..." |
 | 9 | `p15` (p15) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Thou didst dwell in the mountains of stillness, O wise..." |
 | 10 | `p17` (p17) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Having acquired a heavenly mind and life, thou shinest brightly..." |
 | 11 | `p19` (p19) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "Thou didst take up the Cross upon thy shoulders, and..." |
-| 12 | `p19` (p19) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "By abstinence, O father George, thou didst subject the passions..." |
+| 12 | `p19` (p19) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "By abstinence, O father George, thou didst subject the passions..." |
 | 13 | `p21` (p21) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "Thou wast shown forth as meek and quiet, humble-minded, trembling..." |
 | 14 | `p21` (p21) | T3 | MONTH OF APRIL — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Thou didst desire the most comely Christ, and didst hate..." |
 | 15 | `p24` (p24) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "An inexhaustible fountain of repentance, a dispenser of unending consolation,..." |
-| 16 | `p27` (p27) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "The sufferings and labors of the divine pair were joined..." |
+| 16 | `p27` (p27) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "The sufferings and labors of the divine pair were joined..." |
 | 17 | `p28` (p28) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Brethren by the grace of the Spirit, unanimous in pious..." |
 | 18 | `p32` (p32) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Unto the rational flock and sheep of Christ, O blessed..." |
 | 19 | `p33` (p33) | T3 | MONTH OF APRIL — *Hymnographic Propers* | *Бж҃твенныѧ вѣ́ры* | **Of the divine faith** | "Clothed with divine power, thou didst lay bare the strength..." |
-| 20 | `p37` (p37) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Всехва́лнїи мꙋ́ченицы* | **O all-lauded martyrs** | "O father George, thou didst honorably bow down before the..." |
+| 20 | `p37` (p37) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Всехва́лнїи мꙋ́ченицы* | **O all-lauded martyrs** | "O father George, thou didst honorably bow down before the..." |
 | 21 | `p38` (p38) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Shining with the height of humility, thou didst utterly shatter..." |
 | 22 | `p41` (p41) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "As winged eagles ye traversed all the earth, sowing venerable..." |
 | 23 | `p43` (p43) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Having drunk from the fountain of wisdom, ye made wise..." |
 | 24 | `p44` (p44) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Въ вы́шнихъ и҆ща̀* | **Seeking the highest** | "Ye were shown forth as disciples of Christ and all-venerable..." |
 | 25 | `p46` (p46) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Мꙋ́ченицы гдⷭ҇ни* | **Martyrs of the Lord** | "Torn by iron scrapers even unto thine inward parts, O..." |
-| 26 | `p47` (p47) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Having courageously finished the good fight, thou didst conquer the..." |
+| 26 | `p47` (p47) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Having courageously finished the good fight, thou didst conquer the..." |
 | 27 | `p50` (p50) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The company of many names of sufferers steadfastly endured diverse..." |
 | 28 | `p52` (p52) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "The forty passion-bearers of Christ, armed with the power of..." |
 | 29 | `p53` (p53) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Въ мл҃твахъ* | **In prayers** | "The honorable memory of the martyrs has arrived today, gladdening..." |
@@ -114,51 +109,51 @@
 | 57 | `p106` (p106) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Sticheron:*" |
 | 58 | `p106` (p106) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron:*" |
 | 59 | `p109` (p109) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Having dyed the vestment of thy priesthood in the dipping..." |
-| 60 | `f. 57r` (p115) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Преподо́бне ѻ̓́ч҃е* | **O venerable father** | "*Sticheron:*" |
+| 60 | `f. 57r` (p115) | T5 | MONTH OF APRIL — *Hymnographic Propers* | *Преподо́бне ѻ̓́ч҃е* | **O venerable father** | "*Sticheron:*" |
 | 61 | `f. 58r` (p117) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Being given unto men as a gift named of God,[^96]..." |
 | 62 | `f. 59r` (p119) | T3 | MONTH OF APRIL — *Hymnographic Propers* | *Дѣ́ва дне́сь* | **Today the Virgin** | "As upon a fiery chariot, having ascended by virtues, O..." |
-| 63 | `f. 59v` (p120) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ю́ныхъ чинѡ́въ* | **Of the celestial ranks** | "*Sticheron:*" |
+| 63 | `f. 59v` (p120) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Ю́ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "*Sticheron:*" |
 | 64 | `f. 62r` (p125) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "*Sticheron:*" |
-| 65 | `f. 62v` (p126) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "*Sessional Hymn:*" |
-| 66 | `f. 62v` (p126) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ли́къ а̓́гг҃лскїй* | **The angelic choir** | "*Sessional Hymn:*" |
-| 67 | `f. 62v` (p126) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Бж҃е́ственныѧ вѣ́ры* | **Of the divine faith** | "*Sessional Hymn:*" |
+| 65 | `f. 62v` (p126) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "*Sessional Hymn:*" |
+| 66 | `f. 62v` (p126) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Ли́къ а̓́гг҃лскїй* | **The angelic choir** | "*Sessional Hymn:*" |
+| 67 | `f. 62v` (p126) | T3 | MONTH OF APRIL — *Hymnographic Propers* | *Бж҃е́ственныѧ вѣ́ры* | **Of the divine faith** | "*Sessional Hymn:*" |
 | 68 | `f. 62v` (p126) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Оу̓диви́сѧ* | **Joseph was amazed** | "*Sessional Hymn:*" |
 | 69 | `f. 64r` (p129) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "*Sessional Hymn:*" |
 | 70 | `f. 64r` (p129) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "*Sessional Hymn:*" |
 | 71 | `f. 65r` (p131) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "Cultivated by God, thou hast shown thyself a most honorable..." |
-| 72 | `f. 66v` (p134) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ зря́щымъ* | **While the disciples looked on** | "The spring of God is for us the bright shining..." |
-| 73 | `f. 67r` (p135) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O unwaning Light** | "As a light-bearing sun, by the beams of miracles thou..." |
+| 72 | `f. 66v` (p134) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ зря́щымъ* | **While the disciples looked on** | "The spring of God is for us the bright shining..." |
+| 73 | `f. 67r` (p135) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O Light immutable** | "As a light-bearing sun, by the beams of miracles thou..." |
 | 74 | `f. 67r` (p135) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Come, all ye who have celebrated the all-festal, bright, glorious..." |
 | 75 | `f. 67v` (p136) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Despising all things in life, only to acquire the love..." |
 | 76 | `f. 70r` (p141) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "An invincible commander, a brave sufferer, and a universal beacon..." |
 | 77 | `f. 71r` (p143) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "Thou didst show thyself an unshakable commander; thou didst conquer..." |
 | 78 | `f. 71v` (p144) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "Thou didst show thyself an invincible commander; thou didst conquer..." |
-| 79 | `f. 72v` (p146) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *И҆́же и҆з̾вы́шнихъ чинѡ́въ* | **Joy of the heavenly ranks** | "The writer of divinely eloquent words, ye faithful, and the..." |
+| 79 | `f. 72v` (p146) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *И҆́же и҆з̾вы́шнихъ чинѡ́въ* | **Joy of the heavenly ranks** | "The writer of divinely eloquent words, ye faithful, and the..." |
 | 80 | `f. 73r` (p147) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Всехва́льнїи мꙋ́нцы* | **O all-lauded martyrs** | "O divinely wise Mark, thou hast been the reed of..." |
-| 81 | `f. 73r` (p147) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Like the dawn thou didst divinely shine forth upon the..." |
+| 81 | `f. 73r` (p147) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Like the dawn thou didst divinely shine forth upon the..." |
 | 82 | `f. 73v` (p148) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "Instructed in wisdom from the Fountain of life, thou didst..." |
 | 83 | `f. 73v` (p148) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having cast down the pride of idols, desiring the Savior's..." |
-| 84 | `f. 74r` (p149) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Having mounted up unto the height of virtues, O divine..." |
+| 84 | `f. 74r` (p149) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Having mounted up unto the height of virtues, O divine..." |
 | 85 | `p151` (p151) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *В вышних ищя* | **Seeking the highest** | "Having received the grace of the Spirit from on high,..." |
 | 86 | `p152` (p152) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Жены услышите* | **Give ear, ye women** | "Having been instructed in heavenly wisdom, O apostle, thou didst..." |
 | 87 | `p153` (p153) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Всехвальнии муницы* | **O all-lauded martyrs** | "O most blessed Mark, thou didst drink from the torrent..." |
 | 88 | `p153` (p153) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Яко добля* | **As one valiant among martyrs** | "*Sticheron:*" |
 | 89 | `p155` (p155) | T3 | MONTH OF APRIL — *Hymnographic Propers* | *Божественныя веры* | **Of the divine faith** | "Illumined by the Divine Spirit, with pastoral boldness thou didst..." |
-| 90 | `p156` (p156) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Явился еси днесь* | **Thou hast appeared today** | "Having despised the emperor's command, thou didst obtain the heavenly..." |
+| 90 | `p156` (p156) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Явился еси днесь* | **Thou hast appeared today** | "Having despised the emperor's command, thou didst obtain the heavenly..." |
 | 91 | `p158` (p158) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Яко добля* | **As one valiant among martyrs** | "*Sticheron:*" |
 | 92 | `p160` (p160) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Явился еси днесь* | **Thou hast appeared today** | "Having acquired the divinely speaking Symeon as a great star..." |
 | 93 | `p161` (p161) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Явился еси днесь* | **Thou hast appeared today** | "Having today the divinely speaking Symeon as a most great..." |
-| 94 | `p163` (p163) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Мученицы твои Господи* | **Thy martyrs, O Lord** | "The blessed Jason, flowing as a saving stream unto the..." |
+| 94 | `p163` (p163) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Мученицы твои Господи* | **Martyrs of the Lord** | "The blessed Jason, flowing as a saving stream unto the..." |
 | 95 | `p163` (p163) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Всехвальнии мученицы* | **O all-lauded martyrs** | "Having confessed the uncreated Trinity, ye three holy martyrs before..." |
 | 96 | `p165` (p165) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премудрости* | **Guiding unto wisdom** | "With radiant dawns of honorable words thou didst godly enlighten..." |
-| 97 | `p166` (p166) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Гроб твой Спасе* | **While the soldiers were guarding Thy tomb** | "Approaching pains with steadfastness of soul, undefeated by the manifold..." |
+| 97 | `p166` (p166) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Гроб твой Спасе* | **While the soldiers were guarding Thy tomb** | "Approaching pains with steadfastness of soul, undefeated by the manifold..." |
 | 98 | `p168` (p168) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Явился еси днесь* | **Thou hast appeared today** | "Ye appeared as most radiant stars, enlightening the whole universe..." |
-| 99 | `p171` (p171) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ!* | **O most marvelous wonder** | "O all-praised martyrs of Christ, when Hellenic madness once prevailed,..." |
+| 99 | `p171` (p171) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ!* | **O most marvelous wonder** | "O all-praised martyrs of Christ, when Hellenic madness once prevailed,..." |
 | 100 | `p174` (p174) | T1 | MONTH OF APRIL — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "The radiant choir of the sacred sufferers, the beautiful gathering,..." |
 | 101 | `p174` (p174) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "As a light-like star enlightening the world with virtues and..." |
 | 102 | `p177` (p177) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "The steadfast and all-radiant choir of the nine martyrs,[^202] confessors..." |
-| 103 | `p180` (p180) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As noble** | "With the rod of grace, from the depth of vanity..." |
-| 104 | `p182` (p182) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ!* | **O most marvelous wonder** | "Blessed James, beholder of God, having straightway received the voice..." |
+| 103 | `p180` (p180) | T4 | MONTH OF APRIL — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "With the rod of grace, from the depth of vanity..." |
+| 104 | `p182` (p182) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ!* | **O most marvelous wonder** | "Blessed James, beholder of God, having straightway received the voice..." |
 | 105 | `p184` (p184) | T8 | MONTH OF APRIL — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Filled from on high with rays and enlightened with divine..." |
 | 106 | `p187` (p187) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Having heard the divine voice calling thee, thou neglectedst paternal..." |
 | 107 | `p189` (p189) | T2 | MONTH OF APRIL — *Hymnographic Propers* | *Жены̀ ᲂу҆слы́шите* | **Give ear, ye women** | "Let us all hymn James the son of Zebedee; for..." |

@@ -46,6 +46,9 @@ WORKER_DISPATCH_SIGNATURES = (
     "you are ephemeral_translator",
     "execute work_order_cohort_",
     "targeted flash retry (attempt 1/1) for",
+    "targeted hydrogen retry (attempt 1/1) for",
+    "targeted cohort retry (attempt 1/1) for",
+    "targeted retry (attempt 1/1) for",
     "delta-only continuation retry (attempt 1/1) for",
 )
 

@@ -37,10 +37,16 @@ BANNED_FABRICATED_HEADING_PATTERNS = [
 ]
 
 
+RE_LEAF_BANNER_FLEX = re.compile(
+    r"===\s*LEAF\s+p?(\d+)(?:\s*\([^=\n]*\))?\s*===(?:\s*\([^\n]*\))?",
+    re.IGNORECASE,
+)
+
+
 def extract_accounted_leaves(text: str) -> Set[int]:
     """Extracts all physical leaf numbers witnessed in text content."""
     accounted: Set[int] = set()
-    for m in re.finditer(r'===\s*LEAF\s+p?(\d+)\s*===', text, re.IGNORECASE):
+    for m in RE_LEAF_BANNER_FLEX.finditer(text):
         accounted.add(int(m.group(1)))
     return accounted
 
@@ -48,7 +54,7 @@ def extract_accounted_leaves(text: str) -> Set[int]:
 def parse_leaf_blocks(text: str) -> Dict[int, str]:
     """Parses text into {leaf_num: leaf_body} using canonical === LEAF pN === delimiters."""
     blocks: Dict[int, str] = {}
-    matches = list(re.finditer(r'===\s*LEAF\s+p?(\d+)\s*===', text, re.IGNORECASE))
+    matches = list(RE_LEAF_BANNER_FLEX.finditer(text))
     for idx, m in enumerate(matches):
         leaf_num = int(m.group(1))
         start = m.end()
@@ -154,7 +160,7 @@ def audit_structure(
             continue
         paragraph_count += 1
 
-        m_leaf = re.match(r"===\s*LEAF\s+p?(\d+)", s, re.IGNORECASE)
+        m_leaf = RE_LEAF_BANNER_FLEX.search(s) if s.startswith("===") else None
         if m_leaf:
             current_leaf = int(m_leaf.group(1))
 
@@ -183,8 +189,11 @@ def audit_structure(
                 else:
                     even_numbered_items.append(num)
 
+    mon_type = resolve_monument_type(resolved_monument or "", mon_entry)
     breaks = []
-    if is_bilingual:
+    if mon_type == "lexicon_scholarly":
+        breaks = []
+    elif is_bilingual:
         for i in range(len(odd_numbered_items) - 1):
             curr_n = odd_numbered_items[i]
             next_n = odd_numbered_items[i + 1]
