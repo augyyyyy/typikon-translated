@@ -1,7 +1,7 @@
 # Scholarly Drift & Seam-Stitching Audit Report: 1491 Krakow Octoechos of Schweipolt Fiol
 
 - **Monument ID**: `1491_krakow_fiol_octoechos`
-- **Total 2-Up Mid-Sentence Seams Stitched**: 260 boundaries (`11` sub-clause seam overlaps deduplicated)
+- **Total 2-Up Mid-Sentence Seams Stitched**: 259 boundaries (`11` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 345 leaves
 - **Total Primitive Normalization & Drift Events**: 82 (`43` Podobens/Pokoin, `15` Psalm Stichoi, `13` Weekday Heirmoi, `11` Seam Deduplications)
 - **True Pre-Normalization AI Translation Drift Unified**: 47 occurrences
@@ -23,23 +23,23 @@
 | Type | Locus | ID | Drift Tier | 1491 Slavonic Witness | Pre-Normalization Cohort Text | Canonical Normalized Reading |
 | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
 | `PODOBEN_NORMALIZED` | `C04:p32` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_3_LEXICAL_RECENSIONAL` | *Прехвалнїи м̃ц̃и* | Podoben: O all-praised martyrs | **O all-lauded martyrs** |
-| `PODOBEN_NORMALIZED` | `C04:p38` | `POD.T2.VYSHNIKH_ISHCHA` | `TIER_3_LEXICAL_RECENSIONAL` | *Въ вышнихъ ища :~* | Podoben: Seeking the highest | **Seeking the highest** |
+| `PODOBEN_NORMALIZED` | `C04:p38` | `POD.T2.VYSHNIKH_ISHCHA` | `TIER_3_LEXICAL_RECENSIONAL` | *Въ вышнихъ ища* | Podoben: Seeking the highest | **Seeking the highest** |
 | `PODOBEN_NORMALIZED` | `C06:p58` | `POD.T2.EGDA_OT_DREVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Егда ѿ дрѣва* | Podoben: When from the Tree | **When from the Tree** |
-| `PODOBEN_NORMALIZED` | `C07:p63` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Красотѣ дѣвства твоего* | Podoben: Awed by the beauty of thy virginity | **Beholding the beauty of thy virginity** |
-| `PODOBEN_NORMALIZED` | `C07:p69` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Красотѣ дѣвства твоего* | Podoben: Awed by the beauty of thy virginity | **Beholding the beauty of thy virginity** |
+| `PODOBEN_NORMALIZED` | `C07:p63` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Красотѣ дѣвства твоего* | Podoben: Awed by the beauty of thy virginity" (Красотѣ дѣвства твоего):* Undivided and consubstantial Trinity, have mercy on them that bow down before Thee and hymn Thee piously, and who cry unceasingly; graciously gather by Thy mercy into the church of Thy possession | **Beholding the beauty of thy virginity** |
+| `PODOBEN_NORMALIZED` | `C07:p69` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Красотѣ дѣвства твоего* | Podoben: Awed by the beauty of thy virginity" (Красотѣ дѣвства твоего):* Awed by the beauty of thy virginity and by thy most radiant purity, Gabriel marvelled and cried unto thee, O Birthgiver of God: "What worthy praise can I offer unto thee? And what shall I call thee? I am in doubt and astonished! Therefore, as I was commanded, I cry unto thee: Rejoice, full of grace, the Lord is with thee! | **Beholding the beauty of thy virginity** |
 | `PODOBEN_NORMALIZED` | `C08:p71` | `POD.T3.VSYAKO_ESTESTVO` | `TIER_1_TYPOGRAPHIC_TITLO` | *Всяко естество* | Podoben: Every nature bends the knee | **Every nature bends the knee** |
 | `PODOBEN_NORMALIZED` | `C10:p91` | `POD.T4.SKORO_PREDVARI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Скоро предвари* | Podoben: Speedily anticipate | **Speedily anticipate** |
 | `PODOBEN_NORMALIZED` | `C10:p93` | `POD.T4.VOZNESYISYA_NA_KREST` | `SCRIBAL_INCIPIT_TRUNCATION` | *Вознесыйся* | Podoben: Thou Who wast lifted up | **Thou Who wast lifted up upon the Cross** |
 | `PODOBEN_NORMALIZED` | `C10:p96` | `POD.T4.UDIVISYA_IOSIF` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Удивися Иосиф* | Podoben: Joseph marveled | **Joseph was amazed** |
 | `PODOBEN_NORMALIZED` | `C12:p111` | `POD.T4.DAZHD_MI_SLEZNY` | `SCRIBAL_INCIPIT_TRUNCATION` | *Даждь нам* | Podoben: Give us | **Grant me clouds of tears** |
-| `PODOBEN_NORMALIZED` | `C12:p112` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *· ꙗ́ко доблꙗ въ мꙋченницѣхь :~* | Podoben: As noble among the martyrs | **As one valiant among martyrs** |
+| `PODOBEN_NORMALIZED` | `C12:p112` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *Ꙗко добля въ мученицѣхъ* | Podoben: As noble among the martyrs | **As one valiant among martyrs** |
 | `PODOBEN_NORMALIZED` | `C12:p118` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезначальное* | Podoben: Co-unoriginate | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C12:p119` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезначальное* | Podoben: Co-unoriginate | **The Word co-unoriginate** |
 | `PODOBEN_SAME_NORMALIZED` | `C14:p137` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to the Bodiless Powers, the same prosomoion:* | **The same (то́йже)** |
 | `PODOBEN_NORMALIZED` | `C15:p143` | `POD.T6.ANGELSKIYA_SILY` | `TIER_3_LEXICAL_RECENSIONAL` | *Ангельскыя силы* | Podoben: The Angelic Hosts | **The Angelic Powers** |
 | `PODOBEN_NORMALIZED` | `C15:p145` | `POD.T6.EZHE_O_NAS` | `TIER_3_LEXICAL_RECENSIONAL` | *Иже о нас съвръшив* | Podoben: Having Fulfilled the Dispensation | **Fulfilling the dispensation for our sake** |
-| `PODOBEN_NORMALIZED` | `C17:p162` | `POD.T6.UPOVANIE_MIRA` | `TIER_3_LEXICAL_RECENSIONAL` | *· вь се оупованіе : ~* | Podoben: Having laid aside all earthly hope | **The hope of the world** |
-| `PODOBEN_SAME_NORMALIZED` | `C17:p162` | `POD.T6.UPOVANIE_MIRA` | `TIER_0_EXACT` | *то́йже* | *Other Stichera of the Bodiless Powers, Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
+| `PODOBEN_NORMALIZED` | `C17:p162` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Всѐ упова́нїе* | Podoben: Having laid aside all earthly hope | **Having laid aside all earthly hope** |
+| `PODOBEN_SAME_NORMALIZED` | `C17:p162` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera of the Bodiless Powers, Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C19:p187` | `POD.T7.NE_KTOMU_VOZBRANENI` | `TIER_3_LEXICAL_RECENSIONAL` | *Оуже не възбранни* | Podoben: No longer am I hindered | **No longer are we forbidden** |
 | `PODOBEN_SAME_NORMALIZED` | `C19:p187` | `POD.T7.NE_KTOMU_VOZBRANENI` | `TIER_0_EXACT` | *то́йже* | *Other Stichera of the Bodiless Powers, Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C22:p213` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Господи аще на судищи* | Podoben: Lord, even though at the judgment seat | **O Lord, though Thou didst stand before the tribunal** |
@@ -54,8 +54,8 @@
 | `PODOBEN_NORMALIZED` | `C26:p258` | `POD.T4.ZVANNYI_SVYSHE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Званный свыше* | Podoben: Called from on High | **Being called from on high** |
 | `PODOBEN_NORMALIZED` | `C26:p259` | `POD.T4.ZVANNYI_SVYSHE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Званный свыше* | Podoben: Called from on High | **Being called from on high** |
 | `PODOBEN_NORMALIZED` | `C27:p270` | `POD.T2.ZHENY_USLYSHITE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Жены услышите* | Podoben: Women, give ear | **Give ear, ye women** |
-| `PODOBEN_NORMALIZED` | `C28:p273` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все оупованіе·* | Podoben: Having placed all their hope | **Having laid aside all earthly hope** |
-| `PODOBEN_NORMALIZED` | `C28:p273` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все оупованіе·* | Podoben: Having placed all their hope | **Having laid aside all earthly hope** |
+| `PODOBEN_NORMALIZED` | `C28:p273` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все упование* | Podoben: Having placed all their hope | **Having laid aside all earthly hope** |
+| `PODOBEN_NORMALIZED` | `C28:p273` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все упование* | Podoben: Having placed all their hope | **Having laid aside all earthly hope** |
 | `PODOBEN_SAME_NORMALIZED` | `C28:p274` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to the Theotokos, Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C29:p283` | `POD.T4.VOZNESYISYA_NA_KREST` | `SCRIBAL_INCIPIT_TRUNCATION` | *Вознесыйся на Крестъ* | Podoben: Thou Who wast lifted up upon the Cross | **Thou Who wast lifted up upon the Cross** |
 | `PODOBEN_NORMALIZED` | `C29:p287` | `POD.T2.ZHENY_USLYSHITE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Жены услышите* | Podoben: Give ear, ye women | **Give ear, ye women** |

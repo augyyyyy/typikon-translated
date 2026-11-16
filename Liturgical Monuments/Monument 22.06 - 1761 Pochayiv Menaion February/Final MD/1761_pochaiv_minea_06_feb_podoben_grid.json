@@ -19,7 +19,7 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 10,
+        "total_invocations": 9,
         "first_locus": "f. 1r (p3)",
         "attested_loci": [
           "f. 1r (p3)",
@@ -28,7 +28,6 @@
           "p128 (p128)",
           "p133 (p133)",
           "p134 (p134)",
-          "p145 (p145)",
           "p160 (p160)",
           "f. 195r (p191)",
           "f. 216v (p234)"
@@ -197,13 +196,14 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 6,
+        "total_invocations": 7,
         "first_locus": "f. 14v (p30)",
         "attested_loci": [
           "f. 14v (p30)",
           "p43 (p43)",
           "p53 (p53)",
           "p63 (p63)",
+          "p145 (p145)",
           "f. 205r (p211)",
           "f. 219r (p239)"
         ]
@@ -508,9 +508,9 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
         "tone": 5,
-        "prescribed_model": "Rejoice, O container of ascetics",
+        "prescribed_model": "Rejoice, O life-bearing Cross",
         "total_invocations": 1,
         "first_locus": "f. 200v (p202)",
         "attested_loci": [
@@ -529,9 +529,9 @@
         ]
       },
       {
-        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
         "tone": 2,
-        "prescribed_model": "While the disciples looked on",
+        "prescribed_model": "Let us go up with the disciples",
         "total_invocations": 1,
         "first_locus": "f. 205r (p211)",
         "attested_loci": [
@@ -1951,8 +1951,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "*Sticheron:*"
     },
     {
@@ -2609,8 +2609,8 @@
       "verbatim_1630_slavonic": "Ра́дуйся",
       "verbatim_slavonic_witness": "Ра́дуйся",
       "normalized_rubric": "*Tone 5, Podoben: \"Rejoice\" (Ра́дуйся):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Rejoice, O sacred head, radiant and revered by angels, which..."
     },
     {
@@ -2707,8 +2707,8 @@
       "verbatim_1630_slavonic": "Оу҆ченикѡ́мъ",
       "verbatim_slavonic_witness": "Оу҆ченикѡ́мъ",
       "normalized_rubric": "*Exapostilarion, Podoben: \"With the disciples let us assemble\" (Оу҆ченикѡ́мъ):*",
-      "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "Radiant as light, thy honorable head has shone forth from..."
     },
     {

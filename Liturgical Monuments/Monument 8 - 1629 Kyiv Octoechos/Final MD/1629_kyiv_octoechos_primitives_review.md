@@ -34,11 +34,12 @@
 | `POD.T2.MILOSERDIA_SUSHCHI` | Tone 2 | *Милосе́рдія сꙋ́щи и҆сто́чникъ* | **Being the wellspring of loving-kindness** | `C22:p213` (1x) |
 | `POD.T2.ZHENY_USLYSHITE` | Tone 2 | *Же́ны оу҆слы́шите* | **Give ear, ye women** | `C21:p208` (1x) |
 | `POD.T3.KRASOTE_DEVSTVA` | Tone 3 | *Красотѣ̀ дѣ́вства твоегѡ̀* | **Beholding the beauty of thy virginity** | `C06:p56` (1x) |
+| `POD.T3.VELIA_MUCHENIK_TVOIKH` | Tone 3 | *[Подо́бенъ:] Ве́лїа мч҃нкъ* | **Great is the power of Thy martyrs** | `C23:p226` (1x) |
 | `POD.T3.VELIA_KRESTA_TVOEGO` | Tone 3 | *Ве́ліа крⷭ҇та твое́го Гдⷭ҇и си́ла* | **Great is the power of Thy Cross, O Lord** | `C08:p73` (1x) |
 | `POD.T3.DEVA_DNESS` | Tone 3 | *Дв҃аа* | **Today the Virgin** | `C06:p58` (1x) |
-| `POD.T4.YAKO_DOBLYA` | Tone 4 | *ꙗ҆́ко доб* | **As one valiant among martyrs** | `C10:p98, C24:p240` (2x) |
+| `POD.T4.YAKO_DOBLYA` | Tone 4 | *ꙗко доб* | **As one valiant among martyrs** | `C10:p98, C24:p240` (2x) |
 | `POD.T4.DALS_ESI_ZNAMENIE` | Tone 4 | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | `C10:p98` (1x) |
-| `POD.T4.VOZNESYISYA_NA_KREST` | Tone 4 | *Вознесы́йсѧ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | `C09:p81` (1x) |
+| `POD.T4.VOZNESYISYA_NA_KREST` | Tone 4 | *Вознесыйсѧ на кртъ* | **Thou Who wast lifted up upon the Cross** | `C09:p81` (1x) |
 | `POD.T4.SKORO_PREDVARI` | Tone 4 | *Ско́рѡ предварѝ* | **Speedily anticipate** | `C08:p79` (1x) |
 | `POD.T5.RADUISYA_POSTNIKOV` | Tone 5 | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | `C13:p122, C13:p123` (2x) |
 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | Tone 5 | *Ра́дꙋйся живоно́сный Крⷭ҇те* | **Rejoice, O life-bearing Cross** | `C26:p255` (1x) |
@@ -52,9 +53,8 @@
 | `POD.T7.DNES_BDIT_IUDA` | Tone 7 | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watcheth** | `C18:p172` (1x) |
 | `POD.T7.IZHE_MENE_RADI` | Tone 7 | *И҆́же менѐ ра́ди* | **He Who for my sake** | `C16:p154` (1x) |
 | `POD.T7.OGNYA_SVETLEE` | Tone 7 | *Огнѧ свѣтлѣе* | **Brighter than fire** | `C16:p155` (1x) |
-| `POD.T8.POVELENNOE_TAINSTVENNO` | Tone 8 | *Повеле́нное* | **That which was commanded mystically** | `C18:p178, C18:p180` (2x) |
+| `POD.T8.POVELENNOE_TAINSTVENNO` | Tone 8 | *Повеленное* | **That which was commanded mystically** | `C18:p178, C18:p180` (2x) |
 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | Tone 8 | *Гдⷭ҇и, а҆́ще и҆ на сꙋди́щи* | **O Lord, though Thou didst stand before the tribunal** | `C20:p196` (1x) |
-| `POD.T2.VELITSYI_MUCHENITSY` | Tone 2 | *Вели́цыи мч҃ницы* | **The great martyrs** | `C23:p226` (1x) |
 
 ---
 
@@ -183,6 +183,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 1 | `POD.T1.OBLAK_TYA_SVETA` | **Thee, the cloud of light** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 1 | `POD.T1.V_UTROBE` | **In the womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 1 | `POD.T1.VOSKRESENIYA_DEN` | **The Day of Resurrection** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
+| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | Menaion December cycle (Forefeast of the Nativity); not used in the weekly Octoechos. |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
@@ -197,14 +198,16 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 2 | `POD.T2.PRECHISTOMU_TVOEMU_OBRAZU` | **Unto Thy most pure icon** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 2 | `POD.T2.KROVEI_TVOIKH` | **In the streams of thy blood** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 2 | `POD.T2.V_VYSHNIKH_ZHIVYI` | **Living in the highest** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
+| Tone 2 | `POD.T2.VELITSYI_MUCHENITSY` | **The great martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
+| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 3 | `POD.T3.DELA_DNIA` | **The works of the day** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
-| Tone 3 | `POD.T3.VELIA_MUCHENIK_TVOIKH` | **Great is the power of Thy martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 3 | `POD.T3.KRESTOOBRAZNO` | **In the likeness of the Cross** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 3 | `POD.T3.POSTAVISHA_TRIDESYATE` | **They weighed thirty pieces of silver** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 3 | `POD.T3.ORUZHIE_NEPOBEDIMOE` | **An invincible weapon** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 3 | `POD.T3.PREDUGOTOVISYA` | **Make ready beforehand** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
+| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 4 | `POD.T4.KHOTEKH_SLEZAMI` | **With tears I desired** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
@@ -212,6 +215,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 4 | `POD.T4.KREST_KHRANITEL` | **The Cross is the preserver** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 4 | `POD.T4.SAM_UCHENIKI` | **The disciples themselves** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
+| Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 5 | `POD.T5.VOSTRUBIM_TRUBOYU` | **Let us sound the trumpet of song** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 6 | `POD.T6.YAKO_POSUKHU_KHODIV` | **Having walked as on dry land** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 6 | `POD.T6.OGNYA_OSTROV` | **The island of fire** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
@@ -227,6 +231,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 6 | `POD.T6.ZASTUPNITSE_KHRISTIAN` | **Protection of Christians** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 7 | `POD.T7.PLOD_CHREVA` | **Fruit of thy womb** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | Cross-tone borrowed model heading. |
+| Tone 7 | `POD.T7.NERADIVSHE` | **Having disregarded temporal things** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
@@ -241,8 +246,3 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 8 | `POD.T8.ANGEL_PREDSTATEL` | **An Angel of the first rank** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 8 | `POD.T8.V_OBRAZ` | **In the image** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
 | Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
-| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1629 Kyiv-Pechersk Octoechos cycle. |
-| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
-| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
-| Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |
-| Tone 7 | `POD.T7.NERADIVSHE` | **Having disregarded temporal things** | Classical Automelon in the shared corpus registry; not invoked in the 1629 Kyiv-Pechersk Octoechos cycle. |

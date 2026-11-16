@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1491_krakow_fiol_horologion`
 - **Total Physical Podoben Invocations**: `129`
-- **Distinct Model Families Prescribed**: `27` across Tones 1–8
+- **Distinct Model Families Prescribed**: `26` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -37,8 +37,7 @@
 | Tone 4 | `POD.T4.PRESLAVNAYA_DNES` | **A marvel today** | 1 | `p502 (p502)` | p502 (p502) |
 | Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 1 | `p284 (p284)` | p284 (p284) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 4 | `p181 (p181)` | p181 (p181), p219 (p219), p359 (p359) |
-| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 2 | `p383 (p383)` | p383 (p383), p522 (p522) |
-| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 2 | `p513 (p513)` | p513 (p513), p514 (p514) |
+| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 4 | `p383 (p383)` | p383 (p383), p513 (p513), p514 (p514), p522 (p522) |
 | Tone 6 | `POD.T6.OTCHAYANNAYA` | **Despairing on account of her life** | 1 | `p382 (p382)` | p382 (p382) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 8 | `p155 (p155)` | p155 (p155), p171 (p171), p208 (p208), p219 (p219), p236 (p236) (+2 more) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 6 | `p186 (p186)` | p186 (p186), p212 (p212), p213 (p213), p283 (p283), p368 (p368) |
@@ -177,8 +176,8 @@
 | 124 | `p502` (p502) | T4 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Преславная днесь* | **A marvel today** | "*Glory, Both now, Tone 8:* "The feast being at the..." |
 | 125 | `p503` (p503) | T4 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Яко добля* | **As one valiant among martyrs** | "*At the Liturgy: [The Beatitudes from] Ode 3 and Ode..." |
 | 126 | `p503` (p503) | T4 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Званный свыше* | **Being called from on high** | "*Sunday 4 [after Pascha]: Of the Samaritan Woman.*[^773] *On Saturday,..." |
-| 127 | `p513` (p513) | T6 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Всѐ оу҆пова́нїе* | **The hope of the world** | "*At the Liturgy: From the Canon of the Holy Fathers,..." |
-| 128 | `p514` (p514) | T6 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Всѐ оу҆пова́нїе* | **The hope of the world** | "*On Thursday of the 7th Week [Eve of the Apodosis..." |
+| 127 | `p513` (p513) | T6 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Всѐ оу҆пова́нїе* | **Having laid aside all earthly hope** | "*At the Liturgy: From the Canon of the Holy Fathers,..." |
+| 128 | `p514` (p514) | T6 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Всѐ оу҆пова́нїе* | **Having laid aside all earthly hope** | "*On Thursday of the 7th Week [Eve of the Apodosis..." |
 | 129 | `p522` (p522) | T6 | SYNAXARION OF THE TRIODION AND PENTECOSTARION — *Hymnographic Propers* | *Все упование* | **Having laid aside all earthly hope** | "*At the Litiya [Entrance]: Idiomela of the Saint whose church..." |
 
 ---

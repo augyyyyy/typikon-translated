@@ -4,8 +4,8 @@
 - **Total 2-Up Mid-Sentence Seams Stitched**: 465 boundaries (`80` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 267 leaves
 - **Total Primitive Normalization & Drift Events**: 350 (`150` Podobens/Pokoin, `70` Psalm Stichoi, `50` Weekday Heirmoi, `80` Seam Deduplications)
-- **True Pre-Normalization AI Translation Drift Unified**: 298 occurrences
-- **Source-Text (1630 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 96 events
+- **True Pre-Normalization AI Translation Drift Unified**: 297 occurrences
+- **Source-Text (1630 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 97 events
 
 ---
 
@@ -34,7 +34,7 @@
 | `PODOBEN_NORMALIZED` | `C03:p21` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Небнымъ чиномъ* | Model: Of the heavenly ranks | **Joy of the heavenly ranks** |
 | `PODOBEN_NORMALIZED` | `C03:p22` | `POD.T1.GROB_TVOI_SPASE` | `TIER_3_LEXICAL_RECENSIONAL` | *Гробъ твои Сп҃се* | Model: Thy tomb, O Savior | **While the soldiers were guarding Thy tomb** |
 | `PODOBEN_NORMALIZED` | `C03:p25` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `SCRIBAL_INCIPIT_TRUNCATION` | *Прехва́льніи мꙋ́ченицы* | Model: O all-lauded martyrs | **O all-lauded martyrs** |
-| `PODOBEN_NORMALIZED` | `C03:p25` | `POD.T1.NEBESNYKH_CHINOV` | `SCRIBAL_INCIPIT_TRUNCATION` | *Небе́сныхъ чинѡ́въ* | Model: Of the heavenly ranks | **Joy of the heavenly ranks** |
+| `PODOBEN_NORMALIZED` | `C03:p25` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Нб҃ным чином* | Model: Of the heavenly ranks | **Joy of the heavenly ranks** |
 | `PODOBEN_NORMALIZED` | `C03:p29` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `SCRIBAL_INCIPIT_TRUNCATION` | *Прехва́льніи мꙋ́ченицы* | Model: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_SAME_NORMALIZED` | `C03:p29` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_0_EXACT` | *то́йже* | *Other Stichera, Stavrotheotokia, Tone 1. Model: The same:* | **The same (то́йже)** |
 | `PODOBEN_NORMALIZED` | `C04:p32` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `SCRIBAL_INCIPIT_TRUNCATION` | *Прехва́льніи мꙋ́ченицы* | Model: O all-lauded martyrs | **O all-lauded martyrs** |
@@ -56,15 +56,15 @@
 | `PODOBEN_NORMALIZED` | `C06:p56` | `POD.T2.EGDA_OT_DREVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Егда́ ѿ дрѣ́ва* | Model: When from the Tree | **When from the Tree** |
 | `PODOBEN_NORMALIZED` | `C06:p56` | `POD.T2.EGDA_OT_DREVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Егда́ ѿ дрѣ́ва* | Podoben: When from the Tree | **When from the Tree** |
 | `PODOBEN_SAME_NORMALIZED` | `C06:p56` | `POD.T2.EGDA_OT_DREVA` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to Saint Nicholas. Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
-| `PODOBEN_NORMALIZED` | `C06:p57` | `POD.T2.MILOSERDIA_SUSHCHI` | `TIER_3_LEXICAL_RECENSIONAL` | *г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи* | Model: Being full of compassion | **Being the wellspring of loving-kindness** |
+| `PODOBEN_NORMALIZED` | `C06:p57` | `POD.T2.MILOSERDIA_SUSHCHI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Милосе́рдїа сꙋ́щи* | Model: Being full of compassion | **Being the wellspring of loving-kindness** |
 | `PODOBEN_NORMALIZED` | `C06:p60` | `POD.T2.EGDA_OT_DREVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Егда́ ѿ дрѣ́ва* | Podoben: When from the Tree | **When from the Tree** |
 | `PODOBEN_SAME_NORMALIZED` | `C06:p60` | `POD.T2.EGDA_OT_DREVA` | `TIER_0_EXACT` | *то́йже* | *Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C07:p61` | `POD.T2.EGDA_OT_DREVA` | `TIER_3_LEXICAL_RECENSIONAL` | *Егда́ ѿ дре́ва та* | Podoben: When from the Tree | **When from the Tree** |
-| `PODOBEN_NORMALIZED` | `C07:p64` | `POD.T2.EGDA_OT_DREVA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Егда́ ѿ дре́ва* | Podoben: When from the Tree | **When from the Tree** |
-| `PODOBEN_NORMALIZED` | `C07:p65` | `POD.T2.EGDA_OT_DREVA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Егда́ ѿ дре́ва* | Podoben: When from the Tree | **When from the Tree** |
+| `PODOBEN_NORMALIZED` | `C07:p64` | `POD.T2.EGDA_OT_DREVA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Егда ѿ древа* | Podoben: When from the Tree | **When from the Tree** |
+| `PODOBEN_NORMALIZED` | `C07:p65` | `POD.T2.EGDA_OT_DREVA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Егда ѿ древа* | Podoben: When from the Tree | **When from the Tree** |
 | `PODOBEN_SAME_NORMALIZED` | `C07:p65` | `POD.T2.EGDA_OT_DREVA` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to the Martyrs. Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `POKOIN_ABBREV_CORRECTED` | `C07:p65` | `N/A` | `TIER_1_TYPOGRAPHIC_TITLO` | *Поко́инъ* | *Podoben:* | ***Hymn for the Departed (Поко́инъ):*** |
-| `PODOBEN_NORMALIZED` | `C07:p68` | `POD.T2.EGDA_OT_DREVA` | `TIER_3_LEXICAL_RECENSIONAL` | *Егда́ ѿ дре́ва та* | Podoben: When from the Tree | **When from the Tree** |
+| `PODOBEN_NORMALIZED` | `C07:p68` | `POD.T2.EGDA_OT_DREVA` | `TIER_3_LEXICAL_RECENSIONAL` | *Егда ѿ древа та* | Podoben: When from the Tree | **When from the Tree** |
 | `PODOBEN_NORMALIZED` | `C07:p70` | `POD.T3.KRASOTE_DEVSTVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Красотѣ̀ дѣ́вства твоегѡ̀* | Podoben: At the beauty of virginity | **Beholding the beauty of thy virginity** |
 | `PODOBEN_NORMALIZED` | `C08:p71` | `POD.T3.KRASOTE_DEVSTVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Красотѣ дѣвства* | Podoben: At the beauty of virginity | **Beholding the beauty of thy virginity** |
 | `PODOBEN_NORMALIZED` | `C08:p73` | `POD.T3.DELA_DNIA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Дѣла дніа* | Podoben: The works of the day | **The works of the day** |
@@ -88,12 +88,12 @@
 | `PODOBEN_NORMALIZED` | `C12:p114` | `POD.T4.KHOTEKH_SLEZAMI` | `TIER_0_EXACT` | *Хотѣ́хъ слеза́ми* | To: With tears I desired | **With tears I desired** |
 | `PODOBEN_NORMALIZED` | `C12:p119` | `POD.T4.YAKO_DOBLYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ꙗ́кѡ до́бля* | To: As one noble | **As one valiant among martyrs** |
 | `PODOBEN_SAME_NORMALIZED` | `C12:p119` | `POD.T4.YAKO_DOBLYA` | `TIER_0_EXACT` | *то́йже* | Tone 4. Same melody. | **The same (то́йже)** |
-| `PODOBEN_NORMALIZED` | `C13:p122` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *Ꙗ́кѡ до́бла* | To: As one noble | **As one valiant among martyrs** |
+| `PODOBEN_NORMALIZED` | `C13:p122` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *Ꙗкѡ добла* | To: As one noble | **As one valiant among martyrs** |
 | `PODOBEN_SAME_NORMALIZED` | `C13:p123` | `POD.T4.YAKO_DOBLYA` | `TIER_0_EXACT` | *то́йже* | Other Stichera to Saint Nicholas, Tone 4. Same melody: | **The same (то́йже)** |
-| `PODOBEN_NORMALIZED` | `C13:p127` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_3_LEXICAL_RECENSIONAL` | *Да́лъ єсѝ зна́ме* | To: Thou hast given a sign | **Thou hast given a sign** |
-| `PODOBEN_NORMALIZED` | `C13:p128` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *Ꙗ́кѡ до́бла* | To: As one noble | **As one valiant among martyrs** |
-| `PODOBEN_NORMALIZED` | `C14:p132` | `POD.T4.YAKO_DOBLYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ꙗ́кѡ до́бля* | Podoben: As one valiant | **As one valiant among martyrs** |
-| `PODOBEN_NORMALIZED` | `C14:p132` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Да́лъ єсѝ зна́менїе* | Podoben: Thou hast given a sign | **Thou hast given a sign** |
+| `PODOBEN_NORMALIZED` | `C13:p127` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_3_LEXICAL_RECENSIONAL` | *Далъ єси знаме* | To: Thou hast given a sign | **Thou hast given a sign** |
+| `PODOBEN_NORMALIZED` | `C13:p128` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *Ꙗкѡ добла* | To: As one noble | **As one valiant among martyrs** |
+| `PODOBEN_NORMALIZED` | `C14:p132` | `POD.T4.YAKO_DOBLYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ꙗкѡ добля* | Podoben: As one valiant | **As one valiant among martyrs** |
+| `PODOBEN_NORMALIZED` | `C14:p132` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Далъ єси знаменїе* | Podoben: Thou hast given a sign | **Thou hast given a sign** |
 | `PODOBEN_SAME_NORMALIZED` | `C14:p132` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_0_EXACT` | *то́йже* | Other Stichera to the Holy Martyrs. Tone and Podoben the same: | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `POKOIN_ABBREV_CORRECTED` | `C14:p132` | `N/A` | `TIER_1_TYPOGRAPHIC_TITLO` | *По[ко́инъ]:* | For the Departed: Podoben: | ***Hymn for the Departed (Поко́инъ):*** |
 | `PODOBEN_NORMALIZED` | `C14:p136` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Да́лъ єсѝ зна́менїе* | Podoben: Thou hast given a sign | **Thou hast given a sign** |
@@ -105,20 +105,20 @@
 | `PODOBEN_NORMALIZED` | `C15:p145` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезнача́льное Сло́во* | Model: Co-unoriginate Word | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C15:p148` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_0_EXACT` | *Ра́дꙋйся по́стникѡвъ* | Model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
 | `PODOBEN_NORMALIZED` | `C15:p149` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезнача́льное Сло́во* | Model: Co-unoriginate Word | **The Word co-unoriginate** |
-| `PODOBEN_NORMALIZED` | `C16:p152` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ра́дꙋйсѧ по́стникѡвъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
-| `PODOBEN_NORMALIZED` | `C16:p153` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Преподо́бне ѻ҆́ч҃е* | Melodic model: O venerable father | **O venerable father** |
-| `PODOBEN_NORMALIZED` | `C16:p153` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `TIER_0_EXACT` | *Собезнача́льное Сло́во* | Melodic model: The Word co-beginningless | **The Word co-unoriginate** |
-| `PODOBEN_NORMALIZED` | `C16:p156` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Ра́дꙋйсѧ по́стникѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
-| `PODOBEN_NORMALIZED` | `C16:p156` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Ра́дꙋйсѧ по́стникѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
+| `PODOBEN_NORMALIZED` | `C16:p152` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Радꙋйсѧ постникѡвъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
+| `PODOBEN_NORMALIZED` | `C16:p153` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Преподобне ѻче* | Melodic model: O venerable father | **O venerable father** |
+| `PODOBEN_NORMALIZED` | `C16:p153` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Преподобне ѻче* | Melodic model: The Word co-beginningless | **O venerable father** |
+| `PODOBEN_NORMALIZED` | `C16:p156` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *радꙋйсѧ постникѡвъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
+| `PODOBEN_NORMALIZED` | `C16:p156` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *радꙋйсѧ постникѡвъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
 | `PODOBEN_SAME_NORMALIZED` | `C16:p157` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_0_EXACT` | *то́йже* | Other Stichera to Saint Nicholas, Tone and melodic model the same: | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C16:p157` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезнача́льное Сло́во* | Melodic model: The Word co-beginningless | **The Word co-unoriginate** |
-| `PODOBEN_NORMALIZED` | `C16:p160` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Преподо́бне ѻ҆́ч҃е* | Melodic model: O venerable father | **O venerable father** |
-| `PODOBEN_NORMALIZED` | `C17:p161` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Ра́дꙋйсѧ по́стничкѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
+| `PODOBEN_NORMALIZED` | `C16:p160` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Преподобне ѻче* | Melodic model: O venerable father | **O venerable father** |
+| `PODOBEN_NORMALIZED` | `C17:p161` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Радꙋйсѧ постничкѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
 | `PODOBEN_NORMALIZED` | `C17:p161` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезнача́льное Сло́во* | Melodic model: The Word co-beginningless | **The Word co-unoriginate** |
-| `PODOBEN_NORMALIZED` | `C17:p164` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Ра́дꙋйся по́стничкѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
-| `PODOBEN_NORMALIZED` | `C17:p164` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Ра́дꙋйся по́стничкѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
-| `PODOBEN_NORMALIZED` | `C17:p168` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Ра́дꙋйся по́стникѡ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
-| `PODOBEN_NORMALIZED` | `C17:p169` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все ѹ҆пова́нїе* | Melodic model: Having laid all their hope | **Having laid aside all earthly hope** |
+| `PODOBEN_NORMALIZED` | `C17:p164` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Радꙋйся постничкѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
+| `PODOBEN_NORMALIZED` | `C17:p164` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Радꙋйся постничкѡмъ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
+| `PODOBEN_NORMALIZED` | `C17:p168` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Радꙋйся постникѡ* | Melodic model: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
+| `PODOBEN_NORMALIZED` | `C17:p169` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все ѹпованїе* | Melodic model: Having laid all their hope | **Having laid aside all earthly hope** |
 | `PODOBEN_NORMALIZED` | `C18:p171` | `POD.T6.EZHE_O_NAS` | `TIER_0_EXACT` | *Е҆́же ѡ҆ на́съ* | Model: Fulfilling the dispensation | **Fulfilling the dispensation for our sake** |
 | `PODOBEN_NORMALIZED` | `C18:p177` | `POD.T6.ANGELSKIYA_SILY` | `TIER_3_LEXICAL_RECENSIONAL` | *А҆́гг҃лскїѧ си́лы* | Model: The Angelic Hosts | **The Angelic Powers** |
 | `PODOBEN_NORMALIZED` | `C18:p177` | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Тридне́вно воскре́слъ є҆сѝ* | Model: Having Risen on the Third Day | **Having risen on the third day** |
@@ -136,11 +136,11 @@
 | `PODOBEN_SAME_NORMALIZED` | `C20:p193` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *то́йже* | Same Tone and Model. | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C20:p196` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *Всѐ ѿло́жше* | Model: Having set aside all | **Having laid aside all earthly hope** |
 | `PODOBEN_NORMALIZED` | `C20:p200` | `POD.T6.OGNYA_OSTROV` | `TIER_0_EXACT` | *О҆гня̀ ѡ҆стро́въ* | Model: The island of fire | **The island of fire** |
-| `PODOBEN_NORMALIZED` | `C21:p205` | `POD.T7.DNES_BDIT_IUDA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Дне́сь бди́тъ Ію́да* | Model: Today Judas watches | **Today Judas watcheth** |
+| `PODOBEN_NORMALIZED` | `C21:p205` | `POD.T7.DNES_BDIT_IUDA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Днесь бдитъ Іюда* | Model: Today Judas watches | **Today Judas watcheth** |
 | `PODOBEN_NORMALIZED` | `C21:p205` | `POD.T7.NE_KTOMU_VOZBRANENI` | `TIER_1_TYPOGRAPHIC_TITLO` | *Не ктомꙋ̀ возбране́ни есмы̀* | Model: We are no longer forbidden | **No longer are we forbidden** |
-| `PODOBEN_NORMALIZED` | `C21:p206` | `POD.T7.PLOD_CHREVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Пло́дъ чре́ва* | Model: Fruit of the womb | **Fruit of thy womb** |
-| `PODOBEN_NORMALIZED` | `C21:p208` | `POD.T7.DNES_BDIT_IUDA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Дне́сь бди́тъ Ію́да* | Model: Today Judas watches | **Today Judas watcheth** |
-| `PODOBEN_NORMALIZED` | `C21:p209` | `POD.T7.PLOD_CHREVA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Пло́дъ чре́ва твоегѡ́* | Model: Fruit of Thy womb | **Fruit of thy womb** |
+| `PODOBEN_NORMALIZED` | `C21:p206` | `POD.T7.PLOD_CHREVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Плодъ чрева* | Model: Fruit of the womb | **Fruit of thy womb** |
+| `PODOBEN_NORMALIZED` | `C21:p208` | `POD.T7.DNES_BDIT_IUDA` | `TIER_1_TYPOGRAPHIC_TITLO` | *Днесь бдитъ Іюда* | Model: Today Judas watches | **Today Judas watcheth** |
+| `PODOBEN_NORMALIZED` | `C21:p209` | `POD.T7.PLOD_CHREVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Пло́дъ чре́ва твоегѡ̀* | Model: Fruit of Thy womb | **Fruit of thy womb** |
 | `PODOBEN_NORMALIZED` | `C22:p212` | `POD.T7.NE_KTOMU_VOZBRANENI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Не ктомꙋ̀ возбране́ни е҆смы̀* | Model: No longer are we forbidden | **No longer are we forbidden** |
 | `PODOBEN_NORMALIZED` | `C22:p212` | `POD.T7.DNES_BDIT_IUDA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Дне́сь І҆ꙋ́да* | Model: Today Judas | **Today Judas watcheth** |
 | `PODOBEN_NORMALIZED` | `C22:p216` | `POD.T7.NE_KTOMU_VOZBRANENI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Не ктомꙋ̀ возбране́ни е҆смы̀* | Model: No longer are we forbidden | **No longer are we forbidden** |
@@ -156,19 +156,19 @@
 | `PODOBEN_NORMALIZED` | `C23:p229` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_0_EXACT` | *Повелѣ́нное та́инственно* | Model: That which was commanded mystically | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C24:p232` | `POD.T8.YAKO_NACHATKI_ESTESTVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ꙗ҆́кѡ нача́тки є҆стества̀* | Model: As first-fruits of nature | **As first-fruits of nature** |
 | `PODOBEN_NORMALIZED` | `C24:p234` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `TIER_1_TYPOGRAPHIC_TITLO` | *Гдⷭи, а҆́ще и҆ на сꙋди́щи* | Model: O Lord, though Thou didst stand before the tribunal | **O Lord, though Thou didst stand before the tribunal** |
-| `PODOBEN_NORMALIZED` | `C24:p235` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повеле́нное таинство* | Model: The commanded mystery | **That which was commanded mystically** |
+| `PODOBEN_NORMALIZED` | `C24:p235` | `POD.T8.POVELENNOE_TAINSTVENNO` | `SCRIBAL_INCIPIT_TRUNCATION` | *Повелѣ́нное та́инственно* | Model: The commanded mystery | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C24:p238` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ѡ пресла́внагѡ чꙋдесѐ* | Model: O most marvelous wonder | **O most marvelous wonder** |
 | `PODOBEN_SAME_NORMALIZED` | `C24:p238` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_0_EXACT` | *то́йже* | Other Stichera to the Forerunner John. Same Tone and Model: | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
-| `PODOBEN_NORMALIZED` | `C24:p239` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повеле́нное та́инство* | Model: The commanded mystery | **That which was commanded mystically** |
-| `PODOBEN_NORMALIZED` | `C25:p242` | `POD.T8.MUCHENITSY_GOSPODNI` | `TIER_3_LEXICAL_RECENSIONAL` | *Мч҃нци Гдⷭ҇ни* | Model: Martyrs of the Lord | **Martyrs of the Lord** |
+| `PODOBEN_NORMALIZED` | `C24:p239` | `POD.T8.POVELENNOE_TAINSTVENNO` | `SCRIBAL_INCIPIT_TRUNCATION` | *Повелѣ́нное та́инственно* | Model: The commanded mystery | **That which was commanded mystically** |
+| `PODOBEN_NORMALIZED` | `C25:p242` | `POD.T8.MUCHENITSY_GOSPODNI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Мч҃нци Гдⷭ҇ни* | Model: Martyrs of the Lord | **Martyrs of the Lord** |
 | `PODOBEN_NORMALIZED` | `C25:p243` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Гдⷭ҇и, аще и на судїщи* | Model: O Lord, though Thou didst stand before the tribunal | **O Lord, though Thou didst stand before the tribunal** |
 | `PODOBEN_NORMALIZED` | `C25:p243` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Повеленное таинственно* | Model: That which was commanded mystically | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C25:p247` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Гдⷭ҇и, аще и на судїщи* | Model: O Lord, though Thou didst stand before the tribunal | **O Lord, though Thou didst stand before the tribunal** |
 | `PODOBEN_NORMALIZED` | `C25:p247` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Гдⷭ҇и, аще и на судїщи* | Model: O Lord, though Thou didst stand before the tribunal | **O Lord, though Thou didst stand before the tribunal** |
-| `PODOBEN_NORMALIZED` | `C25:p247` | `POD.T8.PREMUDROSTI_NASTAVNICHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Премꙋдрости напꙋтл* | Model: Guiding unto wisdom | **Guiding unto wisdom** |
-| `PODOBEN_NORMALIZED` | `C25:p248` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Повеленное таинственно* | Model: That which was commanded mystically | **That which was commanded mystically** |
+| `PODOBEN_NORMALIZED` | `C25:p247` | `POD.T8.PREMUDROSTI_NASTAVNICHE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Премꙋ́дрости наста́вниче* | Model: Guiding unto wisdom | **Guiding unto wisdom** |
+| `PODOBEN_NORMALIZED` | `C25:p248` | `POD.T8.POVELENNOE_TAINSTVENNO` | `SCRIBAL_INCIPIT_TRUNCATION` | *Повелѣ́нное та́инственно* | Model: That which was commanded mystically | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C26:p251` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_3_LEXICAL_RECENSIONAL` | *О преславное чудо* | Model: O most glorious wonder | **O most marvelous wonder** |
 | `PODOBEN_NORMALIZED` | `C26:p252` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_1_TYPOGRAPHIC_TITLO` | *Повелѣнное таинственно* | Model: That which was commanded mystically | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C26:p256` | `POD.T8.CHTO_VAS_NARECHEM` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Что вы наречемъ ст҃ыи;* | Model: What shall we call you, O holy ones? | **What shall we call you, O holy ones** |
 | `PODOBEN_NORMALIZED` | `C26:p257` | `POD.T8.POVELENNOE_TAINSTVENNO` | `SCRIBAL_INCIPIT_TRUNCATION` | *Повелѣ́нное та́инственно* | Model: Having received mystically | **That which was commanded mystically** |
-| `PODOBEN_NORMALIZED` | `C26:p260` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_3_LEXICAL_RECENSIONAL` | *О преславное чудо* | Model: O most glorious wonder | **O most marvelous wonder** |
+| `PODOBEN_NORMALIZED` | `C26:p260` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ѡ пресла́внагѡ чꙋдесѐ* | Model: O most glorious wonder | **O most marvelous wonder** |

@@ -30,22 +30,22 @@
 | Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 2 | `f. 5v (p12)` | f. 5v (p12), f. 54r (p109) |
 | Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 1 | `p143 (p143)` | p143 (p143) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 1 | `p149 (p149)` | p149 (p149) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 1 | `f. 205r (p211)` | f. 205r (p211) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `f. 205r (p211)` | f. 205r (p211) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 8 | `p56 (p56)` | p56 (p56), p66 (p66), f. 43r (p87), p124 (p124), p168 (p168) (+3 more) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 6 | `f. 2r (p5)` | f. 2r (p5), p46 (p46), p98 (p98), f. 50r (p101), f. 196r (p185) (+1 more) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 4 | `f. 43r (p87)` | f. 43r (p87), p115 (p115), p170 (p170), f. 213r (p227) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 1 | `f. 200r (p201)` | f. 200r (p201) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 10 | `f. 1r (p3)` | f. 1r (p3), p53 (p53), p96 (p96), p128 (p128), p133 (p133) (+5 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 9 | `f. 1r (p3)` | f. 1r (p3), p53 (p53), p96 (p96), p128 (p128), p133 (p133) (+4 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 9 | `p46 (p46)` | p46 (p46), p56 (p56), p66 (p66), p153 (p153), f. 188v (p175) (+4 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 7 | `f. 3r (p7)` | f. 3r (p7), p55 (p55), p142 (p142), p152 (p152), f. 202r (p205) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 6 | `f. 14v (p30)` | f. 14v (p30), p43 (p43), p53 (p53), p63 (p63), f. 205r (p211) (+1 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 7 | `f. 14v (p30)` | f. 14v (p30), p43 (p43), p53 (p53), p63 (p63), p145 (p145) (+2 more) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 5 | `f. 12r (p25)` | f. 12r (p25), f. 12v (p26), f. 37v (p76), f. 41v (p84), p156 (p156) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 5 | `f. 37v (p76)` | f. 37v (p76), p158 (p158), p162 (p162), f. 202r (p205), f. 222r (p245) |
 | Tone 4 | `POD.T4.VOSKHVALENII` | **In praise** | 1 | `f. 54v (p110)` | f. 54v (p110) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 1 | `f. 198v (p190)` | f. 198v (p190) |
 | Tone 4 | `POD.T4.NE_RYDAI_MENE_MATI` | **Weep not for Me, O Mother** | 1 | `f. 195r (p191)` | f. 195r (p191) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 2 | `p44 (p44)` | p44 (p44), f. 36v (p74) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 1 | `f. 200v (p202)` | f. 200v (p202) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 1 | `f. 200v (p202)` | f. 200v (p202) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 6 | `p52 (p52)` | p52 (p52), p64 (p64), f. 36r (p73), f. 41r (p83), p129 (p129) (+1 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 5 | `f. 41r (p83)` | f. 41r (p83), p112 (p112), p122 (p122), p161 (p161), f. 221v (p244) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 9 | `f. 43r (p87)` | f. 43r (p87), f. 50r (p101), p130 (p130), p135 (p135), p147 (p147) (+2 more) |
@@ -164,7 +164,7 @@
 | 98 | `p143` (p143) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Тве́рдыѧ* | **The firm and God-proclaiming preachers** | "As a skilled ascetic of piety, an honorable voluntary sufferer,..." |
 | 99 | `p145` (p145) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Desiring the angelic life, thou didst withdraw thyself into the..." |
 | 100 | `p145` (p145) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "The mountain which the divine Habakkuk foresaw of old, shadowed..." |
-| 101 | `p145` (p145) | T4 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "*Sticheron:*" |
+| 101 | `p145` (p145) | T4 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron:*" |
 | 102 | `p146` (p146) | T8 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "When the Ewe-lamb beheld the Lamb stretched out willingly upon..." |
 | 103 | `p147` (p147) | T8 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having forsaken all earthly things, and being in the world..." |
 | 104 | `p147` (p147) | T8 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "O Cloud of the noetic Sun, golden-wrought Lamp of the..." |
@@ -211,14 +211,14 @@
 | 145 | `f. 198v` (p198) | T8 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Прему́дрости* | **Guiding unto wisdom** | "Having truly cultivated in thy soul the cluster of grace,..." |
 | 146 | `f. 199r` (p199) | T1 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Ликъ а́нгельскій* | **The angelic choir** | "Offering spiritual fruits unto the Lord, O wise Polycarp, sacrifices..." |
 | 147 | `f. 200r` (p201) | T3 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "Having become a disciple of the disciple who spoke of..." |
-| 148 | `f. 200v` (p202) | T5 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Ра́дуйся* | **Rejoice, O container of ascetics** | "Rejoice, O sacred head, radiant and revered by angels, which..." |
+| 148 | `f. 200v` (p202) | T5 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Ра́дуйся* | **Rejoice, O life-bearing Cross** | "Rejoice, O sacred head, radiant and revered by angels, which..." |
 | 149 | `f. 201v` (p204) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Егда̀ ѿ дре́ва* | **When from the Tree** | "Come, ye faithful, let us today honor the honorable head..." |
 | 150 | `f. 202r` (p205) | T4 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "As a divine treasure hidden in the earth, Christ revealed..." |
 | 151 | `f. 202r` (p205) | T4 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Coming forth like gold from the ore, thy sacred head..." |
 | 152 | `f. 202v` (p206) | T8 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Повелѣ́нное та́иннѡ* | **That which was commanded mystically** | "The Baptist's head, which was hidden like a pearl in..." |
 | 153 | `f. 203r` (p207) | T8 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Повелѣ́нное та́иннѡ* | **That which was commanded mystically** | "Kept as a treasure in a storehouse, the blessed head..." |
 | 154 | `f. 204r` (p209) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "O prophet of God and Forerunner of grace, having found..." |
-| 155 | `f. 205r` (p211) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Оу҆ченикѡ́мъ* | **While the disciples looked on** | "Radiant as light, thy honorable head has shone forth from..." |
+| 155 | `f. 205r` (p211) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Оу҆ченикѡ́мъ* | **Let us go up with the disciples** | "Radiant as light, thy honorable head has shone forth from..." |
 | 156 | `f. 205r` (p211) | T4 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Opening the portals of abstinence, thy all-honorable head, O all-praised..." |
 | 157 | `f. 211v` (p224) | T2 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Come, ye lovers of things divine and honorers of spiritual..." |
 | 158 | `f. 212v` (p226) | T3 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Бж҃е́ственныѧ вѣ́ры* | **Of the divine faith** | "By deeds of the knowledge of God thou didst shine..." |

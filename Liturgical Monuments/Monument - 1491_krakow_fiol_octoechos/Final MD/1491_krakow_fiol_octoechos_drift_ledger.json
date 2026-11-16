@@ -3,7 +3,7 @@
   "title": "1491 Krakow Octoechos of Schweipolt Fiol (Осмогласник / Октоїх Швайпольта Фіоля, Краків, 1491)",
   "publication_year": "1491",
   "total_physical_pages": 345,
-  "total_stitches": 260,
+  "total_stitches": 259,
   "seam_overlaps_deduplicated": 11,
   "total_drift_records": 82,
   "events": [
@@ -100,21 +100,20 @@
       "primitive_id": "POD.T2.VYSHNIKH_ISHCHA",
       "locus": "C04:p38",
       "tone": 2,
-      "slavonic_source": "Въ вышнихъ ища :~",
+      "slavonic_source": "Въ вышнихъ ища",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_similarity": 0.4,
       "drift_info": {
-        "similarity": 0.333,
+        "similarity": 0.4,
         "tokens_only_in_a": [
           "в",
-          "ища",
-          "~"
+          "ища"
         ],
         "tokens_only_in_b": [
           "ищя"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "Lexical/syntactic variation (token similarity: 40.0%)"
       },
       "raw_cohort_english": "Podoben: Seeking the highest",
       "canonical_english": "Seeking the highest",
@@ -192,7 +191,7 @@
         "t2": "красоте девства твоего",
         "details": "Ruthenian spelling / phonological reflex variance"
       },
-      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity",
+      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity\" (Красотѣ дѣвства твоего):* Undivided and consubstantial Trinity, have mercy on them that bow down before Thee and hymn Thee piously, and who cry unceasingly; graciously gather by Thy mercy into the church of Thy possession",
       "canonical_english": "Beholding the beauty of thy virginity",
       "is_ai_drift": true
     },
@@ -219,7 +218,7 @@
         "t2": "красоте девства твоего",
         "details": "Ruthenian spelling / phonological reflex variance"
       },
-      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity",
+      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity\" (Красотѣ дѣвства твоего):* Awed by the beauty of thy virginity and by thy most radiant purity, Gabriel marvelled and cried unto thee, O Birthgiver of God: \"What worthy praise can I offer unto thee? And what shall I call thee? I am in doubt and astonished! Therefore, as I was commanded, I cry unto thee: Rejoice, full of grace, the Lord is with thee!",
       "canonical_english": "Beholding the beauty of thy virginity",
       "is_ai_drift": true
     },
@@ -378,20 +377,18 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C12:p112",
       "tone": 4,
-      "slavonic_source": "· ꙗ́ко доблꙗ въ мꙋченницѣхь :~",
+      "slavonic_source": "Ꙗко добля въ мученицѣхъ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_similarity": 0.667,
       "drift_info": {
-        "similarity": 0.5,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "·",
           "в",
-          "мученницех",
-          "~"
+          "мученицех"
         ],
         "tokens_only_in_b": [],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Podoben: As noble among the martyrs",
       "canonical_english": "As one valiant among martyrs",
@@ -579,33 +576,30 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.T6.UPOVANIE_MIRA",
+      "primitive_id": "POD.T6.VSE_OTLOZHSHE",
       "locus": "C17:p162",
       "tone": 6,
-      "slavonic_source": "· вь се оупованіе : ~",
+      "slavonic_source": "Всѐ упова́нїе",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.286,
+      "drift_similarity": 0.5,
       "drift_info": {
-        "similarity": 0.286,
+        "similarity": 0.5,
         "tokens_only_in_a": [
-          "·",
-          "в",
-          "се",
-          "~"
+          "упование"
         ],
         "tokens_only_in_b": [
-          "мира"
+          "отложше"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 28.6%)"
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
       "raw_cohort_english": "Podoben: Having laid aside all earthly hope",
-      "canonical_english": "The hope of the world",
+      "canonical_english": "Having laid aside all earthly hope",
       "is_ai_drift": false
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T6.UPOVANIE_MIRA",
+      "primitive_id": "POD.T6.VSE_OTLOZHSHE",
       "resolved_via_backref": true,
       "locus": "C17:p162",
       "tone": 6,
@@ -900,14 +894,14 @@
       "primitive_id": "POD.T6.VSE_OTLOZHSHE",
       "locus": "C28:p273",
       "tone": 6,
-      "slavonic_source": "Все оупованіе·",
+      "slavonic_source": "Все упование",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
       "drift_info": {
         "similarity": 0.5,
         "tokens_only_in_a": [
-          "упование·"
+          "упование"
         ],
         "tokens_only_in_b": [
           "отложше"
@@ -923,14 +917,14 @@
       "primitive_id": "POD.T6.VSE_OTLOZHSHE",
       "locus": "C28:p273",
       "tone": 6,
-      "slavonic_source": "Все оупованіе·",
+      "slavonic_source": "Все упование",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
       "drift_info": {
         "similarity": 0.5,
         "tokens_only_in_a": [
-          "упование·"
+          "упование"
         ],
         "tokens_only_in_b": [
           "отложше"
@@ -1063,18 +1057,16 @@
       "slavonic_source": "Мученицы Господни",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.0,
+      "drift_similarity": 0.5,
       "drift_info": {
-        "similarity": 0.0,
+        "similarity": 0.5,
         "tokens_only_in_a": [
-          "мученици",
           "господни"
         ],
         "tokens_only_in_b": [
-          "мчници",
           "гдни"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 0.0%)"
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
       "raw_cohort_english": "Podoben: Martyrs of the Lord",
       "canonical_english": "Martyrs of the Lord",

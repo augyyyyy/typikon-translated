@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1491 Krakow Octoechos of Schweipolt Fiol (`4` recurring Psalm *Stichoi*, `27` distinct *Podoben* / *Automelon* models invoked `43` times across Tones 1–8, and `62` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1491 Krakow Octoechos of Schweipolt Fiol (`4` recurring Psalm *Stichoi*, `26` distinct *Podoben* / *Automelon* models invoked `43` times across Tones 1–8, and `62` attested Canon *Heirmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -21,14 +21,14 @@
 ## 2. Model Hymns (Podobens / Automela — Tones 1 to 8)
 
 > [!NOTE]
-> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `27` canonical Tones 1–8 models below (comprising `43` total Podoben invocations, including `6` *"The same"* (*то́йже*) continuation rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `1491_krakow_fiol_octoechos`.
+> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `26` canonical Tones 1–8 models below (comprising `43` total Podoben invocations, including `6` *"The same"* (*то́йже*) continuation rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `1491_krakow_fiol_octoechos`.
 > For the complete chronological invocation log across all `43` occurrences, see [1491_krakow_fiol_octoechos_podoben_grid.md](1491_krakow_fiol_octoechos_podoben_grid.md).
 
 | ID | Tone | 1491 Church Slavonic Incipit | Canonical English Incipit | Attested Loci |
 | :--- | :---: | :--- | :--- | :--- |
 | `POD.T1.VSEKHVALNII_MUCHENITSY` | Tone 1 | *Прехвалнїи м̃ц̃и* | **O all-lauded martyrs** | `C04:p32` (1x) |
 | `POD.T2.EGDA_OT_DREVA` | Tone 2 | *Егда ѿ дрѣва* | **When from the Tree** | `C06:p58, C23:p228, C23:p229` (3x) |
-| `POD.T2.VYSHNIKH_ISHCHA` | Tone 2 | *Въ вышнихъ ища :~* | **Seeking the highest** | `C04:p38` (1x) |
+| `POD.T2.VYSHNIKH_ISHCHA` | Tone 2 | *Въ вышнихъ ища* | **Seeking the highest** | `C04:p38` (1x) |
 | `POD.T2.ZHENY_USLYSHITE` | Tone 2 | *Женъ оуслыши* | **Give ear, ye women** | `C24:p239, C27:p270, C29:p287, C31:p301` (4x) |
 | `POD.T2.KIIMI_POKHVALNYMI` | Tone 2 | *Кыими похвальными вѣнцы* | **With what crowns of praise** | `C29:p289` (1x) |
 | `POD.T3.KRASOTE_DEVSTVA` | Tone 3 | *Красотѣ дѣвства твоего* | **Beholding the beauty of thy virginity** | `C07:p63, C07:p69` (2x) |
@@ -38,21 +38,20 @@
 | `POD.T3.VSYAKO_ESTESTVO` | Tone 3 | *Всяко естество* | **Every nature bends the knee** | `C08:p71` (1x) |
 | `POD.T3.PREDSTOYASHCHI_U_KRESTA` | Tone 3 | *Предстоящи у креста* | **Standing by the Cross** | `C26:p255` (1x) |
 | `POD.T4.ZVANNYI_SVYSHE` | Tone 4 | *Званный свыше* | **Being called from on high** | `C26:p258, C26:p259` (2x) |
-| `POD.T4.YAKO_DOBLYA` | Tone 4 | *· ꙗ́ко доблꙗ въ мꙋченницѣхь :~* | **As one valiant among martyrs** | `C12:p112` (1x) |
+| `POD.T4.YAKO_DOBLYA` | Tone 4 | *Ꙗко добля въ мученицѣхъ* | **As one valiant among martyrs** | `C12:p112` (1x) |
 | `POD.T4.VOZNESYISYA_NA_KREST` | Tone 4 | *Вознесыйся* | **Thou Who wast lifted up upon the Cross** | `C10:p93, C29:p283` (2x) |
 | `POD.T4.SKORO_PREDVARI` | Tone 4 | *Скоро предвари* | **Speedily anticipate** | `C10:p91` (1x) |
 | `POD.T4.UDIVISYA_IOSIF` | Tone 4 | *Удивися Иосиф* | **Joseph was amazed** | `C10:p96` (1x) |
+| `POD.T4.DAZHD_MI_SLEZNY` | Tone 4 | *Даждь нам* | **Grant me clouds of tears** | `C12:p111` (1x) |
 | `POD.T5.SLOVO_SOBEZNACHALNOE` | Tone 5 | *Собезначальное* | **The Word co-unoriginate** | `C12:p118, C12:p119, C14:p137` (3x) |
-| `POD.T6.VSE_OTLOZHSHE` | Tone 6 | *Все оупованіе·* | **Having laid aside all earthly hope** | `C28:p273, C28:p273, C28:p274` (3x) |
+| `POD.T6.VSE_OTLOZHSHE` | Tone 6 | *Всѐ упова́нїе* | **Having laid aside all earthly hope** | `C17:p162, C28:p273, C28:p273, C17:p162 (+1 more)` (5x) |
 | `POD.T6.EZHE_O_NAS` | Tone 6 | *Иже о нас съвръшив* | **Fulfilling the dispensation for our sake** | `C15:p145` (1x) |
 | `POD.T6.ANGELSKIYA_SILY` | Tone 6 | *Ангельскыя силы* | **The Angelic Powers** | `C15:p143` (1x) |
-| `POD.T6.UPOVANIE_MIRA` | Tone 6 | *· вь се оупованіе : ~* | **The hope of the world** | `C17:p162, C17:p162` (2x) |
 | `POD.T7.NE_KTOMU_VOZBRANENI` | Tone 7 | *Оуже не възбранни* | **No longer are we forbidden** | `C19:p187, C19:p187` (2x) |
 | `POD.T8.POVELENNOE_TAINSTVENNO` | Tone 8 | *Повеленное тайно* | **That which was commanded mystically** | `C30:p293` (1x) |
 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | Tone 8 | *Господи аще на судищи* | **O Lord, though Thou didst stand before the tribunal** | `C22:p213, C22:p214` (2x) |
 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | Tone 8 | *О преславное чудо* | **O most marvelous wonder** | `C29:p289, C29:p289` (2x) |
 | `POD.T8.MUCHENITSY_GOSPODNI` | Tone 8 | *Мученицы Господни* | **Martyrs of the Lord** | `C29:p290` (1x) |
-| `POD.T4.DAZHD_MI_SLEZNY` | Tone 4 | *Даждь нам* | **Grant me clouds of tears** | `C12:p111` (1x) |
 
 ---
 
@@ -182,6 +181,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 1 | `POD.T1.OBLAK_TYA_SVETA` | **Thee, the cloud of light** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 1 | `POD.T1.V_UTROBE` | **In the womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 1 | `POD.T1.VOSKRESENIYA_DEN` | **The Day of Resurrection** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
+| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | Menaion December cycle (Forefeast of the Nativity); not used in the weekly Octoechos. |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
@@ -196,6 +196,8 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 2 | `POD.T2.PRECHISTOMU_TVOEMU_OBRAZU` | **Unto Thy most pure icon** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 2 | `POD.T2.KROVEI_TVOIKH` | **In the streams of thy blood** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 2 | `POD.T2.V_VYSHNIKH_ZHIVYI` | **Living in the highest** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
+| Tone 2 | `POD.T2.VELITSYI_MUCHENITSY` | **The great martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
+| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 3 | `POD.T3.DELA_DNIA` | **The works of the day** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 3 | `POD.T3.VELIA_MUCHENIK_TVOIKH` | **Great is the power of Thy martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 3 | `POD.T3.KRESTOOBRAZNO` | **In the likeness of the Cross** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
@@ -203,6 +205,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 3 | `POD.T3.POSTAVISHA_TRIDESYATE` | **They weighed thirty pieces of silver** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 3 | `POD.T3.PREDUGOTOVISYA` | **Make ready beforehand** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
+| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 4 | `POD.T4.KHOTEKH_SLEZAMI` | **With tears I desired** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
@@ -217,6 +220,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 6 | `POD.T6.YAKO_POSUKHU_KHODIV` | **Having walked as on dry land** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 6 | `POD.T6.OGNYA_OSTROV` | **The island of fire** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 6 | `POD.T6.OTCHAYANNAYA` | **Despairing on account of her life** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
+| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 6 | `POD.T6.MILOSERDIYA_DVERI` | **The doors of compassion** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 6 | `POD.T6.POMILUI_NAS_GOSPODI` | **Have mercy on us, O Lord, have mercy on us** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 6 | `POD.T6.ARKHANGELSKI_VOSPOIM` | **Archangelically let us hymn** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
@@ -230,6 +234,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | Cross-tone borrowed model heading. |
 | Tone 7 | `POD.T7.IZHE_MENE_RADI` | **He Who for my sake** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 7 | `POD.T7.OGNYA_SVETLEE` | **Brighter than fire** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
+| Tone 7 | `POD.T7.NERADIVSHE` | **Having disregarded temporal things** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
@@ -242,8 +247,3 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 8 | `POD.T8.ANGEL_PREDSTATEL` | **An Angel of the first rank** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 8 | `POD.T8.V_OBRAZ` | **In the image** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
 | Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
-| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
-| Tone 2 | `POD.T2.VELITSYI_MUCHENITSY` | **The great martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
-| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
-| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |
-| Tone 7 | `POD.T7.NERADIVSHE` | **Having disregarded temporal things** | Classical Automelon in the shared corpus registry; not invoked in the 1491 Krakow Octoechos of Schweipolt Fiol cycle. |

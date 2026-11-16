@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_02_oct`
 - **Total Physical Podoben Invocations**: `271`
-- **Distinct Model Families Prescribed**: `48` across Tones 1–8
+- **Distinct Model Families Prescribed**: `50` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -17,7 +17,7 @@
 
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 8 | `p5 (p5)` | p5 (p5), p43 (p43), p127 (p127), p150 (p150), p181 (p181) (+3 more) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 10 | `p5 (p5)` | p5 (p5), p43 (p43), p50 (p50), p127 (p127), p150 (p150) (+5 more) |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 5 | `p5 (p5)` | p5 (p5), p43 (p43), p233 (p233), p253 (p253), p305 (p305) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 5 | `p203 (p203)` | p203 (p203), p234 (p234), p310 (p310), p318 (p318), p325 (p325) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 1 | `p34 (p34)` | p34 (p34) |
@@ -28,20 +28,21 @@
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 8 | `p60 (p60)` | p60 (p60), p78 (p78), p85 (p85), p108 (p108), p133 (p133) (+3 more) |
 | Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 5 | `p98 (p98)` | p98 (p98), p123 (p123), p148 (p148), p198 (p198), p238 (p238) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 4 | `p16 (p16)` | p16 (p16), p28 (p28), p254 (p254), p263 (p263) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 3 | `p49 (p49)` | p49 (p49), p80 (p80), p136 (p136) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 3 | `p80 (p80)` | p80 (p80), p190 (p190), p198 (p198) |
 | Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 3 | `p96 (p96)` | p96 (p96), p196 (p196), p212 (p212) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 2 | `p11 (p11)` | p11 (p11), p167 (p167) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 2 | `p190 (p190)` | p190 (p190), p198 (p198) |
+| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 2 | `p49 (p49)` | p49 (p49), p136 (p136) |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 2 | `p214 (p214)` | p214 (p214), p274 (p274) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 1 | `p114 (p114)` | p114 (p114) |
 | Tone 2 | `POD.T2.STRASTOTERPTSY_GOSPODNI` | **O passion-bearers of the Lord** | 1 | `p203 (p203)` | p203 (p203) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 7 | `p24 (p24)` | p24 (p24), p103 (p103), p184 (p184), p220 (p220), p302 (p302) (+2 more) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 4 | `p67 (p67)` | p67 (p67), p249 (p249), p325 (p325) |
-| Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 2 | `p80 (p80)` | p80 (p80), p223 (p223) |
+| Tone 3 | `POD.T3.VELIA_MUCHENIK_TVOIKH` | **Great is the power of Thy martyrs** | 1 | `p80 (p80)` | p80 (p80) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 1 | `p193 (p193)` | p193 (p193) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 38 | `p17 (p17)` | p17 (p17), p30 (p30), p44 (p44), p57 (p57), p62 (p62) (+25 more) |
+| Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 1 | `p223 (p223)` | p223 (p223) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 37 | `p17 (p17)` | p17 (p17), p30 (p30), p44 (p44), p57 (p57), p62 (p62) (+24 more) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 14 | `p40 (p40)` | p40 (p40), p54 (p54), p67 (p67), p111 (p111), p140 (p140) (+8 more) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 10 | `p50 (p50)` | p50 (p50), p65 (p65), p66 (p66), p87 (p87), p125 (p125) (+2 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 11 | `p50 (p50)` | p50 (p50), p65 (p65), p66 (p66), p87 (p87), p125 (p125) (+3 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 7 | `p92 (p92)` | p92 (p92), p120 (p120), p153 (p153), p226 (p226), p260 (p260) (+2 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 5 | `p70 (p70)` | p70 (p70), p108 (p108), p178 (p178), p245 (p245), p260 (p260) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 4 | `p4 (p4)` | p4 (p4), p105 (p105), p152 (p152), p215 (p215) |
@@ -50,7 +51,8 @@
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `p58 (p58)` | p58 (p58) |
 | Tone 4 | `POD.T4.SAM_UCHENIKI` | **The disciples themselves** | 1 | `p262 (p262)` | p262 (p262) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 6 | `p8 (p8)` | p8 (p8), p52 (p52), p66 (p66), p234 (p234), p286 (p286) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 5 | `p164 (p164)` | p164 (p164), p192 (p192), p265 (p265), p275 (p275), p294 (p294) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 3 | `p164 (p164)` | p164 (p164), p265 (p265), p294 (p294) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 2 | `p192 (p192)` | p192 (p192), p275 (p275) |
 | Tone 5 | `POD.T5.VOSTRUBIM_TRUBOYU` | **Let us sound the trumpet of song** | 1 | `p258 (p258)` | p258 (p258) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 10 | `p73 (p73)` | p73 (p73), p91 (p91), p105 (p105), p123 (p123), p149 (p149) (+4 more) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 7 | `p6 (p6)` | p6 (p6), p137 (p137), p164 (p164), p176 (p176), p209 (p209) (+2 more) |
@@ -60,9 +62,9 @@
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 28 | `p8 (p8)` | p8 (p8), p32 (p32), p45 (p45), p68 (p68), p76 (p76) (+22 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 17 | `p15 (p15)` | p15 (p15), p26 (p26), p36 (p36), p37 (p37), p74 (p74) (+12 more) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 4 | `p47 (p47)` | p47 (p47), p52 (p52), p129 (p129), p187 (p187) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 3 | `p50 (p50)` | p50 (p50), p143 (p143), p266 (p266) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 3 | `p229 (p229)` | p229 (p229), p320 (p320), p327 (p327) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 2 | `p191 (p191)` | p191 (p191), p307 (p307) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p143 (p143)` | p143 (p143) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 1 | `p239 (p239)` | p239 (p239) |
 | Tone 8 | `POD.T8.VODU_PROSHED` | **Having traversed the water** | 1 | `p298 (p298)` | p298 (p298) |
 
@@ -104,7 +106,7 @@
 | 30 | `p45` (p45) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Прему́дрости* | **Guiding unto wisdom** | "In the abyss of the wisdom of the mind, having..." |
 | 31 | `p47` (p47) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "Having passed through the gates of heaven in spirit as..." |
 | 32 | `p49` (p49) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ученико́мъ зря́щымъ* | **While the disciples looked on** | "Ascending by virtues, thou didst rise unto the heavens, O..." |
-| 33 | `p50` (p50) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Прехва́льнїи му́ченицы* | **Martyrs of the Lord** | "The undefiled Heifer, seeing the Young Bull of His own..." |
+| 33 | `p50` (p50) | T1 | MONTH OF OCTOBER — *Hymnographic Propers* | *Прехва́льнїи му́ченицы* | **O all-lauded martyrs** | "The undefiled Heifer, seeing the Young Bull of His own..." |
 | 34 | `p50` (p50) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Да́лъ еси́ зна́менїе* | **Thou hast given a sign** | "Having received the grace of the All-Holy Spirit, O all-glorious..." |
 | 35 | `p51` (p51) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "When the undefiled Ewe beheld her Lamb of His own..." |
 | 36 | `p52` (p52) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "We praise thee as the hierarch of Athens, for through..." |
@@ -142,8 +144,8 @@
 | 68 | `p74` (p74) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "What is this sight that is beheld, which is seen..." |
 | 69 | `p76` (p76) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Come, ye lovers of martyrs, let us honor Sergius and..." |
 | 70 | `p78` (p78) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Въ вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Having manfully armed your mind against the enemies, ye destroyed..." |
-| 71 | `p80` (p80) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Оу҆ченикѡ́мъ* | **While the disciples looked on** | "Let us praise the light-radiant pair of passion-bearers, Sergius and..." |
-| 72 | `p80` (p80) | T3 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ве́лїя мꙋ́ченникъ* | **Great is the power of Thy Cross, O Lord** | "A sword pierced thy heart, O most pure one, when..." |
+| 71 | `p80` (p80) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Оу҆ченикѡ́мъ* | **Let us go up with the disciples** | "Let us praise the light-radiant pair of passion-bearers, Sergius and..." |
+| 72 | `p80` (p80) | T3 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ве́лїя мꙋ́ченникъ* | **Great is the power of Thy martyrs** | "A sword pierced thy heart, O most pure one, when..." |
 | 73 | `p81` (p81) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "O most marvelous wonder! Having taken courage as a man,..." |
 | 74 | `p82` (p82) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Я́кѡ до́блѧ* | **As one valiant among martyrs** | "When the Ewe-lamb that bare Thee beheld Thee upon the..." |
 | 75 | `p83` (p83) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having quenched the flame of passions with the dew of..." |
@@ -206,7 +208,7 @@
 | 132 | `p163` (p163) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Along the narrow path didst thou walk with an untroubled..." |
 | 133 | `p163` (p163) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Richly adorned with divine knowledge, enriched with faith, thou didst..." |
 | 134 | `p164` (p164) | T6 | MONTH OF OCTOBER — *Hymnographic Propers* | *Тридне́венъ* | **Having risen on the third day** | "Beholding Thee crucified, O Christ, she who gave Thee birth..." |
-| 135 | `p164` (p164) | T5 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "The Ewe-lamb, once beholding her Lamb hastening unto the slaughter,..." |
+| 135 | `p164` (p164) | T5 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "The Ewe-lamb, once beholding her Lamb hastening unto the slaughter,..." |
 | 136 | `p167` (p167) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Въ мл҃твахъ* | **In prayers** | "...Shining forth first in fasting, and secondly radiant in suffering,..." |
 | 137 | `p167` (p167) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having renounced the flesh for the sake of Christ, and..." |
 | 138 | `p170` (p170) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Passing unstumblingly through the multitude of surging billows, with the..." |
@@ -293,9 +295,9 @@
 | 219 | `p263` (p263) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Жены̀ ᲂу҆слы́шите* | **Give ear, ye women** | "The hidden mystery, unutterable unto angels, by the good pleasure..." |
 | 220 | `p263` (p263) | T6 | MONTH OF OCTOBER — *Hymnographic Propers* | *А҆́гглскїѧ предыди́те* | **The Angelic Powers** | "The mystery foreordained by the Father before the ages, and..." |
 | 221 | `p263` (p263) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Breathe sweet fragrance, O Zion, the holy manger: for in..." |
-| 222 | `p265` (p265) | T5 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Thou bearest the form of Adam, being all-perfect in the..." |
+| 222 | `p265` (p265) | T5 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Thou bearest the form of Adam, being all-perfect in the..." |
 | 223 | `p265` (p265) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "Having left behind the beauty of the world, O all-praised..." |
-| 224 | `p266` (p266) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Всхва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "Bringing gifts unto Thee, O Son, the eastern kings came,..." |
+| 224 | `p266` (p266) | T1 | MONTH OF OCTOBER — *Hymnographic Propers* | *Всхва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "Bringing gifts unto Thee, O Son, the eastern kings came,..." |
 | 225 | `p270` (p270) | T6 | MONTH OF OCTOBER — *Hymnographic Propers* | *А҆́гглскїѧ си́лы* | **The Angelic Powers** | "The prophetic sayings are now fulfilled: for our God is..." |
 | 226 | `p274` (p274) | T2 | MONTH OF OCTOBER — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O Light immutable** | "Thou didst arm Nestor with the Cross, and through him..." |
 | 227 | `p274` (p274) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Being pierced, thou didst wound the adversary with thy spears,..." |
@@ -310,8 +312,8 @@
 | 236 | `p286` (p286) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Like stars bright as the sun, the sacred children visibly..." |
 | 237 | `p286` (p286) | T5 | MONTH OF OCTOBER — *Hymnographic Propers* | *Собезнача́льное сло́во* | **The Word co-unoriginate** | "Having adorned thy life through temperance and put passions to..." |
 | 238 | `p289` (p289) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "The honorable memory of the martyrs has arrived today, making..." |
-| 239 | `p292` (p292) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Rome offers thee as a garden with fragrant flowers, O..." |
-| 240 | `p294` (p294) | T5 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O container of ascetics** | "Rejoice, O ewe-lamb of the Lord, having successfully likened thyself..." |
+| 239 | `p292` (p292) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Rome offers thee as a garden with fragrant flowers, O..." |
+| 240 | `p294` (p294) | T5 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O life-bearing Cross** | "Rejoice, O ewe-lamb of the Lord, having successfully likened thyself..." |
 | 241 | `p295` (p295) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Having stained for thyself the garment of salvation with purple..." |
 | 242 | `p296` (p296) | T8 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "I cannot endure, O Child, seeing Thee asleep upon the..." |
 | 243 | `p296` (p296) | T4 | MONTH OF OCTOBER — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having loved the Bridegroom, the Creator and God, thou didst..." |

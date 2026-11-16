@@ -689,17 +689,27 @@ def verify_monument_publication(monument_id: str) -> bool:
                     rev_txt = primitives_review_file.read_text(encoding="utf-8")
                     m_rev_cnt = re.search(r"invoked\s+`(\d+)`\s+times", rev_txt)
                     rev_pod_count = int(m_rev_cnt.group(1)) if m_rev_cnt else -1
+                    rev_sec2 = rev_txt.split("## 2. Model Hymns")[1].split("## 3.")[0] if "## 2. Model Hymns" in rev_txt else ""
+                    rev_table_sum = sum(int(x) for x in re.findall(r"\((\d+)x\)\s*\|", rev_sec2))
+                    rev_pseudo_ids = re.findall(r"POD\.(?:SAME|EXAP|T\d+\.(?:SAME|EXT_[A-Z0-9_]*))", rev_txt)
 
-                    if not (comp_pod_count == grid_pod_count == rev_pod_count):
+                    if rev_pseudo_ids:
+                        print(
+                            f"  [FAIL] Gate 7F: Non-canonical pseudo-IDs found in {primitives_review_file.name}: "
+                            f"{sorted(set(rev_pseudo_ids))}"
+                        )
+                        gate7_violations += 1
+                    elif not (comp_pod_count == grid_pod_count == rev_pod_count == rev_table_sum):
                         print(
                             f"  [FAIL] Gate 7F: Cross-Deliverable Podoben Mathematical Parity mismatch! "
-                            f"complete.md={comp_pod_count}, _podoben_grid.json={grid_pod_count}, _primitives_review.md={rev_pod_count}"
+                            f"complete.md={comp_pod_count}, _podoben_grid.json={grid_pod_count}, "
+                            f"_primitives_review.md(banner={rev_pod_count}, table_sum={rev_table_sum})"
                         )
                         gate7_violations += 1
                     else:
                         print(
                             f"  [PASS] Gate 7F: 100% Cross-Deliverable Podoben Mathematical Parity verified "
-                            f"(complete.md == _podoben_grid.json == _primitives_review.md == {comp_pod_count} invocations)."
+                            f"(complete.md == _podoben_grid.json == _primitives_review.md[banner & table_sum] == {comp_pod_count} invocations)."
                         )
 
         if gate7_violations == 0:

@@ -92,7 +92,9 @@
         "all-praised martyrs",
         "all-lauded martyrs",
         "o all-laudable martyrs",
-        "o praised martyrs"
+        "o praised martyrs",
+        "o most praised martyrs",
+        "o all-praised martyrs"
       ]
     },
     {
@@ -2651,12 +2653,16 @@
       "subtype": "automelon",
       "slavonic_canonical": "Возле́гъ на пе́рси",
       "slavonic_patterns": [
-        "возлег на перси"
+        "возлег на перси",
+        "премудрости возлег",
+        "возлег на премудрости"
       ],
       "greek": "Ἀναπεσὼν ἐπὶ τὸ στῆθος",
       "english_canonical": "Leaning upon the breast",
       "english_aliases": [
-        "leaning upon the breast"
+        "leaning upon the breast",
+        "having reclined on wisdom",
+        "having leaned upon wisdom"
       ]
     },
     {

@@ -34,11 +34,11 @@
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 2 | `p5 (p5)` | p5 (p5), p103 (p103) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 2 | `p29 (p29)` | p29 (p29), p46 (p46) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `p70 (p70)` | p70 (p70) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 21 | `p11 (p11)` | p11 (p11), p15 (p15), p16 (p16), p29 (p29), f. 234v (p42) (+16 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 20 | `p15 (p15)` | p15 (p15), p16 (p16), p29 (p29), f. 234v (p42), p48 (p48) (+15 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 11 | `p8 (p8)` | p8 (p8), p14 (p14), p18 (p18), p26 (p26), p44 (p44) (+6 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 9 | `p11 (p11)` | p11 (p11), p46 (p46), p65 (p65), p90 (p90), p107 (p107) (+4 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 9 | `p37 (p37)` | p37 (p37), p38 (p38), f. 234v (p42), p81 (p81), p97 (p97) (+4 more) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 9 | `p55 (p55)` | p55 (p55), p57 (p57), p63 (p63), p73 (p73), p79 (p79) (+4 more) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 8 | `p46 (p46)` | p46 (p46), p65 (p65), p90 (p90), p107 (p107), p108 (p108) (+3 more) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 2 | `p3 (p3)` | p3 (p3), p52 (p52) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 2 | `p74 (p74)` | p74 (p74), p92 (p92) |
 | Tone 4 | `POD.T4.DUKHOM_PROZRYA` | **Having seen in spirit** | 1 | `p15 (p15)` | p15 (p15) |
@@ -69,7 +69,7 @@
 | 7 | `p8` (p8) | T4 | Common Service to a Single Prophet — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ* | **Thou hast appeared today** | "Thy pure heart, enlightened by the Spirit, became the most..." |
 | 8 | `p9` (p9) | T8 | Common Service to a Single Prophet — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Sticheron 1:*" |
 | 9 | `p10` (p10) | T8 | Common Service to a Single Apostle — *Hymnographic Propers* | *Что́ вы нарече́мъ* | **What shall we call you, O holy ones** | "*Sticheron 1:*" |
-| 10 | `p11` (p11) | T4 | Common Service to a Single Apostle — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "*Sticheron 1:*" |
+| 10 | `p11` (p11) | T4 | Common Service to a Single Apostle — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:*" |
 | 11 | `p12` (p12) | T8 | Common Service to a Single Apostle — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having caught rational fish with the net of divine words,..." |
 | 12 | `p13` (p13) | T3 | Common Service to a Single Apostle — *Hymnographic Propers* | *Бж҃е́ственныя вѣ́ры* | **Of the divine faith** | "By the illumination of the Holy Spirit, thou didst dispel..." |
 | 13 | `p14` (p14) | T4 | Common Service to a Single Apostle — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ дне́сь* | **Thou hast appeared today** | "As a most radiant star the Church has ever acquired..." |

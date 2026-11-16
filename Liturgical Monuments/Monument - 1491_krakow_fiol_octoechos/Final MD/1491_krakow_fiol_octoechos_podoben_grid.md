@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1491_krakow_fiol_octoechos`
 - **Total Physical Podoben Invocations**: `43`
-- **Distinct Model Families Prescribed**: `27` across Tones 1–8
+- **Distinct Model Families Prescribed**: `26` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -35,8 +35,7 @@
 | Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | 1 | `p111 (p111)` | p111 (p111) |
 | Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 1 | `p112 (p112)` | p112 (p112) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 3 | `p118 (p118)` | p118 (p118), p119 (p119), p137 (p137) |
-| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 3 | `p273 (p273)` | p273 (p273), p274 (p274) |
-| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 2 | `p162 (p162)` | p162 (p162) |
+| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 5 | `p162 (p162)` | p162 (p162), p273 (p273), p274 (p274) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 1 | `p143 (p143)` | p143 (p143) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `p145 (p145)` | p145 (p145) |
 | Tone 7 | `POD.T7.NE_KTOMU_VOZBRANENI` | **No longer are we forbidden** | 2 | `p187 (p187)` | p187 (p187) |
@@ -67,8 +66,8 @@
 | 14 | `p137` (p137) | T5 | SUNDAY EVENING VESPERS (TONE 5) — *Hymnographic Propers* | *то́йже* | **The Word co-unoriginate** | "*Sticheron 4:* Enlightened by the radiant rays of Light, the..." |
 | 15 | `p143` (p143) | T6 | SUNDAY MIDNIGHT OFFICE (TONE 6) — *Hymnographic Propers* | *Ангельскыя силы* | **The Angelic Powers** | "*Glory... Both now... Theotokion:* O pure Virgin, look down from..." |
 | 16 | `p145` (p145) | T6 | SUNDAY MIDNIGHT OFFICE (TONE 6) — *Hymnographic Propers* | *Иже о нас съвръшив* | **Fulfilling the dispensation for our sake** | "*Glory... Both now... Theotokion:* O Virgin, look upon us, O..." |
-| 17 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Всѐ упова́нїе* | **The hope of the world** | "*Sticheron 1:* I have sinned, O Lover of mankind; I..." |
-| 18 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The hope of the world** | "*Sticheron 1:* Most radiant ranks, ineffable servants of the Godhead,..." |
+| 17 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Всѐ упова́нїе* | **Having laid aside all earthly hope** | "*Sticheron 1:* I have sinned, O Lover of mankind; I..." |
+| 18 | `p162` (p162) | T6 | SUNDAY EVENING VESPERS (TONE 6) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **Having laid aside all earthly hope** | "*Sticheron 1:* Most radiant ranks, ineffable servants of the Godhead,..." |
 | 19 | `p187` (p187) | T7 | SUNDAY EVENING VESPERS (TONE 7) — *Hymnographic Propers* | *Оуже не възбранни* | **No longer are we forbidden** | "*Sticheron 1:* Me who sin all the day long and..." |
 | 20 | `p187` (p187) | T7 | SUNDAY EVENING VESPERS (TONE 7) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **No longer are we forbidden** | "*Sticheron 1:* A flaming fire Thine Angels, O Lord; Thou..." |
 | 21 | `p213` (p213) | T8 | WEEKDAY OFFICES OF THE OCTOECHOS (MONDAY THROUGH SATURDAY) — *Hymnographic Propers* | *Господи аще на судищи* | **O Lord, though Thou didst stand before the tribunal** | "*Sticheron 1:* O good Shepherd, Who didst lay down Thy..." |

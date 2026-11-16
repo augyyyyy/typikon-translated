@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1761_pochaiv_minea_10_jun",
     "total_podoben_invocations": 193,
-    "distinct_model_families": 41,
+    "distinct_model_families": 42,
     "tones_represented": [
       1,
       2,
@@ -12,6 +12,7 @@
       4,
       5,
       6,
+      7,
       8
     ],
     "families": [
@@ -47,7 +48,7 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 14,
+        "total_invocations": 12,
         "first_locus": "p8 (p8)",
         "attested_loci": [
           "p8 (p8)",
@@ -56,8 +57,6 @@
           "p57 (p57)",
           "p62 (p62)",
           "p72 (p72)",
-          "p87 (p87)",
-          "p95 (p95)",
           "p125 (p125)",
           "p131 (p131)",
           "p150 (p150)",
@@ -248,11 +247,13 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 15,
+        "total_invocations": 17,
         "first_locus": "p30 (p30)",
         "attested_loci": [
           "p30 (p30)",
           "p62 (p62)",
+          "p87 (p87)",
+          "p95 (p95)",
           "p137 (p137)",
           "p144 (p144)",
           "p145 (p145)",
@@ -306,14 +307,13 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "tone": 5,
-        "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 2,
+        "model_id": "POD.T7.RADUISYA",
+        "tone": 7,
+        "prescribed_model": "Rejoice",
+        "total_invocations": 1,
         "first_locus": "p45 (p45)",
         "attested_loci": [
-          "p45 (p45)",
-          "p200 (p200)"
+          "p45 (p45)"
         ]
       },
       {
@@ -545,6 +545,16 @@
         "first_locus": "p198 (p198)",
         "attested_loci": [
           "p198 (p198)"
+        ]
+      },
+      {
+        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O container of ascetics",
+        "total_invocations": 1,
+        "first_locus": "p200 (p200)",
+        "attested_loci": [
+          "p200 (p200)"
         ]
       },
       {
@@ -936,7 +946,7 @@
     },
     {
       "index": 27,
-      "tone": 5,
+      "tone": 7,
       "locus": "p45",
       "leaf": "p45",
       "office": "MONTH OF JUNE",
@@ -944,8 +954,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Tone 2, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*[^102]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "The Ewe-lamb of old, beholding her Lamb hastening unto the..."
     },
     {
@@ -1490,8 +1500,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Desiring the blessedness that is beyond the mind, thou didst..."
     },
     {
@@ -1588,8 +1598,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Knowing thee to be an incorrupt bride, * adorned by..."
     },
     {

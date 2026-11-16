@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_05_jan`
 - **Total Physical Podoben Invocations**: `285`
-- **Distinct Model Families Prescribed**: `47` across Tones 1–8
+- **Distinct Model Families Prescribed**: `48` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -19,16 +19,16 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 9 | `f. 36r (p73)` | f. 36r (p73), p183 (p183), p257 (p257), p306 (p306), p346 (p346) (+4 more) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 8 | `f. 4r (p9)` | f. 4r (p9), f. 13r (p27), f. 40r (p81), p244 (p244), p260 (p260) (+2 more) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 7 | `f. 135r (p149)` | f. 135r (p149), f. 143r (p165), p199 (p199), p335 (p335), p410 (p410) (+2 more) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 8 | `f. 135r (p149)` | f. 135r (p149), f. 143r (p165), p199 (p199), p335 (p335), p358 (p358) (+3 more) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 5 | `f. 38v (p78)` | f. 38v (p78), p207 (p207), p304 (p304), p341 (p341), p396 (p396) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 3 | `f. 31r (p63)` | f. 31r (p63), f. 136r (p151), p203 (p203) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 13 | `f. 1v (p6)` | f. 1v (p6), f. 26r (p53), f. 35v (p72), f. 44v (p90), p182 (p182) (+7 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 11 | `f. 27r (p55)` | f. 27r (p55), p229 (p229), p257 (p257), p258 (p258), p274 (p274) (+6 more) |
+| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 8 | `f. 9r (p19)` | f. 9r (p19), f. 25v (p52), f. 43v (p88), f. 142r (p163), p193 (p193) (+3 more) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 7 | `f. 32v (p66)` | f. 32v (p66), f. 40r (p81), p244 (p244), p263 (p263), p269 (p269) (+2 more) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 6 | `f. 17r (p35)` | f. 17r (p35), f. 35r (p71), p266 (p266), p319 (p319), p350 (p350) (+1 more) |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 5 | `p286 (p286)` | p286 (p286), p335 (p335), p344 (p344), f. 207r (p415), p439 (p439) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 5 | `p305 (p305)` | p305 (p305), p381 (p381), p408 (p408), p439 (p439), p449 (p449) |
-| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 4 | `f. 25v (p52)` | f. 25v (p52), f. 142r (p163), p273 (p273), p374 (p374) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 2 | `p203 (p203)` | p203 (p203), p271 (p271) |
 | Tone 2 | `POD.T2.KROVEI_TVOIKH` | **In the streams of thy blood** | 2 | `p295 (p295)` | p295 (p295), p355 (p355) |
 | Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | 2 | `p358 (p358)` | p358 (p358), f. 208v (p418) |
@@ -40,24 +40,25 @@
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 5 | `f. 20v (p42)` | f. 20v (p42), f. 38v (p78), f. 129r (p137), p261 (p261), p291 (p291) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 1 | `p299 (p299)` | p299 (p299) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 19 | `f. 6r (p13)` | f. 6r (p13), f. 7r (p15), f. 15v (p32), f. 22r (p45), f. 24r (p49) (+14 more) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 19 | `f. 10v (p22)` | f. 10v (p22), f. 36r (p73), f. 144v (p168), p194 (p194), p239 (p239) (+14 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 17 | `f. 10v (p22)` | f. 10v (p22), f. 36r (p73), f. 144v (p168), p194 (p194), p267 (p267) (+12 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 9 | `f. 13r (p27)` | f. 13r (p27), f. 29r (p59), f. 129v (p138), f. 147r (p173), p233 (p233) (+4 more) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 8 | `f. 129v (p138)` | f. 129v (p138), f. 145v (p170), p200 (p200), p216 (p216), p231 (p231) (+2 more) |
-| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 7 | `f. 1v (p6)` | f. 1v (p6), p266 (p266), p275 (p275), p308 (p308), p375 (p375) (+2 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 7 | `f. 26v (p54)` | f. 26v (p54), f. 135v (p150), f. 145r (p169), p215 (p215), p239 (p239) (+2 more) |
+| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 6 | `f. 1v (p6)` | f. 1v (p6), p275 (p275), p308 (p308), p375 (p375), p382 (p382) (+1 more) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 6 | `f. 14r (p29)` | f. 14r (p29), f. 29r (p59), p185 (p185), p269 (p269), p329 (p329) (+1 more) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 5 | `f. 26v (p54)` | f. 26v (p54), f. 135v (p150), f. 145r (p169), p215 (p215), p300 (p300) |
-| Tone 4 | `POD.T4.DUKHOM_PROZRYA` | **Having seen in spirit** | 4 | `f. 9r (p19)` | f. 9r (p19), f. 43v (p88), p193 (p193), p252 (p252) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 13 | `f. 4r (p9)` | f. 4r (p9), f. 20v (p42), f. 40r (p81), f. 129v (p138), f. 147r (p173) (+8 more) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 8 | `f. 9r (p19)` | f. 9r (p19), p226 (p226), p276 (p276), p309 (p309), p344 (p344) (+3 more) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 4 | `f. 9r (p19)` | f. 9r (p19), p226 (p226), p362 (p362), p439 (p439) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 3 | `p276 (p276)` | p276 (p276), p309 (p309), p344 (p344) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `p194 (p194)` | p194 (p194), p213 (p213) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 9 | `f. 17r (p35)` | f. 17r (p35), f. 26r (p53), f. 35r (p71), f. 35v (p72), f. 44r (p89) (+4 more) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 9 | `f. 18v (p38)` | f. 18v (p38), f. 36v (p74), p184 (p184), p252 (p252), p258 (p258) (+3 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 1 | `p322 (p322)` | p322 (p322) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `p331 (p331)` | p331 (p331) |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `p386 (p386)` | p386 (p386) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 20 | `f. 4r (p9)` | f. 4r (p9), f. 4v (p10), f. 5v (p12), f. 14r (p29), f. 22r (p45) (+15 more) |
-| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `f. 11r (p23)` | f. 11r (p23), f. 18v (p38), p286 (p286), p319 (p319), p321 (p321) (+3 more) |
+| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 9 | `f. 11r (p23)` | f. 11r (p23), f. 18v (p38), p266 (p266), p286 (p286), p319 (p319) (+4 more) |
 | Tone 8 | `POD.T8.SVIRELEI_PASTYRSKIKH` | **The shepherds' pipes** | 5 | `f. 14v (p30)` | f. 14v (p30), f. 22r (p45), f. 145v (p170), p185 (p185), p231 (p231) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 5 | `f. 27r (p55)` | f. 27r (p55), p300 (p300), p336 (p336), p346 (p346), p358 (p358) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 4 | `f. 27r (p55)` | f. 27r (p55), p300 (p300), p336 (p336), p346 (p346) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 3 | `f. 18r (p37)` | f. 18r (p37), p183 (p183), p229 (p229) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 2 | `f. 22r (p45)` | f. 22r (p45), p316 (p316) |
 | Tone 8 | `POD.T8.VOSKRES_IZ_MERTVYKH` | **Having risen from the dead** | 1 | `f. 29r (p59)` | f. 29r (p59) |
@@ -82,8 +83,8 @@
 | 9 | `f. 5v` (p12) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Прему́дрости* | **Guiding unto wisdom** | "[Fol. 6r]" |
 | 10 | `f. 6r` (p13) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ дне́сь* | **Thou hast appeared today** | "As Thou art an abyss of love for mankind, Thou..." |
 | 11 | `f. 7r` (p15) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ дне́сь* | **Thou hast appeared today** | "Thou wast shown as an unshakable foundation of the Church,..." |
-| 12 | `f. 9r` (p19) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃и́лищи* | **Having seen in spirit** | "By the desire of love of wisdom, O father, thou..." |
-| 13 | `f. 9r` (p19) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O container of ascetics** | "*Sticheron:*" |
+| 12 | `f. 9r` (p19) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "By the desire of love of wisdom, O father, thou..." |
+| 13 | `f. 9r` (p19) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O life-bearing Cross** | "*Sticheron:*" |
 | 14 | `f. 10v` (p22) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Sticheron:*" |
 | 15 | `f. 11r` (p23) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесє̀* | **O most marvelous wonder** | "*Sticheron:*" |
 | 16 | `f. 13r` (p27) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Гро́бъ тво́й сп҃се* | **While the soldiers were guarding Thy tomb** | "*Sessional Hymn:*" |
@@ -132,7 +133,7 @@
 | 59 | `f. 40r` (p81) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Theopemptus was revealed from among those bodies here below; with..." |
 | 60 | `f. 40r` (p81) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Собезнача́льное* | **The Word co-unoriginate** | "Thou didst surpass the painful labor of the fasting endurance..." |
 | 61 | `f. 40r` (p81) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Гро́бъ тво́й сп҃се* | **While the soldiers were guarding Thy tomb** | "The great Rain advances unto the river streams, having willed..." |
-| 62 | `f. 43v` (p88) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лищи* | **Having seen in spirit** | "When[^642] [Fol. 44r]" |
+| 62 | `f. 43v` (p88) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "When[^642] [Fol. 44r]" |
 | 63 | `f. 44r` (p89) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *А҆́ггелскїѧ предыди́те си́лы* | **The Angelic Powers** | "Why dost thou hesitate, O baptizer, concerning the dispensation which..." |
 | 64 | `f. 44v` (p90) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Behold the King, * behold the Expectation of Israel *..." |
 | 65 | `f. 129r` (p137) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "When Thou didst appear in Jordan, O Savior, and wast..." |
@@ -165,7 +166,7 @@
 | 92 | `p185` (p185) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Ѡ҆вче́лей па́стырскихъ* | **The shepherds' pipes** | "The Master of all appeared unto us mystically in the..." |
 | 93 | `p186` (p186) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "When the Lord bowed His head in the Jordan, the..." |
 | 94 | `p187` (p187) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Собезнача́льное* | **The Word co-unoriginate** | "As a good soldier of Christ the God of all,..." |
-| 95 | `p193` (p193) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃или́щи* | **Having seen in spirit** | "Having acquired from a much-desiring soul the heavenly wealth that..." |
+| 95 | `p193` (p193) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃или́щи* | **By the Spirit in the sanctuary** | "Having acquired from a much-desiring soul the heavenly wealth that..." |
 | 96 | `p193` (p193) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *А҆́гглскїѧ предыди́те си́лы* | **The Angelic Powers** | "Declare and say, O great prophet, who is he that..." |
 | 97 | `p194` (p194) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Преподо́бне ѻ҆́тче* | **O venerable father** | "O venerable father, most sacred Gregory,[^1205] reed filled with the..." |
 | 98 | `p194` (p194) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "He who previously threatened * to consume the whole earth,..." |
@@ -189,7 +190,7 @@
 | 116 | `p219` (p219) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Прему́дрости* | **Guiding unto wisdom** | "Having adorned thy soul in a God-befitting manner with self-restraint,..." |
 | 117 | `p222` (p222) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "Planted in the courts of thy Lord,[^1350] thou didst blossom..." |
 | 118 | `p226` (p226) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "We have been brightly cleansed, O my Christ, by Thy..." |
-| 119 | `p226` (p226) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Having prepared thyself beforehand, O Theodosius, as a house of..." |
+| 119 | `p226` (p226) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Having prepared thyself beforehand, O Theodosius, as a house of..." |
 | 120 | `p229` (p229) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Гдⷭ҇и, а҆́ще и҆ на сꙋди́щи* | **O Lord, though Thou didst stand before the tribunal** | "O Lord, though Thou didst endure in the flesh to..." |
 | 121 | `p229` (p229) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "When thou wast richly illuminated by the light of the..." |
 | 122 | `p230` (p230) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *А҆́гг҃лскїа* | **The Angelic Powers** | "Now let us cry prophetically unto the Lord: Thou hast..." |
@@ -199,7 +200,7 @@
 | 126 | `p233` (p233) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having accomplished a twofold struggle on earth, O martyr, thou..." |
 | 127 | `p238` (p238) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "The Savior, Grace and Truth, hath appeared in the streams..." |
 | 128 | `p239` (p239) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *А҆́гг҃лскїа* | **The Angelic Powers** | "O my Jesus, Being Light, the Radiance from Light, Thou..." |
-| 129 | `p239` (p239) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Дáлъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Glorious Hermylus and divine-minded Stratonicus, marvelous pair, confessing the uncreated..." |
+| 129 | `p239` (p239) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Дáлъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Glorious Hermylus and divine-minded Stratonicus, marvelous pair, confessing the uncreated..." |
 | 130 | `p240` (p240) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Что̀ ва́съ нарече́мъ ст҃і́и* | **What shall we call you, O holy ones** | "Greatly did ye contend, O holy ones; ye endured the..." |
 | 131 | `p241` (p241) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "The radiance of the Father's glory has appeared in the..." |
 | 132 | `p241` (p241) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Дв҃а дне́сь* | **Today the Virgin** | "Having appeared this day, He came to the Jordan to..." |
@@ -207,7 +208,7 @@
 | 134 | `p244` (p244) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Ye fled from worldly turmoil, and translated unto a calm..." |
 | 135 | `p244` (p244) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Together in the waters ye received your end, O blessed..." |
 | 136 | `p244` (p244) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Appearing as sojourners and pilgrims upon earth, having pitched your..." |
-| 137 | `p252` (p252) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лищи* | **Having seen in spirit** | "By the sufferings of fasting ye put to sleep utterly..." |
+| 137 | `p252` (p252) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "By the sufferings of fasting ye put to sleep utterly..." |
 | 138 | `p252` (p252) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "Come, ye faithful, let us also run in feeling of..." |
 | 139 | `p257` (p257) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Небє́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Thou didst appear as the beginning of the virtuous, having..." |
 | 140 | `p257` (p257) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "When by the divine nod thou didst rejoicing flee worldly..." |
@@ -218,7 +219,7 @@
 | 145 | `p261` (p261) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Красотѣ̀ дв҃ства* | **Beholding the beauty of thy virginity** | "Having forsaken corruptible wealth and fleeting glory, thou didst receive..." |
 | 146 | `p263` (p263) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Having loved unstealable poverty, O all-wise one, thou didst hate..." |
 | 147 | `p266` (p266) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Жє́ны оу҆слы́шите* | **Give ear, ye women** | "Forsaking affection for thy parents and fleeting wealth, thou didst..." |
-| 148 | `p266` (p266) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Пресла́внагѡ чꙋдесѐ* | **Being called from on high** | "What is this visible sight which is seen by mine..." |
+| 148 | `p266` (p266) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "What is this visible sight which is seen by mine..." |
 | 149 | `p267` (p267) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Thou didst bind delusion, * being bound for the Lord's..." |
 | 150 | `p268` (p268) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "Seeing our Life * hanging upon the Tree, * the..." |
 | 151 | `p268` (p268) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "Seeing Thee crucified, O Christ, * she who bare Thee..." |
@@ -294,9 +295,9 @@
 | 221 | `p355` (p355) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Крове́й твои́хъ* | **In the streams of thy blood** | "Celebrating thy marvelously strange memory, O Xenia, we who honor..." |
 | 222 | `p356` (p356) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "With thy theological lips, * O theologian Gregory, * and..." |
 | 223 | `p357` (p357) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "A second son of thunder * wast thou shown to..." |
-| 224 | `p358` (p358) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Бѡ́зꙋхва́льні́и мꙋ́ченицы* | **Martyrs of the Lord** | "O father Gregory, * neither did the grave, mediator of..." |
+| 224 | `p358` (p358) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Бѡ́зꙋхва́льні́и мꙋ́ченицы* | **O all-lauded martyrs** | "O father Gregory, * neither did the grave, mediator of..." |
 | 225 | `p358` (p358) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Кі́ими похва́лными* | **With what crowns of praise** | "With what sacred songs shall we praise the divinely-speaking Gregory?..." |
-| 226 | `p362` (p362) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дуйся* | **Rejoice, O container of ascetics** | "Rejoice, fount of theology and dwelling of exalted contemplation of..." |
+| 226 | `p362` (p362) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дуйся* | **Rejoice, O life-bearing Cross** | "Rejoice, fount of theology and dwelling of exalted contemplation of..." |
 | 227 | `p363` (p363) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Бж҃е́ственныя вѣ́ры* | **Of the divine faith** | "Having inherited divine radiance, * thou didst abound in an..." |
 | 228 | `p363` (p363) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Собезна́чалное сло́во* | **The Word co-unoriginate** | "Having been vigilant by the word of truth, * having..." |
 | 229 | `p363` (p363) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having refuted the deception of the impious, * having opened..." |
@@ -312,13 +313,13 @@
 | 239 | `p381` (p381) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Thou didst disperse thy wealth unto the poor in a..." |
 | 240 | `p382` (p382) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The gold-forged trumpet, * the God-inspired instrument, * the inexhaustible..." |
 | 241 | `p382` (p382) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Let us form a most harmonious dance; * for the..." |
-| 242 | `p386` (p386) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "The Church of Christ rejoices, having received upon the candlestick,..." |
+| 242 | `p386` (p386) | T7 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice** | "The Church of Christ rejoices, having received upon the candlestick,..." |
 | 243 | `p387` (p387) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Оу҆ди́висѧ і҆ѡ́сифъ* | **Joseph was amazed** | "Having been accounted worthy of the flock of Christ by..." |
 | 244 | `p387` (p387) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Повелѣ́нное та́иннѡ* | **That which was commanded mystically** | "By true hierarchic rule thou didst make thy life radiant,..." |
 | 245 | `p391` (p391) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having learned wisdom from on high, and the grace of..." |
 | 246 | `p396` (p396) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Ли́къ а҆́гглскїй* | **The angelic choir** | "The venerable Church was mystically gladdened by the return of..." |
 | 247 | `p402` (p402) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Же́ны ᲂу҆слы́шите* | **Give ear, ye women** | "Rejoice, O city reigning over all cities, receiving today the..." |
-| 248 | `p402` (p402) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Brighter than gold, thy sacred teachings poured forth, O all-wise..." |
+| 248 | `p402` (p402) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Brighter than gold, thy sacred teachings poured forth, O all-wise..." |
 | 249 | `p403` (p403) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Gazing upon the beauties of paradise, and richly delighting in..." |
 | 250 | `p404` (p404) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "When she who bare Thee, the ewe-lamb, beheld Thee, the..." |
 | 251 | `p405` (p405) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Собезнача́льное сло́во* | **The Word co-unoriginate** | "As a treasury of wisdom of the mysteries of Christ..." |
@@ -348,7 +349,7 @@
 | 275 | `p434` (p434) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Тве́рдыѧ* | **The firm and God-proclaiming preachers** | "The sacred and God-speaking preachers, the summit of teachers, O..." |
 | 276 | `p439` (p439) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O Light immutable** | "Three radiant luminaries brighter than the sun's rays, from the..." |
 | 277 | `p439` (p439) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *И҆́же не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Receptacles of the light, lightning-gleaming bolts: Basil the Great, Gregory..." |
-| 278 | `p439` (p439) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "*Sticheron:*" |
+| 278 | `p439` (p439) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "*Sticheron:*" |
 | 279 | `p444` (p444) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "*Sticheron:*" |
 | 280 | `p445` (p445) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Beholding Thee, O Child, asleep upon the Tree, Who givest..." |
 | 281 | `p445` (p445) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "*O pure one, when thou didst behold hanging upon the..." |

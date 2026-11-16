@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_10_jun`
 - **Total Physical Podoben Invocations**: `193`
-- **Distinct Model Families Prescribed**: `41` across Tones 1–8
+- **Distinct Model Families Prescribed**: `42` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -36,8 +36,8 @@
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 4 | `p26 (p26)` | p26 (p26), p99 (p99), p116 (p116), p230 (p230) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 1 | `p53 (p53)` | p53 (p53) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 1 | `p72 (p72)` | p72 (p72) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 15 | `p30 (p30)` | p30 (p30), p62 (p62), p137 (p137), p144 (p144), p145 (p145) (+6 more) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 14 | `p8 (p8)` | p8 (p8), p44 (p44), p51 (p51), p57 (p57), p62 (p62) (+9 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 17 | `p30 (p30)` | p30 (p30), p62 (p62), p87 (p87), p95 (p95), p137 (p137) (+8 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 12 | `p8 (p8)` | p8 (p8), p44 (p44), p51 (p51), p57 (p57), p62 (p62) (+7 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 8 | `p12 (p12)` | p12 (p12), p22 (p22), p69 (p69), p108 (p108), p117 (p117) (+3 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 8 | `p32 (p32)` | p32 (p32), p77 (p77), p91 (p91), p121 (p121), p132 (p132) (+3 more) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 5 | `p64 (p64)` | p64 (p64), p147 (p147), p148 (p148), p208 (p208), p232 (p232) |
@@ -45,12 +45,13 @@
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 2 | `p172 (p172)` | p172 (p172), p176 (p176) |
 | Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | 1 | `p194 (p194)` | p194 (p194) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 2 | `p5 (p5)` | p5 (p5), p59 (p59) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 2 | `p45 (p45)` | p45 (p45), p200 (p200) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 1 | `p143 (p143)` | p143 (p143) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 1 | `p200 (p200)` | p200 (p200) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 8 | `p52 (p52)` | p52 (p52), p56 (p56), p74 (p74), p75 (p75), p106 (p106) (+3 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 2 | `p18 (p18)` | p18 (p18), p51 (p51) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `p54 (p54)` | p54 (p54) |
 | Tone 6 | `POD.T6.ZASTUPNITSE_KHRISTIAN` | **Protection of Christians** | 1 | `p186 (p186)` | p186 (p186) |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `p45 (p45)` | p45 (p45) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 18 | `p9 (p9)` | p9 (p9), p29 (p29), p45 (p45), p73 (p73), p74 (p74) (+10 more) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 17 | `p10 (p10)` | p10 (p10), p20 (p20), p46 (p46), p64 (p64), p67 (p67) (+11 more) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 5 | `p119 (p119)` | p119 (p119), p120 (p120), p130 (p130), p155 (p155) |
@@ -91,7 +92,7 @@
 | 24 | `p41` (p41) | T1 | MONTH OF JUNE — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "A star of exceeding brightness, illuminating creation with gifts of..." |
 | 25 | `p44` (p44) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Wholly didst thou offer thyself unto Him Who gave thee..." |
 | 26 | `p44` (p44) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ въ мꙋ́ченицѣхъ* | **As one valiant among martyrs** | "A valiant athlete, * an unconquerable soldier * by the..." |
-| 27 | `p45` (p45) | T5 | MONTH OF JUNE — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "The Ewe-lamb of old, beholding her Lamb hastening unto the..." |
+| 27 | `p45` (p45) | T7 | MONTH OF JUNE — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice** | "The Ewe-lamb of old, beholding her Lamb hastening unto the..." |
 | 28 | `p45` (p45) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "I cannot bear, O Child, to see Thee * asleep..." |
 | 29 | `p46` (p46) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having taken up the divine whole armor, and cast down..." |
 | 30 | `p48` (p48) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Clothed in faith with courage of soul, and taking the..." |
@@ -130,14 +131,14 @@
 | 63 | `p84` (p84) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Thou wast shown forth from maternal swaddling-clothes * as a..." |
 | 64 | `p85` (p85) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Lift up thy hands, O good one, * thy holy..." |
 | 65 | `p85` (p85) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Ѡ҆ пресла́вное чꙋ́до* | **O most marvelous wonder** | "O God-wise Father Onuphrius, * thou didst separate thyself *..." |
-| 66 | `p87` (p87) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Desiring the blessedness that is beyond the mind, thou didst..." |
+| 66 | `p87` (p87) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Desiring the blessedness that is beyond the mind, thou didst..." |
 | 67 | `p88` (p88) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Zealously desiring the spiritual breath of divine and virtuous life,..." |
 | 68 | `p89` (p89) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having left all earthly things, though being in the world..." |
 | 69 | `p89` (p89) | T1 | MONTH OF JUNE — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Emulating ancient Abraham, O Father, thou didst remove thyself from..." |
 | 70 | `p91` (p91) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Thou didst withdraw thyself, O venerable one, and manifestly settled..." |
 | 71 | `p92` (p92) | T3 | MONTH OF JUNE — *Hymnographic Propers* | *Дѣ́ва дне́сь* | **Today the Virgin** | "Enlightened by the radiance of the All-Holy Spirit, O God-wise..." |
 | 72 | `p94` (p94) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *Жены́ ᲂу҆слы́шите* | **Give ear, ye women** | "The angelic ranks were amazed at thy struggles, which thou..." |
-| 73 | `p95` (p95) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Knowing thee to be an incorrupt bride, * adorned by..." |
+| 73 | `p95` (p95) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Knowing thee to be an incorrupt bride, * adorned by..." |
 | 74 | `p96` (p96) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "O glorious Father Triphyllius, * enlightened exceedingly * by many..." |
 | 75 | `p98` (p98) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "Having received the purity of virginity through excellence of life,..." |
 | 76 | `p99` (p99) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Illumined with the divine light of virtues, Thou didst adorn..." |

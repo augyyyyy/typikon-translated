@@ -5,7 +5,7 @@
   "total_physical_pages": 222,
   "total_stitches": 157,
   "seam_overlaps_deduplicated": 30,
-  "total_drift_records": 140,
+  "total_drift_records": 141,
   "events": [
     {
       "type": "PSALM_VERSE_NORMALIZED",
@@ -67,6 +67,19 @@
       },
       "raw_cohort_english": "Podoben: While the soldiers were guarding Thy tomb\" (Гробъ твои) (fol. 5)",
       "canonical_english": "While the soldiers were guarding Thy tomb",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T1.NEBESNYKH_CHINOV",
+      "locus": "C02:p11",
+      "tone": 1,
+      "slavonic_source": "Небе́сныхъ чинѡ́въ",
+      "scribal_omitted_label": false,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
+      "raw_cohort_english": "*Sessional Hymn, Tone 1. Podoben:*",
+      "canonical_english": "Joy of the heavenly ranks",
       "is_ai_drift": false
     },
     {

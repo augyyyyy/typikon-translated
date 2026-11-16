@@ -35,10 +35,10 @@
 | Tone 3 | `POD.T3.KRESTOOBRAZNO` | **In the likeness of the Cross** | 1 | `f. 294r (p296)` | f. 294r (p296) |
 | Tone 3 | `POD.T3.POSTAVISHA_TRIDESYATE` | **They weighed thirty pieces of silver** | 1 | `f. 343r (p345)` | f. 343r (p345) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 1 | `f. 376r (p378)` | f. 376r (p378) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 11 | `f. 404r (p406)` | f. 404r (p406), f. 437r (p439), f. 438r (p440), f. 452r (p454), f. 453r (p455) (+5 more) |
-| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 5 | `f. 379r (p381)` | f. 379r (p381), f. 381r (p383), f. 420r (p422), f. 438r (p440), f. 470r (p472) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 9 | `f. 404r (p406)` | f. 404r (p406), f. 437r (p439), f. 438r (p440), f. 452r (p454), f. 453r (p455) (+3 more) |
+| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 4 | `f. 379r (p381)` | f. 379r (p381), f. 420r (p422), f. 438r (p440), f. 470r (p472) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 4 | `f. 387r (p389)` | f. 387r (p389), f. 410r (p412), f. 459r (p461), f. 460r (p462) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 2 | `f. 404r (p406)` | f. 404r (p406), f. 469r (p471) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 4 | `f. 404r (p406)` | f. 404r (p406), f. 469r (p471), f. 486r (p488), f. 501r (p503) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 1 | `f. 389r (p391)` | f. 389r (p391) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `f. 391r (p393)` | f. 391r (p393) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 1 | `f. 397r (p399)` | f. 397r (p399) |
@@ -58,7 +58,7 @@
 | Tone 7 | `POD.T7.NERADIVSHE` | **Having disregarded temporal things** | 2 | `f. 745r (p747)` | f. 745r (p747), f. 859r (p861) |
 | Tone 7 | `POD.T7.IZHE_MENE_RADI` | **He Who for my sake** | 1 | `f. 753r (p755)` | f. 753r (p755) |
 | Tone 7 | `POD.T7.OGNYA_SVETLEE` | **Brighter than fire** | 1 | `f. 754r (p756)` | f. 754r (p756) |
-| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 7 | `f. 862r (p864)` | f. 862r (p864), f. 889r (p891), f. 890r (p892), f. 904r (p906), f. 905r (p907) (+2 more) |
+| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `f. 381r (p383)` | f. 381r (p383), f. 862r (p864), f. 889r (p891), f. 890r (p892), f. 904r (p906) (+3 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 7 | `f. 871r (p873)` | f. 871r (p873), f. 873r (p875), f. 896r (p898), f. 911r (p913), f. 927r (p929) (+2 more) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 4 | `f. 888r (p890)` | f. 888r (p890), f. 889r (p891), f. 922r (p924), f. 938r (p940) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 2 | `f. 926r (p928)` | f. 926r (p928), f. 978r (p980) |
@@ -153,7 +153,7 @@
 | 79 | `f. 360r` (p362) | T3 | Saturday: All Saints and the Departed[^3442] — *Hymnographic Propers* | *Ве́лїа мꙋ́ченикъ* | **Great is the power of Thy martyrs** | "*Sticheron 1:* Suffering stoutly, O valiant martyrs, and having endured..." |
 | 80 | `f. 376r` (p378) | T3 | Saturday: All Saints and the Departed[^3442] — *Hymnographic Propers* | *Ве́лїа крⷭ҇та̀ твоегѡ̀* | **Great is the power of Thy Cross, O Lord** | "*Sticheron 1:* I glorify Thy precious Cross, whereby life and..." |
 | 81 | `f. 379r` (p381) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Зва́нный свь́ше* | **Being called from on high** | "Save those who piously worship thy birthgiving from every assault..." |
-| 82 | `f. 381r` (p383) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **Being called from on high** | "God Who is over all showed thee forth as a..." |
+| 82 | `f. 381r` (p383) | T8 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "God Who is over all showed thee forth as a..." |
 | 83 | `f. 387r` (p389) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "O three-sun, uncreated, and consubstantial Unity, three-hypostatic and incomprehensible! have..." |
 | 84 | `f. 389r` (p391) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Вознесы́йся на крⷭ҇тъ во́лею* | **Thou Who wast lifted up upon the Cross** | "O incomprehensible and unapproachable God, Who art one by nature,..." |
 | 85 | `f. 391r` (p393) | T4 | PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "By Thy voluntary counsel Thou didst endure the Cross, O..." |
@@ -175,8 +175,8 @@
 | 101 | `f. 469r` (p471) | T4 | Friday: The Precious and Life-Giving Cross[^4657] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Sticheron 1:* Tossed by demonic assaults and driven into the..." |
 | 102 | `f. 470r` (p472) | T4 | Friday: The Precious and Life-Giving Cross[^4657] — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Weep not for Me, O Mother, beholding hanging upon the..." |
 | 103 | `f. 485r` (p487) | T4 | Friday: The Precious and Life-Giving Cross[^4657] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "When the Ewe-lamb and Thy Mother beheld Thee nailed upon..." |
-| 104 | `f. 486r` (p488) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "*Sticheron 1:* Zealous for the Passions of Christ, the Lover..." |
-| 105 | `f. 501r` (p503) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Truly dread is the mystery of death! How is the..." |
+| 104 | `f. 486r` (p488) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:* Zealous for the Passions of Christ, the Lover..." |
+| 105 | `f. 501r` (p503) | T4 | Saturday: All Saints and the Departed[^4848] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Truly dread is the mystery of death! How is the..." |
 | 106 | `f. 504r` (p506) | T5 | PART 05 — TONE 5: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | "I stretch forth my hands unto thee, and open my..." |
 | 107 | `f. 512r` (p514) | T5 | PART 05 — TONE 5: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Собезначáлное Сло́во* | **The Word co-unoriginate** | "Thou art merciful, O indivisible Trinity; for Thou hast mercy..." |
 | 108 | `f. 514r` (p516) | T5 | PART 05 — TONE 5: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS) — *Hymnographic Propers* | *Собезначáлное Сло́во* | **The Word co-unoriginate** | "Let us glorify the thrice-sunned Light, and now worship the..." |

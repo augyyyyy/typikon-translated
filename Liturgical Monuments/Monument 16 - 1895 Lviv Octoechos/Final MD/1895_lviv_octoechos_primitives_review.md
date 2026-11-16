@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1895 Lviv Complete Octoechos (`14` recurring Psalm *Stichoi*, `49` distinct *Podoben* / *Automelon* models invoked `193` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1895 Lviv Complete Octoechos (`14` recurring Psalm *Stichoi*, `48` distinct *Podoben* / *Automelon* models invoked `193` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -16,7 +16,7 @@
 | `PRIM.VERSE.PS92_5` | **Ps. 92:5** | *До́мꙋ твоемꙋ̀ подоба́етъ святы́ня Го́споди, въ долготꙋ̀ дні́й* | *Verse: Holiness befits Thy house, O Lord, unto length of days.* | 8 leaves |
 | `PRIM.VERSE.PS9_33` | **Ps. 9:33** | *Воскреснѝ Гдⷭи Бж҃е мо́й, да вознесе́тсѧ рꙋка̀ твоѧ̀, не забꙋ́ди ᲂу҆бо́гихъ твои́хъ до конца̀.* | *Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the end.* | 15 leaves |
 | `PRIM.VERSE.PS9_2` | **Ps. 9:2** | *И҆сповѣ́мсѧ тебѣ̀ Гдⷭ҇и всѣ́мъ се́рдцемъ мои́мъ, повѣ́мъ всѧ̑ чꙋдеса̀ твоѧ̑.* | *Verse: I will give thanks unto Thee, O Lord, with my whole heart; I will speak of all Thy marvelous works.* | 18 leaves |
-| `PRIM.VERSE.PS122_1` | **Ps. 122:1** | *Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже ᲂу҆ще́дритъ ны̀.* | *Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.* | 42 leaves |
+| `PRIM.VERSE.PS122_1` | **Ps. 122:1** | *Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на нб҃сѝ:* | *Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.* | 42 leaves |
 | `PRIM.VERSE.PS122_3` | **Ps. 122:3** | *Поми́лꙋй на́съ Гдⷭ҇и, поми́лꙋй на́съ, ꙗ҆́ко по мно́гꙋ и҆спо́лнихомся:* | *Verse: Have mercy on us, O Lord, have mercy on us, for we are utterly filled with contempt.* | 39 leaves |
 | `PRIM.VERSE.PS64_5A` | **Ps. 64:5a** | *Блаже́ни, ꙗ҆̀же и҆збра́лъ, и҆ прїѧ́лъ є҆сѝ Гдⷭ҇и.* | *Verse: Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.* | 17 leaves |
 | `PRIM.VERSE.PS24_13A` | **Ps. 24:13a** | *Дꙋ́шы и҆́хъ во благи́хъ водворя́тся* | *Verse: Their souls shall dwell among good things.* | 13 leaves |
@@ -31,7 +31,7 @@
 ## 2. Model Hymns (Podobens / Automela — Tones 1 to 8)
 
 > [!NOTE]
-> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `49` canonical Tones 1–8 models below (`193` explicit `Podoben:` headings, plus `15` inline *"Tone and Podoben the same"* (*то́йже*) continuation rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `1895_lviv_octoechos`.
+> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `48` canonical Tones 1–8 models below (`193` explicit `Podoben:` headings, plus `15` inline *"Tone and Podoben the same"* (*то́йже*) continuation rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `1895_lviv_octoechos`.
 > For the complete chronological invocation log across all `193` occurrences, see [1895_lviv_octoechos_podoben_grid.md](1895_lviv_octoechos_podoben_grid.md).
 
 | ID | Tone | 1895 Church Slavonic Incipit | Canonical English Incipit | Attested Loci |
@@ -62,7 +62,7 @@
 | `POD.T4.YAVILSYA_ESI_DNESS` | Tone 4 | *Я҆ви́лся є҆сѝ дне́сь* | **Thou hast appeared today** | `C40:p399` (1x) |
 | `POD.T4.KHOTEKH_SLEZAMI` | Tone 4 | *Хотѣ́хъ слеза́ми* | **With tears I desired** | `C43:p422` (1x) |
 | `POD.T4.UDIVISYA_IOSIF` | Tone 4 | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | `C40:p393` (1x) |
-| `POD.T5.RADUISYA_POSTNIKOV` | Tone 5 | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | `C51:p506, C53:p530, C54:p531, C55:p545 (+5 more)` (9x) |
+| `POD.T5.RADUISYA_POSTNIKOV` | Tone 5 | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | `C51:p506, C53:p530, C54:p531, C55:p545 (+7 more)` (11x) |
 | `POD.T5.SLOVO_SOBEZNACHALNOE` | Tone 5 | *Собезначáлное Сло́во* | **The Word co-unoriginate** | `C52:p514, C52:p516, C53:p524, C54:p537 (+6 more)` (10x) |
 | `POD.T5.PREPODOBNE_OTCHE` | Tone 5 | *Преподо́бне Ѻ҆́ч҃е* | **O venerable father** | `C57:p564, C60:p593` (2x) |
 | `POD.T6.VSE_OTLOZHSHE` | Tone 6 | *Всѐ возло́жше* | **Having laid aside all earthly hope** | `C63:p626, C68:p672, C69:p688, C70:p697 (+3 more)` (7x) |
@@ -74,9 +74,9 @@
 | `POD.T7.NE_KTOMU_VOZBRANENI` | Tone 7 | *Не ктомꙋ̀ возбрани́ми* | **No longer are we forbidden** | `C78:p772, C81:p801, C82:p817, C84:p832 (+1 more)` (5x) |
 | `POD.T7.DNES_BDIT_IUDA` | Tone 7 | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watcheth** | `C78:p771, C79:p786, C81:p802, C84:p833` (4x) |
 | `POD.T7.PLOD_CHREVA` | Tone 7 | *Пло́дъ чре́ва* | **Fruit of thy womb** | `C78:p777, C80:p791, C83:p823` (3x) |
-| `POD.T7.RADUISYA` | Tone 7 | *Ра́дꙋйсѧ* | **Rejoice** | `C60:p594, C63:p623` (2x) |
 | `POD.T7.IZHE_MENE_RADI` | Tone 7 | *И҆́же менѐ ра́ди* | **He Who for my sake** | `C76:p755` (1x) |
 | `POD.T7.OGNYA_SVETLEE` | Tone 7 | *О҆гнѧ̀ свѣтлѣ́йши* | **Brighter than fire** | `C76:p756` (1x) |
+| `POD.T7.NERADIVSHE` | Tone 7 | *Неради́вше ѡ҆ вре́менныхъ* | **Having disregarded temporal things** | `C75:p747, C87:p861` (2x) |
 | `POD.T8.POVELENNOE_TAINSTVENNO` | Tone 8 | *Повелѣ́нное та́йнѡ* | **That which was commanded mystically** | `C88:p873, C88:p875, C90:p898, C92:p913 (+3 more)` (7x) |
 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | Tone 8 | *Ꙗ҆́кѡ нача́тки: Воскре́съ и҆зъ гро́ба, ꙋ҆ме́ршіѧ воздви́глъ є҆сѝ, и҆ А҆да́ма воскреси́лъ є҆сѝ, и҆ Є҆́ѵа ликꙋ́етъ въ твое́мъ воскресе́ніи, и҆ мі́рстіи концы̀ торжествꙋ́ютъ, є҆́же и҆зъ ме́ртвыхъ вовста́ніемъ твои́мъ, Многоми́лостиве* | **As first-fruits of nature** | `C89:p884` (1x) |
 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | Tone 8 | *Гдⷭ҇и, а҆́ще и҆ сꙋди́лищꙋ* | **O Lord, though Thou didst stand before the tribunal** | `C89:p890, C90:p891, C93:p924, C94:p940` (4x) |
@@ -84,7 +84,6 @@
 | `POD.T8.MUCHENITSY_GOSPODNI` | Tone 8 | *Мꙋ́ченици Гдⷭ҇ни* | **Martyrs of the Lord** | `C93:p923` (1x) |
 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | Tone 8 | *Премꙋ́дрости* | **Guiding unto wisdom** | `C93:p928, C98:p980` (2x) |
 | `POD.T8.CHTO_VAS_NARECHEM` | Tone 8 | *Что̀ ва́съ нарече́мъ* | **What shall we call you, O holy ones** | `C98:p974` (1x) |
-| `POD.T7.NERADIVSHE` | Tone 7 | *Неради́вше ѡ҆ вре́менныхъ* | **Having disregarded temporal things** | `C75:p747, C87:p861` (2x) |
 
 ---
 
@@ -208,6 +207,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 1 | `POD.T1.OBLAK_TYA_SVETA` | **Thee, the cloud of light** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 1 | `POD.T1.V_UTROBE` | **In the womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 1 | `POD.T1.VOSKRESENIYA_DEN` | **The Day of Resurrection** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | Menaion December cycle (Forefeast of the Nativity); not used in the weekly Octoechos. |
 | Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
@@ -221,13 +221,17 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 2 | `POD.T2.PRECHISTOMU_TVOEMU_OBRAZU` | **Unto Thy most pure icon** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 2 | `POD.T2.KROVEI_TVOIKH` | **In the streams of thy blood** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 2 | `POD.T2.V_VYSHNIKH_ZHIVYI` | **Living in the highest** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.VELITSYI_MUCHENITSY` | **The great martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 3 | `POD.T3.DELA_DNIA` | **The works of the day** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 3 | `POD.T3.ORUZHIE_NEPOBEDIMOE` | **An invincible weapon** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 3 | `POD.T3.PREDUGOTOVISYA` | **Make ready beforehand** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 4 | `POD.T4.KREST_KHRANITEL` | **The Cross is the preserver** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 4 | `POD.T4.SAM_UCHENIKI` | **The disciples themselves** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 5 | `POD.T5.VOSTRUBIM_TRUBOYU` | **Let us sound the trumpet of song** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 6 | `POD.T6.YAKO_POSUKHU_KHODIV` | **Having walked as on dry land** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
@@ -240,6 +244,7 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 6 | `POD.T6.VKOPNENNAGO` | **He who closed the abyss** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 6 | `POD.T6.TVORETS_I_IZBAVITEL` | **My Maker and Redeemer** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 6 | `POD.T6.ZASTUPNITSE_KHRISTIAN` | **Protection of Christians** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | Cross-tone borrowed model heading. |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 8 | `POD.T8.SVIRELEI_PASTYRSKIKH` | **The shepherds' pipes** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 8 | `POD.T8.V_EDEME_RAI` | **The Paradise in Eden** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
@@ -249,8 +254,3 @@ The following classical Automela exist in the shared liturgical registry (`data/
 | Tone 8 | `POD.T8.ANGEL_PREDSTATEL` | **An Angel of the first rank** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 8 | `POD.T8.V_OBRAZ` | **In the image** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 2 | `POD.T2.VELITSYI_MUCHENITSY` | **The great martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |

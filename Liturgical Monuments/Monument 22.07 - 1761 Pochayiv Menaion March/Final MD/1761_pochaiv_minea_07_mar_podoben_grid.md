@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_07_mar`
 - **Total Physical Podoben Invocations**: `110`
-- **Distinct Model Families Prescribed**: `32` across Tones 1–8
+- **Distinct Model Families Prescribed**: `31` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -24,11 +24,10 @@
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 2 | `p89 (p89)` | p89 (p89), f. 112v (p226) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 4 | `p35 (p35)` | p35 (p35), p56 (p56), p160 (p160), f. 111v (p224) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 3 | `p32 (p32)` | p32 (p32), p43 (p43), p80 (p80) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 2 | `p142 (p142)` | p142 (p142), p160 (p160) |
 | Tone 2 | `POD.T2.V_VYSHNIKH_ZHIVYI` | **Living in the highest** | 1 | `p38 (p38)` | p38 (p38) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 1 | `p87 (p87)` | p87 (p87) |
 | Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 1 | `f. 49v (p100)` | f. 49v (p100) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 1 | `p142 (p142)` | p142 (p142) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `p160 (p160)` | p160 (p160) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 5 | `p36 (p36)` | p36 (p36), p103 (p103), p113 (p113), p139 (p139), p154 (p154) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 2 | `p84 (p84)` | p84 (p84), p128 (p128) |
 | Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 10 | `p6 (p6)` | p6 (p6), p72 (p72), p106 (p106), p116 (p116), p132 (p132) (+5 more) |
@@ -133,7 +132,7 @@
 | 75 | `p139` (p139) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Яви́лся єси́* | **Thou hast appeared today** | "By the descent of the All-Holy Spirit, Who is enthroned..." |
 | 76 | `p139` (p139) | T3 | MONTH OF MARCH — *Hymnographic Propers* | *Красотѣ̀* | **Beholding the beauty of thy virginity** | "Today all creation rejoices, for the angel cries unto thee..." |
 | 77 | `p140` (p140) | T8 | MONTH OF MARCH — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "Unto all earthborn men thou art the beginning of our..." |
-| 78 | `p142` (p142) | T2 | MONTH OF MARCH — *Hymnographic Propers* | *Оу҆ченикѡ́мъ* | **While the disciples looked on** | "Gabriel, having flown down from the heights, cried the "Rejoice,"..." |
+| 78 | `p142` (p142) | T2 | MONTH OF MARCH — *Hymnographic Propers* | *Оу҆ченикѡ́мъ* | **Let us go up with the disciples** | "Gabriel, having flown down from the heights, cried the "Rejoice,"..." |
 | 79 | `p146` (p146) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Note. If the Forefeast of the Annunciation occur on Lazarus..." |
 | 80 | `p146` (p146) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Having compassion upon creation, the Creator, inclined by His tender..." |
 | 81 | `p147` (p147) | T8 | MONTH OF MARCH — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "The leader of the hosts on high, having flown down..." |

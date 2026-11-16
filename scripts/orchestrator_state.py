@@ -131,8 +131,9 @@ def has_active_stage1a_sprint_lease() -> bool:
         candidate_paths: List[Path] = []
         try:
             candidate_paths.append(get_state_file_path(mid))
-        except (OSError, ValueError, RuntimeError, KeyError, TypeError, json.JSONDecodeError):
-            pass
+        except (OSError, ValueError, RuntimeError, KeyError, TypeError, json.JSONDecodeError) as exc:
+            # Fall through to direct workspace_dir resolution below when active lease disambiguation raises
+            _ = exc
         ws_state = _resolve_workspace_dir(mid, minfo) / "orchestrator_state.json"
         if ws_state not in candidate_paths:
             candidate_paths.append(ws_state)

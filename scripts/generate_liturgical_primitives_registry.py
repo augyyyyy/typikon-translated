@@ -254,7 +254,7 @@ def build_primitives_registry() -> Dict[str, Any]:
         st["attested_english_variants"] = []
 
     slav_pod_re = re.compile(
-        r"(?:^|[\s\.\*:])(Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|По́?д?о?б?|По̀?|Гла́мо(?:\s*\[Подобен\])?)\s*:\s*(.*)$",
+        r"(?:^|[\s\.\*:])(Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|По́?д(?:о́?б?)?|По̀?|Гла́мо(?:\s*\[Подобен\])?)\s*:\s*(.*)$",
         re.IGNORECASE
     )
     eng_pod_re = re.compile(
@@ -270,11 +270,50 @@ def build_primitives_registry() -> Dict[str, Any]:
         re.IGNORECASE
     )
 
+    from scripts.generate_podoben_grid import normalize_english_incipit, _extract_slavonic_podoben_incipit
+
     full_pod_dict: Dict[str, Dict[str, Any]] = {p["id"]: p for p in podoben_catalog}
+    # Immutable curated-only catalog prevents harvested variant snowballing across monuments
+    clean_match_dict: Dict[str, Dict[str, Any]] = {
+        p["id"]: {
+            k: v for k, v in p.items() if k not in ("attested_slavonic_variants", "attested_english_variants")
+        }
+        for p in podoben_catalog
+    }
+    curated_eng_owners: Dict[str, List[str]] = {}
+    curated_slav_owners: Dict[str, List[str]] = {}
+    for p in podoben_catalog:
+        for ec in [p.get("english_canonical", "")] + p.get("english_aliases", []):
+            en = normalize_english_incipit(ec)
+            if en:
+                curated_eng_owners.setdefault(en, []).append(p["id"])
+        for sc in [p.get("slavonic_canonical", ""), p.get("slavonic_stem", "")] + p.get("slavonic_patterns", []):
+            sn = normalize_slav_stem(sc)
+            if sn:
+                curated_slav_owners.setdefault(sn, []).append(p["id"])
+
     pod_label_re = re.compile(
         r"\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model)\s*:",
         re.IGNORECASE,
     )
+
+    def _extract_paren_slav_from_clause(el: str) -> str:
+        clause, _, _ = extract_podoben_clause_and_tone(el, 1)
+        parens = list(re.finditer(r"\(([^)]*[\u0400-\u04FF\u1C80-\u1C8F\uA640-\uA69F][^)]*)\)", clause))
+        return parens[-1].group(1).strip() if parens else ""
+
+    def _extract_slav_pods_from_lines(s_lines: List[str]) -> List[str]:
+        out: List[str] = []
+        for idx_s, sl in enumerate(s_lines):
+            sl_no_diac = DIACRITICS_RE.sub("", sl)
+            ms = slav_pod_re.search(sl) or slav_pod_re.search(sl_no_diac)
+            if ms:
+                rest = _extract_slavonic_podoben_incipit(sl)
+                if len(normalize_slav_stem(rest)) < 4 and idx_s + 1 < len(s_lines):
+                    rest = _extract_slavonic_podoben_incipit(s_lines[idx_s + 1].strip())
+                if len(normalize_slav_stem(rest)) >= 4:
+                    out.append(rest.rstrip(".:*"))
+        return out
 
     def _record_pod_attestation(
         matched_pod: Dict[str, Any],
@@ -283,20 +322,35 @@ def build_primitives_registry() -> Dict[str, Any]:
         s_pods: List[str],
         is_anchor_1630: bool = False,
     ) -> None:
+        pid = matched_pod["id"]
         if is_anchor_1630 or len(matched_pod["attested_loci"]) < 40:
             if locus_tag not in matched_pod["attested_loci"]:
                 matched_pod["attested_loci"].append(locus_tag)
-        if raw_eng and len(matched_pod["attested_english_variants"]) < 30:
+        eng_norm = normalize_english_incipit(raw_eng)
+        if (
+            raw_eng
+            and len(eng_norm) >= 4
+            and len(raw_eng) <= 100
+            and len(matched_pod["attested_english_variants"]) < 30
+            and (eng_norm not in curated_eng_owners or pid in curated_eng_owners[eng_norm])
+        ):
             if raw_eng not in matched_pod["attested_english_variants"]:
                 matched_pod["attested_english_variants"].append(raw_eng)
         for sp in s_pods:
-            sp_stem = normalize_slav_stem(sp)
-            if sp_stem and any(
-                normalize_slav_stem(pat) in sp_stem or sp_stem in normalize_slav_stem(pat)
-                for pat in matched_pod.get("slavonic_patterns", [])
+            sp_clean = _extract_slavonic_podoben_incipit(sp)
+            sp_stem = normalize_slav_stem(sp_clean)
+            if (
+                len(sp_stem) >= 4
+                and len(sp_clean) <= 100
+                and (sp_stem not in curated_slav_owners or pid in curated_slav_owners[sp_stem])
+                and any(
+                    len(normalize_slav_stem(pat)) >= 4
+                    and (normalize_slav_stem(pat) in sp_stem or sp_stem in normalize_slav_stem(pat))
+                    for pat in matched_pod.get("slavonic_patterns", [])
+                )
             ):
-                if len(matched_pod["attested_slavonic_variants"]) < 30 and sp not in matched_pod["attested_slavonic_variants"]:
-                    matched_pod["attested_slavonic_variants"].append(sp)
+                if len(matched_pod["attested_slavonic_variants"]) < 30 and sp_clean not in matched_pod["attested_slavonic_variants"]:
+                    matched_pod["attested_slavonic_variants"].append(sp_clean)
 
     # 1. Scan all 27 cohorts (p1-p267) of anchor monument 1630_lviv_octoechos first
     curr_1630_tone = 1
@@ -311,18 +365,11 @@ def build_primitives_registry() -> Dict[str, Any]:
 
         for lf, c_lines in sorted(c_leaves.items()):
             s_lines = s_leaves.get(lf, [])
-
-            s_pods: List[str] = []
-            for idx_s, sl in enumerate(s_lines):
-                sl_no_diac = DIACRITICS_RE.sub("", sl)
-                ms = slav_pod_re.search(sl) or slav_pod_re.search(sl_no_diac)
-                if ms:
-                    colon_parts = re.split(r"(?:По[^\s:]*|Гла́мо(?:\s*\[Подобен\])?)\s*:\s*", sl, maxsplit=1, flags=re.IGNORECASE)
-                    rest = colon_parts[1].strip() if len(colon_parts) > 1 else ""
-                    if not rest and idx_s + 1 < len(s_lines):
-                        rest = s_lines[idx_s + 1].strip()
-                    if rest:
-                        s_pods.append(rest.rstrip(".:"))
+            s_pods = _extract_slav_pods_from_lines(s_lines)
+            eng_pod_lines_on_leaf = sum(
+                1 for el_chk in c_lines
+                if (pod_label_re.search(el_chk) or eng_pod_re.search(el_chk)) and not is_delegated_or_pokoin_podoben(el_chk)
+            )
 
             for el in c_lines:
                 mt = re.search(
@@ -336,15 +383,15 @@ def build_primitives_registry() -> Dict[str, Any]:
 
                 if (pod_label_re.search(el) or eng_pod_re.search(el)) and not is_delegated_or_pokoin_podoben(el):
                     _, local_tone, ext_eng = extract_podoben_clause_and_tone(el, curr_1630_tone)
-                    m_paren = re.search(r"\(([^)]*[\u0400-\u04FF\u1C80-\u1C8F\uA640-\uA69F][^)]*)\)", el)
-                    slav_hint = m_paren.group(1).strip() if m_paren else (s_pods[0] if len(s_pods) == 1 else "")
-                    m_id, _, _ = match_podoben_model(el, slav_hint, local_tone, full_pod_dict)
+                    paren_slav = _extract_paren_slav_from_clause(el)
+                    slav_hint = paren_slav or (s_pods[0] if len(s_pods) == 1 and eng_pod_lines_on_leaf == 1 else "")
+                    m_id, _, _ = match_podoben_model(el, slav_hint, local_tone, clean_match_dict)
                     if m_id in full_pod_dict:
                         _record_pod_attestation(
                             full_pod_dict[m_id],
                             f"C{c_idx:02d}:p{lf}",
                             ext_eng,
-                            s_pods,
+                            ([paren_slav] if paren_slav else []) + s_pods,
                             is_anchor_1630=True,
                         )
 
@@ -412,22 +459,11 @@ def build_primitives_registry() -> Dict[str, Any]:
                     total_leaves_scanned += len(c_leaves)
                     for lf, c_lines in sorted(c_leaves.items()):
                         s_lines = s_leaves.get(lf, [])
-                        s_pods = []
-                        for idx_s, sl in enumerate(s_lines):
-                            sl_no_diac = DIACRITICS_RE.sub("", sl)
-                            ms = slav_pod_re.search(sl) or slav_pod_re.search(sl_no_diac)
-                            if ms:
-                                colon_parts = re.split(
-                                    r"(?:По[^\s:]*|Гла́мо(?:\s*\[Подобен\])?)\s*:\s*",
-                                    sl,
-                                    maxsplit=1,
-                                    flags=re.IGNORECASE,
-                                )
-                                rest = colon_parts[1].strip() if len(colon_parts) > 1 else ""
-                                if not rest and idx_s + 1 < len(s_lines):
-                                    rest = s_lines[idx_s + 1].strip()
-                                if rest:
-                                    s_pods.append(rest.rstrip(".:"))
+                        s_pods = _extract_slav_pods_from_lines(s_lines)
+                        eng_pod_lines_on_leaf = sum(
+                            1 for el_chk in c_lines
+                            if pod_label_re.search(el_chk) and not is_delegated_or_pokoin_podoben(el_chk)
+                        )
                         for el in c_lines:
                             mt = re.search(
                                 r"\bTone\s+([1-8]|One|Two|Three|Four|Five|Six|Seven|Eight|I|II|III|IV|V|VI|VII|VIII)\b",
@@ -439,15 +475,15 @@ def build_primitives_registry() -> Dict[str, Any]:
                                 curr_tone = TONE_WORD_MAP.get(tr, int(tr) if tr.isdigit() else curr_tone)
                             if pod_label_re.search(el) and not is_delegated_or_pokoin_podoben(el):
                                 _, local_tone, ext_eng = extract_podoben_clause_and_tone(el, curr_tone)
-                                m_paren = re.search(r"\(([^)]*[\u0400-\u04FF\u1C80-\u1C8F\uA640-\uA69F][^)]*)\)", el)
-                                slav_hint = m_paren.group(1).strip() if m_paren else (s_pods[0] if len(s_pods) == 1 else "")
-                                m_id, _, _ = match_podoben_model(el, slav_hint, local_tone, full_pod_dict)
+                                paren_slav = _extract_paren_slav_from_clause(el)
+                                slav_hint = paren_slav or (s_pods[0] if len(s_pods) == 1 and eng_pod_lines_on_leaf == 1 else "")
+                                m_id, _, _ = match_podoben_model(el, slav_hint, local_tone, clean_match_dict)
                                 if m_id in full_pod_dict:
                                     _record_pod_attestation(
                                         full_pod_dict[m_id],
                                         f"{mon_id}:C{c_idx:02d}:p{lf}",
                                         ext_eng,
-                                        ([slav_hint] if slav_hint else []) + s_pods,
+                                        ([paren_slav] if paren_slav else []) + s_pods,
                                     )
 
             if m_comp.is_file():
@@ -481,9 +517,8 @@ def build_primitives_registry() -> Dict[str, Any]:
                         or (ln.startswith("*") and not ln.startswith("* ") and re.search(r"\bModel\s*:", ln, re.IGNORECASE))
                     ) and not is_delegated_or_pokoin_podoben(ln):
                         _, local_tone, ext_eng = extract_podoben_clause_and_tone(ln, curr_tone)
-                        m_paren = re.search(r"\(([^)]*[\u0400-\u04FF\u1C80-\u1C8F\uA640-\uA69F][^)]*)\)", ln)
-                        slav_hint = m_paren.group(1).strip() if m_paren else ""
-                        m_id, _, _ = match_podoben_model(ln, slav_hint, local_tone, full_pod_dict)
+                        slav_hint = _extract_paren_slav_from_clause(ln)
+                        m_id, _, _ = match_podoben_model(ln, slav_hint, local_tone, clean_match_dict)
                         if m_id in full_pod_dict:
                             _record_pod_attestation(
                                 full_pod_dict[m_id],

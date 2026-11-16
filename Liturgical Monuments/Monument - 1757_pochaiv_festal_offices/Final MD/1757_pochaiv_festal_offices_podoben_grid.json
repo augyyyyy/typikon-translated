@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1757_pochaiv_festal_offices",
     "total_podoben_invocations": 27,
-    "distinct_model_families": 13,
+    "distinct_model_families": 12,
     "tones_represented": [
       1,
       2,
@@ -95,11 +95,12 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "f. 7r (p9)",
         "attested_loci": [
           "f. 7r (p9)",
           "f. 10r (p12)",
+          "f. 13r (p15)",
           "f. 15r (p17)"
         ]
       },
@@ -133,16 +134,6 @@
         "first_locus": "f. 12r (p14)",
         "attested_loci": [
           "f. 12r (p14)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 1,
-        "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 1,
-        "first_locus": "f. 13r (p15)",
-        "attested_loci": [
-          "f. 13r (p15)"
         ]
       },
       {
@@ -442,7 +433,7 @@
     },
     {
       "index": 21,
-      "tone": 1,
+      "tone": 4,
       "locus": "f. 13r",
       "leaf": "p15",
       "office": "PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49]",
@@ -450,8 +441,8 @@
       "verbatim_1630_slavonic": "Прихва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Прихва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*If it fall on a Sunday, on Saturday at Vespers we chant the kathisma: \"Blessed is the man\": All of the Resurrection. At \"Lord, I have cried\", Resurrection Stichera on 4, and to the Saint on 6. But if it fall on another day, we sing the Stichera of the Feast of the Exaltation [of the Cross], and to the Saint, Stichera, Tone 1. Podoben: \"As noble among martyrs\" (Прихва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "O all-lauded martyrs",
-      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "prescribed_model": "As one valiant among martyrs",
+      "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "*Sticheron 1:* Having stained thy sacred vestment with martyr's blood,..."
     },
     {

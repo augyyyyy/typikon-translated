@@ -40,7 +40,7 @@
         "model_id": "POD.T3.DEVA_DNESS",
         "tone": 3,
         "prescribed_model": "Today the Virgin",
-        "total_invocations": 9,
+        "total_invocations": 8,
         "first_locus": "p4 (p4)",
         "attested_loci": [
           "p4 (p4)",
@@ -50,8 +50,7 @@
           "p93 (p93)",
           "p120 (p120)",
           "p161 (p161)",
-          "p172 (p172)",
-          "p174 (p174)"
+          "p172 (p172)"
         ]
       },
       {
@@ -341,10 +340,11 @@
         "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
         "tone": 2,
         "prescribed_model": "While the disciples looked on",
-        "total_invocations": 2,
+        "total_invocations": 3,
         "first_locus": "p56 (p56)",
         "attested_loci": [
           "p56 (p56)",
+          "p174 (p174)",
           "p203 (p203)"
         ]
       },
@@ -2118,7 +2118,7 @@
     },
     {
       "index": 113,
-      "tone": 3,
+      "tone": 2,
       "locus": "p174",
       "leaf": "p174",
       "office": "May 21. Holy Great Sovereigns and Equal-to-the-Apostles Constantine and Helena",
@@ -2126,8 +2126,8 @@
       "verbatim_1630_slavonic": "Оу҆ченикѡ́мъ зрѧ́щымъ",
       "verbatim_slavonic_witness": "Оу҆ченикѡ́мъ зрѧ́щымъ",
       "normalized_rubric": "*Podoben: \"With the Disciples\" (Оу҆ченикѡ́мъ зрѧ́щымъ):*",
-      "prescribed_model": "Today the Virgin",
-      "model_id": "POD.T3.DEVA_DNESS",
+      "prescribed_model": "While the disciples looked on",
+      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
       "governed_hymn_opening": "Not from men did great Constantine with his mother receive..."
     },
     {

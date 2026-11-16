@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_12_aug`
 - **Total Physical Podoben Invocations**: `242`
-- **Distinct Model Families Prescribed**: `42` across Tones 1–8
+- **Distinct Model Families Prescribed**: `40` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -18,9 +18,9 @@
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 11 | `p16 (p16)` | p16 (p16), p41 (p41), p56 (p56), p58 (p58), p111 (p111) (+6 more) |
-| Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 10 | `p30 (p30)` | p30 (p30), p124 (p124), f. 72v (p148), f. 78r (p159), f. 84v (p172) (+5 more) |
+| Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 11 | `p30 (p30)` | p30 (p30), p124 (p124), f. 72v (p148), f. 78r (p159), f. 84v (p172) (+5 more) |
 | Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 4 | `p6 (p6)` | p6 (p6), p98 (p98), f. 103r (p209), p306 (p306) |
-| Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 4 | `f. 85v (p174)` | f. 85v (p174), f. 104v (p212), f. 114v (p232), f. 123v (p246) |
+| Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 3 | `f. 85v (p174)` | f. 85v (p174), f. 104v (p212), f. 123v (p246) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 2 | `p124 (p124)` | p124 (p124), f. 123v (p246) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 22 | `p47 (p47)` | p47 (p47), p59 (p59), p88 (p88), p97 (p97), p109 (p109) (+16 more) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 9 | `p56 (p56)` | p56 (p56), f. 74v (p152), f. 81v (p166), f. 102r (p207), f. 107r (p217) (+3 more) |
@@ -28,13 +28,12 @@
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 4 | `p9 (p9)` | p9 (p9), p113 (p113), f. 90v (p184), f. 131v (p266) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 3 | `p39 (p39)` | p39 (p39), f. 87r (p177), p318 (p318) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 3 | `p97 (p97)` | p97 (p97), f. 92v (p188), f. 113r (p229) |
+| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 2 | `p109 (p109)` | p109 (p109), f. 124v (p254) |
 | Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | 2 | `f. 83r (p169)` | f. 83r (p169), f. 97r (p197) |
 | Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 2 | `f. 97r (p197)` | f. 97r (p197), p303 (p303) |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 1 | `f. 69v (p142)` | f. 69v (p142) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `f. 78r (p159)` | f. 78r (p159) |
-| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 1 | `f. 124v (p254)` | f. 124v (p254) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 7 | `p91 (p91)` | p91 (p91), f. 66r (p135), f. 109r (p221), f. 128r (p259), f. 131v (p266) (+2 more) |
-| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 6 | `p91 (p91)` | p91 (p91), f. 66r (p135), f. 93r (p189), f. 103v (p210), f. 109v (p222) (+1 more) |
+| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 7 | `p91 (p91)` | p91 (p91), f. 66r (p135), f. 78r (p159), f. 93r (p189), f. 103v (p210) (+2 more) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 1 | `p34 (p34)` | p34 (p34) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `f. 128v (p260)` | f. 128v (p260) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 24 | `p48 (p48)` | p48 (p48), p50 (p50), p64 (p64), p66 (p66), p77 (p77) (+16 more) |
@@ -44,14 +43,13 @@
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 9 | `p13 (p13)` | p13 (p13), p44 (p44), p64 (p64), p101 (p101), f. 64v (p132) (+4 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 8 | `p43 (p43)` | p43 (p43), p50 (p50), f. 72v (p148), f. 103v (p210), f. 113v (p230) (+3 more) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 7 | `p5 (p5)` | p5 (p5), p72 (p72), p75 (p75), p87 (p87), f. 88v (p180) (+2 more) |
-| Tone 4 | `POD.T4.DUKHOM_PROZRYA` | **Having seen in spirit** | 1 | `p109 (p109)` | p109 (p109) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 5 | `f. 72r (p147)` | f. 72r (p147), f. 84v (p172), f. 108v (p220), p294 (p294) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 1 | `p35 (p35)` | p35 (p35) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 8 | `p28 (p28)` | p28 (p28), p76 (p76), p100 (p100), f. 74v (p152), f. 97r (p197) (+3 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 3 | `p75 (p75)` | p75 (p75), f. 107v (p218), p273 (p273) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 2 | `p84 (p84)` | p84 (p84), p119 (p119) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `f. 66r (p135)` | f. 66r (p135) |
 | Tone 6 | `POD.T6.MILOSERDIYA_DVERI` | **The doors of compassion** | 1 | `f. 98r (p199)` | f. 98r (p199) |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `p35 (p35)` | p35 (p35) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 11 | `p10 (p10)` | p10 (p10), p37 (p37), p79 (p79), p101 (p101), p103 (p103) (+6 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `p27 (p27)` | p27 (p27), p28 (p28), f. 112v (p228), f. 121v (p242), f. 127r (p257) (+3 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 4 | `p64 (p64)` | p64 (p64), p79 (p79), p104 (p104), p114 (p114) |
@@ -79,7 +77,7 @@
 | 11 | `p34` (p34) | T3 | MONTH OF AUGUST — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "The hurling of stones wove for thee an unearthly crown..." |
 | 12 | `p34` (p34) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Having assembled secretly, ye feast-lovers, let us celebrate prayerfully and..." |
 | 13 | `p34` (p34) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "When the ewe-lamb beheld Thee, the Lamb and Shepherd, upon..." |
-| 14 | `p35` (p35) | T5 | MONTH OF AUGUST — *Hymnographic Propers* | *Ра́дуйсѧ* | **Rejoice, O container of ascetics** | "Redemption for our sake, and a great price, Thy most..." |
+| 14 | `p35` (p35) | T7 | MONTH OF AUGUST — *Hymnographic Propers* | *Ра́дуйсѧ* | **Rejoice** | "Redemption for our sake, and a great price, Thy most..." |
 | 15 | `p35` (p35) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Му́чницы твоѝ гдⷭ҇и* | **Martyrs of the Lord** | "Thy venerable ones, O Lord, having imitated the bodiless ones,..." |
 | 16 | `p37` (p37) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Radiantly illumined by the Triune Light, O light-fashioned fathers, ye..." |
 | 17 | `p39` (p39) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Въ моли́твахъ* | **In prayers** | "Having shone forth by fasting as luminaries, and having overthrown..." |
@@ -131,7 +129,7 @@
 | 63 | `p103` (p103) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "By the lightnings of thy divine words thou didst burn..." |
 | 64 | `p104` (p104) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Повелѣ́нное* | **That which was commanded mystically** | "The lightning hidden beneath the flesh of Thy essence and..." |
 | 65 | `p106` (p106) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "Thy sound, going forth like a radiant sun into all..." |
-| 66 | `p109` (p109) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лищи* | **Having seen in spirit** | "Having finished the course of thy fair feet, turning them..." |
+| 66 | `p109` (p109) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "Having finished the course of thy fair feet, turning them..." |
 | 67 | `p109` (p109) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *До́ме Е҆ѵфра́ѳовъ* | **O House of Ephratha** | "Upon Mount Tabor the glory of the Trinity was clearly..." |
 | 68 | `p109` (p109) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "With the rod of grace, from the deep of vanity..." |
 | 69 | `p110` (p110) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́меніе* | **Thou hast given a sign** | "Today Thou hast shone forth luminous as the sun of..." |
@@ -178,7 +176,7 @@
 | 110 | `f. 75v` (p154) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "At the immortal falling asleep of the Mother of God,..." |
 | 111 | `f. 75v` (p154) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "The choir of the disciples and divine apostles gathered together..." |
 | 112 | `f. 78r` (p159) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Гро́бъ тво́й сп҃се* | **While the soldiers were guarding Thy tomb** | "The all-honorable choir of the all-wise apostles gathered wondrously to..." |
-| 113 | `f. 78r` (p159) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Let us go up with the disciples** | "In thy birth-giving was conception without seed, in thy falling..." |
+| 113 | `f. 78r` (p159) | T3 | MONTH OF AUGUST — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "In thy birth-giving was conception without seed, in thy falling..." |
 | 114 | `f. 78r` (p159) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Оу҆диви́сѧ і҆ѡ́сифъ* | **Joseph was amazed** | "Cry aloud, O David! What is this feast which thou..." |
 | 115 | `f. 81v` (p166) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Ye apostles, having gathered here from the ends of the..." |
 | 116 | `f. 81v` (p166) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "At thy glorious falling asleep, the heavens rejoice, and the..." |
@@ -239,7 +237,7 @@
 | 171 | `f. 113v` (p230) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Оу҆диви́сѧ І҆ѡ́сифъ* | **Joseph was amazed** | "The apostolic choir, dispersed throughout the earth, gathered in Zion..." |
 | 172 | `f. 114v` (p232) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Премудрости* | **Guiding unto wisdom** | "Having drawn nigh unto the noetic Sun, thou didst receive..." |
 | 173 | `f. 114v` (p232) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Гробъ твой* | **While the soldiers were guarding Thy tomb** | "Having quenched the fire of torments with the dew of..." |
-| 174 | `f. 114v` (p232) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **When the stone had been sealed** | "The honorable choir of the all-wise Apostles gathered wondrously to..." |
+| 174 | `f. 114v` (p232) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **While the soldiers were guarding Thy tomb** | "The honorable choir of the all-wise Apostles gathered wondrously to..." |
 | 175 | `f. 118v` (p240) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Жены услышите* | **Give ear, ye women** | "Having been anointed by the Spirit as a luminary, O..." |
 | 176 | `f. 118v` (p240) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Доме евфраѳовъ* | **O House of Ephratha** | "Remember fervently * those who pray unto thee, * O..." |
 | 177 | `f. 118v` (p240) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "All ye earthborn choirs, * sing aloud: * for the..." |

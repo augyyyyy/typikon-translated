@@ -23,34 +23,34 @@
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 4 | `p236 (p236)` | p236 (p236), f. 124r (p252), p255 (p255) |
 | Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | 1 | `f. 147r (p296)` | f. 147r (p296) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 8 | `p70 (p70)` | p70 (p70), p77 (p77), p101 (p101), p142 (p142), p175 (p175) (+3 more) |
+| Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 7 | `p36 (p36)` | p36 (p36), p63 (p63), p73 (p73), p118 (p118), p128 (p128) (+2 more) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 7 | `p108 (p108)` | p108 (p108), p141 (p141), p156 (p156), p173 (p173), p181 (p181) (+2 more) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 6 | `p12 (p12)` | p12 (p12), p13 (p13), p40 (p40), p87 (p87), p198 (p198) (+1 more) |
-| Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 5 | `p36 (p36)` | p36 (p36), p63 (p63), p73 (p73), p274 (p274), f. 149v (p301) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 4 | `p9 (p9)` | p9 (p9), p38 (p38), p121 (p121), p277 (p277) |
-| Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 4 | `p118 (p118)` | p118 (p118), p128 (p128), p190 (p190), p221 (p221) |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 3 | `p24 (p24)` | p24 (p24), p214 (p214), p234 (p234) |
 | Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | 3 | `p40 (p40)` | p40 (p40), p41 (p41), p249 (p249) |
+| Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 2 | `p190 (p190)` | p190 (p190), p221 (p221) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 2 | `p277 (p277)` | p277 (p277), f. 145r (p292) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 1 | `p33 (p33)` | p33 (p33) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `p277 (p277)` | p277 (p277) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 1 | `f. 145r (p292)` | f. 145r (p292) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 6 | `p27 (p27)` | p27 (p27), p45 (p45), p185 (p185), f. 146v (p295), f. 148v (p299) (+1 more) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 4 | `p17 (p17)` | p17 (p17), p125 (p125), p219 (p219) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 3 | `p179 (p179)` | p179 (p179), p231 (p231), p258 (p258) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 2 | `p131 (p131)` | p131 (p131), p263 (p263) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 21 | `p11 (p11)` | p11 (p11), p13 (p13), p24 (p24), p30 (p30), p55 (p55) (+10 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 17 | `p11 (p11)` | p11 (p11), p24 (p24), p30 (p30), p60 (p60), p69 (p69) (+7 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 12 | `p3 (p3)` | p3 (p3), p13 (p13), p55 (p55), p69 (p69), p121 (p121) (+7 more) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 12 | `p19 (p19)` | p19 (p19), p21 (p21), p65 (p65), p83 (p83), p114 (p114) (+7 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 10 | `p33 (p33)` | p33 (p33), p63 (p63), p91 (p91), p135 (p135), p159 (p159) (+5 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 9 | `p17 (p17)` | p17 (p17), p58 (p58), p63 (p63), p78 (p78), p80 (p80) (+4 more) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 8 | `p3 (p3)` | p3 (p3), p121 (p121), p157 (p157), p187 (p187), p216 (p216) (+3 more) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 6 | `p91 (p91)` | p91 (p91), p94 (p94), p135 (p135), p271 (p271), f. 143r (p288) (+1 more) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 4 | `p87 (p87)` | p87 (p87), p88 (p88), f. 138v (p283) |
 | Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | 2 | `p109 (p109)` | p109 (p109), p264 (p264) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 4 | `p88 (p88)` | p88 (p88), p111 (p111) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 3 | `p44 (p44)` | p44 (p44), p246 (p246), p266 (p266) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 2 | `p219 (p219)` | p219 (p219), p272 (p272) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 2 | `p246 (p246)` | p246 (p246), p266 (p266) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 6 | `p4 (p4)` | p4 (p4), p39 (p39), p103 (p103), p112 (p112), p122 (p122) (+1 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 5 | `p4 (p4)` | p4 (p4), p103 (p103), p162 (p162), p173 (p173), p225 (p225) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 2 | `p106 (p106)` | p106 (p106), p228 (p228) |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `p44 (p44)` | p44 (p44) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 20 | `p11 (p11)` | p11 (p11), p25 (p25), p31 (p31), p54 (p54), p102 (p102) (+13 more) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 15 | `p5 (p5)` | p5 (p5), p6 (p6), p46 (p46), p48 (p48), p91 (p91) (+10 more) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 2 | `p51 (p51)` | p51 (p51), p97 (p97) |
@@ -78,7 +78,7 @@
 | 10 | `p12` (p12) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Most glorious art thou in generations of generations, O Virgin..." |
 | 11 | `p12` (p12) | T2 | MONTH OF JULY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Rejoice, O Blachernae, divine treasury of the only Mother of..." |
 | 12 | `p13` (p13) | T2 | MONTH OF JULY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Glory in heaven and gladness upon earth! For behold, the..." |
-| 13 | `p13` (p13) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Thou, O Lover of mankind, hast given Thy Mother as..." |
+| 13 | `p13` (p13) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Thou, O Lover of mankind, hast given Thy Mother as..." |
 | 14 | `p16` (p16) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "Thou alone wast the animate palace of God, and thy..." |
 | 15 | `p17` (p17) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "By the beauty of thy virginity having given birth unto..." |
 | 16 | `p17` (p17) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Incorrupt childbirth and virginity thou alone didst possess, O blessed..." |
@@ -101,14 +101,14 @@
 | 33 | `p40` (p40) | T2 | MONTH OF JULY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Let us, the choirs of fathers who are on Athos,..." |
 | 34 | `p40` (p40) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Кі́ими похва́лными* | **With what crowns of praise** | "With what praiseworthy honors shall we crown Athanasius?—him who excelled..." |
 | 35 | `p41` (p41) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Кі́ими похва́лными* | **With what crowns of praise** | "With what praiseworthy crowns of words shall we crown Athanasius?—the..." |
-| 36 | `p44` (p44) | T5 | MONTH OF JULY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Rejoice, conversing with the angelic choirs, O venerable Athanasius; for..." |
+| 36 | `p44` (p44) | T7 | MONTH OF JULY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice** | "Rejoice, conversing with the angelic choirs, O venerable Athanasius; for..." |
 | 37 | `p45` (p45) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "An all-radiant star of monastics didst thou appear, and a..." |
 | 38 | `p45` (p45) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Бж҃е́ственныѧ вѣ́ры* | **Of the divine faith** | "Held fast by divine desire of immortality, O Athanasius, and..." |
 | 39 | `p46` (p46) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having received contemplation and action, adorning thy senses, O venerable..." |
 | 40 | `p48` (p48) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having left all worldly things from thy youth, both the..." |
 | 41 | `p51` (p51) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Възбра́нной* | **To thee, the Champion Leader** | "As an eminent beholder of immaterial essences and an all-true..." |
 | 42 | `p54` (p54) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "Precious indeed in Thy sight, O Christ, was the death..." |
-| 43 | `p55` (p55) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Radiantly did thine all-festal memory shine forth like the sun,..." |
+| 43 | `p55` (p55) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Radiantly did thine all-festal memory shine forth like the sun,..." |
 | 44 | `p58` (p58) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ* | **Thou hast appeared today** | "Having striven ascetically, thou wast seen as an angel upon..." |
 | 45 | `p60` (p60) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "We know thee as a divinely-radiant luminary, O father, illumining..." |
 | 46 | `p60` (p60) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "By temperance thou didst mortify the wisdom of the flesh,..." |
@@ -117,7 +117,7 @@
 | 49 | `p63` (p63) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "By the brightness of faith and by active light, thou..." |
 | 50 | `p65` (p65) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Thou didst manfully show forth a great victory; whence, inflamed..." |
 | 51 | `p69` (p69) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "A calling came unto thee from heaven, even as unto..." |
-| 52 | `p69` (p69) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Even as Paul of old, Jesus the Truth called thee..." |
+| 52 | `p69` (p69) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Even as Paul of old, Jesus the Truth called thee..." |
 | 53 | `p70` (p70) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Е҆гда̀ ѿ дрѣ́ва* | **When from the Tree** | "When of old the undefiled Ewe-lamb and spotless Sovereign Lady..." |
 | 54 | `p70` (p70) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Страда́лческꙋю чⷭ҇тнꙋ́ю* | **Thine honored Passion** | "Seeing Thee nailed upon the Cross, O Jesus, and willingly..." |
 | 55 | `p71` (p71) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Even as Paul of old, Christ from heaven called thee..." |
@@ -161,14 +161,14 @@
 | 93 | `p114` (p114) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "As the morning star, the honorable suffering of the martyrs..." |
 | 94 | `p114` (p114) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "Hilarion, ye faithful, and glorious Proclus, who suffered firmly and..." |
 | 95 | `p115` (p115) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "The rational lamb of Christ, who venerable-like pastured the Lord's..." |
-| 96 | `p118` (p118) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Тве́рдыѧ* | **The firm and God-proclaiming preachers** | "The heaviness of the flesh thou didst thin down by..." |
+| 96 | `p118` (p118) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Тве́рдыѧ* | **Seeking the highest** | "The heaviness of the flesh thou didst thin down by..." |
 | 97 | `p121` (p121) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Desiring the angelic life, thou didst distance thyself from all..." |
 | 98 | `p121` (p121) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:* The Pre-eternal Mind, having established a second light,..." |
 | 99 | `p122` (p122) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Sticheron 1:* O God-bearing father Stephen, having brightly strengthened thy..." |
 | 100 | `p122` (p122) | T6 | MONTH OF JULY — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "When the pure Lady beheld Thee hanging upon the Cross,..." |
 | 101 | `p125` (p125) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Holding the primacy among the bodiless ministers, the pre-eternal decreed..." |
 | 102 | `p125` (p125) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "The uprightness of thy life enlightens the steps of all,..." |
-| 103 | `p128` (p128) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Тве́рдыѧ* | **The firm and God-proclaiming preachers** | "Arch-strategist of God, minister of divine glory, leader of angels,..." |
+| 103 | `p128` (p128) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Тве́рдыѧ* | **Seeking the highest** | "Arch-strategist of God, minister of divine glory, leader of angels,..." |
 | 104 | `p131` (p131) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "O arch-strategist of God, encamp beneath the shelter of Thy..." |
 | 105 | `p132` (p132) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "*Sticheron 1:* The great Paul, the sun of the universe,..." |
 | 106 | `p132` (p132) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Sticheron 1:* With mature mind, though immature in body, O..." |
@@ -243,7 +243,7 @@
 | 175 | `p242` (p242) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Thy precious blood, O honorable one, like an alabaster box..." |
 | 176 | `p243` (p243) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "A light-radiant dove wast thou shown to be, having golden..." |
 | 177 | `p245` (p245) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Же́ны оу҆слы́шите* | **Give ear, ye women** | "Like a most fair briar rose hast thou blossomed from..." |
-| 178 | `p246` (p246) | T5 | MONTH OF JULY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "As a ransom for our sake and a great price,..." |
+| 178 | `p246` (p246) | T5 | MONTH OF JULY — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "As a ransom for our sake and a great price,..." |
 | 179 | `p247` (p247) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Standing by the Cross of thy Son and God, and..." |
 | 180 | `p247` (p247) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Most holy, radiant, and richly-festal hath your memory shone forth..." |
 | 181 | `p248` (p248) | T2 | MONTH OF JULY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Having cleansed yourselves as a dwelling place for the Holy..." |
@@ -259,7 +259,7 @@
 | 191 | `p263` (p263) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "The radiant and holy and beauteous all-festal memory of the..." |
 | 192 | `p264` (p264) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Keeping the statutes of justification unharmed, and serving God the..." |
 | 193 | `p264` (p264) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ѡ҆ ди́внагѡ чудесѐ* | **O marvelous wonder** | "O radiant solemnity, and bright day, and joyful to the..." |
-| 194 | `p266` (p266) | T5 | MONTH OF JULY — *Hymnographic Propers* | *Ра́дуйсѧ* | **Rejoice, O container of ascetics** | "Rejoice, spiritual swallow, that didst announce the spring of grace..." |
+| 194 | `p266` (p266) | T5 | MONTH OF JULY — *Hymnographic Propers* | *Ра́дуйсѧ* | **Rejoice, O life-bearing Cross** | "Rejoice, spiritual swallow, that didst announce the spring of grace..." |
 | 195 | `p269` (p269) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Повелѣ́нное* | **That which was commanded mystically** | "Keeping vigil in secret prayers, and delighting in the divinely-inspired..." |
 | 196 | `p271` (p271) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Let us worthily honor in hymns with one accord Olympias,..." |
 | 197 | `p271` (p271) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "We celebrate thy dormition, O righteous Anna, for Christ God..." |
@@ -281,7 +281,7 @@
 | 213 | `f. 142v` (p287) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ* | **Thou hast appeared today** | "Today the universe celebrates thy venerable contests, O sufferer Panteleimon,..." |
 | 214 | `f. 143r` (p288) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Оу҆диви́ся їѡ́сифъ* | **Joseph was amazed** | "Let us, the faithful, radiantly praise the noble sufferer of..." |
 | 215 | `f. 143v` (p289) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Tone 4, Podoben: "Joseph marveled" (*Оу҆диви́ся їѡ́сифъ** | **Joseph was amazed** | "O martyr, thou didst listen to the words of wise..." |
-| 216 | `f. 145r` (p292) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **While the disciples looked on** | "God, foreseeing thy merciful soul, proclaimed thee Panteleimon;[^607] for gratuitously..." |
+| 216 | `f. 145r` (p292) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **Let us go up with the disciples** | "God, foreseeing thy merciful soul, proclaimed thee Panteleimon;[^607] for gratuitously..." |
 | 217 | `f. 145r` (p292) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "Greatly was the providence of the Most High that was..." |
 | 218 | `f. 145v` (p293) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "By the divine election ye were preferred to minister unto..." |
 | 219 | `f. 146v` (p295) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Бж҃е́ственныя вѣ́ры* | **Of the divine faith** | "As divine trumpets of truth, honorable vessels of piety, and..." |
@@ -291,7 +291,7 @@
 | 223 | `f. 148r` (p298) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Tone 8, Podoben: "O most marvelous wonder" (*Ѽ пресла́внагѡ чꙋдесѐ** | **O most marvelous wonder** | "What is this visible sight which is seen by mine..." |
 | 224 | `f. 148v` (p299) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Бж҃е́ственныя вѣ́ры* | **Of the divine faith** | "Having divine zeal in thy soul, O glorious one, thou..." |
 | 225 | `f. 149v` (p301) | T2 | MONTH OF JULY — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Thou hast worthily inherited the highest delights, O Callinicus; for..." |
-| 226 | `f. 150v` (p303) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Illumined with divine outpourings of light, O apostles, like winged..." |
+| 226 | `f. 150v` (p303) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Illumined with divine outpourings of light, O apostles, like winged..." |
 | 227 | `f. 151r` (p304) | T3 | MONTH OF JULY — *Hymnographic Propers* | *Бж҃е́ственныя вѣ́ры* | **Of the divine faith** | "Having become the divine coal of the Comforter, kindled with..." |
 | 228 | `f. 152r` (p306) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Ye were shown forth as vines of Christ's vineyard, bearing..." |
 | 229 | `f. 153r` (p308) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Let all human nature now joyfully dance, keeping the forefeast;..." |

@@ -24,7 +24,7 @@
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 4 | `f. 38r (p77)` | f. 38r (p77), f. 68v (p138), p237 (p237), p297 (p297) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 13 | `f. 11v (p24)` | f. 11v (p24), f. 34v (p70), f. 50r (p101), f. 64v (p130), p147 (p147) (+8 more) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 13 | `f. 14r (p29)` | f. 14r (p29), f. 24v (p50), f. 27v (p56), f. 48v (p98), f. 52r (p105) (+8 more) |
-| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 11 | `f. 7r (p15)` | f. 7r (p15), f. 22v (p46), f. 28v (p58), f. 42v (p86), p147 (p147) (+6 more) |
+| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 12 | `f. 7r (p15)` | f. 7r (p15), f. 17r (p35), f. 22v (p46), f. 28v (p58), f. 42v (p86) (+7 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 8 | `f. 9r (p19)` | f. 9r (p19), f. 18r (p37), f. 26r (p53), f. 60r (p121), p253 (p253) (+3 more) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 6 | `f. 65v (p132)` | f. 65v (p132), p231 (p231), p253 (p253), p274 (p274), p292 (p292) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 5 | `f. 34v (p70)` | f. 34v (p70), f. 53r (p107), f. 59r (p119), f. 64v (p130), p165 (p165) |
@@ -42,17 +42,17 @@
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 11 | `f. 19v (p40)` | f. 19v (p40), p172 (p172), p187 (p187), p196 (p196), p244 (p244) (+6 more) |
 | Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 10 | `f. 25v (p52)` | f. 25v (p52), f. 35v (p72), f. 59v (p120), p148 (p148), p159 (p159) (+5 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 10 | `f. 31r (p63)` | f. 31r (p63), f. 51r (p103), f. 57r (p115), p199 (p199), p219 (p219) (+5 more) |
-| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 6 | `f. 17v (p36)` | f. 17v (p36), p166 (p166), p183 (p183), p338 (p338), p340 (p340) (+1 more) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 6 | `f. 31r (p63)` | f. 31r (p63), p215 (p215), p237 (p237), p240 (p240), p297 (p297) (+1 more) |
-| Tone 4 | `POD.T4.DUKHOM_PROZRYA` | **Having seen in spirit** | 1 | `f. 17r (p35)` | f. 17r (p35) |
+| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 5 | `f. 17v (p36)` | f. 17v (p36), p166 (p166), p338 (p338), p340 (p340), p349 (p349) |
 | Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | 1 | `p293 (p293)` | p293 (p293) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 6 | `f. 29v (p60)` | f. 29v (p60), f. 68r (p137), p234 (p234), p294 (p294), p315 (p315) (+1 more) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 5 | `f. 68r (p137)` | f. 68r (p137), p234 (p234), p294 (p294), p315 (p315), p354 (p354) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 4 | `f. 68v (p138)` | f. 68v (p138), p152 (p152), p205 (p205), p355 (p355) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 14 | `f. 2r (p5)` | f. 2r (p5), f. 8v (p18), f. 12v (p26), f. 18r (p37), f. 30r (p61) (+6 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 9 | `f. 1r (p3)` | f. 1r (p3), f. 1v (p4), f. 23r (p47), f. 29v (p60), p149 (p149) (+4 more) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `p144 (p144)` | p144 (p144) |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `f. 29v (p60)` | f. 29v (p60) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 25 | `f. 2v (p6)` | f. 2v (p6), f. 4r (p9), f. 9v (p20), f. 14r (p29), f. 19v (p40) (+18 more) |
-| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 12 | `f. 12r (p25)` | f. 12r (p25), f. 18r (p37), f. 23r (p47), f. 43v (p88), f. 53v (p108) (+7 more) |
+| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 13 | `f. 12r (p25)` | f. 12r (p25), f. 18r (p37), f. 23r (p47), f. 43v (p88), f. 53v (p108) (+7 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 6 | `f. 2v (p6)` | f. 2v (p6), f. 39v (p80), f. 47v (p96), f. 62r (p125), p237 (p237) (+1 more) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 4 | `f. 15r (p31)` | f. 15r (p31), f. 21r (p43), f. 61v (p124), p334 (p334) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 3 | `f. 32v (p66)` | f. 32v (p66), p155 (p155), p312 (p312) |
@@ -93,7 +93,7 @@
 | 25 | `f. 14r` (p29) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "The valiant ascetic Joseph, Acepsimas the destroyer of deception, and..." |
 | 26 | `f. 14r` (p29) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Having spurned military service upon earth, O martyr, thou didst..." |
 | 27 | `f. 15r` (p31) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Возбра́нной* | **To thee, the Champion Leader** | "Having fled unto thy championed and speedy protection, we the..." |
-| 28 | `f. 17r` (p35) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Дꙋ́хомъ въ ст҃и́лищи* | **Having seen in spirit** | "As one bodiless didst thou endure unendurable torments, O all-praised..." |
+| 28 | `f. 17r` (p35) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Дꙋ́хомъ въ ст҃и́лищи* | **By the Spirit in the sanctuary** | "As one bodiless didst thou endure unendurable torments, O all-praised..." |
 | 29 | `f. 17r` (p35) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "When she beheld Thee nailed to the Cross, O Lord,..." |
 | 30 | `f. 17v` (p36) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "When illumined with divine light, having through purity of mind..." |
 | 31 | `f. 18r` (p37) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Having received a name answering to thy calling by divine..." |
@@ -115,7 +115,7 @@
 | 47 | `f. 28v` (p58) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "Inflamed with zeal from a warm heart, thou wast revealed..." |
 | 48 | `f. 29r` (p59) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ въ мꙋ́ченицѣхъ* | **As one valiant among martyrs** | "A divinely chosen army, a sacred host, a divine assembly,..." |
 | 49 | `f. 29v` (p60) | T6 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "Having laid aside all the irrationality of passions, and subjected..." |
-| 50 | `f. 29v` (p60) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Beholding of old her Lamb drawn unto slaughter *(Fol. 30r)*" |
+| 50 | `f. 29v` (p60) | T7 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice** | "Beholding of old her Lamb drawn unto slaughter *(Fol. 30r)*" |
 | 51 | `f. 30r` (p61) | T6 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "Beholding the most lawless people unrighteously nailing Thee upon the..." |
 | 52 | `f. 31r` (p63) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ* | **Thou hast appeared today** | "As a great luminary the Church of Christ glorifies Thee..." |
 | 53 | `f. 31r` (p63) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Оу҆диви́ся* | **Joseph was amazed** | "Having shown steadfast courage, O wise ones, you blunted the..." |
@@ -176,7 +176,7 @@
 | 108 | `f. 65r` (p131) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Thou didst well emulate thy namesake the Baptist in self-control,..." |
 | 109 | `f. 65v` (p132) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "As a golden-hued trumpet brightly proclaiming the great works of..." |
 | 110 | `f. 65v` (p132) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The golden-forged trumpet, the God-inspired instrument, the inexhaustible deep of..." |
-| 111 | `f. 68r` (p137) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Rejoice, golden-radiant and fair, God-inspired instrument of the Church; tongue..." |
+| 111 | `f. 68r` (p137) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Rejoice, golden-radiant and fair, God-inspired instrument of the Church; tongue..." |
 | 112 | `f. 68v` (p138) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ли́къ а҆́гг҃лскїй* | **The angelic choir** | "As a star of golden aspect thou didst brightly shine..." |
 | 113 | `f. 68v` (p138) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Собезначя́лное сло́во* | **The Word co-unoriginate** | "The flower-garden of sayings of the God-inspired Scriptures, who guides..." |
 | 114 | `f. 68v` (p138) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "A spiritual treasure hast thou appeared, by thy divine words,..." |
@@ -217,7 +217,7 @@
 | 149 | `p180` (p180) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Having received the power of many wonders, with fearful signs..." |
 | 150 | `p182` (p182) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Жены̀ ѹ҆слы́шите* | **Give ear, ye women** | "Thou didst shine forth with wonders, O wonderworker Gregory; thou..." |
 | 151 | `p183` (p183) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "What is this visible sight * that is seen by..." |
-| 152 | `p183` (p183) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **Being called from on high** | "Full of valiant wisdom, * thou didst endure with most..." |
+| 152 | `p183` (p183) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "Full of valiant wisdom, * thou didst endure with most..." |
 | 153 | `p184` (p184) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Kindled by fasting, * constrained by suffering, * and tormented..." |
 | 154 | `p184` (p184) | T6 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "Beholding Thee crucified, O Christ, * she who bare Thee..." |
 | 155 | `p187` (p187) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Reaching forth in faith into the expanse of struggles, O..." |
@@ -252,7 +252,7 @@
 | 184 | `p231` (p231) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Подо́бенъ то́йже* | **O House of Ephratha** | "The Three-sunned Light, * having embraced thee with fire, O..." |
 | 185 | `p231` (p231) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Today, ye faithful, let us dance with joy, * chanting..." |
 | 186 | `p232` (p232) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The Holy of Holies, the holy and immaculate one, *..." |
-| 187 | `p234` (p234) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Heaven and earth rejoice, beholding the noetic heaven coming to..." |
+| 187 | `p234` (p234) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Heaven and earth rejoice, beholding the noetic heaven coming to..." |
 | 188 | `p237` (p237) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ли́къ а҆́гг҃лскїй* | **The angelic choir** | "The fruit of the righteous Joachim and Anna is offered..." |
 | 189 | `p237` (p237) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Оу҆диви́сѧ І҆ѡ́сифъ* | **Joseph was amazed** | "Before conception, O pure one, thou wast consecrated unto God,..." |
 | 190 | `p237` (p237) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Повелѣ́нное та́йнѡ* | **That which was commanded mystically** | "Let David the hymnographer rejoice, and let Joachim dance with..." |
@@ -299,7 +299,7 @@
 | 231 | `p292` (p292) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *До́ме єѵфра́ѳовъ* | **O House of Ephratha** | "Having kindled thee as a thrice-radiant light, O Theotokos, in..." |
 | 232 | `p293` (p293) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ѽ ди́внагѡ чꙋдесе́* | **O marvelous wonder** | "Today, let us, the faithful, dance for joy, singing unto..." |
 | 233 | `p294` (p294) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Having become a branch of the vine of life, O..." |
-| 234 | `p294` (p294) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Heaven and earth rejoice, beholding the noetic heaven approaching to..." |
+| 234 | `p294` (p294) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Heaven and earth rejoice, beholding the noetic heaven approaching to..." |
 | 235 | `p296` (p296) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Тве́рдыя* | **The firm and God-proclaiming preachers** | "As a holily-vested vine of the divine vineyard wast thou..." |
 | 236 | `p297` (p297) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ли́къ а҆́гг҃льскїй* | **The angelic choir** | "The righteous fruit of Joachim and Anna is offered unto..." |
 | 237 | `p297` (p297) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Оу҆диви́сѧ їѡ́сифъ* | **Joseph was amazed** | "Before conception, O pure one, thou wast sanctified unto God,..." |
@@ -318,7 +318,7 @@
 | 250 | `p312` (p312) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As first-fruits of nature** | "As the cause of virtues and the adornment of ascetics,..." |
 | 251 | `p314` (p314) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Жены́ оу҆слы́шите* | **Give ear, ye women** | "Thou didst accomplish struggles surpassing man, O venerable father, by..." |
 | 252 | `p314` (p314) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Leaving behind the fair things of the world, nobility of..." |
-| 253 | `p315` (p315) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "When the ewe-lamb of old beheld her Lamb hastening unto..." |
+| 253 | `p315` (p315) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "When the ewe-lamb of old beheld her Lamb hastening unto..." |
 | 254 | `p316` (p316) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "What is this sight that is seen, * which is..." |
 | 255 | `p318` (p318) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "Having lived the monastic life in a manner well-pleasing unto..." |
 | 256 | `p320` (p320) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Всехва́льнїи мч҃нцы* | **O all-lauded martyrs** | "*Refrain:* Venerable father Palladius, pray unto God for us." |
@@ -345,7 +345,7 @@
 | 277 | `p345` (p345) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Through the endurance of the divine commandments thou didst cleanse..." |
 | 278 | `p348` (p348) | T2 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Же́ны ᲂу҆слы́шите* | **Give ear, ye women** | "Let us piously hymn the unconquerable multitude of the army,..." |
 | 279 | `p349` (p349) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Shaped beforehand by the Forerunner's light, when He that illumines..." |
-| 280 | `p354` (p354) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Радуйся:* | **Rejoice, O container of ascetics** | "Rejoice, rational heaven, ever declaring the glory of God! Having..." |
+| 280 | `p354` (p354) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Радуйся:* | **Rejoice, O life-bearing Cross** | "Rejoice, rational heaven, ever declaring the glory of God! Having..." |
 | 281 | `p355` (p355) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Гробъ твой:* | **While the soldiers were guarding Thy tomb** | "As a divine disciple and first-called of all the disciples..." |
 | 282 | `p355` (p355) | T3 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Божественныя вѣры:* | **Of the divine faith** | "Christ found thee first-called, an excellent initiate of mysteries, O..." |
 | 283 | `p355` (p355) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Собезначалное слово:* | **The Word co-unoriginate** | "Let us all praise the Apostle as an eyewitness of..." |

@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1761_pochaiv_minea_02_oct",
     "total_podoben_invocations": 271,
-    "distinct_model_families": 48,
+    "distinct_model_families": 50,
     "tones_represented": [
       1,
       2,
@@ -46,16 +46,18 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 8,
+        "total_invocations": 10,
         "first_locus": "p5 (p5)",
         "attested_loci": [
           "p5 (p5)",
           "p43 (p43)",
+          "p50 (p50)",
           "p127 (p127)",
           "p150 (p150)",
           "p181 (p181)",
           "p240 (p240)",
           "p248 (p248)",
+          "p266 (p266)",
           "p322 (p322)"
         ]
       },
@@ -216,7 +218,7 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 38,
+        "total_invocations": 37,
         "first_locus": "p17 (p17)",
         "attested_loci": [
           "p17 (p17)",
@@ -243,7 +245,6 @@
           "p247 (p247)",
           "p274 (p274)",
           "p283 (p283)",
-          "p292 (p292)",
           "p295 (p295)",
           "p305 (p305)",
           "p306 (p306)",
@@ -335,31 +336,18 @@
         "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
         "tone": 2,
         "prescribed_model": "While the disciples looked on",
-        "total_invocations": 3,
+        "total_invocations": 2,
         "first_locus": "p49 (p49)",
         "attested_loci": [
           "p49 (p49)",
-          "p80 (p80)",
           "p136 (p136)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 3,
-        "first_locus": "p50 (p50)",
-        "attested_loci": [
-          "p50 (p50)",
-          "p143 (p143)",
-          "p266 (p266)"
         ]
       },
       {
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 10,
+        "total_invocations": 11,
         "first_locus": "p50 (p50)",
         "attested_loci": [
           "p50 (p50)",
@@ -368,7 +356,8 @@
           "p87 (p87)",
           "p125 (p125)",
           "p163 (p163)",
-          "p233 (p233)"
+          "p233 (p233)",
+          "p292 (p292)"
         ]
       },
       {
@@ -454,14 +443,25 @@
         ]
       },
       {
-        "model_id": "POD.T3.VELIA_KRESTA_TVOEGO",
-        "tone": 3,
-        "prescribed_model": "Great is the power of Thy Cross, O Lord",
-        "total_invocations": 2,
+        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+        "tone": 2,
+        "prescribed_model": "Let us go up with the disciples",
+        "total_invocations": 3,
         "first_locus": "p80 (p80)",
         "attested_loci": [
           "p80 (p80)",
-          "p223 (p223)"
+          "p190 (p190)",
+          "p198 (p198)"
+        ]
+      },
+      {
+        "model_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
+        "tone": 3,
+        "prescribed_model": "Great is the power of Thy martyrs",
+        "total_invocations": 1,
+        "first_locus": "p80 (p80)",
+        "attested_loci": [
+          "p80 (p80)"
         ]
       },
       {
@@ -547,28 +547,25 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "tone": 5,
-        "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 5,
-        "first_locus": "p164 (p164)",
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "tone": 8,
+        "prescribed_model": "Martyrs of the Lord",
+        "total_invocations": 1,
+        "first_locus": "p143 (p143)",
         "attested_loci": [
-          "p164 (p164)",
-          "p192 (p192)",
-          "p265 (p265)",
-          "p275 (p275)",
-          "p294 (p294)"
+          "p143 (p143)"
         ]
       },
       {
-        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
-        "tone": 2,
-        "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 2,
-        "first_locus": "p190 (p190)",
+        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O life-bearing Cross",
+        "total_invocations": 3,
+        "first_locus": "p164 (p164)",
         "attested_loci": [
-          "p190 (p190)",
-          "p198 (p198)"
+          "p164 (p164)",
+          "p265 (p265)",
+          "p294 (p294)"
         ]
       },
       {
@@ -580,6 +577,17 @@
         "attested_loci": [
           "p191 (p191)",
           "p307 (p307)"
+        ]
+      },
+      {
+        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O container of ascetics",
+        "total_invocations": 2,
+        "first_locus": "p192 (p192)",
+        "attested_loci": [
+          "p192 (p192)",
+          "p275 (p275)"
         ]
       },
       {
@@ -635,6 +643,16 @@
         "attested_loci": [
           "p214 (p214)",
           "p274 (p274)"
+        ]
+      },
+      {
+        "model_id": "POD.T3.VELIA_KRESTA_TVOEGO",
+        "tone": 3,
+        "prescribed_model": "Great is the power of Thy Cross, O Lord",
+        "total_invocations": 1,
+        "first_locus": "p223 (p223)",
+        "attested_loci": [
+          "p223 (p223)"
         ]
       },
       {
@@ -1153,7 +1171,7 @@
     },
     {
       "index": 33,
-      "tone": 8,
+      "tone": 1,
       "locus": "p50",
       "leaf": "p50",
       "office": "MONTH OF OCTOBER",
@@ -1161,8 +1179,8 @@
       "verbatim_1630_slavonic": "Прехва́льнїи му́ченицы",
       "verbatim_slavonic_witness": "Прехва́льнїи му́ченицы",
       "normalized_rubric": "*Now and ever, Theotokion or Stavrotheotokion, Tone 8, Podoben: \"O all-lauded martyrs\" (Прехва́льнїи му́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "The undefiled Heifer, seeing the Young Bull of His own..."
     },
     {
@@ -1693,8 +1711,8 @@
       "verbatim_1630_slavonic": "Оу҆ченикѡ́мъ",
       "verbatim_slavonic_witness": "Оу҆ченикѡ́мъ",
       "normalized_rubric": "*Exapostilarion. Podoben: \"Let us assemble with the disciples\" (Оу҆ченикѡ́мъ):*",
-      "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "Let us praise the light-radiant pair of passion-bearers, Sergius and..."
     },
     {
@@ -1707,8 +1725,8 @@
       "verbatim_1630_slavonic": "Ве́лїя мꙋ́ченникъ",
       "verbatim_slavonic_witness": "Ве́лїя мꙋ́ченникъ",
       "normalized_rubric": "*Now and ever, Theotokion or Stavrotheotokion. Tone 3, Podoben: \"Great is the power of Thy martyrs\" (Ве́лїя мꙋ́ченникъ):*",
-      "prescribed_model": "Great is the power of Thy Cross, O Lord",
-      "model_id": "POD.T3.VELIA_KRESTA_TVOEGO",
+      "prescribed_model": "Great is the power of Thy martyrs",
+      "model_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
       "governed_hymn_opening": "A sword pierced thy heart, O most pure one, when..."
     },
     {
@@ -2589,8 +2607,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Both now, Theotokion; or Stavrotheotokion, Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "The Ewe-lamb, once beholding her Lamb hastening unto the slaughter,..."
     },
     {
@@ -3807,8 +3825,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera of the Forefeast, Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*[^1053]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Thou bearest the form of Adam, being all-perfect in the..."
     },
     {
@@ -3827,7 +3845,7 @@
     },
     {
       "index": 224,
-      "tone": 8,
+      "tone": 1,
       "locus": "p266",
       "leaf": "p266",
       "office": "MONTH OF OCTOBER",
@@ -3835,8 +3853,8 @@
       "verbatim_1630_slavonic": "Всхва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всхва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*At the Aposticha, Stichera of the Forefeast, Tone 4, Podoben: \"All-Praised Martyrs\" (Всхва́льнїи мꙋ́ченицы):*[^1056]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Bringing gifts unto Thee, O Son, the eastern kings came,..."
     },
     {
@@ -4045,8 +4063,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*If the superior decide to chant the Polyeleos, then we chant: \"Blessed Is the Man\", the first antiphon. At \"Lord, I Have Cried\", Stichera to 8. Tone 4, Podoben: \"Thou Hast Given a Sign\" (Да́лъ є҆сѝ зна́менїе):*[^1148]",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Rome offers thee as a garden with fragrant flowers, O..."
     },
     {
@@ -4059,8 +4077,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйся",
       "verbatim_slavonic_witness": "Ра́дꙋйся",
       "normalized_rubric": "*At the Litiya, Stichera, Tone 5, Podoben: \"Rejoice, [O Life-Bearing Cross]\" (Ра́дꙋйся):*[^1153]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Rejoice, O ewe-lamb of the Lord, having successfully likened thyself..."
     },
     {

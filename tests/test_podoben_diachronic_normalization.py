@@ -298,15 +298,57 @@ def test_primitives_review_digest_zero_pod_same_and_cross_tone_backref() -> None
 
     norm = HymnographicNormalizer()
 
-    # 1. Inline hymn prose following ':*' containing 'Rejoice' must neither be deleted nor hijacked by POD.T7.RADUISYA
+    # 1. Inline hymn prose following ':*' or '.*' containing 'Rejoice' and footnotes must preserve prose & all [^N] markers
     inline_line = (
-        '*Tone 8, Podoben: "Having secretly received the command" (Повеленное тайно):* '
-        "Having received the secret command into his mind, I cry unto thee: Rejoice, unwedded Bride!"
+        '*Tone 8, Podoben: "Having secretly received the command" (Повеленное тайно):*[^10] '
+        "Having received the secret command into his mind, I cry unto thee: Rejoice, unwedded Bride![^11]"
     )
     norm_inline, ev_inline = norm.normalize_podoben_line(inline_line, [], current_tone=8, c_idx=30, leaf_num=293)
     assert ev_inline is not None
     assert ev_inline["primitive_id"] == "POD.T8.POVELENNOE_TAINSTVENNO"
-    assert "Rejoice, unwedded Bride!" in norm_inline
+    assert "Rejoice, unwedded Bride![^11]" in norm_inline
+    assert "[^10]" in norm_inline
+
+    dot_close_line = (
+        '*Tone 4, Podoben: "Thou hast given a sign" (Да́лъ є҆сѝ зна́менїе).* '
+        "Zealous for the Passions of Christ, the Lover of mankind![^12]"
+    )
+    norm_dot, ev_dot = norm.normalize_podoben_line(dot_close_line, [], current_tone=4, c_idx=49, leaf_num=488)
+    assert ev_dot is not None
+    assert ev_dot["primitive_id"] == "POD.T4.DALS_ESI_ZNAMENIE"
+    assert "Zealous for the Passions of Christ, the Lover of mankind![^12]" in norm_dot
+
+    # 1b. Tone 5 abbreviated Slavonic '(Ра́дꙋйсѧ)' with multi-word English must not be hijacked by cross-tone POD.T7.RADUISYA
+    _, ev_t5_rad = norm.normalize_podoben_line(
+        '*Tone 5, Podoben: "Rejoice, O container of ascetics" (Ра́дꙋйсѧ):*',
+        [],
+        current_tone=5,
+        c_idx=60,
+        leaf_num=594,
+    )
+    assert ev_t5_rad is not None
+    assert ev_t5_rad["primitive_id"] == "POD.T5.RADUISYA_POSTNIKOV"
+
+    # 1c. Precomposed Cyrillic grave vowels (ѐ/ѝ) and leading 'По г҃. стїхолосїи:' prefixes resolve cleanly in grid matcher
+    pod_catalog, _ = load_primitives_data()
+    assert match_podoben_model(
+        '*Tone 4, Podoben: "Thou hast given a sign" (Да́лъ є҆сѝ зна́менїе):*',
+        "Да́лъ є҆сѝ зна́менїе",
+        4,
+        pod_catalog,
+    )[0] == "POD.T4.DALS_ESI_ZNAMENIE"
+    assert match_podoben_model(
+        '*Tone 6, Podoben: "Having laid up all hope" (Всѐ оу҆пова́нїе):*',
+        "Всѐ оу҆пова́нїе",
+        6,
+        pod_catalog,
+    )[0] == "POD.T6.VSE_OTLOZHSHE"
+    assert match_podoben_model(
+        '*Podoben: "Being the wellspring of loving-kindness" (г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи):*',
+        "г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи",
+        2,
+        pod_catalog,
+    )[0] == "POD.T2.MILOSERDIA_SUSHCHI"
 
     # 2. Cross-tone borrowed model under governing Tone 8 updates Tone 8 stateful antecedent for subsequent 'the same'
     _, ev_borrowed = norm.normalize_podoben_line(
@@ -346,7 +388,8 @@ def test_primitives_review_digest_zero_pod_same_and_cross_tone_backref() -> None
     assert "`POD.T2.EGDA_OT_DREVA`" in digest_md
     assert "(2x)" in digest_md
 
-    # 4. Live companion _primitives_review.md files across all Octoechoi contain 0 non-canonical pseudo-IDs
+    # 4. Live companion _primitives_review.md files across all Octoechoi contain 0 pseudo-IDs and 100% table-sum parity
+    import re
     project_root = Path(__file__).resolve().parent.parent
     review_files = sorted((project_root / "Liturgical Monuments").rglob("*_primitives_review.md"))
     assert len(review_files) >= 6
@@ -356,6 +399,11 @@ def test_primitives_review_digest_zero_pod_same_and_cross_tone_backref() -> None
         assert ".SAME" not in txt, f"Stale .SAME in {rf.name}"
         assert ".EXT_" not in txt, f"Stale .EXT_ in {rf.name}"
         assert "POD.EXAP." not in txt, f"Stale POD.EXAP. in {rf.name}"
+        m_inv = re.search(r"invoked\s+`(\d+)`\s+times", txt)
+        assert m_inv is not None, f"Missing invocation header in {rf.name}"
+        sec2 = txt.split("## 2. Model Hymns")[1].split("## 3.")[0]
+        row_sum = sum(int(x) for x in re.findall(r"\((\d+)x\)\s*\|", sec2))
+        assert row_sum == int(m_inv.group(1)), f"Table sum {row_sum} != header {m_inv.group(1)} in {rf.name}"
 
 
 

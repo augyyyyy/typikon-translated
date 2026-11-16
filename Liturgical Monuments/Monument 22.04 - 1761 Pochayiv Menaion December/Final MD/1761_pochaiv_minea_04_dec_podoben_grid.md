@@ -25,42 +25,42 @@
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 14 | `f. 13v (p28)` | f. 13v (p28), f. 38v (p78), p107 (p107), p118 (p118), p225 (p225) (+7 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 6 | `f. 8r (p17)` | f. 8r (p17), f. 22r (p45), p121 (p121), p147 (p147), p209 (p209) (+1 more) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 5 | `f. 12r (p25)` | f. 12r (p25), f. 31v (p64), p118 (p118), p263 (p263), p418 (p418) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 4 | `p157 (p157)` | p157 (p157), p262 (p262), p344 (p344), p413 (p413) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 5 | `p157 (p157)` | p157 (p157), p197 (p197), p262 (p262), p278 (p278), p344 (p344) |
+| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 4 | `p139 (p139)` | p139 (p139), p220 (p220), p249 (p249), p360 (p360) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 3 | `p124 (p124)` | p124 (p124), p232 (p232), p246 (p246) |
-| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 3 | `p139 (p139)` | p139 (p139), p220 (p220), p249 (p249) |
 | Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 3 | `p145 (p145)` | p145 (p145), p154 (p154), p367 (p367) |
 | Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | 2 | `f. 22v (p46)` | f. 22v (p46), f. 38v (p78) |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 2 | `f. 45r (p91)` | f. 45r (p91), p105 (p105) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 2 | `f. 49r (p99)` | f. 49r (p99), p126 (p126) |
 | Tone 2 | `POD.T2.V_VYSHNIKH_ZHIVYI` | **Living in the highest** | 1 | `f. 5r (p11)` | f. 5r (p11) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 1 | `p134 (p134)` | p134 (p134) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 1 | `p197 (p197)` | p197 (p197) |
 | Tone 2 | `POD.T2.BLAGOOBRAZNYI_IOSIF` | **The noble Joseph** | 1 | `p227 (p227)` | p227 (p227) |
-| Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 20 | `f. 29v (p60)` | f. 29v (p60), f. 37v (p76), p165 (p165), p213 (p213), p217 (p217) (+14 more) |
-| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 6 | `f. 10r (p21)` | f. 10r (p21), p214 (p214), p227 (p227), p229 (p229), p318 (p318) (+1 more) |
+| Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 19 | `f. 29v (p60)` | f. 29v (p60), f. 37v (p76), p165 (p165), p213 (p213), p217 (p217) (+13 more) |
+| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 7 | `f. 10r (p21)` | f. 10r (p21), p214 (p214), p227 (p227), p229 (p229), p318 (p318) (+2 more) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 4 | `f. 34v (p70)` | f. 34v (p70), p160 (p160), p255 (p255), p352 (p352) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 1 | `f. 1r (p3)` | f. 1r (p3) |
 | Tone 3 | `POD.T3.PREDUGOTOVISYA` | **Make ready beforehand** | 1 | `p220 (p220)` | p220 (p220) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 1 | `p234 (p234)` | p234 (p234) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 20 | `f. 3r (p7)` | f. 3r (p7), f. 21v (p44), p127 (p127), p128 (p128), p141 (p141) (+14 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 16 | `f. 3r (p7)` | f. 3r (p7), f. 21v (p44), p127 (p127), p128 (p128), p142 (p142) (+11 more) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 10 | `f. 4r (p9)` | f. 4r (p9), f. 9v (p20), f. 11r (p23), f. 42v (p86), f. 48r (p97) (+5 more) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 10 | `f. 41r (p83)` | f. 41r (p83), f. 42v (p86), p143 (p143), p186 (p186), p318 (p318) (+4 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 9 | `f. 25v (p52)` | f. 25v (p52), f. 41r (p83), p131 (p131), p211 (p211), p229 (p229) (+4 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 8 | `f. 2v (p6)` | f. 2v (p6), f. 7v (p16), f. 16r (p33), f. 25r (p51), f. 43v (p88) (+3 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 7 | `p127 (p127)` | p127 (p127), p141 (p141), p147 (p147), p163 (p163), p173 (p173) (+2 more) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 5 | `f. 5v (p12)` | f. 5v (p12), f. 39r (p79), p199 (p199), p281 (p281), p387 (p387) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 3 | `p163 (p163)` | p163 (p163), p200 (p200), p224 (p224) |
-| Tone 4 | `POD.T4.DUKHOM_PROZRYA` | **Having seen in spirit** | 1 | `p360 (p360)` | p360 (p360) |
 | Tone 4 | `POD.T4.KREST_KHRANITEL` | **The Cross is the preserver** | 1 | `p384 (p384)` | p384 (p384) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 10 | `f. 15v (p32)` | f. 15v (p32), f. 24v (p50), f. 40v (p82), p120 (p120), p130 (p130) (+5 more) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 6 | `f. 2r (p5)` | f. 2r (p5), f. 25v (p52), p227 (p227), p374 (p374), p390 (p390) (+1 more) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 6 | `f. 15v (p32)` | f. 15v (p32), f. 24v (p50), f. 40v (p82), p224 (p224), p265 (p265) (+1 more) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 1 | `f. 14r (p29)` | f. 14r (p29) |
 | Tone 5 | `POD.T5.VOSTRUBIM_TRUBOYU` | **Let us sound the trumpet of song** | 1 | `f. 32r (p65)` | f. 32r (p65) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 1 | `p198 (p198)` | p198 (p198) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 10 | `p235 (p235)` | p235 (p235), p249 (p249), p263 (p263), p270 (p270), p278 (p278) (+4 more) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 6 | `f. 8v (p18)` | f. 8v (p18), f. 22r (p45), p209 (p209), p252 (p252), p373 (p373) (+1 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 2 | `p181 (p181)` | p181 (p181), p182 (p182) |
 | Tone 6 | `POD.T6.MILOSERDIYA_DVERI` | **The doors of compassion** | 1 | `f. 7r (p15)` | f. 7r (p15) |
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `p136 (p136)` | p136 (p136) |
 | Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 1 | `p242 (p242)` | p242 (p242) |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 3 | `p120 (p120)` | p120 (p120), p130 (p130), p182 (p182) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 22 | `f. 16r (p33)` | f. 16r (p33), f. 17v (p36), f. 25r (p51), f. 27r (p55), f. 33v (p68) (+14 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 4 | `f. 8v (p18)` | f. 8v (p18), f. 13r (p27), p265 (p265), p332 (p332) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 2 | `f. 19r (p39)` | f. 19r (p39), p150 (p150) |
@@ -97,7 +97,7 @@
 | 18 | `f. 13v` (p28) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченницы* | **O all-lauded martyrs** | "Thou wast a beholder of the spiritual hosts with thy..." |
 | 19 | `f. 13v` (p28) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Thou wast revealed from thy mother's swaddling bands, O our..." |
 | 20 | `f. 14r` (p29) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Прпⷣбне ѻ҆́ч҃е* | **O venerable father** | "O God-wise Sabbas, peer of the angels, fellow-dweller with the..." |
-| 21 | `f. 15v` (p32) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Rejoice, O fragrant vessel of ascetic struggles in truth! For..." |
+| 21 | `f. 15v` (p32) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Rejoice, O fragrant vessel of ascetic struggles in truth! For..." |
 | 22 | `f. 16r` (p33) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ли́къ а҆́ггл҃скїй* | **The angelic choir** | "Having piously finished thy life upon earth, thou didst show..." |
 | 23 | `f. 16r` (p33) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "Having shone forth like the sun, O venerable one, thou..." |
 | 24 | `f. 16r` (p33) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "From the womb thou wast consecrated in truth, O most..." |
@@ -108,7 +108,7 @@
 | 29 | `f. 22r` (p45) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Трїдне́венъ воскре́слъ є҆сѝ* | **Having risen on the third day** | "O blessed Nicholas, have compassion on me who fall down..." |
 | 30 | `f. 22r` (p45) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Having lived in Myra in the flesh, thou wast revealed..." |
 | 31 | `f. 22v` (p46) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Кі́ими похва́льными* | **With what crowns of praise** | "With what crowns of praise shall we crown the hierarch?..." |
-| 32 | `f. 24v` (p50) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Rejoice, O sacred head, pure home of virtues, rule of..." |
+| 32 | `f. 24v` (p50) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Rejoice, O sacred head, pure home of virtues, rule of..." |
 | 33 | `f. 25r` (p51) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Dwelling in Myra visibly in the flesh, O Hierarch, thou..." |
 | 34 | `f. 25r` (p51) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ* | **Thou hast appeared today** | "Thou intercedest for the faithful, protecting and preserving them, O..." |
 | 35 | `f. 25r` (p51) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having received a fountain of wonders from the Lord, O..." |
@@ -128,7 +128,7 @@
 | 49 | `f. 38v` (p78) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Кї́ими похва́льными* | **With what crowns of praise** | "*Sticheron:*" |
 | 50 | `f. 38v` (p78) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "*Sticheron:*" |
 | 51 | `f. 39r` (p79) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Свы́ше зва́нъ* | **Being called from on high** | "*Sticheron:*" |
-| 52 | `f. 40v` (p82) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дуйся* | **Rejoice, O container of ascetics** | "*Sticheron:*" |
+| 52 | `f. 40v` (p82) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дуйся* | **Rejoice, O life-bearing Cross** | "*Sticheron:*" |
 | 53 | `f. 41r` (p83) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ли́къ а́ггельскїй* | **The angelic choir** | "A new heaven is fashioned in Anna's womb by command..." |
 | 54 | `f. 41r` (p83) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Удиви́ся Ио́сифъ* | **Joseph was amazed** | "The beginning of blessing, a sprouting from barrenness hast Thou..." |
 | 55 | `f. 41r` (p83) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ли́къ а́ггельскїй* | **The angelic choir** | "The prophetic choir of old preached the undefiled, pure, and..." |
@@ -154,7 +154,7 @@
 | 75 | `p109` (p109) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Abraham, Isaac, and Jacob let us all praise in hymnody:..." |
 | 76 | `p118` (p118) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Же́ны оу҆слы́шите* | **Give ear, ye women** | "Let us praise Adam, Abel, Seth, and Enos, Enoch, and..." |
 | 77 | `p118` (p118) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "*Stichera of the Forefathers:*" |
-| 78 | `p120` (p120) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "*Stichera:*" |
+| 78 | `p120` (p120) | T7 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice** | "*Stichera:*" |
 | 79 | `p121` (p121) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **O all-lauded martyrs** | "Beholding Thy unjust slaughter, O Christ, * the Virgin weeping..." |
 | 80 | `p121` (p121) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Beholding Thee nailed unto the tree of the Cross, O..." |
 | 81 | `p123` (p123) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Being entrusted to champion the Church of Christ from the..." |
@@ -162,20 +162,20 @@
 | 83 | `p124` (p124) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Wounded with the love of Christ, O most sacred one,..." |
 | 84 | `p126` (p126) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "From the irrational pastures the Spirit led thee unto the..." |
 | 85 | `p127` (p127) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Beholding Christ put to death, * the all-pure Mistress, *..." |
-| 86 | `p127` (p127) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "*Stichera:*" |
+| 86 | `p127` (p127) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Stichera:*" |
 | 87 | `p128` (p128) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "As having nobly soldiered for the King of hosts, *..." |
-| 88 | `p130` (p130) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "*Stichera:*" |
+| 88 | `p130` (p130) | T7 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice** | "*Stichera:*" |
 | 89 | `p131` (p131) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having clothed thyself in the breastplate of the courage of..." |
 | 90 | `p131` (p131) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Strengthened by faith in the Trinity, armed with the sling..." |
 | 91 | `p134` (p134) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Въ моли́твахъ* | **In prayers** | "Thou didst appear as a light-bearing luminary unto those sitting..." |
 | 92 | `p134` (p134) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Neither sword, nor wild beasts, nor fire, nor anything else..." |
 | 93 | `p136` (p136) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Е҆́же ѡ҆ на́съ* | **Fulfilling the dispensation for our sake** | "Thou didst shine forth before the most lawless with divine..." |
 | 94 | `p139` (p139) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "Thou didst accomplish the marvelous course of martyrdom, O blessed..." |
-| 95 | `p141` (p141) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Marvelous Thyrsus, God-wise Callinicus, and glorious Leucius, confessing the uncreated..." |
+| 95 | `p141` (p141) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Marvelous Thyrsus, God-wise Callinicus, and glorious Leucius, confessing the uncreated..." |
 | 96 | `p142` (p142) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Beholding Christ, the Lover of mankind, crucified, O all-pure one,..." |
 | 97 | `p143` (p143) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Оу҆диви́ся і҆ѡ́сифъ* | **Joseph was amazed** | "Protected by the shield of piety well covered,[^143] and having..." |
 | 98 | `p145` (p145) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Тве́рдыя* | **The firm and God-proclaiming preachers** | "Champions of the pious faith, having spat upon the wicked..." |
-| 99 | `p147` (p147) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Thou wast a most sacred vessel of the divine Spirit,..." |
+| 99 | `p147` (p147) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Thou wast a most sacred vessel of the divine Spirit,..." |
 | 100 | `p147` (p147) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "O Paul, beauty of monastics, fair blossom of the wilderness,..." |
 | 101 | `p150` (p150) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Въ збра́нной* | **To thee, the Champion Leader** | "From youth, O wise Paul, having manfully desired the things..." |
 | 102 | `p150` (p150) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Гро́бъ тво́й сп҃се* | **While the soldiers were guarding Thy tomb** | "Having acquired a mind free from passions, thou wast a..." |
@@ -189,17 +189,17 @@
 | 110 | `p165` (p165) | T3 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дв҃а дне́сь* | **Today the Virgin** | "Thy pure heart, enlightened by the Spirit, became the receptacle..." |
 | 111 | `p166` (p166) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Prophetically, with the reed of faith, the youths depicted the..." |
 | 112 | `p166` (p166) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Enriched with the grace of prophecy, thou didst sacredly describe..." |
-| 113 | `p173` (p173) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Данїи́лъ мꙋ́жъ жела́нїй* | **As one valiant among martyrs** | "*And where a vigil does not take place, at Compline..." |
+| 113 | `p173` (p173) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Данїи́лъ мꙋ́жъ жела́нїй* | **Thou hast given a sign** | "*And where a vigil does not take place, at Compline..." |
 | 114 | `p174` (p174) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченницы* | **O all-lauded martyrs** | "With the dyed stainings of thy precious blood, O martyr,..." |
 | 115 | `p176` (p176) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Вознесы́йсѧ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "In the dye of thy blood thou didst steep the..." |
 | 116 | `p181` (p181) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Пра́ѻ҆тєцъ собо́ръ* | **Having laid aside all earthly hope** | "*(On the 18th day)*" |
-| 117 | `p182` (p182) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Зако́нныхъ ꙋ҆че́нїй согла́сїе* | **Rejoice, O container of ascetics** | "*Sunday before the Nativity of Christ, of the Holy Fathers:*" |
+| 117 | `p182` (p182) | T7 | MONTH OF DECEMBER — *Hymnographic Propers* | *Зако́нныхъ ꙋ҆че́нїй согла́сїе* | **Rejoice** | "*Sunday before the Nativity of Christ, of the Holy Fathers:*" |
 | 118 | `p182` (p182) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "The unwaning Sun goes forth to shine from the virginal..." |
 | 119 | `p186` (p186) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "Concerning the Fathers, O God, Thou didst mysteriously proclaim beforehand..." |
 | 120 | `p187` (p187) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Let us the faithful celebrate the feast of the divine..." |
 | 121 | `p187` (p187) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Let us all praise in hymns Abraham, Isaac, and Jacob,..." |
 | 122 | `p194` (p194) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ли́къ а҆́гглскїй* | **The angelic choir** | "Be glad, O Bethlehem! Ephrathah, prepare thyself! For behold, the..." |
-| 123 | `p197` (p197) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Оу҆чени́кѡмъ* | **While the disciples looked on** | "The chosen of the patriarchs and the fathers before the..." |
+| 123 | `p197` (p197) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Оу҆чени́кѡмъ* | **Let us go up with the disciples** | "The chosen of the patriarchs and the fathers before the..." |
 | 124 | `p198` (p198) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | "Lift up thy voice truly, O Zion, divine city, and..." |
 | 125 | `p199` (p199) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "A great voice is fulfilled: for behold, the Virgin carries..." |
 | 126 | `p200` (p200) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Thou didst desire the good calling appointed for martyrs, O..." |
@@ -216,7 +216,7 @@
 | 137 | `p217` (p217) | T3 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дѣ́ва дне́сь* | **Today the Virgin** | "The light-bearing day of thy radiant contests pre-proclaims unto all..." |
 | 138 | `p220` (p220) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "The pre-unoriginate Word, the Wisdom of God, having shared with..." |
 | 139 | `p220` (p220) | T3 | MONTH OF DECEMBER — *Hymnographic Propers* | *Предꙋгото́висѧ* | **Make ready beforehand** | "Adorn thyself, O Bethlehem, the new dwelling, the manger and..." |
-| 140 | `p224` (p224) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "*Concerning the Forefeast of the Nativity of Christ, it is..." |
+| 140 | `p224` (p224) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "*Concerning the Forefeast of the Nativity of Christ, it is..." |
 | 141 | `p224` (p224) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "This is our God, and none other shall be accounted..." |
 | 142 | `p224` (p224) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Having dyed for thyself the garment of salvation in the..." |
 | 143 | `p225` (p225) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "The prophecies of all the prophets are fulfilled: for Christ..." |
@@ -257,13 +257,13 @@
 | 178 | `p263` (p263) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Же́ны оу҆слы́шите* | **Give ear, ye women** | "The mystery hidden and untold unto the angels is about..." |
 | 179 | `p263` (p263) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *А҆́ггелскїя предиди́те* | **The Angelic Powers** | "Foreordained by the Father before the ages, and foreannounced by..." |
 | 180 | `p263` (p263) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Pour forth fragrance, O Zion, * the holy manger; *..." |
-| 181 | `p265` (p265) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O container of ascetics** | "Thou bearest Adam's form, being all-perfect in the image of..." |
+| 181 | `p265` (p265) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O life-bearing Cross** | "Thou bearest Adam's form, being all-perfect in the image of..." |
 | 182 | `p265` (p265) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "Having forsaken the beauty of the world, * by grace..." |
 | 183 | `p266` (p266) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "Bringing gifts unto Thee, O Son, * the eastern kings..." |
 | 184 | `p270` (p270) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *А҆́ггелскїя си́лы* | **The Angelic Powers** | "The prophetic utterances are now fulfilled: for our God is..." |
 | 185 | `p272` (p272) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости:* | **Guiding unto wisdom** | "*Having practiced self-control in the labors of ascetical struggle, thou..." |
 | 186 | `p275` (p275) | T3 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дв҃а дне́сь:* | **Today the Virgin** | "*Today the Virgin comes to give birth ineffably in a..." |
-| 187 | `p278` (p278) | T3 | MONTH OF DECEMBER — *Hymnographic Propers* | *Со оу҆чн҃ки:* | **Today the Virgin** | "*He Who dwells in unapproachable light, and upholds all things,..." |
+| 187 | `p278` (p278) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Со оу҆чн҃ки:* | **Let us go up with the disciples** | "*He Who dwells in unapproachable light, and upholds all things,..." |
 | 188 | `p278` (p278) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *А҆́гг҃льскїя предиди́те:* | **The Angelic Powers** | "*A star has shone forth from Jacob in the cave;[^348]..." |
 | 189 | `p279` (p279) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **The Angelic Powers** | "*Build, O Bethlehem, prepare the things of the Nativity; come,..." |
 | 190 | `p279` (p279) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Подо́бенъ то́йже* | **The Angelic Powers** | "*O blessed womb of the Maiden of God, which was..." |
@@ -294,9 +294,9 @@
 | 215 | `p352` (p352) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Гро́бъ тво́й сп҃се* | **While the soldiers were guarding Thy tomb** | "*Apostle of Christ, first among deacons, wise protomartyr, crown of..." |
 | 216 | `p352` (p352) | T3 | MONTH OF DECEMBER — *Hymnographic Propers* | *Бж҃е́ственныѧ вѣ́ры* | **Of the divine faith** | "*Thou wast a mouth of boldness, having high-mindedly put to..." |
 | 217 | `p356` (p356) | T3 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дв҃а дне́сь* | **Today the Virgin** | "*Yesterday the Master came to us in the flesh, and..." |
-| 218 | `p360` (p360) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃и́лищи* | **Having seen in spirit** | "*Thou didst behold the Word without beginning standing at the..." |
+| 218 | `p360` (p360) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "*Thou didst behold the Word without beginning standing at the..." |
 | 219 | `p361` (p361) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *А҆́ггельскїѧ си̑лы* | **The Angelic Powers** | "*All creation keeps the feast of the Nativity with joy,..." |
-| 220 | `p363` (p363) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дуйсѧ* | **Rejoice, O container of ascetics** | "*Thou bearest Adam's form, being all-perfect in the form of..." |
+| 220 | `p363` (p363) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дуйсѧ* | **Rejoice, O life-bearing Cross** | "*Thou bearest Adam's form, being all-perfect in the form of..." |
 | 221 | `p363` (p363) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*By divine power and firmly strengthened, and by the commands..." |
 | 222 | `p364` (p364) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "*Purely and in a manner becoming God, having assumed the..." |
 | 223 | `p365` (p365) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ка́мени запеча́тану* | **When the stone had been sealed** | "*Sitting on the fiery throne in the highest with the..." |
@@ -332,7 +332,7 @@
 | 253 | `p411` (p411) | T5 | CONCLUDING APPENDICES AND COLOPHON — *Hymnographic Propers* | *Собезначя́лное* | **The Word co-unoriginate** | "Assembling in faith at the memory of the saints, we..." |
 | 254 | `p411` (p411) | T4 | CONCLUDING APPENDICES AND COLOPHON — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Having loved Christ Thy Bridegroom, and having brightly prepared Thy..." |
 | 255 | `p411` (p411) | T4 | CONCLUDING APPENDICES AND COLOPHON — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having forsaken paternal wealth, and having loved Christ divinely, thou..." |
-| 256 | `p413` (p413) | T2 | CONCLUDING APPENDICES AND COLOPHON — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Let us go up with the disciples** | "In thy suffering thou didst astonish all, in that thou..." |
+| 256 | `p413` (p413) | T3 | CONCLUDING APPENDICES AND COLOPHON — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "In thy suffering thou didst astonish all, in that thou..." |
 | 257 | `p415` (p415) | T4 | CONCLUDING APPENDICES AND COLOPHON — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Having followed God piously hymned in Trinity, O passion-bearer, thou..." |
 | 258 | `p418` (p418) | T2 | CONCLUDING APPENDICES AND COLOPHON — *Hymnographic Propers* | *Жены́ ꙋ҆слы́шите* | **Give ear, ye women** | "As a most beautiful rose didst thou spring forth from..." |
 

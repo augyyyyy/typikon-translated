@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_01_sep`
 - **Total Physical Podoben Invocations**: `254`
-- **Distinct Model Families Prescribed**: `49` across Tones 1–8
+- **Distinct Model Families Prescribed**: `47` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -17,22 +17,22 @@
 
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
-| Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 14 | `p3 (p3)` | p3 (p3), p64 (p64), p69 (p69), p71 (p71), p84 (p84) (+9 more) |
+| Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 15 | `p3 (p3)` | p3 (p3), p64 (p64), p69 (p69), p71 (p71), p84 (p84) (+9 more) |
 | Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 6 | `p33 (p33)` | p33 (p33), p70 (p70), p210 (p210), p306 (p306), p314 (p314) (+1 more) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 6 | `p36 (p36)` | p36 (p36), p66 (p66), p108 (p108), p231 (p231), f. 147v (p296) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 4 | `p13 (p13)` | p13 (p13), p231 (p231), p252 (p252), p284 (p284) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 3 | `p73 (p73)` | p73 (p73), p132 (p132), p172 (p172) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 12 | `p81 (p81)` | p81 (p81), p84 (p84), p129 (p129), p131 (p131), p166 (p166) (+7 more) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 9 | `p114 (p114)` | p114 (p114), p134 (p134), p192 (p192), p241 (p241), p267 (p267) (+3 more) |
+| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 7 | `p142 (p142)` | p142 (p142), p161 (p161), p270 (p270), p290 (p290), p313 (p313) (+2 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 6 | `p26 (p26)` | p26 (p26), p54 (p54), p105 (p105), p306 (p306), p308 (p308) (+1 more) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 6 | `p81 (p81)` | p81 (p81), p178 (p178), p195 (p195), p330 (p330), p338 (p338) (+1 more) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 5 | `p22 (p22)` | p22 (p22), p32 (p32), p41 (p41), p178 (p178), p364 (p364) |
-| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 5 | `p161 (p161)` | p161 (p161), p270 (p270), p313 (p313), p330 (p330), p357 (p357) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 5 | `p22 (p22)` | p22 (p22), p32 (p32), p41 (p41), f. 148r (p297), p364 (p364) |
 | Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 3 | `p75 (p75)` | p75 (p75), p157 (p157), p362 (p362) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 2 | `p52 (p52)` | p52 (p52), p290 (p290) |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 2 | `p58 (p58)` | p58 (p58), p129 (p129) |
 | Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 2 | `p187 (p187)` | p187 (p187), p228 (p228) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `f. 148r (p297)` | f. 148r (p297) |
+| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 1 | `p178 (p178)` | p178 (p178) |
 | Tone 2 | `POD.T2.PREIDE_SEN_ZAKONNAYA` | **The shadow of the Law has passed** | 1 | `p315 (p315)` | p315 (p315) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 1 | `p346 (p346)` | p346 (p346) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 4 | `p30 (p30)` | p30 (p30), p57 (p57), p78 (p78), p109 (p109) |
@@ -40,18 +40,16 @@
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 1 | `p47 (p47)` | p47 (p47) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 1 | `p117 (p117)` | p117 (p117) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 15 | `p38 (p38)` | p38 (p38), p122 (p122), p175 (p175), p189 (p189), p202 (p202) (+9 more) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 13 | `p53 (p53)` | p53 (p53), p71 (p71), p104 (p104), p109 (p109), p146 (p146) (+8 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 14 | `p53 (p53)` | p53 (p53), p71 (p71), p104 (p104), p109 (p109), p146 (p146) (+9 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 12 | `f. 3v (p9)` | f. 3v (p9), p75 (p75), p110 (p110), p120 (p120), p135 (p135) (+6 more) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 11 | `p8 (p8)` | p8 (p8), p89 (p89), p90 (p90), p92 (p92), p122 (p122) (+6 more) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 11 | `p27 (p27)` | p27 (p27), p42 (p42), p59 (p59), p118 (p118), p130 (p130) (+6 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 10 | `p27 (p27)` | p27 (p27), p42 (p42), p59 (p59), p118 (p118), p130 (p130) (+5 more) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 5 | `p43 (p43)` | p43 (p43), p275 (p275), p276 (p276), f. 145r (p291), p317 (p317) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 4 | `p36 (p36)` | p36 (p36), p153 (p153), p335 (p335) |
-| Tone 4 | `POD.T4.DUKHOM_PROZRYA` | **Having seen in spirit** | 2 | `p142 (p142)` | p142 (p142), p290 (p290) |
 | Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | 1 | `p99 (p99)` | p99 (p99) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 10 | `p10 (p10)` | p10 (p10), p73 (p73), p112 (p112), p134 (p134), p135 (p135) (+5 more) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 3 | `p70 (p70)` | p70 (p70), p165 (p165), p357 (p357) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 4 | `p70 (p70)` | p70 (p70), p148 (p148), p184 (p184), p357 (p357) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `p3 (p3)` | p3 (p3), p307 (p307) |
-| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 2 | `p148 (p148)` | p148 (p148), p184 (p184) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 10 | `p34 (p34)` | p34 (p34), p44 (p44), p117 (p117), p199 (p199), p237 (p237) (+3 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 8 | `p43 (p43)` | p43 (p43), p167 (p167), p185 (p185), f. 145v (p292), f. 149v (p300) (+3 more) |
 | Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 2 | `p200 (p200)` | p200 (p200), p240 (p240) |
@@ -83,20 +81,20 @@
 | 8 | `p10` (p10) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Собезначалное* | **The Word co-unoriginate** | "By self-mastery thou didst adorn thy life, and having put..." |
 | 9 | `p13` (p13) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Thou Who dost grant fruitful seasons and rains from heaven..." |
 | 10 | `p13` (p13) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Гро́бъ тво́й сп҃се* | **While the soldiers were guarding Thy tomb** | "Spiritual ewe-lambs, ye were faithfully brought unto the Lamb and..." |
-| 11 | `p22` (p22) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **While the disciples looked on** | "O God of gods and Lord, tri-hypostatic Nature, unapproachable, ever-existing,..." |
+| 11 | `p22` (p22) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **Let us go up with the disciples** | "O God of gods and Lord, tri-hypostatic Nature, unapproachable, ever-existing,..." |
 | 12 | `p26` (p26) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесе* | **O most marvelous wonder** | "While thy blood was dripping, unto Christ the Life-giver, Who..." |
 | 13 | `p26` (p26) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "When the immaculate Ewe-lamb beheld her Lamb led voluntarily as..." |
 | 14 | `p27` (p27) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ въ мꙋ́нцѣхъ* | **As one valiant among martyrs** | "Beholding Christ, the Lover of mankind, crucified and pierced in..." |
 | 15 | `p28` (p28) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "A son of piety, an honorable offspring, thou wast revealed..." |
 | 16 | `p30` (p30) | T3 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Дв҃а дне́сь* | **Today the Virgin** | "With the staff given thee from God, O holy one,..." |
-| 17 | `p32` (p32) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **While the disciples looked on** | "Thou wast nourished with the milk of deer, living in..." |
+| 17 | `p32` (p32) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **Let us go up with the disciples** | "Thou wast nourished with the milk of deer, living in..." |
 | 18 | `p33` (p33) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Прехва́льнїи му́нцы* | **O all-lauded martyrs** | "*Stichera of the Hieromartyr:*" |
 | 19 | `p34` (p34) | T6 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Тридне́венъ* | **Having risen on the third day** | "Standing of old by the Tree at the time of..." |
 | 20 | `p34` (p34) | T6 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Тридне́венъ* | **Having risen on the third day** | "Beholding Thee crucified, O Christ, she who bore Thee cried:..." |
 | 21 | `p36` (p36) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ли́къ а҆́гг҃льскїй* | **The angelic choir** | "*Both now... Theotokion:* O Virgin Mother, stretching forth thy most..." |
 | 22 | `p36` (p36) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "*Both now... Theotokion:* O Virgin Mother, stretching forth thy most..." |
 | 23 | `p38` (p38) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Having lived piously among the priests, and having finished the..." |
-| 24 | `p41` (p41) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Оу҆чени́кѡмъ* | **While the disciples looked on** | "Lead forth a dance today, the whole yearly choir, O..." |
+| 24 | `p41` (p41) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Оу҆чени́кѡмъ* | **Let us go up with the disciples** | "Lead forth a dance today, the whole yearly choir, O..." |
 | 25 | `p42` (p42) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Beholding Christ, the Lover of mankind, being crucified, O all-immaculate..." |
 | 26 | `p43` (p43) | T6 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "*Stichera of the Hieromartyr:*" |
 | 27 | `p43` (p43) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "Having learned the divine mysteries of ineffable beauty and the..." |
@@ -119,7 +117,7 @@
 | 44 | `p66` (p66) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ли́къ а҆́ггелскїй* | **The angelic choir** | "Having the divine Michael as archistrategos, the angelic choir brings..." |
 | 45 | `p69` (p69) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Нбⷭныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Angels celebrating in the world, * unto God sitting on..." |
 | 46 | `p70` (p70) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "A sword has pierced my heart, O Son, * the..." |
-| 47 | `p70` (p70) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "Beholding her own Lamb of old dragged unto the slaughter,..." |
+| 47 | `p70` (p70) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O life-bearing Cross** | "Beholding her own Lamb of old dragged unto the slaughter,..." |
 | 48 | `p71` (p71) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Нбⷭныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "The noetic rays have shone forth for the universal joy..." |
 | 49 | `p71` (p71) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Strengthening by His power * thy weakness, O blessed one,..." |
 | 50 | `p72` (p72) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ѡ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "O marvelous wonder! * That from a mother who bare..." |
@@ -167,7 +165,7 @@
 | 92 | `p134` (p134) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Собезнача́льное сло́во* | **The Word co-unoriginate** | "Having manfully endured the struggles of abstinence, thou didst cast..." |
 | 93 | `p135` (p135) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "A radiant crown of incorruption hath Christ granted thee, O..." |
 | 94 | `p135` (p135) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Собезна́чальное* | **The Word co-unoriginate** | "Joachim and Anna keep festival, for worthily did they find..." |
-| 95 | `p142` (p142) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Дх҃омъ во ст҃или́щи* | **Having seen in spirit** | "From the barren and aged, advanced in years Anna, the..." |
+| 95 | `p142` (p142) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Дх҃омъ во ст҃или́щи* | **By the Spirit in the sanctuary** | "From the barren and aged, advanced in years Anna, the..." |
 | 96 | `p142` (p142) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Нбⷭ҇ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "*Sticheron:*" |
 | 97 | `p146` (p146) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron:*" |
 | 98 | `p148` (p148) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ра́дꙋйсѧ живоно́сный крⷭ҇тъ* | **Rejoice, O life-bearing Cross** | "*Sticheron:*" |
@@ -180,7 +178,7 @@
 | 105 | `p157` (p157) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Тве́рдыѧ* | **The firm and God-proclaiming preachers** | "Grant the renewal of the Spirit in hearts, and illumination..." |
 | 106 | `p161` (p161) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Дꙋ́хомъ во ст҃и́лищи* | **By the Spirit in the sanctuary** | "Renew by the Spirit, O Good Word, the all-hymned, all-honorable,..." |
 | 107 | `p162` (p162) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Today the divine, sacred, and honorable light-bearing house of Christ's..." |
-| 108 | `p165` (p165) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Нбⷭ҇ныхъ чинѡ́въ * | **Rejoice, O container of ascetics** | "*(Woodcut Headpiece: The Universal Exaltation of the Precious and Life-Creating..." |
+| 108 | `p165` (p165) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Нбⷭ҇ныхъ чинѡ́въ * | **Joy of the heavenly ranks** | "*(Woodcut Headpiece: The Universal Exaltation of the Precious and Life-Creating..." |
 | 109 | `p165` (p165) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*(Woodcut Headpiece: The Universal Exaltation of the Precious and Life-Creating..." |
 | 110 | `p165` (p165) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Нбⷭ҇ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "The Cross is lifted up, and demons are driven away;..." |
 | 111 | `p166` (p166) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "With the God-flowing water and with Thy Blood, O Word,..." |
@@ -243,7 +241,7 @@
 | 168 | `p252` (p252) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Having manfully endured the pains of torments, ye have now..." |
 | 169 | `p255` (p255) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Вознесы́йсѧ на крⷭ҇тъ во́лею* | **Thou Who wast lifted up upon the Cross** | "Thou Who of Thine own will wast lifted up upon..." |
 | 170 | `p259` (p259) | T6 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "We worship at the place where the feet of Christ..." |
-| 171 | `p260` (p260) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **As one valiant among martyrs** | "Today Thy precious Cross has dawned light-like as the sun,..." |
+| 171 | `p260` (p260) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Today Thy precious Cross has dawned light-like as the sun,..." |
 | 172 | `p261` (p261) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "With deifying water and Thy blood, O Word [John 19:34],..." |
 | 173 | `p262` (p262) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Оу҆диви́сѧ і҆ѡ́сифъ* | **Joseph was amazed** | "Stretching forth his hands unto the heavenly height, Moses prefigured..." |
 | 174 | `p262` (p262) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Воскре́се и҆з̾ ме́ртвыхъ* | **Having risen from the dead** | "In the midst of Eden a tree sprouted death, but..." |
@@ -261,7 +259,7 @@
 | 186 | `p284` (p284) | T3 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Wounded by the beauty of the sacred One Who is..." |
 | 187 | `p284` (p284) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "As a martyr and shepherd thou wast sacredly glorified, having..." |
 | 188 | `p286` (p286) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As first-fruits of nature** | "As an honored hierarch and a most steadfast sufferer, the..." |
-| 189 | `p290` (p290) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лище* | **Having seen in spirit** | "Having turned the course of thy beautiful feet [Rom. 10:15;..." |
+| 189 | `p290` (p290) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Дх҃омъ во ст҃и́лище* | **By the Spirit in the sanctuary** | "Having turned the course of thy beautiful feet [Rom. 10:15;..." |
 | 190 | `p290` (p290) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Thou wast shown forth as the glory of hierarchs, the..." |
 | 191 | `f. 145r` (p291) | T4 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "*Sticheron 1:*" |
 | 192 | `f. 145v` (p292) | T6 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "*Sticheron 1:*" |
@@ -320,13 +318,13 @@
 | 245 | `p353` (p353) | T5 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Собезнача́льное* | **The Word co-unoriginate** | "With temperance thou didst adorn thy life, and having mortified..." |
 | 246 | `p355` (p355) | T2 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Having divinely armed thyself with purity of soul, and grasping..." |
 | 247 | `p357` (p357) | T2 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Дꙋ́хомъ* | **By the Spirit in the sanctuary** | "Having cleansed thy soul of the darkening of passions, O..." |
-| 248 | `p357` (p357) | T5 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O container of ascetics** | "When she who like a vine put forth the uncultivated..." |
+| 248 | `p357` (p357) | T5 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O life-bearing Cross** | "When she who like a vine put forth the uncultivated..." |
 | 249 | `p358` (p358) | T6 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "Having dyed thy sacred vesture with the blood of martyrdom,..." |
 | 250 | `p359` (p359) | T6 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "When the spotless ewe-lamb and immaculate Sovereign Lady of old..." |
 | 251 | `p359` (p359) | T6 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "Beholding Thee crucified, O Christ, she who bore Thee cried..." |
 | 252 | `p360` (p360) | T4 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "With most radiant splendors, O hierarch, having luminous-bearingly illumined thy..." |
 | 253 | `p362` (p362) | T2 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Тве́рдыя* | **The firm and God-proclaiming preachers** | "Today let all us faithful praise in hymns and chants..." |
-| 254 | `p364` (p364) | T2 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Оу҆ченика́мъ* | **While the disciples looked on** | "Let us praise the glorious Gregory, who was steadfastly shut..." |
+| 254 | `p364` (p364) | T2 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Оу҆ченика́мъ* | **Let us go up with the disciples** | "Let us praise the glorious Gregory, who was steadfastly shut..." |
 
 ---
 

@@ -12,6 +12,7 @@
       4,
       5,
       6,
+      7,
       8
     ],
     "families": [
@@ -284,7 +285,7 @@
         "model_id": "POD.T3.KRASOTE_DEVSTVA",
         "tone": 3,
         "prescribed_model": "Beholding the beauty of thy virginity",
-        "total_invocations": 8,
+        "total_invocations": 9,
         "first_locus": "f. 61r (p66)",
         "attested_loci": [
           "f. 61r (p66)",
@@ -294,7 +295,8 @@
           "f. 370r (p375)",
           "f. 375r (p380)",
           "f. 468r (p473)",
-          "f. 515r (p520)"
+          "f. 515r (p520)",
+          "f. 619r (p624)"
         ]
       },
       {
@@ -402,12 +404,11 @@
         "model_id": "POD.T5.RADUISYA_POSTNIKOV",
         "tone": 5,
         "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 6,
+        "total_invocations": 5,
         "first_locus": "f. 298r (p303)",
         "attested_loci": [
           "f. 298r (p303)",
           "f. 373r (p378)",
-          "f. 402r (p407)",
           "f. 430r (p435)",
           "f. 444r (p449)",
           "f. 449r (p454)"
@@ -512,6 +513,16 @@
         ]
       },
       {
+        "model_id": "POD.T7.RADUISYA",
+        "tone": 7,
+        "prescribed_model": "Rejoice",
+        "total_invocations": 1,
+        "first_locus": "f. 402r (p407)",
+        "attested_loci": [
+          "f. 402r (p407)"
+        ]
+      },
+      {
         "model_id": "POD.T6.UPOVANIE_MIRA",
         "tone": 6,
         "prescribed_model": "The hope of the world",
@@ -580,16 +591,6 @@
         "first_locus": "f. 527r (p532)",
         "attested_loci": [
           "f. 527r (p532)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
-        "tone": 2,
-        "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 1,
-        "first_locus": "f. 619r (p624)",
-        "attested_loci": [
-          "f. 619r (p624)"
         ]
       },
       {
@@ -2311,7 +2312,7 @@
     },
     {
       "index": 122,
-      "tone": 5,
+      "tone": 7,
       "locus": "f. 402r",
       "leaf": "p407",
       "office": "ON THE SUNDAY OF THE SAMARITAN WOMAN, AT VESPERS",
@@ -2319,8 +2320,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Tone 4, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "That all-holy Mid-point of the Savior's Resurrection, radiant and beautiful..."
     },
     {
@@ -3991,7 +3992,7 @@
     },
     {
       "index": 242,
-      "tone": 2,
+      "tone": 3,
       "locus": "f. 619r",
       "leaf": "p624",
       "office": "FEAST OF THE MOST HOLY EUCHARIST: AT MATINS",
@@ -3999,8 +4000,8 @@
       "verbatim_1630_slavonic": "Красотѣ̀ дѣ́вства",
       "verbatim_slavonic_witness": "Красотѣ̀ дѣ́вства",
       "normalized_rubric": "*Tone 4, Podoben: \"The beauty of thy virginity\" (Красотѣ̀ дѣ́вства):*[^2824]",
-      "prescribed_model": "Let us go up with the disciples",
-      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+      "prescribed_model": "Beholding the beauty of thy virginity",
+      "model_id": "POD.T3.KRASOTE_DEVSTVA",
       "governed_hymn_opening": "O eternal and unoriginate God, having assumed human nature, Thou..."
     },
     {

@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1785_kyiv_caves_fathers_services`
 - **Total Physical Podoben Invocations**: `134`
-- **Distinct Model Families Prescribed**: `33` across Tones 1–8
+- **Distinct Model Families Prescribed**: `32` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -24,10 +24,9 @@
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 8 | `p11 (p11)` | p11 (p11), p13 (p13), p40 (p40), p87 (p87), p105 (p105) (+3 more) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 3 | `p31 (p31)` | p31 (p31), p81 (p81), p99 (p99) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 2 | `p87 (p87)` | p87 (p87), p152 (p152) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `p131 (p131)` | p131 (p131) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 1 | `p132 (p132)` | p132 (p132) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 1 | `p151 (p151)` | p151 (p151) |
-| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 2 | `f. 1v (p51)` | f. 1v (p51), p89 (p89) |
+| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 3 | `f. 1v (p51)` | f. 1v (p51), p89 (p89), p131 (p131) |
 | Tone 3 | `POD.T3.TROITSA_ESI` | **Thou art the Trinity** | 1 | `p7 (p7)` | p7 (p7) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `p86 (p86)` | p86 (p86) |
 | Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 8 | `p6 (p6)` | p6 (p6), p17 (p17), p27 (p27), p37 (p37), p76 (p76) (+3 more) |
@@ -38,15 +37,15 @@
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 4 | `p58 (p58)` | p58 (p58), p101 (p101), p102 (p102), p130 (p130) |
 | Tone 4 | `POD.T4.DNES_ANGELIYA` | **Today the tidings** | 1 | `p107 (p107)` | p107 (p107) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 12 | `p13 (p13)` | p13 (p13), p32 (p32), p46 (p46), p59 (p59), p72 (p72) (+6 more) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 2 | `p12 (p12)` | p12 (p12), p44 (p44) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 2 | `p44 (p44)` | p44 (p44), p88 (p88) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `p82 (p82)` | p82 (p82), p99 (p99) |
-| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 1 | `p88 (p88)` | p88 (p88) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 1 | `p12 (p12)` | p12 (p12) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 3 | `f. 30v (p45)` | f. 30v (p45), f. 1v (p51), p58 (p58) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 2 | `p5 (p5)` | p5 (p5), p123 (p123) |
-| Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 10 | `p7 (p7)` | p7 (p7), p33 (p33), p46 (p46), f. 1v (p51), p84 (p84) (+4 more) |
+| Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 9 | `p7 (p7)` | p7 (p7), p46 (p46), f. 1v (p51), p84 (p84), p101 (p101) (+3 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 7 | `p21 (p21)` | p21 (p21), p66 (p66), p83 (p83), p106 (p106), p122 (p122) (+2 more) |
+| Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | 2 | `p14 (p14)` | p14 (p14), p33 (p33) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 2 | `p103 (p103)` | p103 (p103), p132 (p132) |
-| Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | 1 | `p14 (p14)` | p14 (p14) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 1 | `p23 (p23)` | p23 (p23) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 1 | `p32 (p32)` | p32 (p32) |
 | Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p148 (p148)` | p148 (p148) |
@@ -82,12 +81,12 @@
 | 23 | `p32` (p32) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Что васъ наречемъ святии* | **What shall we call you, O holy ones** | "What shall we call thee, O venerable one? An angel..." |
 | 24 | `p32` (p32) | T5 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Собезначальное* | **The Word co-unoriginate** | "Come, ye Ruthenian assemblies of monastics, and beholding in His..." |
 | 25 | `p32` (p32) | T1 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Ликъ ангельский* | **The angelic choir** | "The spiritual wings of knowledge and action didst thou receive..." |
-| 26 | `p33` (p33) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Премудрости возлег* | **Guiding unto wisdom** | "Illumined with the dawn of the radiance of divine words,..." |
+| 26 | `p33` (p33) | T8 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Премудрости возлег* | **Leaning upon the breast** | "Illumined with the dawn of the radiance of divine words,..." |
 | 27 | `p36` (p36) | T4 | MONTH OF NOVEMBER — *Hymnographic Propers* | *Далъ еси знамение* | **Thou hast given a sign** | "Having acquired a spotless life, patient endurance, meekness, and unfeigned..." |
 | 28 | `p37` (p37) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Яко добля* | **As one valiant among martyrs** | "Desiring to mortify thy flesh, thou didst enter into the..." |
 | 29 | `p40` (p40) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Егда от древа* | **When from the Tree** | "Come, ye people, let us sing of daytime Athanasius, who..." |
 | 30 | `p41` (p41) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Далъ еси знамение* | **Thou hast given a sign** | "Pillar of patient endurance, O Nikon glorious and God-bearing, firmly..." |
-| 31 | `p44` (p44) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Радуйся* | **Rejoice, O container of ascetics** | "Desiring to build a house of virtues, thou didst lay..." |
+| 31 | `p44` (p44) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Радуйся* | **Rejoice, O life-bearing Cross** | "Desiring to build a house of virtues, thou didst lay..." |
 | 32 | `p45` (p45) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Прехвальнии мученицы* | **O all-lauded martyrs** | "O most blessed Mark, for the sake of the love..." |
 | 33 | `f. 30v` (p45) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Тридневен* | **Having risen on the third day** | "*I behold an awesome mystery... (see in the Menaion on..." |
 | 34 | `f. 30v` (p45) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ликъ ангельский* | **The angelic choir** | "Having received the divine voice into thy heart, having left..." |
@@ -171,7 +170,7 @@
 | 112 | `p130` (p130) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Today angelic manifestations were seen, O venerable one, in the..." |
 | 113 | `p130` (p130) | T5 | MONTH OF AUGUST — *Hymnographic Propers* | *Собезнача́льное Сло́во* | **The Word co-unoriginate** | "*Multitudes of angels offer doxology... (seek in the Menaion).*" |
 | 114 | `p131` (p131) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ дне́сь* | **Thou hast appeared today** | "The memory of those that fear God gladdens the faithful;..." |
-| 115 | `p131` (p131) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Let us go up with the disciples** | "Celebrating the forefeast of the falling asleep of the Mother..." |
+| 115 | `p131` (p131) | T3 | MONTH OF AUGUST — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "Celebrating the forefeast of the falling asleep of the Mother..." |
 | 116 | `p132` (p132) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "Thou wast the successor of the fathers, O venerable one,..." |
 | 117 | `p132` (p132) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Celebrating today the memory of the translation of thy precious..." |
 | 118 | `p133` (p133) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "O Venerable Father Theodosius, the Lord appointed thee as pastor..." |

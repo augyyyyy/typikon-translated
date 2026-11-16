@@ -250,14 +250,30 @@
         "model_id": "POD.T4.ZVANNYI_SVYSHE",
         "tone": 4,
         "prescribed_model": "Being called from on high",
-        "total_invocations": 5,
+        "total_invocations": 4,
         "first_locus": "f. 379r (p381)",
         "attested_loci": [
           "f. 379r (p381)",
-          "f. 381r (p383)",
           "f. 420r (p422)",
           "f. 438r (p440)",
           "f. 470r (p472)"
+        ]
+      },
+      {
+        "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
+        "tone": 8,
+        "prescribed_model": "O most marvelous wonder",
+        "total_invocations": 8,
+        "first_locus": "f. 381r (p383)",
+        "attested_loci": [
+          "f. 381r (p383)",
+          "f. 862r (p864)",
+          "f. 889r (p891)",
+          "f. 890r (p892)",
+          "f. 904r (p906)",
+          "f. 905r (p907)",
+          "f. 954r (p956)",
+          "f. 988r (p990)"
         ]
       },
       {
@@ -307,18 +323,20 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 2,
+        "total_invocations": 4,
         "first_locus": "f. 404r (p406)",
         "attested_loci": [
           "f. 404r (p406)",
-          "f. 469r (p471)"
+          "f. 469r (p471)",
+          "f. 486r (p488)",
+          "f. 501r (p503)"
         ]
       },
       {
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 11,
+        "total_invocations": 9,
         "first_locus": "f. 404r (p406)",
         "attested_loci": [
           "f. 404r (p406)",
@@ -328,8 +346,6 @@
           "f. 453r (p455)",
           "f. 469r (p471)",
           "f. 485r (p487)",
-          "f. 486r (p488)",
-          "f. 501r (p503)",
           "f. 864r (p866)"
         ]
       },
@@ -534,22 +550,6 @@
           "f. 775r (p777)",
           "f. 789r (p791)",
           "f. 821r (p823)"
-        ]
-      },
-      {
-        "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
-        "tone": 8,
-        "prescribed_model": "O most marvelous wonder",
-        "total_invocations": 7,
-        "first_locus": "f. 862r (p864)",
-        "attested_loci": [
-          "f. 862r (p864)",
-          "f. 889r (p891)",
-          "f. 890r (p892)",
-          "f. 904r (p906)",
-          "f. 905r (p907)",
-          "f. 954r (p956)",
-          "f. 988r (p990)"
         ]
       },
       {
@@ -1772,7 +1772,7 @@
     },
     {
       "index": 82,
-      "tone": 4,
+      "tone": 8,
       "locus": "f. 381r",
       "leaf": "p383",
       "office": "PART 04 — TONE 4: SUNDAY AND WEEKDAY OFFICES (SATURDAY VESPERS THROUGH SATURDAY MATINS)",
@@ -1780,8 +1780,8 @@
       "verbatim_1630_slavonic": "Ѡ҆ пресла́внагѡ чꙋдесѐ",
       "verbatim_slavonic_witness": "Ѡ҆ пресла́внагѡ чꙋдесѐ",
       "normalized_rubric": "*Tone 4, Podoben: \"O most marvelous wonder\" (Ѡ҆ пресла́внагѡ чꙋдесѐ):*",
-      "prescribed_model": "Being called from on high",
-      "model_id": "POD.T4.ZVANNYI_SVYSHE",
+      "prescribed_model": "O most marvelous wonder",
+      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "governed_hymn_opening": "God Who is over all showed thee forth as a..."
     },
     {
@@ -2088,8 +2088,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*[^4849]",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "*Sticheron 1:* Zealous for the Passions of Christ, the Lover..."
     },
     {
@@ -2102,8 +2102,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Truly dread is the mystery of death! How is the..."
     },
     {

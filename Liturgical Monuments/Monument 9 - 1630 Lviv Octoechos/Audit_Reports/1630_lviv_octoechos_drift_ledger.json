@@ -260,7 +260,7 @@
       "drift_info": {
         "similarity": 0.0,
         "tokens_only_in_a": [
-          "небним",
+          "небесним",
           "чином"
         ],
         "tokens_only_in_b": [
@@ -317,12 +317,21 @@
       "primitive_id": "POD.T1.NEBESNYKH_CHINOV",
       "locus": "C03:p25",
       "tone": 1,
-      "slavonic_source": "Небе́сныхъ чинѡ́въ",
+      "slavonic_source": "Нб҃ным чином",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.0,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "similarity": 0.0,
+        "tokens_only_in_a": [
+          "небесним",
+          "чином"
+        ],
+        "tokens_only_in_b": [
+          "небесних",
+          "чинов"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 0.0%)"
       },
       "raw_cohort_english": "Model: Of the heavenly ranks",
       "canonical_english": "Joy of the heavenly ranks",
@@ -898,25 +907,14 @@
       "primitive_id": "POD.T2.MILOSERDIA_SUSHCHI",
       "locus": "C06:p57",
       "tone": 2,
-      "slavonic_source": "г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи",
+      "slavonic_source": "Милосе́рдїа сꙋ́щи",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.2,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.9,
       "drift_info": {
-        "similarity": 0.2,
-        "tokens_only_in_a": [
-          "г",
-          "стихолосии",
-          "глас",
-          "в",
-          "по",
-          "милосердиа"
-        ],
-        "tokens_only_in_b": [
-          "милосердия",
-          "источник"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 20.0%)"
+        "t2_source": "милосердиа сущи",
+        "t2_canonical": "милосердия сущи источник",
+        "details": "Scribal incipit truncation (2 vs 3 words)"
       },
       "raw_cohort_english": "Model: Being full of compassion",
       "canonical_english": "Being the wellspring of loving-kindness",
@@ -977,7 +975,7 @@
       "primitive_id": "POD.T2.EGDA_OT_DREVA",
       "locus": "C07:p64",
       "tone": 2,
-      "slavonic_source": "Егда́ ѿ дре́ва",
+      "slavonic_source": "Егда ѿ древа",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "drift_similarity": 0.98,
@@ -994,7 +992,7 @@
       "primitive_id": "POD.T2.EGDA_OT_DREVA",
       "locus": "C07:p65",
       "tone": 2,
-      "slavonic_source": "Егда́ ѿ дре́ва",
+      "slavonic_source": "Егда ѿ древа",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "drift_similarity": 0.98,
@@ -1055,7 +1053,7 @@
       "primitive_id": "POD.T2.EGDA_OT_DREVA",
       "locus": "C07:p68",
       "tone": 2,
-      "slavonic_source": "Егда́ ѿ дре́ва та",
+      "slavonic_source": "Егда ѿ древа та",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.857,
@@ -1163,20 +1161,18 @@
       "slavonic_source": "Веліа мчникъ твои",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.0,
+      "drift_similarity": 0.333,
       "drift_info": {
-        "similarity": 0.0,
+        "similarity": 0.333,
         "tokens_only_in_a": [
           "велиа",
-          "мчник",
           "твои"
         ],
         "tokens_only_in_b": [
           "велия",
-          "мученик",
           "твоих"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 0.0%)"
+        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
       },
       "raw_cohort_english": "Podoben: Great is the martyr",
       "canonical_english": "Great is the power of Thy martyrs",
@@ -1663,7 +1659,7 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C13:p122",
       "tone": 4,
-      "slavonic_source": "Ꙗ́кѡ до́бла",
+      "slavonic_source": "Ꙗкѡ добла",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -1708,7 +1704,7 @@
       "primitive_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "locus": "C13:p127",
       "tone": 4,
-      "slavonic_source": "Да́лъ єсѝ зна́ме",
+      "slavonic_source": "Далъ єси знаме",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.667,
@@ -1731,7 +1727,7 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C13:p128",
       "tone": 4,
-      "slavonic_source": "Ꙗ́кѡ до́бла",
+      "slavonic_source": "Ꙗкѡ добла",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -1754,7 +1750,7 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C14:p132",
       "tone": 4,
-      "slavonic_source": "Ꙗ́кѡ до́бля",
+      "slavonic_source": "Ꙗкѡ добля",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "drift_similarity": 0.92,
@@ -1771,7 +1767,7 @@
       "primitive_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "locus": "C14:p132",
       "tone": 4,
-      "slavonic_source": "Да́лъ єсѝ зна́менїе",
+      "slavonic_source": "Далъ єси знаменїе",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "drift_similarity": 0.92,
@@ -1873,15 +1869,24 @@
       "is_ai_drift": true
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS44_18",
       "locus": "C14:p137",
       "lxx_ref": "Ps. 44:18",
-      "slavonic_source": "",
       "raw_english": "I shall remember Thy name in every generation and generation.",
-      "canonical_english": "*Verse: I will remember thy name in every generation and generation.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Помянꙋ̀ и҆́мя твоѐ во вся́ко ро́дѣ и҆ ро́дѣ.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.875,
+        "tokens_only_in_a": [
+          "всяко"
+        ],
+        "tokens_only_in_b": [
+          "всяком"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 87.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_NORMALIZED",
@@ -2271,7 +2276,7 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C16:p152",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйсѧ по́стникѡвъ",
+      "slavonic_source": "Радꙋйсѧ постникѡвъ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "drift_similarity": 0.92,
@@ -2288,7 +2293,7 @@
       "primitive_id": "POD.T5.PREPODOBNE_OTCHE",
       "locus": "C16:p153",
       "tone": 5,
-      "slavonic_source": "Преподо́бне ѻ҆́ч҃е",
+      "slavonic_source": "Преподобне ѻче",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -2308,18 +2313,25 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
+      "primitive_id": "POD.T5.PREPODOBNE_OTCHE",
       "locus": "C16:p153",
       "tone": 5,
-      "slavonic_source": "Собезнача́льное Сло́во",
+      "slavonic_source": "Преподобне ѻче",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_0_EXACT",
-      "drift_similarity": 1.0,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
       "drift_info": {
-        "details": "Exact character match"
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "оче"
+        ],
+        "tokens_only_in_b": [
+          "отче"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
       "raw_cohort_english": "Melodic model: The Word co-beginningless",
-      "canonical_english": "The Word co-unoriginate",
+      "canonical_english": "O venerable father",
       "is_ai_drift": true
     },
     {
@@ -2337,19 +2349,13 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C16:p156",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйсѧ по́стникѡмъ",
+      "slavonic_source": "радꙋйсѧ постникѡвъ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "постником"
-        ],
-        "tokens_only_in_b": [
-          "постников"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "радуйся постников",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Melodic model: Rejoice, O container of ascetics",
       "canonical_english": "Rejoice, O container of ascetics",
@@ -2360,19 +2366,13 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C16:p156",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйсѧ по́стникѡмъ",
+      "slavonic_source": "радꙋйсѧ постникѡвъ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "постником"
-        ],
-        "tokens_only_in_b": [
-          "постников"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "радуйся постников",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Melodic model: Rejoice, O container of ascetics",
       "canonical_english": "Rejoice, O container of ascetics",
@@ -2411,7 +2411,7 @@
       "primitive_id": "POD.T5.PREPODOBNE_OTCHE",
       "locus": "C16:p160",
       "tone": 5,
-      "slavonic_source": "Преподо́бне ѻ҆́ч҃е",
+      "slavonic_source": "Преподобне ѻче",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -2434,7 +2434,7 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C17:p161",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйсѧ по́стничкѡмъ",
+      "slavonic_source": "Радꙋйсѧ постничкѡмъ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -2473,7 +2473,7 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C17:p164",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйся по́стничкѡмъ",
+      "slavonic_source": "Радꙋйся постничкѡмъ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -2496,7 +2496,7 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C17:p164",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйся по́стничкѡмъ",
+      "slavonic_source": "Радꙋйся постничкѡмъ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -2519,7 +2519,7 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C17:p168",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйся по́стникѡ",
+      "slavonic_source": "Радꙋйся постникѡ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -2564,7 +2564,7 @@
       "primitive_id": "POD.T6.VSE_OTLOZHSHE",
       "locus": "C17:p169",
       "tone": 6,
-      "slavonic_source": "Все ѹ҆пова́нїе",
+      "slavonic_source": "Все ѹпованїе",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.5,
@@ -3204,7 +3204,7 @@
       "primitive_id": "POD.T7.DNES_BDIT_IUDA",
       "locus": "C21:p205",
       "tone": 7,
-      "slavonic_source": "Дне́сь бди́тъ Ію́да",
+      "slavonic_source": "Днесь бдитъ Іюда",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "drift_similarity": 0.98,
@@ -3238,7 +3238,7 @@
       "primitive_id": "POD.T7.PLOD_CHREVA",
       "locus": "C21:p206",
       "tone": 7,
-      "slavonic_source": "Пло́дъ чре́ва",
+      "slavonic_source": "Плодъ чрева",
       "scribal_omitted_label": false,
       "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
       "drift_similarity": 0.9,
@@ -3266,7 +3266,7 @@
       "primitive_id": "POD.T7.DNES_BDIT_IUDA",
       "locus": "C21:p208",
       "tone": 7,
-      "slavonic_source": "Дне́сь бди́тъ Ію́да",
+      "slavonic_source": "Днесь бдитъ Іюда",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "drift_similarity": 0.98,
@@ -3283,13 +3283,12 @@
       "primitive_id": "POD.T7.PLOD_CHREVA",
       "locus": "C21:p209",
       "tone": 7,
-      "slavonic_source": "Пло́дъ чре́ва твоегѡ́",
+      "slavonic_source": "Пло́дъ чре́ва твоегѡ̀",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "drift_similarity": 0.98,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "t1": "плодъ чрева твоегѡ",
-        "details": "Accents, titla, or contractions variance"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: Fruit of Thy womb",
       "canonical_english": "Fruit of thy womb",
@@ -3681,19 +3680,12 @@
       "primitive_id": "POD.T8.POVELENNOE_TAINSTVENNO",
       "locus": "C24:p235",
       "tone": 8,
-      "slavonic_source": "Повеле́нное таинство",
+      "slavonic_source": "Повелѣ́нное та́инственно",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "таинство"
-        ],
-        "tokens_only_in_b": [
-          "таинственно"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: The commanded mystery",
       "canonical_english": "That which was commanded mystically",
@@ -3732,19 +3724,12 @@
       "primitive_id": "POD.T8.POVELENNOE_TAINSTVENNO",
       "locus": "C24:p239",
       "tone": 8,
-      "slavonic_source": "Повеле́нное та́инство",
+      "slavonic_source": "Повелѣ́нное та́инственно",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "таинство"
-        ],
-        "tokens_only_in_b": [
-          "таинственно"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: The commanded mystery",
       "canonical_english": "That which was commanded mystically",
@@ -3757,17 +3742,11 @@
       "tone": 8,
       "slavonic_source": "Мч҃нци Гдⷭ҇ни",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мчнци"
-        ],
-        "tokens_only_in_b": [
-          "мчници"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "мученици гдни",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Model: Martyrs of the Lord",
       "canonical_english": "Martyrs of the Lord",
@@ -3846,19 +3825,12 @@
       "primitive_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
       "locus": "C25:p247",
       "tone": 8,
-      "slavonic_source": "Премꙋдрости напꙋтл",
+      "slavonic_source": "Премꙋ́дрости наста́вниче",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "напутл"
-        ],
-        "tokens_only_in_b": [
-          "наставниче"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: Guiding unto wisdom",
       "canonical_english": "Guiding unto wisdom",
@@ -3869,13 +3841,12 @@
       "primitive_id": "POD.T8.POVELENNOE_TAINSTVENNO",
       "locus": "C25:p248",
       "tone": 8,
-      "slavonic_source": "Повеленное таинственно",
+      "slavonic_source": "Повелѣ́нное та́инственно",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
-      "drift_similarity": 0.92,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "t2": "повеленное таинственно",
-        "details": "Ruthenian spelling / phonological reflex variance"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: That which was commanded mystically",
       "canonical_english": "That which was commanded mystically",
@@ -3961,21 +3932,12 @@
       "primitive_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "locus": "C26:p260",
       "tone": 8,
-      "slavonic_source": "О преславное чудо",
+      "slavonic_source": "Ѡ пресла́внагѡ чꙋдесѐ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.333,
-        "tokens_only_in_a": [
-          "преславное",
-          "чудо"
-        ],
-        "tokens_only_in_b": [
-          "преславнаго",
-          "чудесе"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O most glorious wonder",
       "canonical_english": "O most marvelous wonder",

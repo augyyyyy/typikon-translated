@@ -12,6 +12,7 @@
       4,
       5,
       6,
+      7,
       8
     ],
     "families": [
@@ -135,10 +136,11 @@
         "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
         "tone": 2,
         "prescribed_model": "By the Spirit in the sanctuary",
-        "total_invocations": 11,
+        "total_invocations": 12,
         "first_locus": "f. 7r (p15)",
         "attested_loci": [
           "f. 7r (p15)",
+          "f. 17r (p35)",
           "f. 22v (p46)",
           "f. 28v (p58)",
           "f. 42v (p86)",
@@ -233,7 +235,7 @@
         "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
         "tone": 8,
         "prescribed_model": "O most marvelous wonder",
-        "total_invocations": 12,
+        "total_invocations": 13,
         "first_locus": "f. 12r (p25)",
         "attested_loci": [
           "f. 12r (p25)",
@@ -306,25 +308,14 @@
         ]
       },
       {
-        "model_id": "POD.T4.DUKHOM_PROZRYA",
-        "tone": 4,
-        "prescribed_model": "Having seen in spirit",
-        "total_invocations": 1,
-        "first_locus": "f. 17r (p35)",
-        "attested_loci": [
-          "f. 17r (p35)"
-        ]
-      },
-      {
         "model_id": "POD.T4.ZVANNYI_SVYSHE",
         "tone": 4,
         "prescribed_model": "Being called from on high",
-        "total_invocations": 6,
+        "total_invocations": 5,
         "first_locus": "f. 17v (p36)",
         "attested_loci": [
           "f. 17v (p36)",
           "p166 (p166)",
-          "p183 (p183)",
           "p338 (p338)",
           "p340 (p340)",
           "p349 (p349)"
@@ -387,18 +378,13 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "tone": 5,
-        "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 6,
+        "model_id": "POD.T7.RADUISYA",
+        "tone": 7,
+        "prescribed_model": "Rejoice",
+        "total_invocations": 1,
         "first_locus": "f. 29v (p60)",
         "attested_loci": [
-          "f. 29v (p60)",
-          "f. 68r (p137)",
-          "p234 (p234)",
-          "p294 (p294)",
-          "p315 (p315)",
-          "p354 (p354)"
+          "f. 29v (p60)"
         ]
       },
       {
@@ -575,6 +561,20 @@
           "p253 (p253)",
           "p274 (p274)",
           "p292 (p292)"
+        ]
+      },
+      {
+        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O life-bearing Cross",
+        "total_invocations": 5,
+        "first_locus": "f. 68r (p137)",
+        "attested_loci": [
+          "f. 68r (p137)",
+          "p234 (p234)",
+          "p294 (p294)",
+          "p315 (p315)",
+          "p354 (p354)"
         ]
       },
       {
@@ -1051,7 +1051,7 @@
     },
     {
       "index": 28,
-      "tone": 4,
+      "tone": 2,
       "locus": "f. 17r",
       "leaf": "p35",
       "office": "MONTH OF NOVEMBER",
@@ -1059,8 +1059,8 @@
       "verbatim_1630_slavonic": "Дꙋ́хомъ въ ст҃и́лищи",
       "verbatim_slavonic_witness": "Дꙋ́хомъ въ ст҃и́лищи",
       "normalized_rubric": "*Exapostilarion, Podoben: \"In the Spirit in the sanctuary\" (Дꙋ́хомъ въ ст҃и́лищи):*",
-      "prescribed_model": "Having seen in spirit",
-      "model_id": "POD.T4.DUKHOM_PROZRYA",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "As one bodiless didst thou endure unendurable torments, O all-praised..."
     },
     {
@@ -1359,7 +1359,7 @@
     },
     {
       "index": 50,
-      "tone": 5,
+      "tone": 7,
       "locus": "f. 29v",
       "leaf": "p60",
       "office": "MONTH OF NOVEMBER",
@@ -1367,8 +1367,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Both now, Theotokion, or Stavrotheotokion, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*[^283]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "Beholding of old her Lamb drawn unto slaughter *(Fol. 30r)*"
     },
     {
@@ -2221,8 +2221,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*At the Aposticha, stichera, Tone 5, Podoben: \"Rejoice, life-bearing Cross\" (Ра́дꙋйсѧ):*[^543]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Rejoice, golden-radiant and fair, God-inspired instrument of the Church; tongue..."
     },
     {
@@ -2787,7 +2787,7 @@
     },
     {
       "index": 152,
-      "tone": 4,
+      "tone": 8,
       "locus": "p183",
       "leaf": "p183",
       "office": "MONTH OF NOVEMBER",
@@ -2795,8 +2795,8 @@
       "verbatim_1630_slavonic": "Ѡ҆ пресла́внагѡ чꙋдесѐ",
       "verbatim_slavonic_witness": "Ѡ҆ пресла́внагѡ чꙋдесѐ",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera of Saint Plato, Tone 4, Podoben: \"O most marvelous wonder\" (Ѡ҆ пресла́внагѡ чꙋдесѐ):*[^756]",
-      "prescribed_model": "Being called from on high",
-      "model_id": "POD.T4.ZVANNYI_SVYSHE",
+      "prescribed_model": "O most marvelous wonder",
+      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "governed_hymn_opening": "Full of valiant wisdom, * thou didst endure with most..."
     },
     {
@@ -3287,8 +3287,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Heaven and earth rejoice, beholding the noetic heaven coming to..."
     },
     {
@@ -3945,8 +3945,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*At the Aposticha, Stichera of the Feast, Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Heaven and earth rejoice, beholding the noetic heaven approaching to..."
     },
     {
@@ -4215,8 +4215,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Both now, Theotokion, or Staurotheotokion, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "When the ewe-lamb of old beheld her Lamb hastening unto..."
     },
     {
@@ -4594,8 +4594,8 @@
       "verbatim_1630_slavonic": "Радуйся:",
       "verbatim_slavonic_witness": "Радуйся:",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 5. Podoben: \"Rejoice:\" (Радуйся:)*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Rejoice, rational heaven, ever declaring the glory of God! Having..."
     },
     {

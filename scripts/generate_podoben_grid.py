@@ -39,7 +39,7 @@ REGISTRY_FILE = PROJECT_ROOT / "data" / "liturgical_primitives_registry.json"
 
 DIACRITICS_RE = re.compile(r"[\u0300-\u036f\u0483-\u0487\u2de0-\u2dff\ua670-\ua67f]")
 SLAV_POD_RE = re.compile(
-    r"(?:^|[\s\.\*:])(Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|По́?д?о?б?|По̀?|Гла́мо(?:\s*\[Подобен\])?)(?:\s*:\s*|\s*,\s+|\.\s+)(.*)$",
+    r"(?:^|[\s\.\*:])(Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|По́?д(?:о́?б?)?|По̀?|Гла́мо(?:\s*\[Подобен\])?)(?:\s*:\s*|\s*,\s+|\.\s+)(.*)$",
     re.IGNORECASE,
 )
 SLAV_UNLABELED_POD_RE = re.compile(
@@ -111,6 +111,12 @@ TITLO_CONTRACTIONS: Dict[str, str] = {
     "мунк": "мученик",
     "муник": "мученик",
     "мчнк": "мученик",
+    "мученник": "мученик",
+    "мученници": "мученици",
+    "всхвалнии": "всехвалнии",
+    "прихвалнии": "прехвалнии",
+    "соучеником": "со ученики",
+    "соученики": "со ученики",
     "спсе": "спасе",
     "спса": "спаса",
     "крте": "кресте",
@@ -193,6 +199,11 @@ def normalize_slavonic_tier2(text: str) -> str:
     s = DIACRITICS_RE.sub("", text.lower())
     s = s.replace("\u1c82у", "у").replace("оу", "у")
     replacements = {
+        "\u0450": "е",
+        "\u045d": "и",
+        "\u0400": "е",
+        "\u040d": "и",
+        "ё": "е",
         "\u1c82": "о",
         "\u1c8a": "у",
         "Ꙗ": "я",
@@ -227,6 +238,7 @@ def normalize_slavonic_tier2(text: str) -> str:
     s = re.sub(r"^\s*[\*\[\(]*\s*подо?б(?:енъ?)?\s*[:.,]?\]?\s*", "", s)
     s = re.sub(r"^\s*[\*\[\(]*\s*по(?:\s*[:.,]\s*|\s+\[)\[?", "", s)
     s = re.sub(r"[^а-я0-9\s]", " ", s)
+    s = re.sub(r"\bв[ъь]?\s+се\b", "все", s)
     words: List[str] = []
     for w in s.split():
         w = w.rstrip("ъь")
@@ -546,44 +558,97 @@ def _fold_slavonic_yers(text: str) -> str:
     return text.replace("ъ", "").replace("ь", "")
 
 
+def _extract_slavonic_podoben_incipit(raw_slav: str) -> str:
+    """Strips leading liturgical/tone prefixes (e.g. 'г҃. стїхолосїи: Гла́с, в҃. По:') before splitting trailing clauses."""
+    s = re.sub(r"^\[Подо́бенъ:\]\s*", "", (raw_slav or "").strip())
+    m_inner_pod = list(
+        re.finditer(
+            r"(?:^|[\s\.,:;])(?:Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|Поⷣо́?б?е?н?ъ?|Поⷣ\.?|По́?д?о?б?)\s*[:.,]\s*|(?:^|[\s\.,:;])По̀?\s*[:.,]\s*",
+            s,
+            flags=re.IGNORECASE,
+        )
+    )
+    if m_inner_pod:
+        tail = s[m_inner_pod[-1].end() :].strip()
+        if len(normalize_slavonic_tier2(tail)) >= 4:
+            s = tail
+    return re.split(r"[:.;/]", s, maxsplit=1)[0].strip()
+
+
 def _match_against_candidates(
     cands: List[Tuple[str, Dict[str, Any]]],
     quoted_eng_low: str,
     slav_norm: str,
     greek_norm: str,
     allow_first_word_stem: bool = False,
+    curated_only: bool = False,
 ) -> Optional[Tuple[str, str, str]]:
     """Evaluates a candidate list (same-tone or cross-tone) across Slavonic, Ukrainian, Greek, and English strata."""
+    def _slav_list(cand: Dict[str, Any]) -> List[str]:
+        items = [cand.get("slavonic_canonical", ""), cand.get("slavonic_stem", "")]
+        items.extend(cand.get("slavonic_patterns", []))
+        items.extend(cand.get("ukrainian_aliases", []))
+        if not curated_only:
+            items.extend(cand.get("attested_slavonic_variants", []))
+        return items
+
+    def _eng_list(cand: Dict[str, Any]) -> List[str]:
+        items = [cand.get("english_canonical", "")]
+        items.extend(cand.get("english_aliases", []))
+        if not curated_only:
+            items.extend(cand.get("attested_english_variants", []))
+        return items
+
     # Step 1: Exact Slavonic / Ukrainian normalized match
     if slav_norm and slav_norm not in ("тойже", "тоиже"):
         slav_folded = _fold_slavonic_yers(slav_norm)
+        slav_words_cnt = len(slav_folded.split())
         for cand_id, cand in cands:
-            slav_cands = [cand.get("slavonic_canonical", ""), cand.get("slavonic_stem", "")]
-            slav_cands.extend(cand.get("slavonic_patterns", []))
-            slav_cands.extend(cand.get("ukrainian_aliases", []))
-            slav_cands.extend(cand.get("attested_slavonic_variants", []))
-            for sc in slav_cands:
-                sc_head = re.split(r"[:.;/]", sc, maxsplit=1)[0]
+            for sc in _slav_list(cand):
+                sc_head = _extract_slavonic_podoben_incipit(sc)
                 sc_norm = normalize_slavonic_tier2(sc_head)
                 sc_folded = _fold_slavonic_yers(sc_norm)
-                if sc_folded and sc_folded == slav_folded:
+                if sc_folded and len(sc_folded) >= 4 and sc_folded == slav_folded:
+                    if slav_words_cnt == 1 and quoted_eng_low and len(quoted_eng_low.split()) >= 2:
+                        eng_exact_here = any(
+                            normalize_english_incipit(ec) == quoted_eng_low for ec in _eng_list(cand)
+                        )
+                        if not eng_exact_here and any(
+                            any(normalize_english_incipit(ec) == quoted_eng_low for ec in _eng_list(other_c))
+                            for _, other_c in cands
+                        ):
+                            continue
                     return cand_id, cand["english_canonical"], cand.get("greek", "—")
 
         # Step 2: Longest Slavonic / Ukrainian pattern containment (sorted descending by pattern length)
         slav_ranked: List[Tuple[int, str, str, Dict[str, Any]]] = []
         for cand_id, cand in cands:
-            slav_cands = [cand.get("slavonic_canonical", ""), cand.get("slavonic_stem", "")]
-            slav_cands.extend(cand.get("slavonic_patterns", []))
-            slav_cands.extend(cand.get("ukrainian_aliases", []))
-            slav_cands.extend(cand.get("attested_slavonic_variants", []))
-            for sc in slav_cands:
-                sc_head = re.split(r"[:.;/]", sc, maxsplit=1)[0]
+            for sc in _slav_list(cand):
+                sc_head = _extract_slavonic_podoben_incipit(sc)
                 sc_norm = normalize_slavonic_tier2(sc_head)
                 sc_folded = _fold_slavonic_yers(sc_norm)
                 if len(sc_folded) >= 5:
                     slav_ranked.append((len(sc_folded), sc_folded, cand_id, cand))
         slav_ranked.sort(key=lambda item: item[0], reverse=True)
         for _, sc_folded, cand_id, cand in slav_ranked:
+            sc_words_cnt = len(sc_folded.split())
+            if sc_words_cnt == 1 and slav_words_cnt >= 2:
+                continue
+            if slav_words_cnt == 1 and quoted_eng_low and len(quoted_eng_low.split()) >= 2:
+                eng_match_here = any(
+                    quoted_eng_low == normalize_english_incipit(ec)
+                    or (len(quoted_eng_low) >= 10 and quoted_eng_low in normalize_english_incipit(ec))
+                    for ec in _eng_list(cand)
+                )
+                if not eng_match_here and any(
+                    any(
+                        quoted_eng_low == normalize_english_incipit(ec)
+                        or (len(quoted_eng_low) >= 10 and quoted_eng_low in normalize_english_incipit(ec))
+                        for ec in _eng_list(other_c)
+                    )
+                    for _, other_c in cands
+                ):
+                    continue
             if (
                 re.search(rf"(?:^|\s){re.escape(sc_folded)}(?:\s|$)", slav_folded)
                 or slav_folded.startswith(sc_folded)
@@ -602,13 +667,10 @@ def _match_against_candidates(
             ):
                 return cand_id, cand["english_canonical"], cand.get("greek", "—")
 
-    # Step 4: Exact English canonical / alias / attested variant match
+    # Step 4: Exact English canonical / alias match
     if quoted_eng_low:
         for cand_id, cand in cands:
-            eng_cands = [cand.get("english_canonical", "")]
-            eng_cands.extend(cand.get("english_aliases", []))
-            eng_cands.extend(cand.get("attested_english_variants", []))
-            for ec in eng_cands:
+            for ec in _eng_list(cand):
                 ec_clean = normalize_english_incipit(ec)
                 if ec_clean and ec_clean == quoted_eng_low:
                     return cand_id, cand["english_canonical"], cand.get("greek", "—")
@@ -616,10 +678,7 @@ def _match_against_candidates(
         # Step 5: Longest multi-word English containment (min 10 chars to prevent short-word false steals)
         eng_ranked: List[Tuple[int, str, str, Dict[str, Any]]] = []
         for cand_id, cand in cands:
-            eng_cands = [cand.get("english_canonical", "")]
-            eng_cands.extend(cand.get("english_aliases", []))
-            eng_cands.extend(cand.get("attested_english_variants", []))
-            for ec in eng_cands:
+            for ec in _eng_list(cand):
                 ec_clean = normalize_english_incipit(ec)
                 if len(ec_clean) >= 10:
                     eng_ranked.append((len(ec_clean), ec_clean, cand_id, cand))
@@ -660,14 +719,13 @@ def match_podoben_model(
     Resolves (model_id, model_title, greek_automelon) for a Podoben rubric line using:
       1. Bounded Podoben clause parsing + local Tone resolution
       2. Explicit Same-model ('The same' / 'тойже' / 'Τὸ αὐτό') check
-      3. Same-tone 5-stratum diachronic lookup -> Cross-tone fallback (returning canonical POD.T<true_tone>.* ID)
+      3. Curated-first Same-tone -> Curated Cross-tone -> Harvested-variant fallback
       4. Dynamic POD.T{tone}.EXT_{slug} minting strictly reserved for unseen future hapax rubrics
     """
     bounded_clause, local_tone, quoted_eng = extract_podoben_clause_and_tone(ln, curr_tone)
     quoted_eng_low = normalize_english_incipit(quoted_eng)
 
-    slav_clean = re.sub(r"^\[Подо́бенъ:\]\s*", "", (slav_witness or "").strip())
-    slav_head = re.split(r"[:.;/]", slav_clean, maxsplit=1)[0]
+    slav_head = _extract_slavonic_podoben_incipit(slav_witness or "")
     slav_norm = normalize_slavonic_tier2(slav_head)
     greek_clause_norm = normalize_greek_stem(bounded_clause)
     greek_witness_norm = normalize_greek_stem(slav_witness)
@@ -714,17 +772,31 @@ def match_podoben_model(
     cross_tone_cands = [(cid, c) for cid, c in normalized_catalog.items() if c.get("tone") != local_tone]
 
     res = _match_against_candidates(
-        same_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=True
+        same_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=True, curated_only=True
     )
     if res:
         cid, title, grk = res
         return canonicalize_podoben_id(cid, normalized_catalog), title, grk
 
     res_cross = _match_against_candidates(
-        cross_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=False
+        cross_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=False, curated_only=True
     )
     if res_cross:
         cid, title, grk = res_cross
+        return canonicalize_podoben_id(cid, normalized_catalog), title, grk
+
+    res_var = _match_against_candidates(
+        same_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=True, curated_only=False
+    )
+    if res_var:
+        cid, title, grk = res_var
+        return canonicalize_podoben_id(cid, normalized_catalog), title, grk
+
+    res_cross_var = _match_against_candidates(
+        cross_tone_cands, quoted_eng_low, slav_norm, greek_norm, allow_first_word_stem=False, curated_only=False
+    )
+    if res_cross_var:
+        cid, title, grk = res_cross_var
         return canonicalize_podoben_id(cid, normalized_catalog), title, grk
 
     # Pass 4: Dynamic codex-attested Automelon minting strictly for unseen future hapax rubrics

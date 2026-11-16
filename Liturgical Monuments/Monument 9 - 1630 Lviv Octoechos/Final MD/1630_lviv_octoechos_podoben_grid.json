@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1630_lviv_octoechos",
     "total_podoben_invocations": 146,
-    "distinct_model_families": 41,
+    "distinct_model_families": 40,
     "tones_represented": [
       1,
       2,
@@ -81,7 +81,7 @@
         "model_id": "POD.T2.EGDA_OT_DREVA",
         "tone": 2,
         "prescribed_model": "When from the Tree",
-        "total_invocations": 18,
+        "total_invocations": 17,
         "first_locus": "f. 35r (p36)",
         "attested_loci": [
           "f. 35r (p36)",
@@ -93,7 +93,6 @@
           "f. 51r (p52)",
           "f. 54v (p56)",
           "f. 55r (p56)",
-          "f. 56r (p57)",
           "f. 59r (p60)",
           "f. 59v (p61)",
           "f. 63r (p64)",
@@ -116,12 +115,13 @@
         "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
         "tone": 2,
         "prescribed_model": "Being the wellspring of loving-kindness",
-        "total_invocations": 4,
+        "total_invocations": 5,
         "first_locus": "f. 43r (p44)",
         "attested_loci": [
           "f. 43r (p44)",
           "f. 47r (p48)",
-          "f. 51v (p53)"
+          "f. 51v (p53)",
+          "f. 56r (p57)"
         ]
       },
       {
@@ -290,7 +290,7 @@
         "model_id": "POD.T5.RADUISYA_POSTNIKOV",
         "tone": 5,
         "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 10,
+        "total_invocations": 11,
         "first_locus": "f. 144v (p144)",
         "attested_loci": [
           "f. 144v (p144)",
@@ -301,7 +301,8 @@
           "f. 161v (p161)",
           "f. 164v (p164)",
           "f. 165r (p164)",
-          "f. 186v (p186)"
+          "f. 186v (p186)",
+          "f. 224v (p224)"
         ]
       },
       {
@@ -424,16 +425,6 @@
           "f. 201v (p201)",
           "f. 208v (p208)",
           "f. 218r (p217)"
-        ]
-      },
-      {
-        "model_id": "POD.T7.RADUISYA",
-        "tone": 7,
-        "prescribed_model": "Rejoice",
-        "total_invocations": 1,
-        "first_locus": "f. 224v (p224)",
-        "attested_loci": [
-          "f. 224v (p224)"
         ]
       },
       {
@@ -1014,8 +1005,8 @@
       "verbatim_1630_slavonic": "г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи",
       "verbatim_slavonic_witness": "г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи",
       "normalized_rubric": "*Podoben: \"Being the wellspring of loving-kindness\" (г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи):*",
-      "prescribed_model": "When from the Tree",
-      "model_id": "POD.T2.EGDA_OT_DREVA",
+      "prescribed_model": "Being the wellspring of loving-kindness",
+      "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
       "governed_hymn_opening": "Having sent forth Thy holy disciples into the world as..."
     },
     {
@@ -2292,7 +2283,7 @@
     },
     {
       "index": 126,
-      "tone": 7,
+      "tone": 5,
       "locus": "f. 224v",
       "leaf": "p224",
       "office": "SATURDAY MATINS: ALL SAINTS, MARTYRS, AND THE DEPARTED (TONE 7)",
@@ -2300,8 +2291,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйся по́стникѡвъ",
       "verbatim_slavonic_witness": "Ра́дꙋйся по́стникѡвъ",
       "normalized_rubric": "*Podoben: \"Rejoice, O container of ascetics\" (Ра́дꙋйся по́стникѡвъ):*",
-      "prescribed_model": "Rejoice",
-      "model_id": "POD.T7.RADUISYA",
+      "prescribed_model": "Rejoice, O container of ascetics",
+      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
       "governed_hymn_opening": "*Hymn for the Departed (Поко́инъ):*"
     },
     {

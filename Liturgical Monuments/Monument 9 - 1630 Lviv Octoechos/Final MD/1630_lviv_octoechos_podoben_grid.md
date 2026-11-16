@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1630_lviv_octoechos`
 - **Total Physical Podoben Invocations**: `146`
-- **Distinct Model Families Prescribed**: `41` across Tones 1–8
+- **Distinct Model Families Prescribed**: `40` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -22,8 +22,8 @@
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 2 | `f. 21v (p21)` | f. 21v (p21), f. 26r (p25) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 1 | `f. 2v (p9)` | f. 2v (p9) |
 | Tone 1 | `POD.T1.EGDA_PRIIDESHI` | **When Thou shalt come** | 1 | `f. 4r (p10)` | f. 4r (p10) |
-| Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 18 | `f. 35r (p36)` | f. 35r (p36), f. 42r (p43), f. 42v (p44), f. 46r (p47), f. 46v (p48) (+10 more) |
-| Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 4 | `f. 43r (p44)` | f. 43r (p44), f. 47r (p48), f. 51v (p53) |
+| Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 17 | `f. 35r (p36)` | f. 35r (p36), f. 42r (p43), f. 42v (p44), f. 46r (p47), f. 46v (p48) (+9 more) |
+| Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 5 | `f. 43r (p44)` | f. 43r (p44), f. 47r (p48), f. 51v (p53), f. 56r (p57) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 2 | `f. 37r (p39)` | f. 37r (p39), f. 37v (p40) |
 | Tone 3 | `POD.T3.VELIA_MUCHENIK_TVOIKH` | **Great is the power of Thy martyrs** | 6 | `f. 75v (p76)` | f. 75v (p76), f. 84r (p84), f. 88v (p89), f. 97r (p97) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 5 | `f. 70r (p70)` | f. 70r (p70), f. 70v (p71), f. 76r (p76), f. 80v (p81), f. 84v (p85) |
@@ -37,7 +37,7 @@
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 1 | `f. 182r (p181)` | f. 182r (p181) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `f. 105v (p106)` | f. 105v (p106) |
 | Tone 4 | `POD.T4.KHOTEKH_SLEZAMI` | **With tears I desired** | 1 | `f. 114r (p114)` | f. 114r (p114) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 10 | `f. 144v (p144)` | f. 144v (p144), f. 148v (p148), f. 153r (p152), f. 157r (p156), f. 157v (p157) (+4 more) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 11 | `f. 144v (p144)` | f. 144v (p144), f. 148v (p148), f. 153r (p152), f. 157r (p156), f. 157v (p157) (+5 more) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 8 | `f. 139r (p138)` | f. 139r (p138), f. 139v (p139), f. 142v (p142), f. 146r (p145), f. 149v (p149) (+3 more) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `f. 153v (p153)` | f. 153v (p153), f. 161r (p160) |
 | Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 1 | `f. 137r (p136)` | f. 137r (p136) |
@@ -50,7 +50,6 @@
 | Tone 7 | `POD.T7.NE_KTOMU_VOZBRANENI` | **No longer are we forbidden** | 6 | `f. 206rA (p205)` | f. 206rA (p205), f. 153r (p152), f. 185v (p185), f. 248r (p247), f. 189r (p188) (+1 more) |
 | Tone 7 | `POD.T7.DNES_BDIT_IUDA` | **Today Judas watcheth** | 4 | `f. 144v (p144)` | f. 144v (p144), f. 148v (p148), f. 243v (p243), f. 221rA (p220) |
 | Tone 7 | `POD.T7.PLOD_CHREVA` | **Fruit of thy womb** | 3 | `f. 201v (p201)` | f. 201v (p201), f. 208v (p208), f. 218r (p217) |
-| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `f. 224v (p224)` | f. 224v (p224) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 8 | `f. 229rB (p228)` | f. 229rB (p228), f. 229r (p228), f. 235v (p235), f. 240r (p239), f. 247r (p246) (+3 more) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 4 | `f. 235r (p234)` | f. 235r (p234), f. 251r (p250), f. 252r (p251), f. 217r (p216) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 4 | `f. 239r (p238)` | f. 239r (p238), f. 220v (p220), f. 248v (p248) |
@@ -99,7 +98,7 @@
 | 32 | `f. 54v` (p56) | T2 | WEDNESDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS (TONE 2) — *Hymnographic Propers* | *Егда́ ѿ дрѣ́ва* | **When from the Tree** | "The all-ripe Cluster, Whom thou didst carry untilled in thy..." |
 | 33 | `f. 55r` (p56) | T2 | WEDNESDAY EVENING VESPERS (FOR THURSDAY) (TONE 2) — *Hymnographic Propers* | *Егда́ ѿ дрѣ́ва* | **When from the Tree** | "Ye watered all the earth like spiritual rivers flowing forth..." |
 | 34 | `f. 55r` (p56) | T2 | WEDNESDAY EVENING VESPERS (FOR THURSDAY) (TONE 2) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **When from the Tree** | "Having lived in Myra as a venerable one: thou wast..." |
-| 35 | `f. 56r` (p57) | T2 | THURSDAY MATINS: THE HOLY APOSTLES AND ST. NICHOLAS (TONE 2) — *Hymnographic Propers* | *г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи* | **When from the Tree** | "Having sent forth Thy holy disciples into the world as..." |
+| 35 | `f. 56r` (p57) | T2 | THURSDAY MATINS: THE HOLY APOSTLES AND ST. NICHOLAS (TONE 2) — *Hymnographic Propers* | *г҃. стїхолосїи: Гла́с, в҃. По: Милосе́рдїа сꙋ́щи* | **Being the wellspring of loving-kindness** | "Having sent forth Thy holy disciples into the world as..." |
 | 36 | `f. 59r` (p60) | T2 | THURSDAY EVENING VESPERS (FOR FRIDAY) (TONE 2) — *Hymnographic Propers* | *Егда́ ѿ дрѣ́ва* | **When from the Tree** | "O Son, when Thou wast nailed unto the Cross: the..." |
 | 37 | `f. 59r` (p60) | T2 | THURSDAY EVENING VESPERS (FOR FRIDAY) (TONE 2) — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **When from the Tree** | "Beholding Thee, O Jesus, lifted up upon the Tree of..." |
 | 38 | `f. 59v` (p61) | T2 | THURSDAY EVENING VESPERS (FOR FRIDAY) (TONE 2) — *Hymnographic Propers* | *Егда́ ѿ дре́ва та* | **When from the Tree** | "When the lawless people lifted Thee up upon the Tree,..." |
@@ -190,7 +189,7 @@
 | 123 | `f. 189r` (p188) | T7 | THURSDAY EVENING VESPERS (FOR FRIDAY) (TONE 7) — *Hymnographic Propers* | *Не ктомꙋ̀ возбране́ни е҆смы̀* | **No longer are we forbidden** | "That Thou mightest make man a god, Thou becamest man,..." |
 | 124 | `f. 221rA` (p220) | T7 | THURSDAY EVENING VESPERS (FOR FRIDAY) (TONE 7) — *Hymnographic Propers* | *Дне́сь І҆ꙋ́да* | **Today Judas watcheth** | "Beholding the Lamb stretched upon the Tree, the spotless Ewe-lamb..." |
 | 125 | `f. 224r` (p223) | T7 | FRIDAY EVENING VESPERS (FOR SATURDAY) (TONE 7) — *Hymnographic Propers* | *Нїкто́мꙋ возбра́няеми* | **No longer are we forbidden** | "The Martyrs quenched the fire, and drove away idol deceit,..." |
-| 126 | `f. 224v` (p224) | T7 | SATURDAY MATINS: ALL SAINTS, MARTYRS, AND THE DEPARTED (TONE 7) — *Hymnographic Propers* | *Ра́дꙋйся по́стникѡвъ* | **Rejoice** | "*Hymn for the Departed (Поко́инъ):*" |
+| 126 | `f. 224v` (p224) | T5 | SATURDAY MATINS: ALL SAINTS, MARTYRS, AND THE DEPARTED (TONE 7) — *Hymnographic Propers* | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | "*Hymn for the Departed (Поко́инъ):*" |
 | 127 | `f. 229rB` (p228) | T8 | SATURDAY EVENING: VESPERS (TONE 8) — *Hymnographic Propers* | *Пове́лѣнное та́инственно* | **That which was commanded mystically** | "The power of the Triple-radiant and honorable Godhead let us,..." |
 | 128 | `f. 229r` (p228) | T8 | SATURDAY EVENING: VESPERS (TONE 8) — *Hymnographic Propers* | *Повелѣ́нное та́инственно* | **That which was commanded mystically** | "As beginningless Root, and co-beginningless Son, and Divine Spirit, truly..." |
 | 129 | `f. 233r` (p232) | T8 | SUNDAY MATINS (TONE 8) — *Hymnographic Propers* | *Я҆́кѡ нача́тки е҆стества̀* | **As first-fruits of nature** | "Having risen from the tomb, Thou didst raise the dead,..." |

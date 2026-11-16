@@ -129,11 +129,12 @@
         "model_id": "POD.T6.VSE_OTLOZHSHE",
         "tone": 6,
         "prescribed_model": "Having laid aside all earthly hope",
-        "total_invocations": 13,
+        "total_invocations": 14,
         "first_locus": "p63 (p63)",
         "attested_loci": [
           "p63 (p63)",
           "p66 (p66)",
+          "p126 (p126)",
           "p164 (p164)",
           "p320 (p320)",
           "p321 (p321)",
@@ -147,13 +148,17 @@
         ]
       },
       {
-        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
         "tone": 2,
-        "prescribed_model": "While the disciples looked on",
-        "total_invocations": 2,
+        "prescribed_model": "Let us go up with the disciples",
+        "total_invocations": 6,
         "first_locus": "p83 (p83)",
         "attested_loci": [
           "p83 (p83)",
+          "p161 (p161)",
+          "p179 (p179)",
+          "p314 (p314)",
+          "p335 (p335)",
           "p453 (p453)"
         ]
       },
@@ -228,22 +233,6 @@
         ]
       },
       {
-        "model_id": "POD.T6.UPOVANIE_MIRA",
-        "tone": 6,
-        "prescribed_model": "The hope of the world",
-        "total_invocations": 7,
-        "first_locus": "p126 (p126)",
-        "attested_loci": [
-          "p126 (p126)",
-          "p216 (p216)",
-          "p237 (p237)",
-          "p261 (p261)",
-          "p279 (p279)",
-          "p563 (p563)",
-          "p723 (p723)"
-        ]
-      },
-      {
         "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
         "tone": 8,
         "prescribed_model": "O most marvelous wonder",
@@ -299,20 +288,6 @@
         ]
       },
       {
-        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
-        "tone": 2,
-        "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 5,
-        "first_locus": "p161 (p161)",
-        "attested_loci": [
-          "p161 (p161)",
-          "p179 (p179)",
-          "p314 (p314)",
-          "p335 (p335)",
-          "p815 (p815)"
-        ]
-      },
-      {
         "model_id": "POD.T4.UDIVISYA_IOSIF",
         "tone": 4,
         "prescribed_model": "Joseph was amazed",
@@ -353,11 +328,10 @@
         "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
         "tone": 2,
         "prescribed_model": "Being the wellspring of loving-kindness",
-        "total_invocations": 6,
+        "total_invocations": 5,
         "first_locus": "p188 (p188)",
         "attested_loci": [
           "p188 (p188)",
-          "p220 (p220)",
           "p241 (p241)",
           "p283 (p283)",
           "p478 (p478)",
@@ -396,6 +370,21 @@
         ]
       },
       {
+        "model_id": "POD.T6.UPOVANIE_MIRA",
+        "tone": 6,
+        "prescribed_model": "The hope of the world",
+        "total_invocations": 6,
+        "first_locus": "p216 (p216)",
+        "attested_loci": [
+          "p216 (p216)",
+          "p237 (p237)",
+          "p261 (p261)",
+          "p279 (p279)",
+          "p563 (p563)",
+          "p723 (p723)"
+        ]
+      },
+      {
         "model_id": "POD.T2.PREBLAGOSLOVENNA_ESI",
         "tone": 2,
         "prescribed_model": "Most blessed art thou",
@@ -404,6 +393,16 @@
         "attested_loci": [
           "p220 (p220)",
           "p647 (p647)"
+        ]
+      },
+      {
+        "model_id": "POD.T6.MILOSERDIYA_DVERI",
+        "tone": 6,
+        "prescribed_model": "The doors of compassion",
+        "total_invocations": 1,
+        "first_locus": "p220 (p220)",
+        "attested_loci": [
+          "p220 (p220)"
         ]
       },
       {
@@ -631,14 +630,15 @@
         "model_id": "POD.T3.KRASOTE_DEVSTVA",
         "tone": 3,
         "prescribed_model": "Beholding the beauty of thy virginity",
-        "total_invocations": 5,
+        "total_invocations": 6,
         "first_locus": "p394 (p394)",
         "attested_loci": [
           "p394 (p394)",
           "p403 (p403)",
           "p477 (p477)",
           "p541 (p541)",
-          "p636 (p636)"
+          "p636 (p636)",
+          "p815 (p815)"
         ]
       },
       {
@@ -1236,8 +1236,8 @@
       "verbatim_1630_slavonic": "Соꙋчени́кѡмъ",
       "verbatim_slavonic_witness": "Соꙋчени́кѡмъ",
       "normalized_rubric": "*Exapostilarion of the Resurrection. Then the present one, Tone 2, Podoben: \"Let us assemble with the disciples\" (Соꙋчени́кѡмъ):*[^240]",
-      "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "Reflecting upon the dread day of judgment and Thine ineffable..."
     },
     {
@@ -1348,8 +1348,8 @@
       "verbatim_1630_slavonic": "Всѐ оу҆пова́нїе",
       "verbatim_slavonic_witness": "Всѐ оу҆пова́нїе",
       "normalized_rubric": "*At the 2nd Stichology: Sessional Hymn from the Triodion, Tone 6, Podoben: \"Having placed all their hope\" (Всѐ оу҆пова́нїе):*",
-      "prescribed_model": "The hope of the world",
-      "model_id": "POD.T6.UPOVANIE_MIRA",
+      "prescribed_model": "Having laid aside all earthly hope",
+      "model_id": "POD.T6.VSE_OTLOZHSHE",
       "governed_hymn_opening": "Exalt the horn of the Church, O precious Cross! Cast..."
     },
     {
@@ -1774,7 +1774,7 @@
     },
     {
       "index": 55,
-      "tone": 2,
+      "tone": 6,
       "locus": "p220",
       "leaf": "p220",
       "office": "Tuesday of the First Week of Great Lent",
@@ -1782,8 +1782,8 @@
       "verbatim_1630_slavonic": "Млⷭ҇рді́а две́ри",
       "verbatim_slavonic_witness": "Млⷭ҇рді́а две́ри",
       "normalized_rubric": "*Tone 2, Podoben: \"The doors of compassion\" (Млⷭ҇рді́а две́ри):*[^599]",
-      "prescribed_model": "Being the wellspring of loving-kindness",
-      "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
+      "prescribed_model": "The doors of compassion",
+      "model_id": "POD.T6.MILOSERDIYA_DVERI",
       "governed_hymn_opening": "*Sessional Hymn 2:* The time of repentance has arrived, to..."
     },
     {
@@ -2650,8 +2650,8 @@
       "verbatim_1630_slavonic": "Оу҆чн҃кѡ́мъ",
       "verbatim_slavonic_witness": "Оу҆чн҃кѡ́мъ",
       "normalized_rubric": "*Exapostilarion of the Resurrection. Glory to the Saint, Tone 2, Podoben: \"Let us assemble with the disciples\" (Оу҆чн҃кѡ́мъ):* Rejoice, boast of the Fathers; rejoice, mouth of the Theologians, habitation of hesychia,[^1257] house of wisdom, listener unto the highest things, abyss of the words of the Word, instrument of action, auditor of the vision of God, healer of human sicknesses; rejoice, chiefest dwelling of the Spirit, and Father of the dead and the living! *Both now: Theotokion: Sovereign Lady of all:*[^1258]",
-      "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "*Sticheron 1:* Having passed a blessed life in the world,..."
     },
     {
@@ -4112,7 +4112,7 @@
     },
     {
       "index": 222,
-      "tone": 2,
+      "tone": 3,
       "locus": "p815",
       "leaf": "p815",
       "office": "WEDNESDAY OF PALM WEEK, AT MATINS[^2792]",
@@ -4120,8 +4120,8 @@
       "verbatim_1630_slavonic": "Красотѣ̀",
       "verbatim_slavonic_witness": "Красотѣ̀",
       "normalized_rubric": "*After the 3rd Stichology, Sessional Hymn of Sir Theodore, Tone 2, Podoben: \"Beholding the beauty of thy virginity\" (Красотѣ̀):* Today Lazarus having died is buried, and a lamentation[^2795] sing his kinsfolk; but as Foreseer and God, having beforehand declared His Passion, Thou didst proclaim unto the Disciples: Lazarus is fallen asleep, but now I go to raise up him whom I created! Therefore we all cry unto Thee: Glory to the dominion of Thy might!",
-      "prescribed_model": "Let us go up with the disciples",
-      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+      "prescribed_model": "Beholding the beauty of thy virginity",
+      "model_id": "POD.T3.KRASOTE_DEVSTVA",
       "governed_hymn_opening": "*Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ,..."
     },
     {

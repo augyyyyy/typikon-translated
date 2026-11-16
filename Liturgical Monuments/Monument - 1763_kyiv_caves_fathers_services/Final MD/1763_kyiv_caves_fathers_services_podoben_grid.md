@@ -18,7 +18,7 @@
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 8 | `f. 1v (p17)` | f. 1v (p17), f. 17v (p22), f. 46r (p50), f. 52v (p57), f. 62r (p66) (+3 more) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 3 | `f. 2r (p6)` | f. 2r (p6), f. 47v (p77), f. 38v (p92) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 5 | `f. 2r (p6)` | f. 2r (p6), f. 35v (p40), f. 41v (p46), f. 47v (p77), f. 38v (p92) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 3 | `f. 13v (p18)` | f. 13v (p18), f. 49v (p54), f. 100v (p105) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 3 | `f. 23v (p28)` | f. 23v (p28), f. 63r (p67), f. 38v (p87) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 1 | `f. 49v (p54)` | f. 49v (p54) |
@@ -27,21 +27,21 @@
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 1 | `f. 124r (p128)` | f. 124r (p128) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 1 | `f. 125r (p129)` | f. 125r (p129) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 2 | `f. 42v (p47)` | f. 42v (p47), f. 73r (p77) |
-| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 8 | `f. 8r (p12)` | f. 8r (p12), f. 18r (p22), f. 28r (p32), f. 53v (p58), f. 67v (p72) (+3 more) |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 8 | `f. 12r (p16)` | f. 12r (p16), f. 27v (p32), f. 32r (p36), f. 53v (p58), f. 81r (p85) (+3 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 7 | `f. 2v (p7)` | f. 2v (p7), f. 13v (p18), f. 36v (p41), f. 73r (p77), f. 88v (p93) (+2 more) |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 7 | `f. 12r (p16)` | f. 12r (p16), f. 27v (p32), f. 32r (p36), f. 81r (p85), f. 86v (p91) (+2 more) |
+| Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 7 | `f. 8r (p12)` | f. 8r (p12), f. 18r (p22), f. 28r (p32), f. 67v (p72), f. 77v (p82) (+2 more) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 4 | `f. 22r (p26)` | f. 22r (p26), f. 47r (p51), f. 30v (p67), f. 105v (p110) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 4 | `f. 42v (p47)` | f. 42v (p47), f. 63v (p68), f. 88r (p92), f. 95r (p99) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 8 | `f. 23v (p28)` | f. 23v (p28), f. 37r (p41), f. 50r (p54), f. 63v (p68), f. 73v (p78) (+3 more) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 2 | `f. 21v (p26)` | f. 21v (p26), f. 35v (p40) |
-| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 1 | `f. 72r (p76)` | f. 72r (p76) |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | 2 | `f. 35v (p40)` | f. 35v (p40), f. 72r (p76) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 1 | `f. 21v (p26)` | f. 21v (p26) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 3 | `f. 1r (p5)` | f. 1r (p5), f. 49r (p53), f. 99r (p103) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 2 | `f. 36v (p41)` | f. 36v (p41), f. 30v (p46) |
-| Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 6 | `f. 3r (p7)` | f. 3r (p7), f. 24r (p28), f. 37r (p41), f. 42v (p47), f. 95v (p100) (+1 more) |
+| Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 5 | `f. 3r (p7)` | f. 3r (p7), f. 24r (p28), f. 37r (p41), f. 42v (p47), f. 116v (p121) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 5 | `f. 12v (p17)` | f. 12v (p17), f. 57v (p62), f. 82r (p86), f. 98r (p102), f. 115r (p119) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 2 | `f. 14r (p18)` | f. 14r (p18), f. 38v (p87) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 2 | `f. 35v (p40)` | f. 35v (p40), f. 41v (p46) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 1 | `f. 23r (p27)` | f. 23r (p27) |
+| Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | 1 | `f. 95v (p100)` | f. 95v (p100) |
 
 ---
 
@@ -74,13 +74,13 @@
 | 23 | `f. 28r` (p32) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Desiring to mortify thy flesh, thou didst enter into narrow..." |
 | 24 | `f. 31r` (p35) | T2 | MONTH OF DECEMBER — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Come, ye people, let us sing of marvelous Athanasius, who..." |
 | 25 | `f. 32r` (p36) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Pillar of endurance, glorious and God-bearing Nikon, established in the..." |
-| 26 | `f. 35v` (p40) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O container of ascetics** | "Desiring to build a house of virtues, thou didst lay..." |
-| 27 | `f. 35v` (p40) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Прехвали́нїи мч҃нцы* | **Martyrs of the Lord** | "Most blessed Mark, for the sake of the love of..." |
+| 26 | `f. 35v` (p40) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ра́дꙋйся* | **Rejoice, O life-bearing Cross** | "Desiring to build a house of virtues, thou didst lay..." |
+| 27 | `f. 35v` (p40) | T1 | MONTH OF DECEMBER — *Hymnographic Propers* | *Прехвали́нїи мч҃нцы* | **O all-lauded martyrs** | "Most blessed Mark, for the sake of the love of..." |
 | 28 | `f. 36v` (p41) | T6 | MONTH OF DECEMBER — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "I behold an awesome mystery. (See August 12)." |
 | 29 | `f. 36v` (p41) | T4 | MONTH OF DECEMBER — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "Having received the divine voice into thy heart, thou didst..." |
 | 30 | `f. 37r` (p41) | T5 | MONTH OF DECEMBER — *Hymnographic Propers* | *Собезнача́льное* | **The Word co-unoriginate** | "Who can recount as is meet Thy love for mankind..." |
 | 31 | `f. 37r` (p41) | T8 | MONTH OF DECEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Who can recount thy labors and ascetic feats, O most..." |
-| 32 | `f. 41v` (p46) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Прехвали́нїи мч҃нцы* | **Martyrs of the Lord** | "O father Gregory, inflamed with the fire of love toward..." |
+| 32 | `f. 41v` (p46) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Прехвали́нїи мч҃нцы* | **O all-lauded martyrs** | "O father Gregory, inflamed with the fire of love toward..." |
 | 33 | `f. 30v` (p46) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *Трїдне́венъ* | **Having risen on the third day** | "Our nature, decayed by passions, the Master renews, having descended..." |
 | 34 | `f. 42v` (p47) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ско́ро предварѝ* | **Speedily anticipate** | "Desiring to inherit the blessedness of them that fear the..." |
 | 35 | `f. 42v` (p47) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "When Thou, the Good One, camest unto Jordan, O Christ,..." |
@@ -92,7 +92,7 @@
 | 41 | `f. 49v` (p54) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Ка́мени* | **When the stone had been sealed** | "The hard path in this life thou didst tread, O..." |
 | 42 | `f. 50r` (p54) | T5 | MONTH OF JANUARY — *Hymnographic Propers* | *Собеꙁнача́лное сло́во* | **The Word co-unoriginate** | "By the sanctification of the passions of soul and body,..." |
 | 43 | `f. 52v` (p57) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Нб҃ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "With myrrh from on high, O God-wise one, having received..." |
-| 44 | `f. 53v` (p58) | T4 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Да́лъ є҆сѝ ꙁна́менїе* | **As one valiant among martyrs** | "O marvelous Prokhor, passing through the angelic life, thou didst..." |
+| 44 | `f. 53v` (p58) | T4 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Да́лъ є҆сѝ ꙁна́менїе* | **Thou hast given a sign** | "O marvelous Prokhor, passing through the angelic life, thou didst..." |
 | 45 | `f. 57v` (p62) | T8 | MONTH OF FEBRUARY — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "O venerable father Isaac, though at first the dark enemy..." |
 | 46 | `f. 62r` (p66) | T1 | MONTH OF MARCH — *Hymnographic Propers* | *Нб҃ныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "O thou who formerly didst crucify thyself willingly unto the..." |
 | 47 | `f. 30v` (p67) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Вꙁва́нный* | **Being called from on high** | "O all-praised venerable-martyr Eustratius, thou didst set forth thy life..." |
@@ -123,7 +123,7 @@
 | 72 | `f. 94r` (p98) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "He Who foreknew thee from thy mother's womb unto beatitude,..." |
 | 73 | `f. 95r` (p99) | T5 | MONTH OF AUGUST — *Hymnographic Propers* | *Собеꙁнача́лное* | **The Word co-unoriginate** | "Exceeding great patient endurance didst thou possess, O father: for..." |
 | 74 | `f. 95r` (p99) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Speedily did God give ear unto thee when thou didst..." |
-| 75 | `f. 95v` (p100) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Премꙋ́дрости возле́гъ* | **Guiding unto wisdom** | "Thy many sicknesses, O blessed Pimen, became the cause of..." |
+| 75 | `f. 95v` (p100) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Премꙋ́дрости возле́гъ* | **Leaning upon the breast** | "Thy many sicknesses, O blessed Pimen, became the cause of..." |
 | 76 | `f. 98r` (p102) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "O marvelous wonder! O marvelous operation of the Holy Spirit..." |
 | 77 | `f. 99r` (p103) | T6 | MONTH OF AUGUST — *Hymnographic Propers* | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | "Having gathered all corruptible treasure, and followed the word of..." |
 | 78 | `f. 99v` (p104) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Fulfilling the law that is in the Scriptures, O venerable..." |

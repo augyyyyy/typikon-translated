@@ -77,15 +77,24 @@
         "model_id": "POD.T3.DEVA_DNESS",
         "tone": 3,
         "prescribed_model": "Today the Virgin",
-        "total_invocations": 6,
+        "total_invocations": 5,
         "first_locus": "f. 137r (p142)",
         "attested_loci": [
           "f. 137r (p142)",
           "f. 139r (p144)",
-          "f. 142r (p147)",
           "f. 151r (p156)",
           "f. 159r (p164)",
           "f. 187r (p192)"
+        ]
+      },
+      {
+        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+        "tone": 2,
+        "prescribed_model": "Let us go up with the disciples",
+        "total_invocations": 1,
+        "first_locus": "f. 142r (p147)",
+        "attested_loci": [
+          "f. 142r (p147)"
         ]
       },
       {
@@ -113,10 +122,11 @@
         "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
         "tone": 2,
         "prescribed_model": "By the Spirit in the sanctuary",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "f. 164r (p169)",
         "attested_loci": [
-          "f. 164r (p169)"
+          "f. 164r (p169)",
+          "f. 198r (p203)"
         ]
       },
       {
@@ -161,16 +171,6 @@
         "attested_loci": [
           "f. 188r (p193)",
           "f. 192r (p197)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.DUKHOM_PROZRYA",
-        "tone": 4,
-        "prescribed_model": "Having seen in spirit",
-        "total_invocations": 1,
-        "first_locus": "f. 198r (p203)",
-        "attested_loci": [
-          "f. 198r (p203)"
         ]
       },
       {
@@ -340,7 +340,7 @@
     },
     {
       "index": 9,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 142r",
       "leaf": "p147",
       "office": "Synaxis of the Most Holy Mother of God and Holy Joseph the Betrothed",
@@ -348,8 +348,8 @@
       "verbatim_1630_slavonic": "Съ оу҆ченикѝ взы́демъ",
       "verbatim_slavonic_witness": "Съ оу҆ченикѝ взы́демъ",
       "normalized_rubric": "*Exapostilarion. Podoben: With the disciples (Съ оу҆ченикѝ взы́демъ):*[^348]",
-      "prescribed_model": "Today the Virgin",
-      "model_id": "POD.T3.DEVA_DNESS",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "With glorious James, the Brother of the Lord, let us..."
     },
     {
@@ -606,7 +606,7 @@
     },
     {
       "index": 28,
-      "tone": 4,
+      "tone": 2,
       "locus": "f. 198r",
       "leaf": "p203",
       "office": "Matins on the Circumcision of Our Lord Jesus Christ and St. Basil the Great[^570]",
@@ -614,8 +614,8 @@
       "verbatim_1630_slavonic": "Дх҃омъ во ст҃и́лищи",
       "verbatim_slavonic_witness": "Дх҃омъ во ст҃и́лищи",
       "normalized_rubric": "*Exapostilarion. — Podoben: By the Spirit in the sanctuary (Дх҃омъ во ст҃и́лищи):*",
-      "prescribed_model": "Having seen in spirit",
-      "model_id": "POD.T4.DUKHOM_PROZRYA",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "Through the desire of love of wisdom, O father, thou..."
     },
     {

@@ -123,33 +123,21 @@
         ]
       },
       {
-        "model_id": "POD.T4.YAKO_DOBLYA",
+        "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
-        "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 21,
+        "prescribed_model": "Thou hast given a sign",
+        "total_invocations": 9,
         "first_locus": "p11 (p11)",
         "attested_loci": [
           "p11 (p11)",
-          "p15 (p15)",
-          "p16 (p16)",
-          "p29 (p29)",
-          "f. 234v (p42)",
-          "p48 (p48)",
-          "p53 (p53)",
-          "p54 (p54)",
-          "f. 51v (p66)",
-          "p67 (p67)",
-          "p71 (p71)",
-          "p73 (p73)",
-          "p83 (p83)",
-          "p84 (p84)",
-          "f. 45v (p85)",
-          "f. 84v (p91)",
-          "p95 (p95)",
-          "p101 (p101)",
-          "p102 (p102)",
-          "f. 111v (p114)",
-          "f. 126r (p126)"
+          "p46 (p46)",
+          "p65 (p65)",
+          "p90 (p90)",
+          "p107 (p107)",
+          "p108 (p108)",
+          "f. 117r (p119)",
+          "f. 118r (p120)",
+          "f. 120v (p131)"
         ]
       },
       {
@@ -182,6 +170,35 @@
         "first_locus": "p15 (p15)",
         "attested_loci": [
           "p15 (p15)"
+        ]
+      },
+      {
+        "model_id": "POD.T4.YAKO_DOBLYA",
+        "tone": 4,
+        "prescribed_model": "As one valiant among martyrs",
+        "total_invocations": 20,
+        "first_locus": "p15 (p15)",
+        "attested_loci": [
+          "p15 (p15)",
+          "p16 (p16)",
+          "p29 (p29)",
+          "f. 234v (p42)",
+          "p48 (p48)",
+          "p53 (p53)",
+          "p54 (p54)",
+          "f. 51v (p66)",
+          "p67 (p67)",
+          "p71 (p71)",
+          "p73 (p73)",
+          "p83 (p83)",
+          "p84 (p84)",
+          "f. 45v (p85)",
+          "f. 84v (p91)",
+          "p95 (p95)",
+          "p101 (p101)",
+          "p102 (p102)",
+          "f. 111v (p114)",
+          "f. 126r (p126)"
         ]
       },
       {
@@ -354,23 +371,6 @@
           "p40 (p40)",
           "p71 (p71)",
           "p77 (p77)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
-        "tone": 4,
-        "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 8,
-        "first_locus": "p46 (p46)",
-        "attested_loci": [
-          "p46 (p46)",
-          "p65 (p65)",
-          "p90 (p90)",
-          "p107 (p107)",
-          "p108 (p108)",
-          "f. 117r (p119)",
-          "f. 118r (p120)",
-          "f. 120v (p131)"
         ]
       },
       {
@@ -633,8 +633,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*[^33]",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {

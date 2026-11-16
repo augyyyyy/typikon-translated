@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1761_pochaiv_minea_12_aug",
     "total_podoben_invocations": 242,
-    "distinct_model_families": 42,
+    "distinct_model_families": 40,
     "tones_represented": [
       1,
       2,
@@ -12,6 +12,7 @@
       4,
       5,
       6,
+      7,
       8
     ],
     "families": [
@@ -153,7 +154,7 @@
         "model_id": "POD.T1.GROB_TVOI_SPASE",
         "tone": 1,
         "prescribed_model": "While the soldiers were guarding Thy tomb",
-        "total_invocations": 10,
+        "total_invocations": 11,
         "first_locus": "p30 (p30)",
         "attested_loci": [
           "p30 (p30)",
@@ -201,9 +202,9 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "tone": 5,
-        "prescribed_model": "Rejoice, O container of ascetics",
+        "model_id": "POD.T7.RADUISYA",
+        "tone": 7,
+        "prescribed_model": "Rejoice",
         "total_invocations": 1,
         "first_locus": "p35 (p35)",
         "attested_loci": [
@@ -445,11 +446,12 @@
         "model_id": "POD.T3.KRASOTE_DEVSTVA",
         "tone": 3,
         "prescribed_model": "Beholding the beauty of thy virginity",
-        "total_invocations": 6,
+        "total_invocations": 7,
         "first_locus": "p91 (p91)",
         "attested_loci": [
           "p91 (p91)",
           "f. 66r (p135)",
+          "f. 78r (p159)",
           "f. 93r (p189)",
           "f. 103v (p210)",
           "f. 109v (p222)",
@@ -469,13 +471,14 @@
         ]
       },
       {
-        "model_id": "POD.T4.DUKHOM_PROZRYA",
-        "tone": 4,
-        "prescribed_model": "Having seen in spirit",
-        "total_invocations": 1,
+        "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
+        "tone": 2,
+        "prescribed_model": "By the Spirit in the sanctuary",
+        "total_invocations": 2,
         "first_locus": "p109 (p109)",
         "attested_loci": [
-          "p109 (p109)"
+          "p109 (p109)",
+          "f. 124v (p254)"
         ]
       },
       {
@@ -523,16 +526,6 @@
         ]
       },
       {
-        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
-        "tone": 2,
-        "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 1,
-        "first_locus": "f. 78r (p159)",
-        "attested_loci": [
-          "f. 78r (p159)"
-        ]
-      },
-      {
         "model_id": "POD.T2.KIIMI_POKHVALNYMI",
         "tone": 2,
         "prescribed_model": "With what crowns of praise",
@@ -547,12 +540,11 @@
         "model_id": "POD.T1.KAMENI_ZAPECHATLENU",
         "tone": 1,
         "prescribed_model": "When the stone had been sealed",
-        "total_invocations": 4,
+        "total_invocations": 3,
         "first_locus": "f. 85v (p174)",
         "attested_loci": [
           "f. 85v (p174)",
           "f. 104v (p212)",
-          "f. 114v (p232)",
           "f. 123v (p246)"
         ]
       },
@@ -585,16 +577,6 @@
         "first_locus": "f. 99r (p201)",
         "attested_loci": [
           "f. 99r (p201)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
-        "tone": 2,
-        "prescribed_model": "By the Spirit in the sanctuary",
-        "total_invocations": 1,
-        "first_locus": "f. 124v (p254)",
-        "attested_loci": [
-          "f. 124v (p254)"
         ]
       },
       {
@@ -814,7 +796,7 @@
     },
     {
       "index": 14,
-      "tone": 5,
+      "tone": 7,
       "locus": "p35",
       "leaf": "p35",
       "office": "MONTH OF AUGUST",
@@ -822,8 +804,8 @@
       "verbatim_1630_slavonic": "Ра́дуйсѧ",
       "verbatim_slavonic_witness": "Ра́дуйсѧ",
       "normalized_rubric": "*Both now, Theotokion, or Stavrotheotokion, Tone 6, Podoben: \"Rejoice\" (Ра́дуйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "Redemption for our sake, and a great price, Thy most..."
     },
     {
@@ -1542,7 +1524,7 @@
     },
     {
       "index": 66,
-      "tone": 4,
+      "tone": 2,
       "locus": "p109",
       "leaf": "p109",
       "office": "MONTH OF AUGUST",
@@ -1550,8 +1532,8 @@
       "verbatim_1630_slavonic": "Дх҃омъ во ст҃и́лищи",
       "verbatim_slavonic_witness": "Дх҃омъ во ст҃и́лищи",
       "normalized_rubric": "*Exapostilarion of the Apostle, Podoben: \"In the spirit in the sanctuary\" (Дх҃омъ во ст҃и́лищи):*[^271]",
-      "prescribed_model": "Having seen in spirit",
-      "model_id": "POD.T4.DUKHOM_PROZRYA",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "Having finished the course of thy fair feet, turning them..."
     },
     {
@@ -2200,7 +2182,7 @@
     },
     {
       "index": 113,
-      "tone": 2,
+      "tone": 3,
       "locus": "f. 78r",
       "leaf": "p159",
       "office": "MONTH OF AUGUST",
@@ -2208,8 +2190,8 @@
       "verbatim_1630_slavonic": "Красотѣ̀ дѣ́вства",
       "verbatim_slavonic_witness": "Красотѣ̀ дѣ́вства",
       "normalized_rubric": "*Tone 4, Podoben: \"Beholding the beauty of thy virginity\" (Красотѣ̀ дѣ́вства):*",
-      "prescribed_model": "Let us go up with the disciples",
-      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+      "prescribed_model": "Beholding the beauty of thy virginity",
+      "model_id": "POD.T3.KRASOTE_DEVSTVA",
       "governed_hymn_opening": "In thy birth-giving was conception without seed, in thy falling..."
     },
     {
@@ -3062,8 +3044,8 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Both now... of the Feast, Tone and Podoben the same [Tone 1, Podoben: \"While the soldiers were guarding Thy tomb\"] (Гла́съ и҆ подо́бенъ то́йже):*[^730]",
-      "prescribed_model": "When the stone had been sealed",
-      "model_id": "POD.T1.KAMENI_ZAPECHATLENU",
+      "prescribed_model": "While the soldiers were guarding Thy tomb",
+      "model_id": "POD.T1.GROB_TVOI_SPASE",
       "governed_hymn_opening": "The honorable choir of the all-wise Apostles gathered wondrously to..."
     },
     {

@@ -31,10 +31,12 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 3,
+        "total_invocations": 5,
         "first_locus": "f. 2r (p6)",
         "attested_loci": [
           "f. 2r (p6)",
+          "f. 35v (p40)",
+          "f. 41v (p46)",
           "f. 47v (p77)",
           "f. 38v (p92)"
         ]
@@ -59,14 +61,13 @@
         "model_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
         "tone": 8,
         "prescribed_model": "Guiding unto wisdom",
-        "total_invocations": 6,
+        "total_invocations": 5,
         "first_locus": "f. 3r (p7)",
         "attested_loci": [
           "f. 3r (p7)",
           "f. 24r (p28)",
           "f. 37r (p41)",
           "f. 42v (p47)",
-          "f. 95v (p100)",
           "f. 116v (p121)"
         ]
       },
@@ -88,13 +89,12 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 8,
+        "total_invocations": 7,
         "first_locus": "f. 8r (p12)",
         "attested_loci": [
           "f. 8r (p12)",
           "f. 18r (p22)",
           "f. 28r (p32)",
-          "f. 53v (p58)",
           "f. 67v (p72)",
           "f. 77v (p82)",
           "f. 93r (p97)",
@@ -105,12 +105,13 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 7,
+        "total_invocations": 8,
         "first_locus": "f. 12r (p16)",
         "attested_loci": [
           "f. 12r (p16)",
           "f. 27v (p32)",
           "f. 32r (p36)",
+          "f. 53v (p58)",
           "f. 81r (p85)",
           "f. 86v (p91)",
           "f. 99v (p104)",
@@ -175,11 +176,10 @@
         "model_id": "POD.T5.RADUISYA_POSTNIKOV",
         "tone": 5,
         "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 2,
+        "total_invocations": 1,
         "first_locus": "f. 21v (p26)",
         "attested_loci": [
-          "f. 21v (p26)",
-          "f. 35v (p40)"
+          "f. 21v (p26)"
         ]
       },
       {
@@ -246,14 +246,14 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
+        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O life-bearing Cross",
         "total_invocations": 2,
         "first_locus": "f. 35v (p40)",
         "attested_loci": [
           "f. 35v (p40)",
-          "f. 41v (p46)"
+          "f. 72r (p76)"
         ]
       },
       {
@@ -302,13 +302,13 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
-        "tone": 5,
-        "prescribed_model": "Rejoice, O life-bearing Cross",
+        "model_id": "POD.T8.VOZLEG_NA_PERSI",
+        "tone": 8,
+        "prescribed_model": "Leaning upon the breast",
         "total_invocations": 1,
-        "first_locus": "f. 72r (p76)",
+        "first_locus": "f. 95v (p100)",
         "attested_loci": [
-          "f. 72r (p76)"
+          "f. 95v (p100)"
         ]
       },
       {
@@ -694,13 +694,13 @@
       "verbatim_1630_slavonic": "Ра́дꙋйся",
       "verbatim_slavonic_witness": "Ра́дꙋйся",
       "normalized_rubric": "*At Vespers, \"Blessed is the man,\" 1st Antiphon. On \"Lord, I have cried,\" Stichera, Tone 5. Podoben: \"Rejoice\" (Ра́дꙋйся):*[^85]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Desiring to build a house of virtues, thou didst lay..."
     },
     {
       "index": 27,
-      "tone": 8,
+      "tone": 1,
       "locus": "f. 35v",
       "leaf": "p40",
       "office": "MONTH OF DECEMBER",
@@ -708,8 +708,8 @@
       "verbatim_1630_slavonic": "Прехвали́нїи мч҃нцы",
       "verbatim_slavonic_witness": "Прехвали́нїи мч҃нцы",
       "normalized_rubric": "*Other Stichera, Tone 4. Podoben: \"O all-praised martyrs\" (Прехвали́нїи мч҃нцы):*[^86]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Most blessed Mark, for the sake of the love of..."
     },
     {
@@ -770,7 +770,7 @@
     },
     {
       "index": 32,
-      "tone": 8,
+      "tone": 1,
       "locus": "f. 41v",
       "leaf": "p46",
       "office": "MONTH OF JANUARY",
@@ -778,8 +778,8 @@
       "verbatim_1630_slavonic": "Прехвали́нїи мч҃нцы",
       "verbatim_slavonic_witness": "Прехвали́нїи мч҃нцы",
       "normalized_rubric": "*At Vespers, \"Blessed is the man,\" 1st Antiphon. On \"Lord, I have cried,\" Stichera on 6, Tone 4. Podoben: \"O all-praised martyrs\" (Прехвали́нїи мч҃нцы):*[^98]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "O father Gregory, inflamed with the fire of love toward..."
     },
     {
@@ -946,8 +946,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ ꙁна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ ꙁна́менїе",
       "normalized_rubric": "*At Vespers, on \"Lord, I have cried,\" Stichera, Tone 4. Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ ꙁна́менїе):*[^128]",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "O marvelous Prokhor, passing through the angelic life, thou didst..."
     },
     {
@@ -1380,8 +1380,8 @@
       "verbatim_1630_slavonic": "Премꙋ́дрости возле́гъ",
       "verbatim_slavonic_witness": "Премꙋ́дрости возле́гъ",
       "normalized_rubric": "*After the Polyeleos, Sessional Hymn, Tone 8. Podoben: \"Having reclined on Wisdom\" (Премꙋ́дрости возле́гъ):*[^382]",
-      "prescribed_model": "Guiding unto wisdom",
-      "model_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
+      "prescribed_model": "Leaning upon the breast",
+      "model_id": "POD.T8.VOZLEG_NA_PERSI",
       "governed_hymn_opening": "Thy many sicknesses, O blessed Pimen, became the cause of..."
     },
     {

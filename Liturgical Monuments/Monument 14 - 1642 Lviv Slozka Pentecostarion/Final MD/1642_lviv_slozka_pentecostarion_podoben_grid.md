@@ -36,8 +36,8 @@
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 2 | `f. 17r (p21)` | f. 17r (p21), f. 177r (p181) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 1 | `f. 71r (p75)` | f. 71r (p75) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `f. 265r (p269)` | f. 265r (p269) |
-| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 9 | `f. 23r (p27)` | f. 23r (p27), f. 269r (p273), f. 284r (p288), f. 305r (p297), f. 309r (p313) (+4 more) |
 | Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 9 | `f. 212r (p216)` | f. 212r (p216), f. 222r (p226), f. 284r (p288), f. 310r (p314), f. 313r (p317) (+4 more) |
+| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 8 | `f. 23r (p27)` | f. 23r (p27), f. 284r (p288), f. 305r (p297), f. 309r (p313), f. 311r (p315) (+3 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 8 | `f. 24r (p28)` | f. 24r (p28), f. 33r (p37), f. 68r (p72), f. 71r (p75), f. 325r (p329) (+3 more) |
 | Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 8 | `f. 48r (p52)` | f. 48r (p52), f. 57r (p61), f. 274r (p278), f. 280r (p284), f. 173v (p298) (+3 more) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 5 | `f. 12r (p16)` | f. 12r (p16), f. 24r (p28), f. 48r (p52), f. 57r (p61) |
@@ -55,8 +55,8 @@
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 13 | `f. 12r (p16)` | f. 12r (p16), f. 35r (p39), f. 48r (p52), f. 278r (p282), f. 286r (p290) (+7 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 6 | `f. 25r (p29)` | f. 25r (p29), f. 344r (p348), f. 374r (p378), f. 390r (p394), f. 407r (p411) (+1 more) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 3 | `f. 36r (p40)` | f. 36r (p40), f. 199r (p303), f. 364r (p368) |
+| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 2 | `f. 253r (p257)` | f. 253r (p257), f. 269r (p273) |
 | Tone 8 | `POD.T8.V_EDEME_RAI` | **The Paradise in Eden** | 2 | `f. 378r (p382)` | f. 378r (p382), f. 384r (p388) |
-| Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 1 | `f. 253r (p257)` | f. 253r (p257) |
 
 ---
 
@@ -156,7 +156,7 @@
 | 90 | `f. 262r` (p266) | T3 | Fourth Sunday after Pascha: Sunday of the Paralytic — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства твое́гѡ* | **Beholding the beauty of thy virginity** | "Having assumed all that is human, all our lot didst..." |
 | 91 | `f. 265r` (p269) | T3 | Fourth Sunday after Pascha: Sunday of the Paralytic — *Hymnographic Propers* | *Дѣ́ва дне́сь* | **Today the Virgin** | "My soul, O Lord, grievously paralyzed by all manner of..." |
 | 92 | `f. 268r` (p272) | T2 | Fourth Sunday after Pascha: Sunday of the Paralytic — *Hymnographic Propers* | *Жены̀ ꙋ҆слы́ши* | **Give ear, ye women** | "The Shepherd Who loves mankind and all-compassionate Lord came unto..." |
-| 93 | `f. 269r` (p273) | T4 | Fourth Sunday after Pascha: Sunday of the Paralytic — *Hymnographic Propers* | *Ѡ пресла́вномꙋ чꙋдесѝ* | **Being called from on high** | "O most marvelous wonder! The Creator of the ages became..." |
+| 93 | `f. 269r` (p273) | T8 | Fourth Sunday after Pascha: Sunday of the Paralytic — *Hymnographic Propers* | *Ѡ пресла́вномꙋ чꙋдесѝ* | **O most marvelous wonder** | "O most marvelous wonder! The Creator of the ages became..." |
 | 94 | `f. 270r` (p274) | T3 | On Monday of the Fourth Week after Pascha — *Hymnographic Propers* | *Красотѣ́ дѣ́вьства* | **Beholding the beauty of thy virginity** | "Those paralyzed by envy found an opportunity for relaxation, meditating..." |
 | 95 | `f. 270r` (p274) | T3 | On Monday of the Fourth Week after Pascha — *Hymnographic Propers* | *Ве́лїа Крⷵта* | **Great is the power of Thy Cross, O Lord** | "Seeing the power of signs and miracles, those held fast..." |
 | 96 | `f. 272r` (p276) | T3 | On Tuesday of the Fourth Week after Pascha — *Hymnographic Propers* | *Красотѣ́ дѣ́вс* | **Beholding the beauty of thy virginity** | "Those paralyzed by envy found an opportunity for relaxation, meditating..." |

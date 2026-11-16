@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1785_kyiv_caves_fathers_services",
     "total_podoben_invocations": 134,
-    "distinct_model_families": 33,
+    "distinct_model_families": 32,
     "tones_represented": [
       1,
       2,
@@ -57,11 +57,10 @@
         "model_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
         "tone": 8,
         "prescribed_model": "Guiding unto wisdom",
-        "total_invocations": 10,
+        "total_invocations": 9,
         "first_locus": "p7 (p7)",
         "attested_loci": [
           "p7 (p7)",
-          "p33 (p33)",
           "p46 (p46)",
           "f. 1v (p51)",
           "p84 (p84)",
@@ -92,11 +91,10 @@
         "model_id": "POD.T5.RADUISYA_POSTNIKOV",
         "tone": 5,
         "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 2,
+        "total_invocations": 1,
         "first_locus": "p12 (p12)",
         "attested_loci": [
-          "p12 (p12)",
-          "p44 (p44)"
+          "p12 (p12)"
         ]
       },
       {
@@ -138,10 +136,11 @@
         "model_id": "POD.T8.VOZLEG_NA_PERSI",
         "tone": 8,
         "prescribed_model": "Leaning upon the breast",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "p14 (p14)",
         "attested_loci": [
-          "p14 (p14)"
+          "p14 (p14)",
+          "p33 (p33)"
         ]
       },
       {
@@ -274,6 +273,17 @@
         ]
       },
       {
+        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O life-bearing Cross",
+        "total_invocations": 2,
+        "first_locus": "p44 (p44)",
+        "attested_loci": [
+          "p44 (p44)",
+          "p88 (p88)"
+        ]
+      },
+      {
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
@@ -321,11 +331,12 @@
         "model_id": "POD.T3.KRASOTE_DEVSTVA",
         "tone": 3,
         "prescribed_model": "Beholding the beauty of thy virginity",
-        "total_invocations": 2,
+        "total_invocations": 3,
         "first_locus": "f. 1v (p51)",
         "attested_loci": [
           "f. 1v (p51)",
-          "p89 (p89)"
+          "p89 (p89)",
+          "p131 (p131)"
         ]
       },
       {
@@ -374,16 +385,6 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
-        "tone": 5,
-        "prescribed_model": "Rejoice, O life-bearing Cross",
-        "total_invocations": 1,
-        "first_locus": "p88 (p88)",
-        "attested_loci": [
-          "p88 (p88)"
-        ]
-      },
-      {
         "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
         "tone": 8,
         "prescribed_model": "To thee, the Champion Leader",
@@ -402,16 +403,6 @@
         "first_locus": "p107 (p107)",
         "attested_loci": [
           "p107 (p107)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
-        "tone": 2,
-        "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 1,
-        "first_locus": "p131 (p131)",
-        "attested_loci": [
-          "p131 (p131)"
         ]
       },
       {
@@ -807,8 +798,8 @@
       "verbatim_1630_slavonic": "Премудрости возлег",
       "verbatim_slavonic_witness": "Премудрости возлег",
       "normalized_rubric": "*After the Polyeleos, Sessional Hymn: Tone 8, Podoben: \"Having leaned upon Wisdom\" (Премудрости возлег):*",
-      "prescribed_model": "Guiding unto wisdom",
-      "model_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
+      "prescribed_model": "Leaning upon the breast",
+      "model_id": "POD.T8.VOZLEG_NA_PERSI",
       "governed_hymn_opening": "Illumined with the dawn of the radiance of divine words,..."
     },
     {
@@ -877,8 +868,8 @@
       "verbatim_1630_slavonic": "Радуйся",
       "verbatim_slavonic_witness": "Радуйся",
       "normalized_rubric": "*At Vespers, \"Blessed is the man,\" 1st Antiphon. At \"Lord, I have cried,\" Stichera: Tone 5, Podoben: \"Rejoice\" (Радуйся):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Desiring to build a house of virtues, thou didst lay..."
     },
     {
@@ -2045,7 +2036,7 @@
     },
     {
       "index": 115,
-      "tone": 2,
+      "tone": 3,
       "locus": "p131",
       "leaf": "p131",
       "office": "MONTH OF AUGUST",
@@ -2053,8 +2044,8 @@
       "verbatim_1630_slavonic": "Красотѣ̀ дѣ́вства",
       "verbatim_slavonic_witness": "Красотѣ̀ дѣ́вства",
       "normalized_rubric": "*Glory... Both now... Of the Forefeast, Tone 4, Podoben: \"At the beauty of thy virginity\" (Красотѣ̀ дѣ́вства):*",
-      "prescribed_model": "Let us go up with the disciples",
-      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+      "prescribed_model": "Beholding the beauty of thy virginity",
+      "model_id": "POD.T3.KRASOTE_DEVSTVA",
       "governed_hymn_opening": "Celebrating the forefeast of the falling asleep of the Mother..."
     },
     {

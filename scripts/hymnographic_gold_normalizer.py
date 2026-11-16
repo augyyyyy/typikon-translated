@@ -127,7 +127,19 @@ CONTRACTIONS = {
     "влко": "владыко",
     "прпдбн": "преподобн",
     "мчнк": "мученик",
+    "мчник": "мученик",
+    "мученник": "мученик",
+    "мученници": "мученици",
     "мчнц": "мучениц",
+    "мчнци": "мученици",
+    "мчници": "мученици",
+    "всхвалнии": "всехвалнии",
+    "прихвалнии": "прехвалнии",
+    "нбных": "небесных",
+    "нбным": "небесным",
+    "небным": "небесным",
+    "дхом": "духом",
+    "стилищи": "святилищи",
     "апл": "апостол",
     "еѵгліе": "евангелие",
     "іис": "іисус",
@@ -166,18 +178,27 @@ def normalize_slavonic_tier2(s: str) -> str:
     Tier 2: Normalizes Ruthenian / Middle-Ukrainian vs. standard Church Slavonic
     spelling and phonological reflexes (vowels, yers, iotation).
     """
-    t1 = normalize_slavonic_tier1(s)
+    s_pre = (
+        s.replace("\u0450", "е")
+        .replace("\u045d", "и")
+        .replace("\u0400", "е")
+        .replace("\u040d", "и")
+        .replace("ё", "е")
+    )
+    t1 = normalize_slavonic_tier1(s_pre)
     t2 = t1.replace("\u1c82у", "у").replace("\u1c82", "о").replace("\u1c8a", "у").replace("оу", "у")
     t2 = t2.replace("ѡ", "о").replace("ѻ", "о").replace("ꙋ", "у").replace("ѹ", "у").replace("ѫ", "у")
     t2 = t2.replace("ѧ", "я").replace("ѩ", "я").replace("ꙗ", "я").replace("ѭ", "ю")
     t2 = t2.replace("ѣ", "е").replace("є", "е").replace("ѥ", "е")
     t2 = t2.replace("ї", "и").replace("і", "и").replace("ѵ", "и").replace("ꙑ", "и").replace("ы", "и")
     t2 = t2.replace("ѿ", "от").replace("ѳ", "ф").replace("ѯ", "кс").replace("ѱ", "пс").replace("ѕ", "з").replace("ґ", "г")
+    t2 = re.sub(r"\bв[ъь]?\s+се\b", "все", t2)
     words = t2.split()
     harmonized = []
     for w in words:
         w_norm = re.sub(r"[ъь]+$", "", w)
         w_norm = re.sub(r"^вз(?=[гдбвжз])", "воз", w_norm)
+        w_norm = CONTRACTIONS.get(w_norm, w_norm)
         if w_norm:
             harmonized.append(w_norm)
     return " ".join(harmonized)
@@ -236,7 +257,7 @@ def classify_slavonic_drift(text_a: str, text_b: str) -> Tuple[str, float, Dict[
 # ==============================================================================
 
 SLAV_POD_RE = re.compile(
-    r"(?:^|[\s\.\*:])(Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|Поⷣо́?б?е?н?ъ?|По́?д?о?б?|Поⷣ\.?|По́\.|По̀?\s*[,:\.]|Гла́мо(?:\s*\[Подобен\])?)(?:\s*[:\.,]|\s+)\s*(.*)$",
+    r"(?:^|[\s\.\*:])(Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|Поⷣо́?б?е?н?ъ?|По́?д(?:о́?б?)?|Поⷣ\.?|По́\.|По̀?\s*[,:\.]|Гла́мо(?:\s*\[Подобен\])?)(?:\s*[:\.,]|\s+)\s*(.*)$",
     re.IGNORECASE
 )
 SLAV_UNLABELED_POD_RE = re.compile(
@@ -266,20 +287,19 @@ def extract_leaf_slavonic_primitives(
         sl_no_diac = DIACRITICS_RE.sub("", sl_clean)
         ms_pod = SLAV_POD_RE.search(sl_clean) or SLAV_POD_RE.search(sl_no_diac)
         if ms_pod:
-            # Extract substring from original sl_clean starting at group(2)
-            # To preserve original diacritics even when matched on sl_no_diac, split on the label pattern
             split_parts = re.split(
-                r"(?:Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|Поⷣо́?б?е?н?ъ?|По́?д?о?б?|Поⷣ\.?|По́\.|По̀\s*[,:]|По\s*:|Гла́мо(?:\s*\[Подобен\])?)(?:\s*[:\.,]|\s+)\s*",
+                r"(?:Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|Поⷣо́?б?е?н?ъ?|По́?д(?:о́?б?)?|Поⷣ\.?|По́\.|По̀\s*[,:]|По\s*:|Гла́мо(?:\s*\[Подобен\])?)(?:\s*[:\.,]|\s+)\s*",
                 sl_clean,
-                maxsplit=1,
                 flags=re.IGNORECASE,
             )
-            rest = split_parts[1].strip() if len(split_parts) > 1 else ms_pod.group(2).strip()
+            rest = split_parts[-1].strip() if len(split_parts) > 1 else ms_pod.group(2).strip()
             if not rest and idx_s + 1 < len(s_lines):
-                rest = s_lines[idx_s + 1].strip().strip("*")
+                cand_next = s_lines[idx_s + 1].strip().strip("*")
+                if len(cand_next) <= 75:
+                    rest = cand_next
             if rest:
                 s_pods.append(rest.rstrip(".:*"))
-        elif podoben_models and len(sl_clean) < 110:
+        elif podoben_models and len(sl_clean) < 220:
             # Check for scribal omission of 'Подо́бенъ' immediately after 'Гла́съ X,' (e.g., 'Сѣда̑ гла̑, з҃, И҆́же менера́ди')
             m_unlbl = SLAV_UNLABELED_POD_RE.search(sl_clean)
             if m_unlbl:
@@ -343,9 +363,29 @@ class HymnographicNormalizer:
             *Podoben: "[Canonical English]" ([Подо́бенъ:] Verbatim Slavonic):*
         """
         stripped = line.strip()
-        fn_m = re.search(r"(\[\^\d+\])", stripped)
-        fn_suffix = f" {fn_m.group(1)}" if fn_m else ""
-        stripped_no_fn = re.sub(r"\[\^\d+\]", "", stripped).strip()
+
+        # Split any inline hymn stanza following the closing italic rubric delimiter FIRST
+        # so footnote markers inside inline hymn prose remain attached to the hymn stanza.
+        rubric_raw = stripped
+        pre_split_inline_tail = ""
+        m_lbl_raw = re.search(
+            r"(?:^|\*|[\.,;:]\s*)\b(?:Podoben|Prosomoion|Model\s+melody|Model|Melodic\s+model|Special\s+Melody|To):\s*",
+            stripped,
+            re.IGNORECASE,
+        )
+        if m_lbl_raw:
+            after_lbl_raw = stripped[m_lbl_raw.end():]
+            m_close_span = re.match(
+                r"^(.+?(?:[:.]\*|[\"\”]\*|\)\*)(?:\s*\[\^\d+\])*)\s+(\S.*)$",
+                after_lbl_raw,
+            )
+            if m_close_span:
+                rubric_raw = stripped[:m_lbl_raw.end() + len(m_close_span.group(1))].strip()
+                pre_split_inline_tail = m_close_span.group(2).strip()
+
+        rubric_fns = re.findall(r"\[\^\d+\]", rubric_raw)
+        fn_suffix = (" " + " ".join(rubric_fns)) if rubric_fns else ""
+        stripped_no_fn = re.sub(r"\[\^\d+\]", "", rubric_raw).strip()
 
         # Case 1: Saturday Stichera / Canon Troparia for the Departed (`Поко́инъ:` / `Nekrosimon:` / `For the Departed:`)
         if re.match(
@@ -395,6 +435,37 @@ class HymnographicNormalizer:
                 "is_ai_drift": False,
             }
 
+        # Case 2b: Bare Sessional Podoben rubric with scribal incipit omission (e.g., 1600s C02:p11 '*Sessional Hymn, Tone 1. Podoben:*')
+        m_bare_sess = re.match(
+            r"^\*?(Sessional\s+Hymn[^:]*?)\s*(?:Podoben|Model):\*?$",
+            stripped_no_fn,
+            re.IGNORECASE,
+        )
+        if m_bare_sess and current_tone == 1 and not s_pods and "POD.T1.NEBESNYKH_CHINOV" in self.pod_dict:
+            sess_prefix = m_bare_sess.group(1).strip().rstrip(".,:")
+            pod_t1 = self.pod_dict["POD.T1.NEBESNYKH_CHINOV"]
+            self.office_last_by_tone[1] = pod_t1
+            self.office_last_active = pod_t1
+            self.part_last_by_tone[1] = pod_t1
+            self.part_last_active = pod_t1
+            norm_sess = (
+                f'*{sess_prefix}.*\n\n'
+                f'*Podoben: "{pod_t1["english_canonical"]}" ({pod_t1["slavonic_canonical"]}):*{fn_suffix}'
+            )
+            return norm_sess, {
+                "type": "PODOBEN_NORMALIZED",
+                "primitive_id": "POD.T1.NEBESNYKH_CHINOV",
+                "locus": f"C{c_idx:02d}:p{leaf_num}",
+                "tone": 1,
+                "slavonic_source": pod_t1["slavonic_canonical"],
+                "scribal_omitted_label": False,
+                "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+                "drift_similarity": 0.0,
+                "raw_cohort_english": stripped_no_fn,
+                "canonical_english": pod_t1["english_canonical"],
+                "is_ai_drift": False,
+            }
+
         # Case 3: "The same" Podoben / Model / Melodic model / Melody
         same_pat = re.compile(
             r"(?:[,;:]\s*|\.\s*|^|\*)(?:"
@@ -416,7 +487,10 @@ class HymnographicNormalizer:
             else:
                 rep = f'*Podoben: "The same" (то́йже):*{fn_suffix}'
                 canon_same = "The same (то́йже)"
-            final_str = f"*{prefix}.*\n\n{rep}" if prefix else rep
+            parts_same = ([f"*{prefix}.*"] if prefix else []) + [rep]
+            if pre_split_inline_tail:
+                parts_same.append(pre_split_inline_tail)
+            final_str = "\n\n".join(parts_same)
             ant = (
                 self.office_last_by_tone.get(current_tone)
                 or self.office_last_active
@@ -449,18 +523,12 @@ class HymnographicNormalizer:
 
         label_used = m_lbl.group(1)
         prefix = stripped_no_fn[:m_lbl.start()].strip().strip("*").rstrip(".,:")
-        raw_after_lbl = m_lbl.group(2).strip()
-        inline_hymn_tail = ""
-        m_inline_close = re.match(r"^(.+?:\*)\s+(.+)$", raw_after_lbl)
-        if m_inline_close:
-            rest_after_lbl = m_inline_close.group(1).strip().strip("*")
-            inline_hymn_tail = m_inline_close.group(2).strip()
-        else:
-            rest_after_lbl = raw_after_lbl.strip("*")
+        rest_after_lbl = m_lbl.group(2).strip().strip("*")
+        inline_hymn_tail = pre_split_inline_tail
 
         # Check if rest_after_lbl has a trailing clause like "Composition of..." or "Verse: ..."
-        m_existing_slav = re.search(r"\(([^)]*[\u0400-\u04FF][^)]*)\)", rest_after_lbl)
-        existing_slav = m_existing_slav.group(1).strip() if m_existing_slav else ""
+        m_existing_slav_all = list(re.finditer(r"\(([^)]*[\u0400-\u04FF][^)]*)\)", rest_after_lbl))
+        existing_slav = m_existing_slav_all[-1].group(1).strip() if m_existing_slav_all else ""
         trailing_clause = ""
         m_trail = re.search(r":\s*((?:Composition\s+of|Verse:|Stichos:).+)$", rest_after_lbl, re.IGNORECASE)
         if m_trail:
@@ -472,40 +540,87 @@ class HymnographicNormalizer:
         if inline_hymn_tail and not trailing_clause and re.match(
             r"^\*?(?:Composition\s+of|Verse:|Stichos:)", inline_hymn_tail, re.IGNORECASE
         ):
-            trailing_clause = inline_hymn_tail.strip("*")
+            trailing_clause = re.sub(r"\[\^\d+\]", "", inline_hymn_tail).strip().strip("*")
+            inline_fns = re.findall(r"\[\^\d+\]", inline_hymn_tail)
+            if inline_fns:
+                fn_suffix = (fn_suffix + " " + " ".join(inline_fns)).rstrip() if fn_suffix else (" " + " ".join(inline_fns))
             inline_hymn_tail = ""
 
         # Match against self.podobens (prioritizing current_tone, then any tone)
         matched_model = None
-        candidates_ordered = (
-            [p for p in self.podobens if p["tone"] == current_tone]
-            + [p for p in self.podobens if p["tone"] != current_tone]
-        )
+        same_tone_pods = [p for p in self.podobens if p["tone"] == current_tone]
+        cross_tone_pods = [p for p in self.podobens if p["tone"] != current_tone]
+        candidates_ordered = same_tone_pods + cross_tone_pods
+        raw_eng_clean = raw_eng_incipit.lower().rstrip(".:!*")
 
-        def _match_slavonic_witness(slav_str: str) -> Optional[Dict[str, Any]]:
+        def _eng_matches_pod(pod: Dict[str, Any], exact_only: bool = False) -> bool:
+            if not raw_eng_clean:
+                return False
+            aliases = [pod["english_canonical"].lower().rstrip(".:!*")] + [
+                a.lower().rstrip(".:!*") for a in pod.get("english_aliases", [])
+            ]
+            if any(a == raw_eng_clean for a in aliases if a):
+                return True
+            if not exact_only and len(raw_eng_clean) >= 10:
+                if any(len(a) >= 10 and (a in raw_eng_clean or raw_eng_clean in a) for a in aliases if a):
+                    return True
+            return False
+
+        def _match_slavonic_witness(slav_str: str, allow_cross_tone_1word: bool = False) -> Optional[Dict[str, Any]]:
             sp_clean_check = re.sub(r"^(?:\[Подо́бенъ:\]|Подо́?б?е?н?ъ?\s*[:\.,]?|По̀?\s*[,:\.])\s*", "", slav_str, flags=re.IGNORECASE)
             sp_stem = normalize_slavonic_tier2(sp_clean_check)
             if len(sp_stem) < 4:
                 return None
             sp_words = sp_stem.split()
-            for pod in candidates_ordered:
+
+            # 1. Same-tone exact pattern match
+            for pod in same_tone_pods:
                 for pat in pod.get("slavonic_patterns", []):
                     pat_norm = normalize_slavonic_tier2(pat)
                     if pat_norm and pat_norm == sp_stem:
+                        if len(sp_words) == 1 and len(raw_eng_clean.split()) >= 2 and not _eng_matches_pod(pod):
+                            if any(_eng_matches_pod(sib) for sib in same_tone_pods):
+                                continue
                         return pod
-            ranked_pats: List[Tuple[int, int, str, Dict[str, Any]]] = []
-            for pod in candidates_ordered:
-                same_t = 1 if pod["tone"] == current_tone else 0
+
+            # 2. Same-tone longest containment / scribal-prefix match (e.g. 'радуйся' -> 'радуйся постников' in Tone 5)
+            same_ranked: List[Tuple[int, str, Dict[str, Any]]] = []
+            for pod in same_tone_pods:
                 for pat in pod.get("slavonic_patterns", []):
                     pat_norm = normalize_slavonic_tier2(pat)
                     if len(pat_norm) >= 4:
-                        ranked_pats.append((same_t, len(pat_norm), pat_norm, pod))
-            ranked_pats.sort(key=lambda item: (item[0], item[1]), reverse=True)
-            for same_t, _, pat_norm, pod in ranked_pats:
+                        same_ranked.append((len(pat_norm), pat_norm, pod))
+            same_ranked.sort(key=lambda item: item[0], reverse=True)
+            for _, pat_norm, pod in same_ranked:
                 pat_words = pat_norm.split()
-                if not same_t and len(pat_words) == 1 and len(sp_words) >= 2:
+                if len(pat_words) == 1 and len(sp_words) >= 2:
                     continue
                 if pat_norm in sp_stem or sp_stem in pat_norm:
+                    if len(sp_words) == 1 and len(raw_eng_clean.split()) >= 2 and not _eng_matches_pod(pod):
+                        if any(_eng_matches_pod(sib) for sib in same_tone_pods):
+                            continue
+                    return pod
+
+            # 3. Cross-tone exact match (for >=2-word witnesses, or 1-word only when no English multi-word conflict)
+            for pod in cross_tone_pods:
+                for pat in pod.get("slavonic_patterns", []):
+                    pat_norm = normalize_slavonic_tier2(pat)
+                    if pat_norm and pat_norm == sp_stem:
+                        if len(sp_words) == 1 and not allow_cross_tone_1word:
+                            if len(raw_eng_clean.split()) >= 2 and not _eng_matches_pod(pod, exact_only=True):
+                                continue
+                        return pod
+
+            # 4. Cross-tone longest multi-word containment
+            cross_ranked: List[Tuple[int, str, Dict[str, Any]]] = []
+            for pod in cross_tone_pods:
+                for pat in pod.get("slavonic_patterns", []):
+                    pat_norm = normalize_slavonic_tier2(pat)
+                    if len(pat_norm) >= 5 and len(pat_norm.split()) >= 2:
+                        cross_ranked.append((len(pat_norm), pat_norm, pod))
+            cross_ranked.sort(key=lambda item: item[0], reverse=True)
+            for _, pat_norm, pod in cross_ranked:
+                if len(sp_words) >= 2 and (pat_norm in sp_stem or sp_stem in pat_norm):
                     return pod
             return None
 
@@ -516,24 +631,21 @@ class HymnographicNormalizer:
             matched_model = _match_slavonic_witness(s_pods[0])
 
         # 4b. Match by exact English alias first, then bounded multi-word substring (>= 10 chars)
-        raw_eng_clean = raw_eng_incipit.lower().rstrip(".")
         if not matched_model:
             for pod in candidates_ordered:
-                aliases = [pod["english_canonical"].lower()] + [a.lower() for a in pod.get("english_aliases", [])]
-                if any(a == raw_eng_clean for a in aliases if a):
+                if _eng_matches_pod(pod, exact_only=True):
                     matched_model = pod
                     break
         if not matched_model and len(raw_eng_clean) >= 10:
             for pod in candidates_ordered:
-                aliases = [pod["english_canonical"].lower()] + [a.lower() for a in pod.get("english_aliases", [])]
-                if any(len(a) >= 10 and (a in raw_eng_clean or raw_eng_clean in a) for a in aliases if a):
+                if _eng_matches_pod(pod, exact_only=False):
                     matched_model = pod
                     break
 
         # 4c. Fallback match by multi-item leaf-aligned Slavonic Podoben
         if not matched_model and s_pods:
             for sp in s_pods:
-                matched_model = _match_slavonic_witness(sp)
+                matched_model = _match_slavonic_witness(sp, allow_cross_tone_1word=True)
                 if matched_model:
                     break
 
@@ -1833,12 +1945,21 @@ def generate_father_paul_digest(
     attested_stichoi = [st for st in normalizer.stichoi if verse_loci_by_id.get(st["id"])]
     unattested_stichoi = [st for st in normalizer.stichoi if not verse_loci_by_id.get(st["id"])]
 
-    attested_podobens = [pod for pod in normalizer.podobens if pod_loci_by_id.get(pod["id"])]
+    attested_podobens = sorted(
+        [pod for pod in normalizer.podobens if pod_loci_by_id.get(pod["id"])],
+        key=lambda p: (int(p.get("tone", 0)), normalizer.podobens.index(p)),
+    )
     unattested_podobens_in_monument = [
         pod
         for pod in normalizer.podobens
         if not pod_loci_by_id.get(pod["id"]) and pod.get("subtype", "automelon") != "local_idiomelon_model"
     ]
+    if attested_podobens:
+        table_loci_sum = sum(len(pod_loci_by_id.get(pod["id"], [])) for pod in attested_podobens)
+        assert table_loci_sum == total_pod_invocations, (
+            f"Gate 7F internal digest sum mismatch for {monument_id}: "
+            f"table_sum={table_loci_sum} != total_pod_invocations={total_pod_invocations}"
+        )
 
     # Build dynamic lookup of Sunday Resurrectional Canon Heirmoi from corpus_items
     dynamic_heirmoi_by_key: Dict[Tuple[int, int], Dict[str, Any]] = {}
@@ -1972,7 +2093,11 @@ def generate_father_paul_digest(
             lines.append("")
 
     # Section 4: Un-Invoked Comparative Automela & Primitives in This Edition
-    all_uninvoked = unattested_podobens_in_monument + normalizer.registry.get("unattested_comparative_models", [])
+    raw_uninvoked = unattested_podobens_in_monument + normalizer.registry.get("unattested_comparative_models", [])
+    all_uninvoked = sorted(
+        raw_uninvoked,
+        key=lambda u: (int(u.get("tone", 0)), raw_uninvoked.index(u)),
+    )
     if all_uninvoked or unattested_stichoi or unattested_heirmoi:
         lines.extend([
             "",

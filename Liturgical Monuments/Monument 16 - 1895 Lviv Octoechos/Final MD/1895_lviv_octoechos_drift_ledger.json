@@ -228,15 +228,24 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C04:p33",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven [LXX Ps. 122:1].",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на нб҃сѝ:",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.875,
+        "tokens_only_in_a": [
+          "нбси"
+        ],
+        "tokens_only_in_b": [
+          "небеси"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 87.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -331,21 +340,15 @@
       "tone": 1,
       "slavonic_source": "Нб҃ныхъ чинѡ́въ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "нбних"
-        ],
-        "tokens_only_in_b": [
-          "небесних"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "небесних чинов",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Joy of the celestial ranks",
       "canonical_english": "Joy of the heavenly ranks",
-      "is_ai_drift": false
+      "is_ai_drift": true
     },
     {
       "type": "PODOBEN_NORMALIZED",
@@ -454,17 +457,11 @@
       "tone": 1,
       "slavonic_source": "Нбⷭ҇ныхъ чинѡ́въ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "нбних"
-        ],
-        "tokens_only_in_b": [
-          "небесних"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "небесних чинов",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Joy of the heavenly ranks",
       "canonical_english": "Joy of the heavenly ranks",
@@ -499,17 +496,11 @@
       "tone": 1,
       "slavonic_source": "Нбⷭ҇ныхъ чинѡ́въ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "нбних"
-        ],
-        "tokens_only_in_b": [
-          "небесних"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "небесних чинов",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Joy of the heavenly ranks",
       "canonical_english": "Joy of the heavenly ranks",
@@ -572,17 +563,11 @@
       "tone": 1,
       "slavonic_source": "Нбⷭ҇ныхъ чинѡ́въ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "нбних"
-        ],
-        "tokens_only_in_b": [
-          "небесних"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "небесних чинов",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Joy of the heavenly ranks",
       "canonical_english": "Joy of the heavenly ranks",
@@ -632,17 +617,11 @@
       "tone": 1,
       "slavonic_source": "Нбⷭ҇ныхъ чинѡ́въ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "нбних"
-        ],
-        "tokens_only_in_b": [
-          "небесних"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "небесних чинов",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Joy of the heavenly ranks",
       "canonical_english": "Joy of the heavenly ranks",
@@ -867,17 +846,11 @@
       "tone": 1,
       "slavonic_source": "Прехва́льнїи мч҃ници",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мчници"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "прехвальнии мученици",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -1189,15 +1162,33 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C18:p174",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes - - - So our eyes look unto the Lord our God, until He have compassion on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже ꙋ҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.435,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [
+          "живущему",
+          "на",
+          "небеси"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 43.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -1463,8 +1454,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -1636,8 +1627,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -2056,18 +2047,16 @@
       "slavonic_source": "Ве́лїа мч҃никъ твои́хъ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_similarity": 0.667,
       "drift_info": {
-        "similarity": 0.333,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "велиа",
-          "мчник"
+          "велиа"
         ],
         "tokens_only_in_b": [
-          "велия",
-          "мученик"
+          "велия"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Podoben: Great is the power of Thy martyrs",
       "canonical_english": "Great is the power of Thy martyrs",
@@ -2086,8 +2075,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -2156,25 +2145,19 @@
       "primitive_id": "POD.T3.KRASOTE_DEVSTVA",
       "locus": "C29:p287",
       "tone": 3,
-      "slavonic_source": "г҃-мъ стїхосло́вїи, сѣда́ленъ, Гла́съ г҃. (Подо́бенъ красотѣ̀ Дѣ́вства:)",
-      "scribal_omitted_label": false,
+      "slavonic_source": "[Подо́бенъ:] (Подо́бенъ красотѣ̀ Дѣ́вства:)",
+      "scribal_omitted_label": true,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_similarity": 0.667,
       "drift_info": {
-        "similarity": 0.333,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "г",
-          "м",
-          "стихословии",
-          "седален",
-          "глас",
-          "г",
           "подобен"
         ],
         "tokens_only_in_b": [
           "твоего"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Podoben: Beholding the beauty of thy virginity",
       "canonical_english": "Beholding the beauty of thy virginity",
@@ -2242,25 +2225,19 @@
       "primitive_id": "POD.T3.KRASOTE_DEVSTVA",
       "locus": "C31:p303",
       "tone": 3,
-      "slavonic_source": "г҃-мъ стїхосло́вїи, сѣда́лны, Гла́съ а҃. (Подо́бенъ: Красотѣ̀ дѣ́вства:)",
-      "scribal_omitted_label": false,
+      "slavonic_source": "[Подо́бенъ:] (Подо́бенъ: Красотѣ̀ дѣ́вства:)",
+      "scribal_omitted_label": true,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_similarity": 0.667,
       "drift_info": {
-        "similarity": 0.333,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "г",
-          "м",
-          "стихословии",
-          "седални",
-          "глас",
-          "а",
           "подобен"
         ],
         "tokens_only_in_b": [
           "твоего"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Podoben: Beholding the beauty of thy virginity",
       "canonical_english": "Beholding the beauty of thy virginity",
@@ -2373,15 +2350,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C33:p330",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven: [behold, as the eyes of servants look unto the hands of their masters, as the eyes of the maiden unto the hands of her mistress,] so do our eyes look unto the Lord our God, until He take pity on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, донде́же оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -2432,15 +2423,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C35:p346",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, O Thou that dwellest in heaven... So our eyes look unto the Lord our God, until He have compassion on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭᵎꙋ Бг҃ꙋ на́шемꙋ, донде́же ᲂу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "гдᵎу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_NORMALIZED",
@@ -2496,8 +2501,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -2843,8 +2848,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -2948,8 +2953,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -3056,8 +3061,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -3163,8 +3168,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -3284,8 +3289,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -3337,17 +3342,11 @@
       "tone": 4,
       "slavonic_source": "Да́лъ є҆сѝ зна́менїе",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.667,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.667,
-        "tokens_only_in_a": [
-          "есѝ"
-        ],
-        "tokens_only_in_b": [
-          "еси"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
+        "t2": "дал еси знамение",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Thou hast given a sign",
       "canonical_english": "Thou hast given a sign",
@@ -3366,15 +3365,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C49:p489",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, O Thou that dwellest in heaven: - - - Even so our eyes look unto the Lord our God, until He have mercy upon us [LXX Ps. 122:1-2].",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ: - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -3385,19 +3398,16 @@
       "slavonic_source": "Блаже́ни, я҆̀же и҆збра́лъ и҆ прїя́лъ є҆сѝ Гдⷭ҇и, и҆ па́мять и҆́хъ въ ро́дъ и҆ ро́дъ.",
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "info": {
-        "similarity": 0.571,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "есѝ",
           "памят",
           "их",
           "в",
           "род",
           "род"
         ],
-        "tokens_only_in_b": [
-          "еси"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 57.1%)"
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "is_ai_drift": false
     },
@@ -3408,17 +3418,11 @@
       "tone": 4,
       "slavonic_source": "Да́лъ є҆сѝ зна́менїе",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.667,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.667,
-        "tokens_only_in_a": [
-          "есѝ"
-        ],
-        "tokens_only_in_b": [
-          "еси"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
+        "t2": "дал еси знамение",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Thou hast given a sign",
       "canonical_english": "Thou hast given a sign",
@@ -3822,15 +3826,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C57:p564",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven: - - - so do our eyes look unto the Lord our God, until He have mercy on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ: - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -3948,15 +3966,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C58:p580",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven: - - - So our eyes look unto the Lord our God, until He have compassion upon us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ: - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -4057,20 +4089,21 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.T7.RADUISYA",
+      "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C60:p594",
-      "tone": 7,
+      "tone": 5,
       "slavonic_source": "Ра́дꙋйсѧ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
-      "drift_similarity": 0.92,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.9,
       "drift_info": {
-        "t2": "радуйся",
-        "details": "Ruthenian spelling / phonological reflex variance"
+        "t2_source": "радуйся",
+        "t2_canonical": "радуйся постников",
+        "details": "Scribal incipit truncation (1 vs 2 words)"
       },
       "raw_cohort_english": "Podoben: Rejoice, O container of ascetics",
-      "canonical_english": "Rejoice",
-      "is_ai_drift": true
+      "canonical_english": "Rejoice, O container of ascetics",
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -4085,8 +4118,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -4203,39 +4236,31 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.T7.RADUISYA",
+      "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C63:p623",
-      "tone": 7,
+      "tone": 5,
       "slavonic_source": "Ра́дꙋйсѧ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
-      "drift_similarity": 0.92,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.9,
       "drift_info": {
-        "t2": "радуйся",
-        "details": "Ruthenian spelling / phonological reflex variance"
+        "t2_source": "радуйся",
+        "t2_canonical": "радуйся постников",
+        "details": "Scribal incipit truncation (1 vs 2 words)"
       },
       "raw_cohort_english": "Podoben: Rejoice, O container of ascetics",
-      "canonical_english": "Rejoice",
-      "is_ai_drift": true
+      "canonical_english": "Rejoice, O container of ascetics",
+      "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
+      "type": "PSALM_VERSE_NORMALIZED",
       "id": "PRIM.VERSE.PS64_5A",
       "locus": "C63:p623",
       "lxx_ref": "Ps. 64:5a",
-      "raw_english": "Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.",
       "slavonic_source": "Блаже́ни, ꙗ҆̀же и҆збра́лъ, и҆ прїѧ́лъ є҆сѝ Гдⷭ҇и.",
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "info": {
-        "similarity": 0.857,
-        "tokens_only_in_a": [
-          "есѝ"
-        ],
-        "tokens_only_in_b": [
-          "еси"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 85.7%)"
-      },
+      "raw_english": "Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.",
+      "canonical_english": "*Verse: Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.*",
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "is_ai_drift": false
     },
     {
@@ -4321,10 +4346,10 @@
       "id": "PRIM.VERSE.PS92_1B",
       "locus": "C63:p629",
       "lxx_ref": "Ps. 92:1b",
-      "slavonic_source": "",
+      "slavonic_source": "И҆́бо оу҆твердѝ вселе́нную, ꙗ҆́же не подви́жится.",
       "raw_english": "For He hath established the world, which shall not be shaken.",
       "canonical_english": "*Verse: For He has established the world, so that it cannot be moved.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "is_ai_drift": true
     },
     {
@@ -4381,10 +4406,10 @@
       "id": "PRIM.VERSE.PS9_33",
       "locus": "C64:p638",
       "lxx_ref": "Ps. 9:33",
-      "slavonic_source": "",
+      "slavonic_source": "Воскреснѝ Гдⷭ҇и Бж҃е мо́й, да вознесе́тся рꙋка̀ твоѧ̀; не забꙋ́ди оу҆бо́гихъ твои́хъ до конца̀.",
       "raw_english": "Arise, O Lord my God, let Thy hand be lifted up; forget not Thy paupers unto the end.",
       "canonical_english": "*Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the end.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "is_ai_drift": true
     },
     {
@@ -4484,8 +4509,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -4644,17 +4669,11 @@
       "tone": 6,
       "slavonic_source": "Тридне́внѡ воскре́слъ є҆сѝ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.667,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.667,
-        "tokens_only_in_a": [
-          "есѝ"
-        ],
-        "tokens_only_in_b": [
-          "еси"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
+        "t2": "тридневно воскресл еси",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Having risen on the third day",
       "canonical_english": "Having risen on the third day",
@@ -4759,33 +4778,48 @@
       "slavonic_source": "Тридне́венъ воскре́слъ є҆сѝ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_similarity": 0.667,
       "drift_info": {
-        "similarity": 0.333,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "тридневен",
-          "есѝ"
+          "тридневен"
         ],
         "tokens_only_in_b": [
-          "тридневно",
-          "еси"
+          "тридневно"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Podoben: Having risen on the third day",
       "canonical_english": "Having risen on the third day",
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C70:p698",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven: ... So our eyes look unto the Lord our God, until He have compassion on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ: . . . Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже ꙋ҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [
+          "на",
+          "небеси"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -4937,15 +4971,33 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C73:p730",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes... so our eyes look unto the Lord our God, until He have mercy on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ . . . Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꋋ, до́ндеже оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.435,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашемꋋ",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [
+          "живущему",
+          "на",
+          "небеси"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 43.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -5006,12 +5058,13 @@
       "primitive_id": "POD.T6.VSE_OTLOZHSHE",
       "locus": "C75:p744",
       "tone": 6,
-      "slavonic_source": "Всѐ ѿло́жше",
+      "slavonic_source": "Всѐ ѿло́жше",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_0_EXACT",
-      "drift_similarity": 1.0,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "details": "Exact character match"
+        "t2": "все отложше",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Having laid aside all earthly hope",
       "canonical_english": "Having laid aside all earthly hope",
@@ -5145,17 +5198,11 @@
       "tone": 7,
       "slavonic_source": "И҆́же менѐ ра́ди",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.667,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.667,
-        "tokens_only_in_a": [
-          "мене"
-        ],
-        "tokens_only_in_b": [
-          "менѐ"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
+        "t2": "иже мене ради",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: He Who for my sake",
       "canonical_english": "He Who for my sake",
@@ -5292,15 +5339,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C78:p772",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven... So our eyes look unto the Lord our God, until He have mercy on us [LXX Ps. 122:1–2].",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ Ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ.... Та́кѡ Ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_NORMALIZED",
@@ -5439,15 +5500,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C81:p802",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, O Thou that dwellest in heaven: - - - So our eyes look unto the Lord our God, until He have mercy on us [LXX Ps. 122:1–2].",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже ᲂу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -5528,8 +5603,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -5636,15 +5711,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C84:p833",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven... So our eyes look unto the Lord our God, until He take pity on us [LXX Ps. 122:1–2].",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живѹ́щему на небесѝ - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ѹ Бг҃ѹ на́шемѹ, до́ндеже ѹ҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -5711,8 +5800,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -5774,23 +5863,14 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
+      "type": "PSALM_VERSE_NORMALIZED",
       "id": "PRIM.VERSE.PS64_5A",
       "locus": "C87:p861",
       "lxx_ref": "Ps. 64:5a",
-      "raw_english": "Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.",
       "slavonic_source": "Блаже́ни, ꙗ҆́же и҆збра́лъ, и҆ прїѧ́лъ є҆сѝ Гдⷭ҇и.",
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "info": {
-        "similarity": 0.857,
-        "tokens_only_in_a": [
-          "есѝ"
-        ],
-        "tokens_only_in_b": [
-          "еси"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 85.7%)"
-      },
+      "raw_english": "Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.",
+      "canonical_english": "*Verse: Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.*",
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "is_ai_drift": false
     },
     {
@@ -5811,17 +5891,11 @@
       "tone": 8,
       "slavonic_source": "Ѡ҆ пресла́внагѡ чудесѐ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.667,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.667,
-        "tokens_only_in_a": [
-          "чудесѐ"
-        ],
-        "tokens_only_in_b": [
-          "чудесе"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
+        "t2": "о преславнаго чудесе",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: O most marvelous wonder",
       "canonical_english": "O most marvelous wonder",
@@ -5888,10 +5962,10 @@
       "id": "PRIM.VERSE.PS92_1B",
       "locus": "C87:p867",
       "lxx_ref": "Ps. 92:1b",
-      "slavonic_source": "",
+      "slavonic_source": "И҆́бо ᲂу҆твердѝ вселе́ннꙋю, ꙗ҆́же не подви́житсѧ.",
       "raw_english": "For He hath established the world, which shall not be moved.",
       "canonical_english": "*Verse: For He has established the world, so that it cannot be moved.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "is_ai_drift": true
     },
     {
@@ -6001,11 +6075,11 @@
           "гроба",
           "умершия",
           "воздвигл",
-          "есѝ",
+          "еси",
           "и",
           "адама",
           "воскресил",
-          "есѝ",
+          "еси",
           "и",
           "еиа",
           "ликует",
@@ -6129,8 +6203,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -6223,18 +6297,16 @@
       "slavonic_source": "Ѽ пресла́внагѡ чꙋдесѐ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_similarity": 0.667,
       "drift_info": {
-        "similarity": 0.333,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "ѽ",
-          "чудесѐ"
+          "ѽ"
         ],
         "tokens_only_in_b": [
-          "о",
-          "чудесе"
+          "о"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Podoben: O most marvelous wonder",
       "canonical_english": "O most marvelous wonder",
@@ -6279,8 +6351,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -6350,17 +6422,11 @@
       "tone": 8,
       "slavonic_source": "Мꙋ́ченици Гдⷭ҇ни",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мученици"
-        ],
-        "tokens_only_in_b": [
-          "мчници"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "t2": "мученици гдни",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: Martyrs of the Lord",
       "canonical_english": "Martyrs of the Lord",
@@ -6379,8 +6445,8 @@
         "tokens_only_in_a": [
           "тако",
           "наши",
-          "гду",
-          "бгу",
+          "господу",
+          "богу",
           "нашему",
           "дондеже",
           "ущедрит",
@@ -6495,15 +6561,32 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C95:p941",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven. ... So look our eyes unto the Lord our God, until He take pity on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꋋ на небесѝ. - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꋋ, до́ндеже оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.538,
+        "tokens_only_in_a": [
+          "живущемꋋ",
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашемꋋ",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [
+          "живущему"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 53.8%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -6563,18 +6646,16 @@
       "slavonic_source": "Ѽ пресла́внагѡ чꙋдесѐ",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.333,
+      "drift_similarity": 0.667,
       "drift_info": {
-        "similarity": 0.333,
+        "similarity": 0.667,
         "tokens_only_in_a": [
-          "ѽ",
-          "чудесѐ"
+          "ѽ"
         ],
         "tokens_only_in_b": [
-          "о",
-          "чудесе"
+          "о"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 33.3%)"
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Podoben: O most marvelous wonder",
       "canonical_english": "O most marvelous wonder",
@@ -6593,15 +6674,29 @@
       "is_ai_drift": false
     },
     {
-      "type": "PSALM_VERSE_NORMALIZED",
+      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
       "id": "PRIM.VERSE.PS122_1",
       "locus": "C96:p957",
       "lxx_ref": "Ps. 122:1",
-      "slavonic_source": "",
       "raw_english": "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven: ... so look our eyes unto the Lord our God, until He take pity on us.",
-      "canonical_english": "*Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": true
+      "slavonic_source": "Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ живꙋ́щемꙋ на небесѝ: - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже оу҆ще́дритъ ны̀.",
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "info": {
+        "similarity": 0.615,
+        "tokens_only_in_a": [
+          "тако",
+          "наши",
+          "господу",
+          "богу",
+          "нашему",
+          "дондеже",
+          "ущедрит",
+          "ни"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 61.5%)"
+      },
+      "is_ai_drift": false
     },
     {
       "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
@@ -6721,17 +6816,11 @@
       "tone": 8,
       "slavonic_source": "Ѡ҆ пресла́внагѡ чꙋдесѐ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.667,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "similarity": 0.667,
-        "tokens_only_in_a": [
-          "чудесѐ"
-        ],
-        "tokens_only_in_b": [
-          "чудесе"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
+        "t2": "о преславнаго чудесе",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: O most marvelous wonder",
       "canonical_english": "O most marvelous wonder",

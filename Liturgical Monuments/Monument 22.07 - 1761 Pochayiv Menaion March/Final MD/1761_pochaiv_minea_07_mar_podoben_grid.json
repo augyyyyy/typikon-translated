@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1761_pochaiv_minea_07_mar",
     "total_podoben_invocations": 110,
-    "distinct_model_families": 32,
+    "distinct_model_families": 31,
     "tones_represented": [
       1,
       2,
@@ -357,13 +357,14 @@
         ]
       },
       {
-        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
         "tone": 2,
-        "prescribed_model": "While the disciples looked on",
-        "total_invocations": 1,
+        "prescribed_model": "Let us go up with the disciples",
+        "total_invocations": 2,
         "first_locus": "p142 (p142)",
         "attested_loci": [
-          "p142 (p142)"
+          "p142 (p142)",
+          "p160 (p160)"
         ]
       },
       {
@@ -394,16 +395,6 @@
         "first_locus": "p156 (p156)",
         "attested_loci": [
           "p156 (p156)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
-        "tone": 2,
-        "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 1,
-        "first_locus": "p160 (p160)",
-        "attested_loci": [
-          "p160 (p160)"
         ]
       }
     ]
@@ -1497,8 +1488,8 @@
       "verbatim_1630_slavonic": "Оу҆ченикѡ́мъ",
       "verbatim_slavonic_witness": "Оу҆ченикѡ́мъ",
       "normalized_rubric": "*Tone 2, Podoben: \"With the disciples let us come together\" (Оу҆ченикѡ́мъ):*",
-      "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "Gabriel, having flown down from the heights, cried the \"Rejoice,\"..."
     },
     {

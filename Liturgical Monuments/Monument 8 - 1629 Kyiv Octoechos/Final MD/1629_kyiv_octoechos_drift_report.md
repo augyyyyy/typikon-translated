@@ -34,9 +34,9 @@
 | `PODOBEN_NORMALIZED` | `C06:p58` | `POD.T3.DEVA_DNESS` | `SCRIBAL_INCIPIT_TRUNCATION` | *Дв҃аа* | Podoben: Today the Virgin | **Today the Virgin** |
 | `PODOBEN_NORMALIZED` | `C08:p73` | `POD.T3.VELIA_KRESTA_TVOEGO` | `TIER_3_LEXICAL_RECENSIONAL` | *Ве́ліа крⷭ҇та твое́го Гдⷭ҇и си́ла* | Model: Great is the power of Thy Cross, O Lord | **Great is the power of Thy Cross, O Lord** |
 | `PODOBEN_NORMALIZED` | `C08:p79` | `POD.T4.SKORO_PREDVARI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ско́рѡ предварѝ* | Model: Speedily anticipate | **Speedily anticipate** |
-| `PODOBEN_NORMALIZED` | `C09:p81` | `POD.T4.VOZNESYISYA_NA_KREST` | `SCRIBAL_INCIPIT_TRUNCATION` | *Вознесы́йсѧ на крⷭ҇тъ* | Model: Thou Who wast lifted up upon the Cross | **Thou Who wast lifted up upon the Cross** |
+| `PODOBEN_NORMALIZED` | `C09:p81` | `POD.T4.VOZNESYISYA_NA_KREST` | `SCRIBAL_INCIPIT_TRUNCATION` | *Вознесыйсѧ на кртъ* | Model: Thou Who wast lifted up upon the Cross | **Thou Who wast lifted up upon the Cross** |
 | `PODOBEN_NORMALIZED` | `C10:p98` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Да́лъ є҆сѝ зна́менїе* | Model: Thou hast given a sign | **Thou hast given a sign** |
-| `PODOBEN_NORMALIZED` | `C10:p98` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *ꙗ҆́ко доб* | Model: As one noble | **As one valiant among martyrs** |
+| `PODOBEN_NORMALIZED` | `C10:p98` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *ꙗко доб* | Model: As one noble | **As one valiant among martyrs** |
 | `PODOBEN_NORMALIZED` | `C11:p104` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезнача́льное Сло́во* | Model: Co-unoriginate Word | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C11:p106` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезнача́льное Сло́во* | Model: Co-unoriginate Word | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C13:p122` | `POD.T5.RADUISYA_POSTNIKOV` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ра́дꙋйся по́стникѡвъ* | Podoben: Rejoice, thou bearer of the ascetic life | **Rejoice, O container of ascetics** |
@@ -49,18 +49,18 @@
 | `PODOBEN_NORMALIZED` | `C16:p155` | `POD.T7.OGNYA_SVETLEE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Огнѧ свѣтлѣе* | Model: Brighter than fire | **Brighter than fire** |
 | `PODOBEN_NORMALIZED` | `C18:p172` | `POD.T7.DNES_BDIT_IUDA` | `TIER_3_LEXICAL_RECENSIONAL` | *Дне́сь бди́тъ І҆ꙋ́да* | Model melody: Today Judas watches | **Today Judas watcheth** |
 | `PODOBEN_NORMALIZED` | `C18:p173` | `POD.T7.NE_KTOMU_VOZBRANENI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Не ктомꙋ̀ возбранѧ́еми* | Model melody: No longer forbidden | **No longer are we forbidden** |
-| `PODOBEN_NORMALIZED` | `C18:p178` | `POD.T8.POVELENNOE_TAINSTVENNO` | `SCRIBAL_INCIPIT_TRUNCATION` | *Повеле́нное* | Model melody: That which was commanded secretly | **That which was commanded mystically** |
+| `PODOBEN_NORMALIZED` | `C18:p178` | `POD.T8.POVELENNOE_TAINSTVENNO` | `SCRIBAL_INCIPIT_TRUNCATION` | *Повеленное* | Model melody: That which was commanded secretly | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C18:p180` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повеле́нное та́инство* | Model melody: That which was commanded secretly | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C20:p196` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Гдⷭ҇и, а҆́ще и҆ на сꙋди́щи* | Model melody: O Lord, though before the judgment seat | **O Lord, though Thou didst stand before the tribunal** |
 | `PODOBEN_NORMALIZED` | `C21:p208` | `POD.T2.ZHENY_USLYSHITE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Же́ны оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
 | `PODOBEN_NORMALIZED` | `C22:p211` | `POD.T2.EGDA_OT_DREVA` | `TIER_3_LEXICAL_RECENSIONAL` | *Е҆гда̀ ѿ дре́ва тя̀* | Podoben: When from the Tree | **When from the Tree** |
 | `PODOBEN_NORMALIZED` | `C22:p213` | `POD.T2.MILOSERDIA_SUSHCHI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Милосе́рдія сꙋ́щи и҆сто́чникъ* | Podoben: Being tenderly compassionate | **Being the wellspring of loving-kindness** |
-| `PODOBEN_NORMALIZED` | `C23:p226` | `POD.T2.VELITSYI_MUCHENITSY` | `SCRIBAL_INCIPIT_TRUNCATION` | *Вели́цыи мч҃ницы* | Podoben: The great martyrs | **The great martyrs** |
+| `PODOBEN_NORMALIZED` | `C23:p226` | `POD.T3.VELIA_MUCHENIK_TVOIKH` | `SCRIBAL_INCIPIT_TRUNCATION` | *[Подо́бенъ:] Ве́лїа мч҃нкъ* | Podoben: The great martyrs | **Great is the power of Thy martyrs** |
 | `PODOBEN_NORMALIZED` | `C24:p240` | `POD.T4.YAKO_DOBLYA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Я҆́кѡ до́бля* | Model: As one noble | **As one valiant among martyrs** |
 | `PODOBEN_NORMALIZED` | `C26:p253` | `POD.T5.PREPODOBNE_OTCHE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Преподо́бне ѻ҆́тче* | Model: O venerable father | **O venerable father** |
 | `PODOBEN_SAME_NORMALIZED` | `C26:p254` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to the Most Holy Theotokos, same Tone and Model melody:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C26:p255` | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ра́дꙋйся живоно́сный Крⷭ҇те* | Model: Rejoice, life-bearing | **Rejoice, O life-bearing Cross** |
-| `PODOBEN_NORMALIZED` | `C26:p258` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собезнача́льное Сло́во* | Model: Co-unoriginate | **The Word co-unoriginate** |
+| `PODOBEN_NORMALIZED` | `C26:p258` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Собе́* | Model: Co-unoriginate | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C27:p267` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все ᲂу҆пова́нїе* | Model melody: Having placed all their hope | **Having laid aside all earthly hope** |
 | `PODOBEN_SAME_NORMALIZED` | `C27:p268` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera, same Tone and model melody:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
-| `PODOBEN_NORMALIZED` | `C28:p279` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Всѐ ᲂу҆пова́нїе* | model melody: Having placed all their hope | **Having laid aside all earthly hope** |
+| `PODOBEN_NORMALIZED` | `C28:p279` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Все ᲂупованїе* | model melody: Having placed all their hope | **Having laid aside all earthly hope** |

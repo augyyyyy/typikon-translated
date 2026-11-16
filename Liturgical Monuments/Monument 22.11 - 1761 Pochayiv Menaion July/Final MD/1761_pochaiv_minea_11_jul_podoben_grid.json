@@ -12,6 +12,7 @@
       4,
       5,
       6,
+      7,
       8
     ],
     "families": [
@@ -44,17 +45,21 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 8,
+        "total_invocations": 12,
         "first_locus": "p3 (p3)",
         "attested_loci": [
           "p3 (p3)",
+          "p13 (p13)",
+          "p55 (p55)",
+          "p69 (p69)",
           "p121 (p121)",
           "p157 (p157)",
           "p187 (p187)",
           "p216 (p216)",
           "p225 (p225)",
           "p251 (p251)",
-          "p264 (p264)"
+          "p264 (p264)",
+          "f. 150v (p303)"
         ]
       },
       {
@@ -127,14 +132,12 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 21,
+        "total_invocations": 17,
         "first_locus": "p11 (p11)",
         "attested_loci": [
           "p11 (p11)",
-          "p13 (p13)",
           "p24 (p24)",
           "p30 (p30)",
-          "p55 (p55)",
           "p60 (p60)",
           "p69 (p69)",
           "p75 (p75)",
@@ -143,8 +146,7 @@
           "p182 (p182)",
           "p188 (p188)",
           "p240 (p240)",
-          "p247 (p247)",
-          "f. 150v (p303)"
+          "p247 (p247)"
         ]
       },
       {
@@ -316,12 +318,14 @@
         "model_id": "POD.T2.VYSHNIKH_ISHCHA",
         "tone": 2,
         "prescribed_model": "Seeking the highest",
-        "total_invocations": 5,
+        "total_invocations": 7,
         "first_locus": "p36 (p36)",
         "attested_loci": [
           "p36 (p36)",
           "p63 (p63)",
           "p73 (p73)",
+          "p118 (p118)",
+          "p128 (p128)",
           "p274 (p274)",
           "f. 149v (p301)"
         ]
@@ -339,15 +343,13 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "tone": 5,
-        "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 3,
+        "model_id": "POD.T7.RADUISYA",
+        "tone": 7,
+        "prescribed_model": "Rejoice",
+        "total_invocations": 1,
         "first_locus": "p44 (p44)",
         "attested_loci": [
-          "p44 (p44)",
-          "p246 (p246)",
-          "p266 (p266)"
+          "p44 (p44)"
         ]
       },
       {
@@ -500,19 +502,6 @@
         ]
       },
       {
-        "model_id": "POD.T2.TVERDYYA",
-        "tone": 2,
-        "prescribed_model": "The firm and God-proclaiming preachers",
-        "total_invocations": 4,
-        "first_locus": "p118 (p118)",
-        "attested_loci": [
-          "p118 (p118)",
-          "p128 (p128)",
-          "p190 (p190)",
-          "p221 (p221)"
-        ]
-      },
-      {
         "model_id": "POD.T3.POSETIL_NY_EST",
         "tone": 3,
         "prescribed_model": "He hath visited us",
@@ -547,6 +536,17 @@
         ]
       },
       {
+        "model_id": "POD.T2.TVERDYYA",
+        "tone": 2,
+        "prescribed_model": "The firm and God-proclaiming preachers",
+        "total_invocations": 2,
+        "first_locus": "p190 (p190)",
+        "attested_loci": [
+          "p190 (p190)",
+          "p221 (p221)"
+        ]
+      },
+      {
         "model_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
         "tone": 5,
         "prescribed_model": "The Word co-unoriginate",
@@ -570,6 +570,17 @@
         ]
       },
       {
+        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O life-bearing Cross",
+        "total_invocations": 2,
+        "first_locus": "p246 (p246)",
+        "attested_loci": [
+          "p246 (p246)",
+          "p266 (p266)"
+        ]
+      },
+      {
         "model_id": "POD.T8.POVELENNOE_TAINSTVENNO",
         "tone": 8,
         "prescribed_model": "That which was commanded mystically",
@@ -583,19 +594,10 @@
         "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
         "tone": 2,
         "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "p277 (p277)",
         "attested_loci": [
-          "p277 (p277)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
-        "tone": 2,
-        "prescribed_model": "While the disciples looked on",
-        "total_invocations": 1,
-        "first_locus": "f. 145r (p292)",
-        "attested_loci": [
+          "p277 (p277)",
           "f. 145r (p292)"
         ]
       },
@@ -791,8 +793,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 4, Podoben: \"Thou Hast Given a Sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Thou, O Lover of mankind, hast given Thy Mother as..."
     },
     {
@@ -1105,7 +1107,7 @@
     },
     {
       "index": 36,
-      "tone": 5,
+      "tone": 7,
       "locus": "p44",
       "leaf": "p44",
       "office": "MONTH OF JULY",
@@ -1113,8 +1115,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*At the Aposticha, Tone 2, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "Rejoice, conversing with the angelic choirs, O venerable Athanasius; for..."
     },
     {
@@ -1211,8 +1213,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Stichera, Tone 4, Podoben: \"Thou Hast Given a Sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Radiantly did thine all-festal memory shine forth like the sun,..."
     },
     {
@@ -1337,8 +1339,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Other Stichera, Tone 4, Podoben: \"Thou Hast Given a Sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Even as Paul of old, Jesus the Truth called thee..."
     },
     {
@@ -1953,8 +1955,8 @@
       "verbatim_1630_slavonic": "Тве́рдыѧ",
       "verbatim_slavonic_witness": "Тве́рдыѧ",
       "normalized_rubric": "*Kontakion of the Venerable Father, Tone 2, Podoben: \"Seeking the highest\" (Тве́рдыѧ):*[^324]",
-      "prescribed_model": "The firm and God-proclaiming preachers",
-      "model_id": "POD.T2.TVERDYYA",
+      "prescribed_model": "Seeking the highest",
+      "model_id": "POD.T2.VYSHNIKH_ISHCHA",
       "governed_hymn_opening": "The heaviness of the flesh thou didst thin down by..."
     },
     {
@@ -2051,8 +2053,8 @@
       "verbatim_1630_slavonic": "Тве́рдыѧ",
       "verbatim_slavonic_witness": "Тве́рдыѧ",
       "normalized_rubric": "*Kontakion of the Archangel, Tone 2, Podoben: \"Seeking the highest\" (Тве́рдыѧ):*",
-      "prescribed_model": "The firm and God-proclaiming preachers",
-      "model_id": "POD.T2.TVERDYYA",
+      "prescribed_model": "Seeking the highest",
+      "model_id": "POD.T2.VYSHNIKH_ISHCHA",
       "governed_hymn_opening": "Arch-strategist of God, minister of divine glory, leader of angels,..."
     },
     {
@@ -3101,8 +3103,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Both now, Theotokion or Stavrotheotokion, Tone 5, Podoben: \"Rejoice, O life-bearing Cross\" (Ра́дꙋйсѧ):*[^539]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "As a ransom for our sake and a great price,..."
     },
     {
@@ -3325,8 +3327,8 @@
       "verbatim_1630_slavonic": "Ра́дуйсѧ",
       "verbatim_slavonic_witness": "Ра́дуйсѧ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 5, Podoben: \"Rejoice\" (Ра́дуйсѧ):*[^569]",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Rejoice, spiritual swallow, that didst announce the spring of grace..."
     },
     {
@@ -3633,8 +3635,8 @@
       "verbatim_1630_slavonic": "Оу҆чн҃кѡ́мъ",
       "verbatim_slavonic_witness": "Оу҆чн҃кѡ́мъ",
       "normalized_rubric": "*Exapostilarion, Podoben: \"With the disciples\" (Оу҆чн҃кѡ́мъ):*",
-      "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "God, foreseeing thy merciful soul, proclaimed thee Panteleimon;[^607] for gratuitously..."
     },
     {
@@ -3773,8 +3775,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera, Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Illumined with divine outpourings of light, O apostles, like winged..."
     },
     {

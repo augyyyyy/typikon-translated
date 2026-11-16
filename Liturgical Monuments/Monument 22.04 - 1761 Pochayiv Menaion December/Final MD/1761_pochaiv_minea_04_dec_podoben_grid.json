@@ -12,6 +12,7 @@
       4,
       5,
       6,
+      7,
       8
     ],
     "families": [
@@ -61,18 +62,15 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 20,
+        "total_invocations": 16,
         "first_locus": "f. 3r (p7)",
         "attested_loci": [
           "f. 3r (p7)",
           "f. 21v (p44)",
           "p127 (p127)",
           "p128 (p128)",
-          "p141 (p141)",
           "p142 (p142)",
-          "p147 (p147)",
           "p162 (p162)",
-          "p173 (p173)",
           "p201 (p201)",
           "p208 (p208)",
           "p224 (p224)",
@@ -185,7 +183,7 @@
         "model_id": "POD.T3.KRASOTE_DEVSTVA",
         "tone": 3,
         "prescribed_model": "Beholding the beauty of thy virginity",
-        "total_invocations": 6,
+        "total_invocations": 7,
         "first_locus": "f. 10r (p21)",
         "attested_loci": [
           "f. 10r (p21)",
@@ -193,7 +191,8 @@
           "p227 (p227)",
           "p229 (p229)",
           "p318 (p318)",
-          "p365 (p365)"
+          "p365 (p365)",
+          "p413 (p413)"
         ]
       },
       {
@@ -258,19 +257,15 @@
         ]
       },
       {
-        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+        "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
         "tone": 5,
-        "prescribed_model": "Rejoice, O container of ascetics",
-        "total_invocations": 10,
+        "prescribed_model": "Rejoice, O life-bearing Cross",
+        "total_invocations": 6,
         "first_locus": "f. 15v (p32)",
         "attested_loci": [
           "f. 15v (p32)",
           "f. 24v (p50)",
           "f. 40v (p82)",
-          "p120 (p120)",
-          "p130 (p130)",
-          "p182 (p182)",
-          "p198 (p198)",
           "p224 (p224)",
           "p265 (p265)",
           "p363 (p363)"
@@ -397,7 +392,7 @@
         "model_id": "POD.T3.DEVA_DNESS",
         "tone": 3,
         "prescribed_model": "Today the Virgin",
-        "total_invocations": 20,
+        "total_invocations": 19,
         "first_locus": "f. 29v (p60)",
         "attested_loci": [
           "f. 29v (p60)",
@@ -410,7 +405,6 @@
           "p243 (p243)",
           "p257 (p257)",
           "p275 (p275)",
-          "p278 (p278)",
           "p322 (p322)",
           "p339 (p339)",
           "p341 (p341)",
@@ -517,6 +511,18 @@
         ]
       },
       {
+        "model_id": "POD.T7.RADUISYA",
+        "tone": 7,
+        "prescribed_model": "Rejoice",
+        "total_invocations": 3,
+        "first_locus": "p120 (p120)",
+        "attested_loci": [
+          "p120 (p120)",
+          "p130 (p130)",
+          "p182 (p182)"
+        ]
+      },
+      {
         "model_id": "POD.T2.VYSHNIKH_ISHCHA",
         "tone": 2,
         "prescribed_model": "Seeking the highest",
@@ -526,6 +532,22 @@
           "p124 (p124)",
           "p232 (p232)",
           "p246 (p246)"
+        ]
+      },
+      {
+        "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
+        "tone": 4,
+        "prescribed_model": "Thou hast given a sign",
+        "total_invocations": 7,
+        "first_locus": "p127 (p127)",
+        "attested_loci": [
+          "p127 (p127)",
+          "p141 (p141)",
+          "p147 (p147)",
+          "p163 (p163)",
+          "p173 (p173)",
+          "p200 (p200)",
+          "p224 (p224)"
         ]
       },
       {
@@ -552,12 +574,13 @@
         "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
         "tone": 2,
         "prescribed_model": "By the Spirit in the sanctuary",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "p139 (p139)",
         "attested_loci": [
           "p139 (p139)",
           "p220 (p220)",
-          "p249 (p249)"
+          "p249 (p249)",
+          "p360 (p360)"
         ]
       },
       {
@@ -576,13 +599,14 @@
         "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
         "tone": 2,
         "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 4,
+        "total_invocations": 5,
         "first_locus": "p157 (p157)",
         "attested_loci": [
           "p157 (p157)",
+          "p197 (p197)",
           "p262 (p262)",
-          "p344 (p344)",
-          "p413 (p413)"
+          "p278 (p278)",
+          "p344 (p344)"
         ]
       },
       {
@@ -593,18 +617,6 @@
         "first_locus": "p158 (p158)",
         "attested_loci": [
           "p158 (p158)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
-        "tone": 4,
-        "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 3,
-        "first_locus": "p163 (p163)",
-        "attested_loci": [
-          "p163 (p163)",
-          "p200 (p200)",
-          "p224 (p224)"
         ]
       },
       {
@@ -619,13 +631,13 @@
         ]
       },
       {
-        "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
-        "tone": 2,
-        "prescribed_model": "While the disciples looked on",
+        "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+        "tone": 5,
+        "prescribed_model": "Rejoice, O container of ascetics",
         "total_invocations": 1,
-        "first_locus": "p197 (p197)",
+        "first_locus": "p198 (p198)",
         "attested_loci": [
-          "p197 (p197)"
+          "p198 (p198)"
         ]
       },
       {
@@ -708,16 +720,6 @@
         "attested_loci": [
           "p244 (p244)",
           "p392 (p392)"
-        ]
-      },
-      {
-        "model_id": "POD.T4.DUKHOM_PROZRYA",
-        "tone": 4,
-        "prescribed_model": "Having seen in spirit",
-        "total_invocations": 1,
-        "first_locus": "p360 (p360)",
-        "attested_loci": [
-          "p360 (p360)"
         ]
       },
       {
@@ -1033,8 +1035,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Rejoice, O fragrant vessel of ascetic struggles in truth! For..."
     },
     {
@@ -1187,8 +1189,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 5. Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Rejoice, O sacred head, pure home of virtues, rule of..."
     },
     {
@@ -1467,8 +1469,8 @@
       "verbatim_1630_slavonic": "Ра́дуйся",
       "verbatim_slavonic_witness": "Ра́дуйся",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 5, Podoben: \"Rejoice\" (Ра́дуйся):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "*Sticheron:*"
     },
     {
@@ -1823,7 +1825,7 @@
     },
     {
       "index": 78,
-      "tone": 5,
+      "tone": 7,
       "locus": "p120",
       "leaf": "p120",
       "office": "MONTH OF DECEMBER",
@@ -1831,8 +1833,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera on 6, Tone 2, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "*Stichera:*"
     },
     {
@@ -1943,8 +1945,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*At Great Vespers, Blessed is the man. At \"Lord, I have cried,\" Stichera on 6, Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "*Stichera:*"
     },
     {
@@ -1963,7 +1965,7 @@
     },
     {
       "index": 88,
-      "tone": 5,
+      "tone": 7,
       "locus": "p130",
       "leaf": "p130",
       "office": "MONTH OF DECEMBER",
@@ -1971,8 +1973,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2, Podoben: \"Rejoice\" (Ра́дꙋйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "*Stichera:*"
     },
     {
@@ -2069,8 +2071,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera, Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Marvelous Thyrsus, God-wise Callinicus, and glorious Leucius, confessing the uncreated..."
     },
     {
@@ -2125,8 +2127,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Stichera of the Hieromartyr, Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Thou wast a most sacred vessel of the divine Spirit,..."
     },
     {
@@ -2322,8 +2324,8 @@
       "verbatim_1630_slavonic": "Данїи́лъ мꙋ́жъ жела́нїй",
       "verbatim_slavonic_witness": "Данїи́лъ мꙋ́жъ жела́нїй",
       "normalized_rubric": "*Their office is sung together with the Sunday service thus: At Small Vespers: at \"Lord, I have cried,\" the Sunday stichera and of the Birthgiver of God, according to custom. At Great Vespers, at \"Lord, I have cried,\" Sunday stichera, 3; and of the Forefathers, 3; and of the Prophet Daniel, 2, Tone 4, Podoben: \"As one valiant\" (Ꙗ҆́кѡ до́блѧ); and of the Children, 2, in the same Tone, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе); Glory of the Forefathers, Tone 6: \"He that before the Law\" (И҆́же пре́жде зако́на); Both now, the first Theotokion of the Tone. Entrance. Prokeimenon of the day. At the Litya, the sticheron of the temple; and of the Prophet Daniel, Tone 4: \"Upon the throne sitting\" (На прⷭ҇то́лѣ сѣдѧ́щаго), written last in order at \"Lord, I have cried\"; and of the Children, in the same Tone: \"By the word of Thy wisdom\" (Словесѝ премꙋ́дрости твоеѧ̀), written last at the same \"Lord, I have cried\"; and Tone 2: \"Spiritually hath crowned us\" (Дꙋхо́внѡ на́съ вѣ́нча); Glory of the Forefathers, Tone 1: \"Radiant with beams\" (Лꙋча́ми ѡ҆блиста́вшеся); Both now, Theotokion: \"Behold, fulfilled is\" (Сѐ и҆спо́лнися). At the Aposticha, the Sunday stichera; Glory* of the Forefathers, Tone 3: \"The assembly of the Forefathers\" (Пра́ѻ҆тєцъ собо́ръ); Both now, of the Prophet, Tone 6: \"Daniel, a man of desires\" (Данїи́лъ мꙋ́жъ жела́нїй). And at the blessing of the loaves, Troparion: \"O Birthgiver of God and Virgin,\" twice; and of the Forefathers, once. And \"Blessed be the Name of the Lord,\" thrice. Psalm 33: \"I will bless the Lord,\" and a reading from the Apostolic Epistles.*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "*And where a vigil does not take place, at Compline..."
     },
     {
@@ -2370,7 +2372,7 @@
     },
     {
       "index": 117,
-      "tone": 5,
+      "tone": 7,
       "locus": "p182",
       "leaf": "p182",
       "office": "MONTH OF DECEMBER",
@@ -2378,8 +2380,8 @@
       "verbatim_1630_slavonic": "Зако́нныхъ ꙋ҆че́нїй согла́сїе",
       "verbatim_slavonic_witness": "Зако́нныхъ ꙋ҆че́нїй согла́сїе",
       "normalized_rubric": "*At the Praises, the Sunday stichera, 3; and Anatolian, 1; and of the Fathers, to 4, Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйсѧ); with their refrains: 1st: \"Blessed art Thou, O Lord God of our fathers;\" 2nd: \"For Thou art righteous.\" Glory of the Fathers, Tone 8: \"The concord of lawful teachings\" (Зако́нныхъ ꙋ҆че́нїй согла́сїе); Both now: \"Thou art supremely blessed;\" The Great Doxology. After the Trisagion, the Sunday troparion; litanies, and the dismissal. But the Gospel Sticheron we sing in the narthex. And the First Hour, and the final dismissal. At the Liturgy, the Beatitudes of the Tone to 6; and of the Fathers, Ode 3, to 4. After the Entrance, the Sunday troparion, and of the Fathers; Glory, Both now, Kontakion of the Fathers. Prokeimenon, Tone 4, Song of the Fathers: \"Blessed art Thou, O Lord God of our fathers.\" Epistle to the Hebrews, Pericope 328 [Heb. 11:9–10, 17–23, 32–40];[^180] Gospel according to Matthew, the first pericope [Matt. 1:1–25]; and the one in course is omitted. Communion Hymn: \"Praise the Lord from the heavens;\" another: \"Rejoice in the Lord, O ye righteous.\"*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice",
+      "model_id": "POD.T7.RADUISYA",
       "governed_hymn_opening": "*Sunday before the Nativity of Christ, of the Holy Fathers:*"
     },
     {
@@ -2462,8 +2464,8 @@
       "verbatim_1630_slavonic": "Оу҆чени́кѡмъ",
       "verbatim_slavonic_witness": "Оу҆чени́кѡмъ",
       "normalized_rubric": "*Tone 2, Podoben: \"With the disciples\" (Оу҆чени́кѡмъ):*",
-      "prescribed_model": "While the disciples looked on",
-      "model_id": "POD.T2.UCHENIKOM_ZRYASHCHIM",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "The chosen of the patriarchs and the fathers before the..."
     },
     {
@@ -2700,8 +2702,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйсѧ",
       "verbatim_slavonic_witness": "Ра́дꙋйсѧ",
       "normalized_rubric": "*The service is celebrated thus: At Small Vespers, the resurrectional Stichera and of the Theotokos, according to custom. At Great Vespers, at \"Lord, I have cried\", Stichera: Resurrectional 3, and Anatolian 1; and of the Forefeast 3, Tone 6, Podoben: \"Having laid aside all\" (Всѐ ѿло́жше); and of the Fathers 3, Tone and Podoben the same: Glory, Tone 6: Daniel, a man of desires: Both now, of the Forefeast, Tone the same: O cave, adorn thyself. Entrance. Prokeimenon of the day. And the three readings of the Fathers. At the Litiya, Stichera of the Forefeast in order, on whichever day this Sunday is chanted, from the Aposticha. And of the Fathers, Tone 1: Shining with rays: Glory, Tone 3: The assembly of the Forefathers: Both now, of the Forefeast, Tone the same: Adorn thyself, O Bethlehem. At the Aposticha, the Resurrectional Stichera: Glory, Tone 2: Rejoice, ye prophets: Both now, of the Forefeast, Tone the same: Behold, the time draws near. At the Blessing of the Loaves, Troparion: O Theotokos and Virgin, twice; and of the Fathers: Great are the achievements of faith: once. Blessed be the name of the Lord, thrice. And a reading from the commentaries on the Epistles. At Matins, at \"God is the Lord\", the Resurrectional Troparion, twice: Glory, of the Fathers, Tone 2: Great are the achievements of faith: Both now, of the Forefeast, Tone 4: Make ready, O Bethlehem. And the usual Kathismata, and the Resurrectional Sessional Hymns, and their Theotokia, and a reading from the Commentary on the Gospel of Matthew, at the very beginning:* \"The book of the generation of Jesus Christ.\" *After the Evlogetaria (Amomos), the troparia \"The angelic council\", the Hypakoe, and a reading from the Commentary on the Gospel appointed in order: The Hymns of Ascent of the Tone: Prokeimenon: Let every breath: The Resurrectional Gospel. And \"Having beheld the Resurrection of Christ\": After Psalm 50, the Resurrectional Sticheron. The Resurrectional Canon with the heirmos to 4; and of the Forefeast to 4; and of the Fathers to 6: Katavasia: Christ is born: After Ode 3, the Hypakoe of the Fathers, Tone 8: The angel bedewed the furnace for the youths: and a reading. After Ode 6, Kontakion, Tone 1, Podoben: \"The angelic choir\" (Ли́къ а҆́ггльскїй): Be glad, O Bethlehem: and the Ikos. And we read the Prologue. After Ode 9: Holy is the Lord our God: Resurrectional Exapostilarion, Glory, of the Fathers, Both now, of the Forefeast. At the Praises, Resurrectional Stichera 4; and of the Fathers 4, Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйсѧ): Glory, of the Fathers, Tone 8: Of the lawful teachings: Both now: Most blessed art thou, O Virgin Theotokos: The Great Doxology. Resurrectional Troparion, Litanies. And the Dismissal. The Gospel Sticheron in the narthex. And the First Hour. And the final Dismissal. At the Liturgy, the Beatitudes of the Tone to 4; and of the Fathers from the Canon, Ode 3 to 4; and of the Forefeast, Ode 6 to 4. After the Entrance, the Resurrectional Troparion, and of the Fathers, and of the Forefeast. Glory, Kontakion of the Fathers, and Both now, of the Forefeast. Prokeimenon, the Hymn of the Fathers, Tone 4: Blessed art Thou, O Lord God of our fathers, and praised and glorified is Thy name unto the ages.*[^209] *Epistle to the Hebrews, Pericope 328 [Heb. 11:9–10, 17–23, 32–40]. Alleluia, Tone 4: O God, with our ears have we heard:*[^210] *Gospel of Matthew, Pericope 1 [Matt. 1:1–25]. The regular Sunday reading of the cycle is omitted. Communion Hymn: Praise the Lord: Another: Rejoice in the Lord, O ye righteous.*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "*Concerning the Forefeast of the Nativity of Christ, it is..."
     },
     {
@@ -3274,8 +3276,8 @@
       "verbatim_1630_slavonic": "Ра́дꙋйся",
       "verbatim_slavonic_witness": "Ра́дꙋйся",
       "normalized_rubric": "*At \"Lord, I have cried\", stichera of the forefeast, Tone 5, Podoben: \"Rejoice\" (Ра́дꙋйся):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "Thou bearest Adam's form, being all-perfect in the image of..."
     },
     {
@@ -3350,7 +3352,7 @@
     },
     {
       "index": 187,
-      "tone": 3,
+      "tone": 2,
       "locus": "p278",
       "leaf": "p278",
       "office": "MONTH OF DECEMBER",
@@ -3358,8 +3360,8 @@
       "verbatim_1630_slavonic": "Со оу҆чн҃ки:",
       "verbatim_slavonic_witness": "Со оу҆чн҃ки:",
       "normalized_rubric": "*Exapostilarion of the Forefeast. Podoben: \"With the Disciples:\" (Со оу҆чн҃ки:)*",
-      "prescribed_model": "Today the Virgin",
-      "model_id": "POD.T3.DEVA_DNESS",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "*He Who dwells in unapproachable light, and upholds all things,..."
     },
     {
@@ -3788,7 +3790,7 @@
     },
     {
       "index": 218,
-      "tone": 4,
+      "tone": 2,
       "locus": "p360",
       "leaf": "p360",
       "office": "MONTH OF DECEMBER",
@@ -3796,8 +3798,8 @@
       "verbatim_1630_slavonic": "Дꙋ́хомъ во ст҃и́лищи",
       "verbatim_slavonic_witness": "Дꙋ́хомъ во ст҃и́лищи",
       "normalized_rubric": "*Exapostilarion of the Protomartyr. Podoben: \"In spirit in the sanctuary\" (Дꙋ́хомъ во ст҃и́лищи):*",
-      "prescribed_model": "Having seen in spirit",
-      "model_id": "POD.T4.DUKHOM_PROZRYA",
+      "prescribed_model": "By the Spirit in the sanctuary",
+      "model_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
       "governed_hymn_opening": "*Thou didst behold the Word without beginning standing at the..."
     },
     {
@@ -3824,8 +3826,8 @@
       "verbatim_1630_slavonic": "Ра́дуйсѧ",
       "verbatim_slavonic_witness": "Ра́дуйсѧ",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera of the Feast, Tone 5. Podoben: \"Rejoice\" (Ра́дуйсѧ):*",
-      "prescribed_model": "Rejoice, O container of ascetics",
-      "model_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "prescribed_model": "Rejoice, O life-bearing Cross",
+      "model_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
       "governed_hymn_opening": "*Thou bearest Adam's form, being all-perfect in the form of..."
     },
     {
@@ -4320,7 +4322,7 @@
     },
     {
       "index": 256,
-      "tone": 2,
+      "tone": 3,
       "locus": "p413",
       "leaf": "p413",
       "office": "CONCLUDING APPENDICES AND COLOPHON",
@@ -4328,8 +4330,8 @@
       "verbatim_1630_slavonic": "Красотѣ̀ дѣ́вства",
       "verbatim_slavonic_witness": "Красотѣ̀ дѣ́вства",
       "normalized_rubric": "*Sessional Hymn, Tone 5. Podoben: \"The beauty of virginity\" (Красотѣ̀ дѣ́вства):*",
-      "prescribed_model": "Let us go up with the disciples",
-      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+      "prescribed_model": "Beholding the beauty of thy virginity",
+      "model_id": "POD.T3.KRASOTE_DEVSTVA",
       "governed_hymn_opening": "In thy suffering thou didst astonish all, in that thou..."
     },
     {

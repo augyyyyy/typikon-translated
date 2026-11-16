@@ -4,8 +4,8 @@
 - **Total 2-Up Mid-Sentence Seams Stitched**: 389 boundaries (`29` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 1029 leaves
 - **Total Primitive Normalization & Drift Events**: 429 (`208` Podobens/Pokoin, `192` Psalm Stichoi, `0` Weekday Heirmoi, `29` Seam Deduplications)
-- **True Pre-Normalization AI Translation Drift Unified**: 152 occurrences
-- **Source-Text (1895 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 144 events
+- **True Pre-Normalization AI Translation Drift Unified**: 137 occurrences
+- **Source-Text (1895 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 145 events
 
 ---
 
@@ -34,21 +34,21 @@
 | `PODOBEN_NORMALIZED` | `C04:p36` | `POD.T1.GROB_TVOI_SPASE` | `TIER_0_EXACT` | *Гро́бъ тво́й Сп҃се* | Podoben: While the soldiers were guarding Thy tomb | **While the soldiers were guarding Thy tomb** |
 | `PODOBEN_NORMALIZED` | `C04:p38` | `POD.T1.GROB_TVOI_SPASE` | `TIER_0_EXACT` | *Гро́бъ тво́й Сп҃се* | Podoben: While the soldiers were guarding Thy tomb | **While the soldiers were guarding Thy tomb** |
 | `PODOBEN_NORMALIZED` | `C04:p39` | `POD.T1.GROB_TVOI_SPASE` | `TIER_0_EXACT` | *Гро́бъ тво́й Сп҃се* | Podoben: While the soldiers were guarding Thy tomb | **While the soldiers were guarding Thy tomb** |
-| `PODOBEN_NORMALIZED` | `C05:p48` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Нб҃ныхъ чинѡ́въ* | Podoben: Joy of the celestial ranks | **Joy of the heavenly ranks** |
+| `PODOBEN_NORMALIZED` | `C05:p48` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Нб҃ныхъ чинѡ́въ* | Podoben: Joy of the celestial ranks | **Joy of the heavenly ranks** |
 | `PODOBEN_NORMALIZED` | `C05:p49` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Прехва́льнїи мꙋ́ченици* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_SAME_NORMALIZED` | `C05:p49` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_0_EXACT` | *то́йже* | *Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C06:p52` | `POD.T1.GROB_TVOI_SPASE` | `TIER_0_EXACT` | *Гро́бъ тво́й Сп҃се* | Podoben: Thy tomb, O Savior | **While the soldiers were guarding Thy tomb** |
 | `PODOBEN_NORMALIZED` | `C06:p55` | `POD.T1.GROB_TVOI_SPASE` | `TIER_0_EXACT` | *Гро́бъ тво́й Сп҃се* | Podoben: Thy tomb, O Savior | **While the soldiers were guarding Thy tomb** |
 | `PODOBEN_NORMALIZED` | `C07:p65` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Прехва́льнїи мꙋ́ченици* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
-| `PODOBEN_NORMALIZED` | `C07:p66` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
-| `PODOBEN_NORMALIZED` | `C07:p67` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
+| `PODOBEN_NORMALIZED` | `C07:p66` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
+| `PODOBEN_NORMALIZED` | `C07:p67` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
 | `PODOBEN_NORMALIZED` | `C08:p72` | `POD.T1.GROB_TVOI_SPASE` | `TIER_0_EXACT` | *Гро́бъ тво́й Сп҃се* | Podoben: Thy tomb, O Savior | **While the soldiers were guarding Thy tomb** |
 | `PODOBEN_NORMALIZED` | `C09:p82` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_1_TYPOGRAPHIC_TITLO` | *Прехва́льнїи мꙋ́ченицы* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_NORMALIZED` | `C09:p83` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_1_TYPOGRAPHIC_TITLO` | *Прехва́льнїи мꙋ́ченицы* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
-| `PODOBEN_NORMALIZED` | `C09:p83` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
+| `PODOBEN_NORMALIZED` | `C09:p83` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
 | `PODOBEN_NORMALIZED` | `C09:p86` | `POD.T1.GROB_TVOI_SPASE` | `TIER_0_EXACT` | *Гро́бъ тво́й Сп҃се* | Podoben: Thy tomb, O Savior | **While the soldiers were guarding Thy tomb** |
 | `PODOBEN_NORMALIZED` | `C10:p97` | `POD.T2.NEBO_ZVEZDAMI` | `TIER_3_LEXICAL_RECENSIONAL` | *Не́бо ѕвѣзда́ми оу҆краси́вый* | Podoben: Thou Who didst adorn heaven with stars | **Having adorned heaven with stars** |
-| `PODOBEN_NORMALIZED` | `C10:p98` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_3_LEXICAL_RECENSIONAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
+| `PODOBEN_NORMALIZED` | `C10:p98` | `POD.T1.NEBESNYKH_CHINOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Нбⷭ҇ныхъ чинѡ́въ* | Podoben: Joy of the heavenly ranks | **Joy of the heavenly ranks** |
 | `PODOBEN_NORMALIZED` | `C10:p99` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Прехва́льнїи мꙋ́ченици* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_NORMALIZED` | `C10:p99` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_3_LEXICAL_RECENSIONAL` | *Гла́съ и҆ подо́бенъ то́йже* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_NORMALIZED` | `C10:p100` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_1_TYPOGRAPHIC_TITLO` | *Прехва́льнїи мꙋ́ченицы* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
@@ -57,7 +57,7 @@
 | `PODOBEN_NORMALIZED` | `C12:p114` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Прехва́льнїи мꙋ́ченици* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_NORMALIZED` | `C12:p115` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Прехва́льнїи мꙋ́ченици* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_NORMALIZED` | `C13:p121` | `POD.T1.GROB_TVOI_SPASE` | `TIER_3_LEXICAL_RECENSIONAL` | *Гро́бъ тво́й Спа́се* | Podoben: While the soldiers were guarding Thy tomb | **While the soldiers were guarding Thy tomb** |
-| `PODOBEN_NORMALIZED` | `C14:p132` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_3_LEXICAL_RECENSIONAL` | *Прехва́льнїи мч҃ници* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
+| `PODOBEN_NORMALIZED` | `C14:p132` | `POD.T1.VSEKHVALNII_MUCHENITSY` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Прехва́льнїи мч҃ници* | Podoben: O all-lauded martyrs | **O all-lauded martyrs** |
 | `PODOBEN_NORMALIZED` | `C14:p135` | `POD.T2.EGDA_OT_DREVA` | `TIER_3_LEXICAL_RECENSIONAL` | *Є҆гда̀ ѿ дре́ва тѧ̀* | Podoben: When from the Tree | **When from the Tree** |
 | `PODOBEN_NORMALIZED` | `C15:p143` | `POD.T2.MILOSERDIA_SUSHCHI` | `TIER_3_LEXICAL_RECENSIONAL` | *Благоꙋтро́бїа* | Podoben: Being the wellspring of loving-kindness | **Being the wellspring of loving-kindness** |
 | `PODOBEN_NORMALIZED` | `C15:p145` | `POD.T2.MILOSERDIA_SUSHCHI` | `TIER_3_LEXICAL_RECENSIONAL` | *Благоꙋтро́бїа* | Podoben: Being the wellspring of loving-kindness | **Being the wellspring of loving-kindness** |
@@ -95,10 +95,10 @@
 | `PODOBEN_NORMALIZED` | `C28:p275` | `POD.T3.DEVA_DNESS` | `TIER_0_EXACT` | *Дѣ́ва дне́сь* | Podoben: Today the Virgin | **Today the Virgin** |
 | `PODOBEN_NORMALIZED` | `C29:p281` | `POD.T3.VELIA_MUCHENIK_TVOIKH` | `TIER_3_LEXICAL_RECENSIONAL` | *Ве́лїа мч҃никъ твои́хъ* | Podoben: Great is the power of Thy martyrs | **Great is the power of Thy martyrs** |
 | `PODOBEN_NORMALIZED` | `C29:p284` | `POD.T3.BOZHESTVENNYYA_VERY` | `TIER_3_LEXICAL_RECENSIONAL` | *Бж҃твенныя* | Podoben: Of the divine faith | **Of the divine faith** |
-| `PODOBEN_NORMALIZED` | `C29:p287` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_3_LEXICAL_RECENSIONAL` | *г҃-мъ стїхосло́вїи, сѣда́ленъ, Гла́съ г҃. (Подо́бенъ красотѣ̀ Дѣ́вства:)* | Podoben: Beholding the beauty of thy virginity | **Beholding the beauty of thy virginity** |
+| `PODOBEN_NORMALIZED` | `C29:p287` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_3_LEXICAL_RECENSIONAL` | *[Подо́бенъ:] (Подо́бенъ красотѣ̀ Дѣ́вства:)* | Podoben: Beholding the beauty of thy virginity | **Beholding the beauty of thy virginity** |
 | `PODOBEN_NORMALIZED` | `C30:p296` | `POD.T3.KRESTOOBRAZNO` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Крⷭ҇тообра́знѡ* | Podoben: In the likeness of the Cross | **In the likeness of the Cross** |
 | `PODOBEN_NORMALIZED` | `C30:p300` | `POD.T3.KRASOTE_DEVSTVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Красотѣ̀ дѣ́вства* | Podoben: Beholding the beauty of thy virginity | **Beholding the beauty of thy virginity** |
-| `PODOBEN_NORMALIZED` | `C31:p303` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_3_LEXICAL_RECENSIONAL` | *г҃-мъ стїхосло́вїи, сѣда́лны, Гла́съ а҃. (Подо́бенъ: Красотѣ̀ дѣ́вства:)* | Podoben: Beholding the beauty of thy virginity | **Beholding the beauty of thy virginity** |
+| `PODOBEN_NORMALIZED` | `C31:p303` | `POD.T3.KRASOTE_DEVSTVA` | `TIER_3_LEXICAL_RECENSIONAL` | *[Подо́бенъ:] (Подо́бенъ: Красотѣ̀ дѣ́вства:)* | Podoben: Beholding the beauty of thy virginity | **Beholding the beauty of thy virginity** |
 | `PODOBEN_NORMALIZED` | `C32:p313` | `POD.T3.VELIA_MUCHENIK_TVOIKH` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ве́лїя мꙋ́ченикъ* | Podoben: Great is the power of Thy martyrs | **Great is the power of Thy martyrs** |
 | `PODOBEN_NORMALIZED` | `C32:p319` | `POD.T3.KRASOTE_DEVSTVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Красотѣ̀ дѣ́вства* | Podoben: Beholding the beauty of thy virginity | **Beholding the beauty of thy virginity** |
 | `PODOBEN_NORMALIZED` | `C32:p319` | `POD.T3.KRASOTE_DEVSTVA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Красотѣ̀ дѣ́вства* | Podoben: Beholding the beauty of thy virginity | **Beholding the beauty of thy virginity** |
@@ -131,9 +131,9 @@
 | `PODOBEN_NORMALIZED` | `C48:p471` | `POD.T4.YAKO_DOBLYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ꙗ҆́кѡ до́бля* | Podoben: As one valiant among martyrs | **As one valiant among martyrs** |
 | `PODOBEN_NORMALIZED` | `C48:p472` | `POD.T4.ZVANNYI_SVYSHE` | `TIER_1_TYPOGRAPHIC_TITLO` | *: Зва́нный свы́ше* | Podoben: Being called from on high | **Being called from on high** |
 | `PODOBEN_NORMALIZED` | `C49:p487` | `POD.T4.YAKO_DOBLYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ꙗ҆́кѡ до́блѧ* | Podoben: As one valiant among martyrs | **As one valiant among martyrs** |
-| `PODOBEN_NORMALIZED` | `C49:p488` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_3_LEXICAL_RECENSIONAL` | *Да́лъ є҆сѝ зна́менїе* | Podoben: Thou hast given a sign | **Thou hast given a sign** |
+| `PODOBEN_NORMALIZED` | `C49:p488` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Да́лъ є҆сѝ зна́менїе* | Podoben: Thou hast given a sign | **Thou hast given a sign** |
 | `PODOBEN_SAME_NORMALIZED` | `C49:p488` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to the Martyrs, same Tone and Podoben (то́йже подо́бенъ):* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
-| `PODOBEN_NORMALIZED` | `C51:p503` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_3_LEXICAL_RECENSIONAL` | *Да́лъ є҆сѝ зна́менїе* | Podoben: Thou hast given a sign | **Thou hast given a sign** |
+| `PODOBEN_NORMALIZED` | `C51:p503` | `POD.T4.DALS_ESI_ZNAMENIE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Да́лъ є҆сѝ зна́менїе* | Podoben: Thou hast given a sign | **Thou hast given a sign** |
 | `PODOBEN_NORMALIZED` | `C51:p506` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_0_EXACT` | *Ра́дꙋйся по́стникѡвъ* | Podoben: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
 | `PODOBEN_NORMALIZED` | `C52:p514` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `TIER_3_LEXICAL_RECENSIONAL` | *Собезначáлное Сло́во* | Podoben: The Co-beginningless Word | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C52:p516` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `TIER_3_LEXICAL_RECENSIONAL` | *Собезначáлное Сло́во* | Podoben: The Co-beginningless Word | **The Word co-unoriginate** |
@@ -155,11 +155,11 @@
 | `PODOBEN_NORMALIZED` | `C59:p584` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `TIER_0_EXACT` | *Собезнача́льное Сло́во* | Podoben: Co-beginningless Word | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C60:p593` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Преподо́бне ѻ҆́ч҃е* | Podoben: O venerable father | **O venerable father** |
 | `PODOBEN_SAME_NORMALIZED` | `C60:p594` | `POD.T5.PREPODOBNE_OTCHE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to the Theotokos, Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
-| `PODOBEN_NORMALIZED` | `C60:p594` | `POD.T7.RADUISYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ра́дꙋйсѧ* | Podoben: Rejoice, O container of ascetics | **Rejoice** |
+| `PODOBEN_NORMALIZED` | `C60:p594` | `POD.T5.RADUISYA_POSTNIKOV` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ра́дꙋйсѧ* | Podoben: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
 | `PODOBEN_NORMALIZED` | `C60:p600` | `POD.T5.SLOVO_SOBEZNACHALNOE` | `TIER_0_EXACT` | *Собезнача́льное Сло́во* | Podoben: The Word co-unoriginate | **The Word co-unoriginate** |
 | `PODOBEN_NORMALIZED` | `C61:p607` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ра́дꙋйсѧ по́стникѡвъ* | Podoben: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
 | `PODOBEN_NORMALIZED` | `C61:p608` | `POD.T5.RADUISYA_POSTNIKOV` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ра́дꙋйсѧ по́стникѡвъ* | Podoben: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
-| `PODOBEN_NORMALIZED` | `C63:p623` | `POD.T7.RADUISYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ра́дꙋйсѧ* | Podoben: Rejoice, O container of ascetics | **Rejoice** |
+| `PODOBEN_NORMALIZED` | `C63:p623` | `POD.T5.RADUISYA_POSTNIKOV` | `SCRIBAL_INCIPIT_TRUNCATION` | *Ра́дꙋйсѧ* | Podoben: Rejoice, O container of ascetics | **Rejoice, O container of ascetics** |
 | `PODOBEN_NORMALIZED` | `C63:p626` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Всѐ возло́жше* | Podoben: Having laid aside all earthly hope | **Having laid aside all earthly hope** |
 | `PODOBEN_NORMALIZED` | `C64:p634` | `POD.T6.EZHE_O_NAS` | `TIER_3_LEXICAL_RECENSIONAL` | *Є҆́же ѡ҆ на́съ соверши́въ* | Podoben: Fulfilling the dispensation for our sake | **Fulfilling the dispensation for our sake** |
 | `PODOBEN_NORMALIZED` | `C64:p636` | `POD.T6.EZHE_O_NAS` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Є҆́же ѡ҆ на́съ* | Podoben: Fulfilling the dispensation for our sake | **Fulfilling the dispensation for our sake** |
@@ -168,7 +168,7 @@
 | `PODOBEN_NORMALIZED` | `C66:p658` | `POD.T6.UPOVANIE_MIRA` | `SCRIBAL_INCIPIT_TRUNCATION` | *Оу҆пова́нїе* | Podoben: The Hope | **The hope of the world** |
 | `PODOBEN_NORMALIZED` | `C67:p665` | `POD.T6.OTCHAYANNAYA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ѿча́ѧннаѧ житїѧ̀ ра́ди* | Podoben: Despaired of on account of her life | **Despairing on account of her life** |
 | `PODOBEN_NORMALIZED` | `C68:p672` | `POD.T6.VSE_OTLOZHSHE` | `TIER_3_LEXICAL_RECENSIONAL` | *Всѐ возло́жше* | Podoben: Having laid all their hope | **Having laid aside all earthly hope** |
-| `PODOBEN_NORMALIZED` | `C69:p682` | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | `TIER_3_LEXICAL_RECENSIONAL` | *Тридне́внѡ воскре́слъ є҆сѝ* | Podoben: Having risen on the third day | **Having risen on the third day** |
+| `PODOBEN_NORMALIZED` | `C69:p682` | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Тридне́внѡ воскре́слъ є҆сѝ* | Podoben: Having risen on the third day | **Having risen on the third day** |
 | `PODOBEN_SAME_NORMALIZED` | `C69:p682` | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | `TIER_0_EXACT` | *то́йже* | *Then the Stichera from the Menaion for the Saint, if there be any. If not, these Stichera: Tone and podoben the same.* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C69:p687` | `POD.T6.UPOVANIE_MIRA` | `TIER_3_LEXICAL_RECENSIONAL` | *Наде́жда мíра* | Podoben: O hope of the world | **The hope of the world** |
 | `PODOBEN_NORMALIZED` | `C69:p688` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *Всѐ ѿло́жше* | Podoben: Having laid aside all earthly hope | **Having laid aside all earthly hope** |
@@ -181,10 +181,10 @@
 | `PODOBEN_NORMALIZED` | `C73:p729` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *Всѐ ѿло́жше* | Podoben: Having laid aside all earthly hope | **Having laid aside all earthly hope** |
 | `PODOBEN_SAME_NORMALIZED` | `C73:p730` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *то́йже* | *Other Stichera to the Martyrs, Tone and Podoben the same:* | **The same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже)** |
 | `PODOBEN_NORMALIZED` | `C74:p735` | `POD.T6.UPOVANIE_MIRA` | `TIER_3_LEXICAL_RECENSIONAL` | *Наде́жде мі́ра* | Podoben: O hope of the world | **The hope of the world** |
-| `PODOBEN_NORMALIZED` | `C75:p744` | `POD.T6.VSE_OTLOZHSHE` | `TIER_0_EXACT` | *Всѐ ѿло́жше* | Podoben: Having laid aside all earthly hope | **Having laid aside all earthly hope** |
+| `PODOBEN_NORMALIZED` | `C75:p744` | `POD.T6.VSE_OTLOZHSHE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Всѐ ѿло́жше* | Podoben: Having laid aside all earthly hope | **Having laid aside all earthly hope** |
 | `PODOBEN_NORMALIZED` | `C75:p747` | `POD.T7.NERADIVSHE` | `TIER_0_EXACT` | *Неради́вше ѡ҆ вре́менныхъ* | Podoben: Having disregarded temporal things | **Having disregarded temporal things** |
 | `PODOBEN_NORMALIZED` | `C75:p749` | `POD.T2.EGDA_OT_DREVA` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Є҆гда̀ ѿ дре́ва* | Podoben: When from the Tree | **When from the Tree** |
-| `PODOBEN_NORMALIZED` | `C76:p755` | `POD.T7.IZHE_MENE_RADI` | `TIER_3_LEXICAL_RECENSIONAL` | *И҆́же менѐ ра́ди* | Podoben: He Who for my sake | **He Who for my sake** |
+| `PODOBEN_NORMALIZED` | `C76:p755` | `POD.T7.IZHE_MENE_RADI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *И҆́же менѐ ра́ди* | Podoben: He Who for my sake | **He Who for my sake** |
 | `PODOBEN_NORMALIZED` | `C76:p756` | `POD.T7.OGNYA_SVETLEE` | `TIER_3_LEXICAL_RECENSIONAL` | *О҆гнѧ̀ свѣтлѣ́йши* | Podoben: Brighter than fire | **Brighter than fire** |
 | `PODOBEN_NORMALIZED` | `C78:p771` | `POD.T7.DNES_BDIT_IUDA` | `TIER_3_LEXICAL_RECENSIONAL` | *Дне́сь бди́тъ І҆ꙋ́да* | Podoben: Today Judas watches | **Today Judas watcheth** |
 | `PODOBEN_NORMALIZED` | `C78:p772` | `POD.T7.NE_KTOMU_VOZBRANENI` | `SCRIBAL_INCIPIT_TRUNCATION` | *Не ктомꙋ̀ возбрани́ми* | Podoben: No longer are we forbidden | **No longer are we forbidden** |
@@ -200,7 +200,7 @@
 | `PODOBEN_NORMALIZED` | `C84:p833` | `POD.T7.DNES_BDIT_IUDA` | `TIER_3_LEXICAL_RECENSIONAL` | *Дне́сь бди́тъ І҆ѹ́да* | Podoben: Today Judas watches | **Today Judas watcheth** |
 | `PODOBEN_NORMALIZED` | `C85:p846` | `POD.T7.NE_KTOMU_VOZBRANENI` | `TIER_3_LEXICAL_RECENSIONAL` | *Не ктомѹ̀ возбранѧ́еми є҆смы̀* | Podoben: No longer are we forbidden | **No longer are we forbidden** |
 | `PODOBEN_NORMALIZED` | `C87:p861` | `POD.T7.NERADIVSHE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Неради́вше* | Podoben: Having disregarded temporal things | **Having disregarded temporal things** |
-| `PODOBEN_NORMALIZED` | `C87:p864` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_3_LEXICAL_RECENSIONAL` | *Ѡ҆ пресла́внагѡ чудесѐ* | Podoben: O most marvelous wonder | **O most marvelous wonder** |
+| `PODOBEN_NORMALIZED` | `C87:p864` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ѡ҆ пресла́внагѡ чудесѐ* | Podoben: O most marvelous wonder | **O most marvelous wonder** |
 | `PODOBEN_NORMALIZED` | `C87:p866` | `POD.T4.YAKO_DOBLYA` | `TIER_3_LEXICAL_RECENSIONAL` | *Ꙗ҆́кѡ до́бла* | Podoben: As one valiant among martyrs | **As one valiant among martyrs** |
 | `PODOBEN_NORMALIZED` | `C88:p873` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повелѣ́нное та́йнѡ* | Podoben: That which was commanded mystically | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C88:p875` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повелѣ́нное та́йнѡ* | Podoben: That which was commanded mystically | **That which was commanded mystically** |
@@ -213,7 +213,7 @@
 | `PODOBEN_NORMALIZED` | `C91:p906` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_3_LEXICAL_RECENSIONAL` | *Ѽ пресла́внагѡ чꙋдесѐ* | Podoben: O most marvelous wonder | **O most marvelous wonder** |
 | `PODOBEN_NORMALIZED` | `C91:p907` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_3_LEXICAL_RECENSIONAL` | *Подо́бенъ то́йже* | Podoben: O most marvelous wonder | **O most marvelous wonder** |
 | `PODOBEN_NORMALIZED` | `C92:p913` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повелѣ́нное та́йнѡ* | Podoben: What was commanded mystically | **That which was commanded mystically** |
-| `PODOBEN_NORMALIZED` | `C93:p923` | `POD.T8.MUCHENITSY_GOSPODNI` | `TIER_3_LEXICAL_RECENSIONAL` | *Мꙋ́ченици Гдⷭ҇ни* | Podoben: Martyrs of the Lord | **Martyrs of the Lord** |
+| `PODOBEN_NORMALIZED` | `C93:p923` | `POD.T8.MUCHENITSY_GOSPODNI` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Мꙋ́ченици Гдⷭ҇ни* | Podoben: Martyrs of the Lord | **Martyrs of the Lord** |
 | `PODOBEN_NORMALIZED` | `C93:p924` | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | `TIER_0_EXACT` | *Гдⷭ҇и, а҆́ще и҆ на сꙋди́щи* | Podoben: O Lord, though Thou didst stand before the tribunal | **O Lord, though Thou didst stand before the tribunal** |
 | `PODOBEN_NORMALIZED` | `C93:p928` | `POD.T8.PREMUDROSTI_NASTAVNICHE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Премꙋ́дрости* | Podoben: Guiding unto wisdom | **Guiding unto wisdom** |
 | `PODOBEN_NORMALIZED` | `C93:p929` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повелѣ́нное та́йнѡ* | Podoben: That which was commanded mystically | **That which was commanded mystically** |
@@ -224,7 +224,7 @@
 | `PODOBEN_NORMALIZED` | `C97:p962` | `POD.T8.POVELENNOE_TAINSTVENNO` | `TIER_3_LEXICAL_RECENSIONAL` | *Повелѣ́нное та́йнѡ* | Podoben: That which was commanded mystically | **That which was commanded mystically** |
 | `PODOBEN_NORMALIZED` | `C98:p974` | `POD.T8.CHTO_VAS_NARECHEM` | `SCRIBAL_INCIPIT_TRUNCATION` | *Что̀ ва́съ нарече́мъ* | Podoben: What shall we call you, O holy ones | **What shall we call you, O holy ones** |
 | `PODOBEN_NORMALIZED` | `C98:p980` | `POD.T8.PREMUDROSTI_NASTAVNICHE` | `TIER_0_EXACT` | *Премꙋ́дрости наста́вниче* | Podoben: Guiding unto wisdom | **Guiding unto wisdom** |
-| `PODOBEN_NORMALIZED` | `C99:p990` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_3_LEXICAL_RECENSIONAL` | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | Podoben: O most marvelous wonder | **O most marvelous wonder** |
+| `PODOBEN_NORMALIZED` | `C99:p990` | `POD.T8.O_PRESLAVNAGO_CHUDESE` | `TIER_2_ORTHOGRAPHIC_PHONOLOGICAL` | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | Podoben: O most marvelous wonder | **O most marvelous wonder** |
 | `PODOBEN_NORMALIZED` | `C101:p1006` | `POD.T2.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |
 | `PODOBEN_NORMALIZED` | `C101:p1006` | `POD.T2.NEBO_ZVEZDAMI` | `TIER_0_EXACT` | *Не́бо ѕвѣзда́ми* | Podoben: Thou Who didst adorn heaven with stars | **Having adorned heaven with stars** |
 | `PODOBEN_NORMALIZED` | `C101:p1007` | `POD.T2.ZHENY_USLYSHITE` | `TIER_1_TYPOGRAPHIC_TITLO` | *Жены̀ оу҆слы́шите* | Podoben: Give ear, ye women | **Give ear, ye women** |

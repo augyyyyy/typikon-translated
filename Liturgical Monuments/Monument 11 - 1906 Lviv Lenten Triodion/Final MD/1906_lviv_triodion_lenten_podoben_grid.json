@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1906_lviv_triodion_lenten",
     "total_podoben_invocations": 240,
-    "distinct_model_families": 86,
+    "distinct_model_families": 87,
     "tones_represented": [
       1,
       2,
@@ -45,13 +45,28 @@
         "model_id": "POD.T3.DEVA_DNESS",
         "tone": 3,
         "prescribed_model": "Today the Virgin",
-        "total_invocations": 5,
+        "total_invocations": 3,
         "first_locus": "f. 4r (p8)",
         "attested_loci": [
           "f. 4r (p8)",
-          "f. 6r (p10)",
           "f. 10r (p14)",
           "f. 412r (p416)"
+        ]
+      },
+      {
+        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
+        "tone": 2,
+        "prescribed_model": "Let us go up with the disciples",
+        "total_invocations": 9,
+        "first_locus": "f. 6r (p10)",
+        "attested_loci": [
+          "f. 6r (p10)",
+          "f. 28r (p32)",
+          "f. 63r (p67)",
+          "f. 71r (p75)",
+          "f. 153r (p157)",
+          "f. 164r (p168)",
+          "f. 262r (p266)"
         ]
       },
       {
@@ -83,13 +98,12 @@
         "model_id": "POD.T2.ZHENY_USLYSHITE",
         "tone": 2,
         "prescribed_model": "Give ear, ye women",
-        "total_invocations": 8,
+        "total_invocations": 7,
         "first_locus": "f. 11r (p15)",
         "attested_loci": [
           "f. 11r (p15)",
           "f. 12r (p16)",
           "f. 19r (p23)",
-          "f. 28r (p32)",
           "f. 63r (p67)",
           "f. 71r (p75)",
           "f. 321r (p325)",
@@ -157,21 +171,6 @@
         ]
       },
       {
-        "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
-        "tone": 2,
-        "prescribed_model": "Let us go up with the disciples",
-        "total_invocations": 6,
-        "first_locus": "f. 28r (p32)",
-        "attested_loci": [
-          "f. 28r (p32)",
-          "f. 63r (p67)",
-          "f. 71r (p75)",
-          "f. 153r (p157)",
-          "f. 164r (p168)",
-          "f. 262r (p266)"
-        ]
-      },
-      {
         "model_id": "POD.T1.KAMENI_ZAPECHATLENU",
         "tone": 1,
         "prescribed_model": "When the stone had been sealed",
@@ -222,7 +221,7 @@
         "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
         "tone": 2,
         "prescribed_model": "Being the wellspring of loving-kindness",
-        "total_invocations": 8,
+        "total_invocations": 7,
         "first_locus": "f. 35r (p39)",
         "attested_loci": [
           "f. 35r (p39)",
@@ -374,18 +373,14 @@
         "model_id": "POD.T4.YAKO_DOBLYA",
         "tone": 4,
         "prescribed_model": "As one valiant among martyrs",
-        "total_invocations": 9,
+        "total_invocations": 5,
         "first_locus": "f. 74r (p78)",
         "attested_loci": [
           "f. 74r (p78)",
           "f. 128r (p132)",
-          "f. 194r (p198)",
           "f. 262r (p266)",
-          "f. 278r (p282)",
           "f. 405r (p409)",
-          "f. 473r (p477)",
-          "f. 524r (p528)",
-          "f. 525r (p529)"
+          "f. 524r (p528)"
         ]
       },
       {
@@ -467,6 +462,16 @@
         "model_id": "POD.T2.ZHIVOTVORYASHCHEMU_KRESTU",
         "tone": 2,
         "prescribed_model": "Unto the Life-giving Cross",
+        "total_invocations": 1,
+        "first_locus": "f. 109r (p113)",
+        "attested_loci": [
+          "f. 109r (p113)"
+        ]
+      },
+      {
+        "model_id": "POD.T6.MILOSERDIYA_DVERI",
+        "tone": 6,
+        "prescribed_model": "The doors of compassion",
         "total_invocations": 1,
         "first_locus": "f. 109r (p113)",
         "attested_loci": [
@@ -560,12 +565,16 @@
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
-        "total_invocations": 3,
+        "total_invocations": 7,
         "first_locus": "f. 164r (p168)",
         "attested_loci": [
           "f. 164r (p168)",
           "f. 165r (p169)",
-          "f. 296r (p300)"
+          "f. 194r (p198)",
+          "f. 278r (p282)",
+          "f. 296r (p300)",
+          "f. 473r (p477)",
+          "f. 525r (p529)"
         ]
       },
       {
@@ -1068,7 +1077,7 @@
     },
     {
       "index": 4,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 6r",
       "leaf": "p10",
       "office": "PART I: PRE-LENTEN PERIOD (SUNDAYS OF PUBLICAN & PHARISEE, PRODIGAL SON, MEATFARE, AND CHEESEFARE)",
@@ -1076,13 +1085,13 @@
       "verbatim_1630_slavonic": "Со ꙋчени́ки взы́демъ",
       "verbatim_slavonic_witness": "Со ꙋчени́ки взы́демъ",
       "normalized_rubric": "*Then, of the Triodion. Model: \"Let us go up with the disciples:\"*",
-      "prescribed_model": "Today the Virgin",
-      "model_id": "POD.T3.DEVA_DNESS",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "Let us flee the boastful speaking of the most wicked..."
     },
     {
       "index": 5,
-      "tone": 3,
+      "tone": 2,
       "locus": "f. 6r",
       "leaf": "p10",
       "office": "PART I: PRE-LENTEN PERIOD (SUNDAYS OF PUBLICAN & PHARISEE, PRODIGAL SON, MEATFARE, AND CHEESEFARE)",
@@ -1090,8 +1099,8 @@
       "verbatim_1630_slavonic": "Творе́цъ созда́нїа, и Бг҃ъ всѣ́хъ, пло́ть чл҃вѣ́ческꙋю прїя́тъ и҆з̾ непоро́чныѧ ꙋтро́бы твоеѧ̀, всенепоро́чная Влⷣчце, и тлѣ́нное моѐ є҆стество̀ всѐ ѡбновѝ, па́ки ꙗ́коже пре́жде ржⷭ҇тва̀ ѡста́вль по ржⷭ҇твѣ̀, ѿсю́дꙋже тя̀ вѣ́рою всѝ восхваля́юще зове́мъ: ра́дꙋйся мíрꙋ сла́во",
       "verbatim_slavonic_witness": "Творе́цъ созда́нїа, и Бг҃ъ всѣ́хъ, пло́ть чл҃вѣ́ческꙋю прїя́тъ и҆з̾ непоро́чныѧ ꙋтро́бы твоеѧ̀, всенепоро́чная Влⷣчце, и тлѣ́нное моѐ є҆стество̀ всѐ ѡбновѝ, па́ки ꙗ́коже пре́жде ржⷭ҇тва̀ ѡста́вль по ржⷭ҇твѣ̀, ѿсю́дꙋже тя̀ вѣ́рою всѝ восхваля́юще зове́мъ: ра́дꙋйся мíрꙋ сла́во",
       "normalized_rubric": "*Now and ever, Theotokion, same model:*",
-      "prescribed_model": "Today the Virgin",
-      "model_id": "POD.T3.DEVA_DNESS",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "The Creator of creation, and God of all, took human...",
       "resolved_via_backref": true
     },
@@ -1303,8 +1312,8 @@
       "verbatim_1630_slavonic": "Та́же настоѧ́щій. Подо́бенъ: Со ᲂу҆чени̑ки взы́демъ",
       "verbatim_slavonic_witness": "Та́же настоѧ́щій. Подо́бенъ: Со ᲂу҆чени̑ки взы́демъ",
       "normalized_rubric": "*Glory, Another. Model: \"Give ear, ye women:\"*",
-      "prescribed_model": "Give ear, ye women",
-      "model_id": "POD.T2.ZHENY_USLYSHITE",
+      "prescribed_model": "Let us go up with the disciples",
+      "model_id": "POD.T2.SO_UCHENIKI_VZYDEM",
       "governed_hymn_opening": "Behold, the day of the Lord Almighty comes, and who..."
     },
     {
@@ -1899,7 +1908,7 @@
     },
     {
       "index": 63,
-      "tone": 2,
+      "tone": 6,
       "locus": "f. 109r",
       "leaf": "p113",
       "office": "Wednesday of the First Week of the Holy and Great Fast at Matins[^316]",
@@ -1907,8 +1916,8 @@
       "verbatim_1630_slavonic": "Млⷭ҇рдїѧ двє́ри",
       "verbatim_slavonic_witness": "Млⷭ҇рдїѧ двє́ри",
       "normalized_rubric": "*Now and ever, and unto ages of ages. Amen. Stavrotheotokion, same Tone. Model: Doors of mercy:*",
-      "prescribed_model": "Being the wellspring of loving-kindness",
-      "model_id": "POD.T2.MILOSERDIA_SUSHCHI",
+      "prescribed_model": "The doors of compassion",
+      "model_id": "POD.T6.MILOSERDIYA_DVERI",
       "governed_hymn_opening": "Preserved by the precious Cross of Thy Son, O pure..."
     },
     {
@@ -2453,8 +2462,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Tone 8, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*[^486]",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Pierced in the ribs and hanged upon the Tree, Thou..."
     },
     {
@@ -3139,8 +3148,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*Other prosomoia stichera, Tone 4. Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*[^766]",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Come, let us bow down before the mediator of our..."
     },
     {
@@ -4245,8 +4254,8 @@
       "verbatim_1630_slavonic": "Да́лъ є҆сѝ зна́менїе",
       "verbatim_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
       "normalized_rubric": "*At the Aposticha, Stichera for the Departed, Tone 4, Podoben: \"Thou hast given a sign\" (Да́лъ є҆сѝ зна́менїе):*",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "Truly fearful is the mystery of death, how the soul..."
     },
     {
@@ -4357,8 +4366,8 @@
       "verbatim_1630_slavonic": "Взбра́нной: Пресвѣ́тлыѧ и҆ чтны́ѧ и҆ вседѣ́тельныѧ: По ѳ҃-й пѣ́сни свѣти́ленъ Трⷪ҇чный гла́са. На хвали́техъ стїхи̑ры а҆рха́гг҃ла на д҃, гла́съ д҃, подо́бенъ: Да́лъ є҆сѝ зна́менїе: Сла́ва, и҆ ны́нѣ, пра́здника, гла́съ в҃: Бл҃говѣствꙋ́етъ Гаврїи́лъ: На стїхо́внѣ Трїѡ́ди, самогла́сенъ днѐ два́жды, и҆ Мч҃нченъ. Сла́ва, и҆ ны́нѣ, Бг҃оро́диченъ: и҆ про́чее всѐ пое́мъ съ покло́ны",
       "verbatim_slavonic_witness": "Взбра́нной: Пресвѣ́тлыѧ и҆ чтны́ѧ и҆ вседѣ́тельныѧ: По ѳ҃-й пѣ́сни свѣти́ленъ Трⷪ҇чный гла́са. На хвали́техъ стїхи̑ры а҆рха́гг҃ла на д҃, гла́съ д҃, подо́бенъ: Да́лъ є҆сѝ зна́менїе: Сла́ва, и҆ ны́нѣ, пра́здника, гла́съ в҃: Бл҃говѣствꙋ́етъ Гаврїи́лъ: На стїхо́внѣ Трїѡ́ди, самогла́сенъ днѐ два́жды, и҆ Мч҃нченъ. Сла́ва, и҆ ны́нѣ, Бг҃оро́диченъ: и҆ про́чее всѐ пое́мъ съ покло́ны",
       "normalized_rubric": "At Matins toward the 26th day: We chant Alleluia, and the Triadica of the Tone.[^1472] But if it is a Saturday or a Sunday, we chant at \"God is the Lord,\" the troparion of the Archangel, Tone 4: \"Commanders of the heavenly hosts.\" After the first Kathisma: Sessional hymn of the Octoechos. After the second Kathisma and after the third: Sessional hymns of the Triodion. Canon of the feast of the Theotokos, with the heirmos on 6, Tone 4; and of the Archangel on 6, Tone 4. When the triode arrives, we chant the canon of the feast of the Theotokos and of the Archangel, with their heirmoi on 6; and the triode on 8. Katavasia: The heirmos of the Triodion. After Ode 3: Sessional hymn, Tone 4; Glory, both now: The same; and a reading. After Ode 6: Kontakion of the Archangel, Tone 2, podoben: \"To thee, the Champion Leader\": \"Of the all-radiant and honorable and all-effecting [Trinity].\" After Ode 9: Sessional hymn [exapostilarion], the Trinity Hymn of the Tone. At the Praises: Stichera of the Archangel on 4, Tone 4, podoben: \"Thou hast given a sign\"; Glory, both now: Of the feast, Tone 2: \"Gabriel announces the good tidings.\" At the Aposticha of the Triodion: Idiomelon of the day, twice; and the Martyr-hymn. Glory, both now: Theotokion; and all the rest we chant with prostrations.",
-      "prescribed_model": "As one valiant among martyrs",
-      "model_id": "POD.T4.YAKO_DOBLYA",
+      "prescribed_model": "Thou hast given a sign",
+      "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
       "governed_hymn_opening": "In the refectory: Dispensation for wine and oil."
     },
     {

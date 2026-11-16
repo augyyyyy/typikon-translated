@@ -23,15 +23,15 @@
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 6 | `p133 (p133)` | p133 (p133), p55 (p55), p141 (p141), p149 (p149), p190 (p190) (+1 more) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 5 | `p33 (p33)` | p33 (p33), p70 (p70), p96 (p96), p118 (p118), p173 (p173) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 5 | `p33 (p33)` | p33 (p33), p34 (p34), p57 (p57), p167 (p167), p187 (p187) |
+| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 3 | `p56 (p56)` | p56 (p56), p174 (p174), p203 (p203) |
 | Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | 2 | `p14 (p14)` | p14 (p14), p193 (p193) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 2 | `p14 (p14)` | p14 (p14), p134 (p134) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 2 | `p56 (p56)` | p56 (p56), p203 (p203) |
 | Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | 2 | `p102 (p102)` | p102 (p102), p107 (p107) |
 | Tone 2 | `POD.T2.KROVEI_TVOIKH` | **In the streams of thy blood** | 1 | `p10 (p10)` | p10 (p10) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 1 | `p19 (p19)` | p19 (p19) |
 | Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | 1 | `p82 (p82)` | p82 (p82) |
 | Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 1 | `p103 (p103)` | p103 (p103) |
-| Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 9 | `p4 (p4)` | p4 (p4), p30 (p30), p36 (p36), p64 (p64), p93 (p93) (+4 more) |
+| Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 8 | `p4 (p4)` | p4 (p4), p30 (p30), p36 (p36), p64 (p64), p93 (p93) (+3 more) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 4 | `p101 (p101)` | p101 (p101), p137 (p137), p168 (p168), p207 (p207) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 2 | `p44 (p44)` | p44 (p44), p125 (p125) |
 | Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | 1 | `p203 (p203)` | p203 (p203) |
@@ -178,7 +178,7 @@
 | 110 | `p170` (p170) | T8 | May 21. Holy Great Sovereigns and Equal-to-the-Apostles Constantine and Helena — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having stretched thy senses toward heaven, and having learned the..." |
 | 111 | `p172` (p172) | T3 | May 21. Holy Great Sovereigns and Equal-to-the-Apostles Constantine and Helena — *Hymnographic Propers* | *Дв҃а дне́сь* | **Today the Virgin** | "Today Constantine with his mother Helena reveals the Cross, the..." |
 | 112 | `p173` (p173) | T2 | May 21. Holy Great Sovereigns and Equal-to-the-Apostles Constantine and Helena — *Hymnographic Propers* | *Жє́ны оу҆слы́шите* | **Give ear, ye women** | "Beacons that have illumined the whole universe with the faith..." |
-| 113 | `p174` (p174) | T3 | May 21. Holy Great Sovereigns and Equal-to-the-Apostles Constantine and Helena — *Hymnographic Propers* | *Оу҆ченикѡ́мъ зрѧ́щымъ* | **Today the Virgin** | "Not from men did great Constantine with his mother receive..." |
+| 113 | `p174` (p174) | T2 | May 21. Holy Great Sovereigns and Equal-to-the-Apostles Constantine and Helena — *Hymnographic Propers* | *Оу҆ченикѡ́мъ зрѧ́щымъ* | **While the disciples looked on** | "Not from men did great Constantine with his mother receive..." |
 | 114 | `p174` (p174) | T8 | May 21. Holy Great Sovereigns and Equal-to-the-Apostles Constantine and Helena — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "Rejoice, O all-wise Constantine, fountain of Orthodoxy, ever watering the..." |
 | 115 | `p175` (p175) | T4 | May 22. Holy Martyr Basiliscus — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "An unshakable kingdom didst thou receive, having reigned, O glorious..." |
 | 116 | `p176` (p176) | T1 | May 22. Holy Martyr Basiliscus — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "Thou standest now rejoicing before the only King, sacredly invested..." |

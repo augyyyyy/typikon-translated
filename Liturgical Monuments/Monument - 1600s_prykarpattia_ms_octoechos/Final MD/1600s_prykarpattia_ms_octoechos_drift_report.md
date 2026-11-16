@@ -3,9 +3,9 @@
 - **Monument ID**: `1600s_prykarpattia_ms_octoechos`
 - **Total 2-Up Mid-Sentence Seams Stitched**: 157 boundaries (`30` sub-clause seam overlaps deduplicated)
 - **Inline Locus Milestones Inserted**: `[f. XvA]`, `[f. XrA]` across all 222 leaves
-- **Total Primitive Normalization & Drift Events**: 140 (`19` Podobens/Pokoin, `39` Psalm Stichoi, `52` Weekday Heirmoi, `30` Seam Deduplications)
+- **Total Primitive Normalization & Drift Events**: 141 (`20` Podobens/Pokoin, `39` Psalm Stichoi, `52` Weekday Heirmoi, `30` Seam Deduplications)
 - **True Pre-Normalization AI Translation Drift Unified**: 112 occurrences
-- **Source-Text (1630 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 17 events
+- **Source-Text (1630 Slavonic) Scribal Truncations & Tier 3 Variations Classified**: 18 events
 
 ---
 
@@ -23,6 +23,7 @@
 | Type | Locus | ID | Drift Tier | 1630 Slavonic Witness | Pre-Normalization Cohort Text | Canonical Normalized Reading |
 | :--- | :---: | :--- | :---: | :--- | :--- | :--- |
 | `PODOBEN_NORMALIZED` | `C01:p9` | `POD.T1.GROB_TVOI_SPASE` | `SCRIBAL_INCIPIT_TRUNCATION` | *Гробъ твои* | Podoben: While the soldiers were guarding Thy tomb" (Гробъ твои) (fol. 5) | **While the soldiers were guarding Thy tomb** |
+| `PODOBEN_NORMALIZED` | `C02:p11` | `POD.T1.NEBESNYKH_CHINOV` | `SCRIBAL_INCIPIT_TRUNCATION` | *Небе́сныхъ чинѡ́въ* | *Sessional Hymn, Tone 1. Podoben:* | **Joy of the heavenly ranks** |
 | `PODOBEN_NORMALIZED` | `C07:p70` | `POD.T4.YAVILSYA_ESI_DNESS` | `SCRIBAL_INCIPIT_TRUNCATION` | *Явился еси* | Podoben: Thou hast appeared today | **Thou hast appeared today** |
 | `PODOBEN_NORMALIZED` | `C10:p96` | `POD.T6.EZHE_O_NAS` | `TIER_3_LEXICAL_RECENSIONAL` | *"Еже ѡ насъ" (Исполнивъ смотрѣніе)* | Podoben: Fulfilling the dispensation for our sake | **Fulfilling the dispensation for our sake** |
 | `PODOBEN_NORMALIZED` | `C10:p97` | `POD.T6.EZHE_O_NAS` | `TIER_3_LEXICAL_RECENSIONAL` | *"Еже ѡ насъ" (Исполнивъ смотрѣніе)* | Podoben: Fulfilling the dispensation for our sake | **Fulfilling the dispensation for our sake** |

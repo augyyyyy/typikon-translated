@@ -31,8 +31,7 @@
 | Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 2 | `f. 50r (p55)` | f. 50r (p55), f. 310r (p315) |
 | Tone 2 | `POD.T2.PREBLAGOSLOVENNA_ESI` | **Most blessed art thou** | 1 | `f. 315r (p320)` | f. 315r (p320) |
 | Tone 2 | `POD.T2.MIRONOSITSAM_ZHENAM` | **Unto the Myrrh-bearing women** | 1 | `f. 326r (p331)` | f. 326r (p331) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 1 | `f. 619r (p624)` | f. 619r (p624) |
-| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 8 | `f. 61r (p66)` | f. 61r (p66), f. 334r (p339), f. 346r (p351), f. 351r (p356), f. 370r (p375) (+3 more) |
+| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 9 | `f. 61r (p66)` | f. 61r (p66), f. 334r (p339), f. 346r (p351), f. 351r (p356), f. 370r (p375) (+4 more) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 3 | `f. 331r (p336)` | f. 331r (p336), f. 347r (p352), f. 352r (p357) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 1 | `f. 76r (p81)` | f. 76r (p81) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 1 | `f. 339r (p344)` | f. 339r (p344) |
@@ -44,13 +43,14 @@
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 5 | `f. 368r (p373)` | f. 368r (p373), f. 385r (p390), f. 414r (p419), f. 521r (p526), f. 581r (p586) |
 | Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | 5 | `f. 484r (p489)` | f. 484r (p489), f. 514r (p519), f. 518r (p523), f. 578r (p583), f. 585r (p590) |
 | Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | 11 | `f. 14r (p19)` | f. 14r (p19), f. 257r (p262), f. 357r (p362), f. 445r (p450), f. 446r (p451) (+6 more) |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 6 | `f. 298r (p303)` | f. 298r (p303), f. 373r (p378), f. 402r (p407), f. 430r (p435), f. 444r (p449) (+1 more) |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | 5 | `f. 298r (p303)` | f. 298r (p303), f. 373r (p378), f. 430r (p435), f. 444r (p449), f. 449r (p454) |
 | Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | 2 | `f. 447r (p452)` | f. 447r (p452), f. 452r (p457) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 8 | `f. 23r (p28)` | f. 23r (p28), f. 301r (p306), f. 519r (p524), f. 583r (p588), f. 587r (p592) (+2 more) |
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 5 | `f. 490r (p495)` | f. 490r (p495), f. 507r (p512), f. 538r (p543), f. 594r (p599), f. 598r (p603) |
 | Tone 6 | `POD.T6.OTCHAYANNAYA` | **Despairing on account of her life** | 3 | `f. 491r (p496)` | f. 491r (p496), f. 510r (p515), f. 537r (p542) |
 | Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 1 | `f. 416r (p421)` | f. 416r (p421) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 1 | `f. 649r (p654)` | f. 649r (p654) |
+| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `f. 402r (p407)` | f. 402r (p407) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 18 | `f. 16r (p21)` | f. 16r (p21), f. 40r (p45), f. 52r (p57), f. 359r (p364), f. 370r (p375) (+13 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 9 | `f. 29r (p34)` | f. 29r (p34), f. 482r (p487), f. 523r (p528), f. 546r (p551), f. 547r (p552) (+4 more) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 3 | `f. 41r (p46)` | f. 41r (p46), f. 395r (p400), f. 502r (p507) |
@@ -184,7 +184,7 @@
 | 119 | `f. 392r` (p397) | T4 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Let heaven rejoice, let earthly things be glad, for Christ..." |
 | 120 | `f. 395r` (p400) | T8 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As first-fruits of nature** | "Having come with faith unto the well, the Samaritan woman..." |
 | 121 | `f. 399r` (p404) | T2 | ON THE FIFTH SUNDAY AFTER PASCHA, OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Жены̀* | **Give ear, ye women** | "Into Samaria didst Thou come, O my all-powerful Savior, and..." |
-| 122 | `f. 402r` (p407) | T5 | ON THE SUNDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice, O container of ascetics** | "That all-holy Mid-point of the Savior's Resurrection, radiant and beautiful..." |
+| 122 | `f. 402r` (p407) | T7 | ON THE SUNDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Ра́дꙋйсѧ* | **Rejoice** | "That all-holy Mid-point of the Savior's Resurrection, radiant and beautiful..." |
 | 123 | `f. 404r` (p409) | T8 | ON MONDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *Премꙋ́дрость* | **Guiding unto wisdom** | "The Wisdom and Word of the Father, Who also gave..." |
 | 124 | `f. 405r` (p410) | T2 | ON MONDAY OF THE SAMARITAN WOMAN, AT MATINS — *Hymnographic Propers* | *До́ме Е҆ѵфра́ѳовъ* | **O House of Ephratha** | "Having bowed the heavens, Thou didst come down, O my..." |
 | 125 | `f. 407r` (p412) | T1 | ON MONDAY OF THE SAMARITAN WOMAN, AT VESPERS — *Hymnographic Propers* | *Нбⷭ҇ныхъ чино́въ* | **Joy of the heavenly ranks** | "The Root of all and Giver of life, the Word..." |
@@ -304,7 +304,7 @@
 | 239 | `f. 612r` (p617) | T4 | SUNDAY OF ALL SAINTS: AT MATINS — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "The Lord hath made marvelous the Saints who are upon..." |
 | 240 | `f. 617r` (p622) | T1 | OFFICE OF THE FEAST OF THE MOST HOLY MYSTERY OF THE EUCHARIST — *Hymnographic Propers* | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "Let us hymn the heavenly Bread of life, descending unceasingly..." |
 | 241 | `f. 619r` (p624) | T4 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Having taken the heavenly bread and the cup, Christ blessed..." |
-| 242 | `f. 619r` (p624) | T2 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Let us go up with the disciples** | "O eternal and unoriginate God, having assumed human nature, Thou..." |
+| 242 | `f. 619r` (p624) | T3 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | "O eternal and unoriginate God, having assumed human nature, Thou..." |
 | 243 | `f. 621r` (p626) | T1 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | "Eating the lamb with Thy disciples, O Master, according to..." |
 | 244 | `f. 626r` (p631) | T1 | FEAST OF THE MOST HOLY EUCHARIST: AT MATINS — *Hymnographic Propers* | *Ѡ҆ ди́вное чꙋ́до* | **O marvelous wonder** | "*Sticheron:*" |
 | 245 | `f. 629r` (p634) | T2 | ON THE SAME THURSDAY EVENING[^2862] — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "*Sticheron:*" |

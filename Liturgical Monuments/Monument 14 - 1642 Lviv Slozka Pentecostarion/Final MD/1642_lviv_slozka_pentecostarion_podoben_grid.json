@@ -169,11 +169,10 @@
         "model_id": "POD.T4.ZVANNYI_SVYSHE",
         "tone": 4,
         "prescribed_model": "Being called from on high",
-        "total_invocations": 9,
+        "total_invocations": 8,
         "first_locus": "f. 23r (p27)",
         "attested_loci": [
           "f. 23r (p27)",
-          "f. 269r (p273)",
           "f. 284r (p288)",
           "f. 305r (p297)",
           "f. 309r (p313)",
@@ -463,10 +462,11 @@
         "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
         "tone": 8,
         "prescribed_model": "O most marvelous wonder",
-        "total_invocations": 1,
+        "total_invocations": 2,
         "first_locus": "f. 253r (p257)",
         "attested_loci": [
-          "f. 253r (p257)"
+          "f. 253r (p257)",
+          "f. 269r (p273)"
         ]
       },
       {
@@ -1889,7 +1889,7 @@
     },
     {
       "index": 93,
-      "tone": 4,
+      "tone": 8,
       "locus": "f. 269r",
       "leaf": "p273",
       "office": "Fourth Sunday after Pascha: Sunday of the Paralytic",
@@ -1897,8 +1897,8 @@
       "verbatim_1630_slavonic": "Ѡ пресла́вномꙋ чꙋдесѝ",
       "verbatim_slavonic_witness": "Ѡ пресла́вномꙋ чꙋдесѝ",
       "normalized_rubric": "*Stichera of the Feast, Tone 4, Podoben: \"O most marvelous wonder\" (Ѡ пресла́вномꙋ чꙋдесѝ):*",
-      "prescribed_model": "Being called from on high",
-      "model_id": "POD.T4.ZVANNYI_SVYSHE",
+      "prescribed_model": "O most marvelous wonder",
+      "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "governed_hymn_opening": "O most marvelous wonder! The Creator of the ages became..."
     },
     {

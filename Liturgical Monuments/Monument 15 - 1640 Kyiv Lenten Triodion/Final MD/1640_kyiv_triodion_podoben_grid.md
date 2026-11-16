@@ -26,11 +26,10 @@
 | Tone 1 | `POD.T1.DREVLE_MOISEI` | **Of old Moses** | 1 | `p559 (p559)` | p559 (p559) |
 | Tone 1 | `POD.T1.PRECHISTOMU_TI_OBRAZU` | **Unto Thine all-pure icon** | 1 | `p658 (p658)` | p658 (p658) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 8 | `p29 (p29)` | p29 (p29), p41 (p41), p53 (p53), p83 (p83), p161 (p161) (+3 more) |
-| Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 6 | `p188 (p188)` | p188 (p188), p220 (p220), p241 (p241), p283 (p283), p478 (p478) (+1 more) |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 6 | `p83 (p83)` | p83 (p83), p161 (p161), p179 (p179), p314 (p314), p335 (p335) (+1 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 5 | `p126 (p126)` | p126 (p126), p182 (p182), p249 (p249), p477 (p477), p810 (p810) |
-| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | 5 | `p161 (p161)` | p161 (p161), p179 (p179), p314 (p314), p335 (p335), p815 (p815) |
+| Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | 5 | `p188 (p188)` | p188 (p188), p241 (p241), p283 (p283), p478 (p478), p815 (p815) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 3 | `p53 (p53)` | p53 (p53), p535 (p535), p789 (p789) |
-| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | 2 | `p83 (p83)` | p83 (p83), p453 (p453) |
 | Tone 2 | `POD.T2.PACHE_UMA` | **Surpassing understanding** | 2 | `p182 (p182)` | p182 (p182), p653 (p653) |
 | Tone 2 | `POD.T2.PREBLAGOSLOVENNA_ESI` | **Most blessed art thou** | 2 | `p220 (p220)` | p220 (p220), p647 (p647) |
 | Tone 2 | `POD.T2.BLAGOOBRAZNYI_IOSIF` | **The noble Joseph** | 2 | `p241 (p241)` | p241 (p241), p282 (p282) |
@@ -50,7 +49,7 @@
 | Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | 1 | `p574 (p574)` | p574 (p574) |
 | Tone 2 | `POD.T2.BOGOZVANNYYA_MUCHENITSY` | **Divinely summoned martyrs** | 1 | `p643 (p643)` | p643 (p643) |
 | Tone 2 | `POD.T2.KAMEN_GROBNYI` | **The stone of the tomb** | 1 | `p814 (p814)` | p814 (p814) |
-| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 5 | `p394 (p394)` | p394 (p394), p403 (p403), p477 (p477), p541 (p541), p636 (p636) |
+| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 6 | `p394 (p394)` | p394 (p394), p403 (p403), p477 (p477), p541 (p541), p636 (p636) (+1 more) |
 | Tone 3 | `POD.T3.DEVA_DNESS` | **Today the Virgin** | 2 | `p37 (p37)` | p37 (p37), p784 (p784) |
 | Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | 2 | `p302 (p302)` | p302 (p302), p646 (p646) |
 | Tone 3 | `POD.T3.VELIA_KRESTA_TVOEGO` | **Great is the power of Thy Cross, O Lord** | 2 | `p401 (p401)` | p401 (p401), p633 (p633) |
@@ -78,11 +77,12 @@
 | Tone 5 | `POD.T5.GOSPODI_CHASHU_MUKI` | **O Lord, the cup of torment** | 1 | `p221 (p221)` | p221 (p221) |
 | Tone 5 | `POD.T5.SVETLEISHAYA_KHERUVIM` | **Brighter than the Cherubim** | 1 | `p264 (p264)` | p264 (p264) |
 | Tone 5 | `POD.T5.STRANNOE` | **Strange wonder** | 1 | `p621 (p621)` | p621 (p621) |
-| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 13 | `p63 (p63)` | p63 (p63), p66 (p66), p164 (p164), p320 (p320), p321 (p321) (+7 more) |
-| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 7 | `p126 (p126)` | p126 (p126), p216 (p216), p237 (p237), p261 (p261), p279 (p279) (+2 more) |
+| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 14 | `p63 (p63)` | p63 (p63), p66 (p66), p126 (p126), p164 (p164), p320 (p320) (+8 more) |
+| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | 6 | `p216 (p216)` | p216 (p216), p237 (p237), p261 (p261), p279 (p279), p563 (p563) (+1 more) |
 | Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 5 | `p366 (p366)` | p366 (p366), p489 (p489), p518 (p518), p804 (p804), p827 (p827) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 3 | `p500 (p500)` | p500 (p500), p506 (p506), p590 (p590) |
 | Tone 6 | `POD.T6.GOSPODI_NA_GROBE` | **O Lord, standing at the tomb** | 2 | `p404 (p404)` | p404 (p404), p823 (p823) |
+| Tone 6 | `POD.T6.MILOSERDIYA_DVERI` | **The doors of compassion** | 1 | `p220 (p220)` | p220 (p220) |
 | Tone 6 | `POD.T6.POMILUI_NAS_GOSPODI` | **Have mercy on us, O Lord, have mercy on us** | 1 | `p373 (p373)` | p373 (p373) |
 | Tone 6 | `POD.T6.ODESNUYU_SPASA` | **At the right hand of the Savior** | 1 | `p485 (p485)` | p485 (p485) |
 | Tone 6 | `POD.T6.ARKHANGELSKI_VOSPOIM` | **Archangelically let us hymn** | 1 | `p717 (p717)` | p717 (p717) |
@@ -125,7 +125,7 @@
 | 13 | `p63` (p63) | T6 | Meatfare Saturday — *Hymnographic Propers* | *Все упованіе* | **Having laid aside all earthly hope** | "*Sticheron 1:* Possessing incomprehensible compassion toward us and an inexhaustible..." |
 | 14 | `p66` (p66) | T6 | Sunday of Meatfare — *Hymnographic Propers* | *Все возложивше* | **Having laid aside all earthly hope** | "*Sticheron 1:* When Thou shalt come, O most righteous Judge,..." |
 | 15 | `p72` (p72) | T1 | Sunday of Meatfare — *Hymnographic Propers* | *Гро́бъ тво́й* | **While the soldiers were guarding Thy tomb** | "*Glory... Both now... Theotokion:* In thy womb, by the Divine..." |
-| 16 | `p83` (p83) | T2 | Sunday of Meatfare — *Hymnographic Propers* | *Соꙋчени́кѡмъ* | **While the disciples looked on** | "Reflecting upon the dread day of judgment and Thine ineffable..." |
+| 16 | `p83` (p83) | T2 | Sunday of Meatfare — *Hymnographic Propers* | *Соꙋчени́кѡмъ* | **Let us go up with the disciples** | "Reflecting upon the dread day of judgment and Thine ineffable..." |
 | 17 | `p83` (p83) | T2 | Sunday of Meatfare — *Hymnographic Propers* | *Жены ꙋ҆слы́шите* | **Give ear, ye women** | "Behold, the day of the Lord Almighty comes! And who..." |
 | 18 | `p89` (p89) | T1 | Monday of Cheesefare — *Hymnographic Propers* | *Ка́мени знамена́нꙋ* | **When the stone had been sealed** | "The portal of divine repentance is opened! Let us draw..." |
 | 19 | `p94` (p94) | T8 | Tuesday of Cheesefare at Matins — *Hymnographic Propers* | *Премꙋ́дрость и҆ Сло́во* | **Guiding unto wisdom** | "O all-good Word, Who with the Father and the Spirit..." |
@@ -133,7 +133,7 @@
 | 21 | `p112` (p112) | T1 | Wednesday of Cheesefare — *Hymnographic Propers* | *Прехва́льнїи мч҃ницы* | **O all-lauded martyrs** | "A sword has pierced, O Son, said the Virgin, when..." |
 | 22 | `p119` (p119) | T4 | Thursday of Cheesefare — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Even as Moses led Israel out of bondage through the..." |
 | 23 | `p126` (p126) | T2 | Thursday of Cheesefare — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "When thou didst behold hanging upon the Tree the ripe..." |
-| 24 | `p126` (p126) | T6 | Friday of Cheesefare — *Hymnographic Propers* | *Всѐ оу҆пова́нїе* | **The hope of the world** | "Exalt the horn of the Church, O precious Cross! Cast..." |
+| 24 | `p126` (p126) | T6 | Friday of Cheesefare — *Hymnographic Propers* | *Всѐ оу҆пова́нїе* | **Having laid aside all earthly hope** | "Exalt the horn of the Church, O precious Cross! Cast..." |
 | 25 | `p140` (p140) | T8 | Cheesefare Saturday — *Hymnographic Propers* | *Ѡ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | — |
 | 26 | `p140` (p140) | T8 | Cheesefare Saturday — *Hymnographic Propers* | *Ѡ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Glory... Tone 6, Idiomelon:* Having preserved that which is according..." |
 | 27 | `p140` (p140) | T8 | Cheesefare Saturday — *Hymnographic Propers* | *Ѡ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Glory... Tone 6, Idiomelon:* Having preserved that which is according..." |
@@ -164,7 +164,7 @@
 | 52 | `p203` (p203) | T5 | Monday of the First Week of the Fast, at Vespers — *Hymnographic Propers* | *Преподо́бне ѻ҆́тче* | **O venerable father** | "*Sticheron 3:* Come ye fervently, O faithful! Having the firm..." |
 | 53 | `p216` (p216) | T6 | Monday of the First Week of the Fast, at Vespers — *Hymnographic Propers* | *Оу҆пова́ніе* | **The hope of the world** | "*Sessional Hymn:* The tempest of passions and the fierce storm..." |
 | 54 | `p220` (p220) | T2 | Tuesday of the First Week of Great Lent — *Hymnographic Propers* | *Преблгⷭ҇ве́ннаѧ* | **Most blessed art thou** | "*Sessional Hymn 1:* Most blessed is the grace of the..." |
-| 55 | `p220` (p220) | T2 | Tuesday of the First Week of Great Lent — *Hymnographic Propers* | *Млⷭ҇рді́а две́ри* | **Being the wellspring of loving-kindness** | "*Sessional Hymn 2:* The time of repentance has arrived, to..." |
+| 55 | `p220` (p220) | T6 | Tuesday of the First Week of Great Lent — *Hymnographic Propers* | *Млⷭ҇рді́а две́ри* | **The doors of compassion** | "*Sessional Hymn 2:* The time of repentance has arrived, to..." |
 | 56 | `p221` (p221) | T5 | Tuesday of the First Week of Great Lent — *Hymnographic Propers* | *Гдⷭ҇и, ча́шу му́ки* | **O Lord, the cup of torment** | "*Sessional Hymn:* Today, as we keep the second day of..." |
 | 57 | `p221` (p221) | T5 | Tuesday of the First Week of Great Lent — *Hymnographic Propers* | *Собезнача́лное Сло́во* | **The Word co-unoriginate** | "*Theotokion:* Divine flower that sprouted from the root, Ark, and..." |
 | 58 | `p228` (p228) | T2 | Tuesday of the First Week of the Fast, at Vespers — *Hymnographic Propers* | *Ꙗ҆́кѡ ꙗ҆ви́сѧ* | **When Thou didst appear** | "*Sticheron 1:* Cast out of Paradise of old through bitter..." |
@@ -226,7 +226,7 @@
 | 114 | `p438` (p438) | T4 | Second Sunday of Great Lent — *Hymnographic Propers* | *Скоро предвари* | **Speedily anticipate** | "*Sessional Hymn:* Thou didst burn up the deceit of the..." |
 | 115 | `p442` (p442) | T8 | Second Sunday of Great Lent — *Hymnographic Propers* | *Взбра́нной* | **To thee, the Champion Leader** | "Rejoice, through whom darkness was hidden!" |
 | 116 | `p442` (p442) | T8 | Second Sunday of Great Lent — *Hymnographic Propers* | *А҆́гг҃лъ предста́тель* | **An Angel of the first rank** | "Rejoice, through whom darkness was hidden!" |
-| 117 | `p453` (p453) | T2 | Second Sunday of Great Lent — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **While the disciples looked on** | "*Sticheron 1:* Having passed a blessed life in the world,..." |
+| 117 | `p453` (p453) | T2 | Second Sunday of Great Lent — *Hymnographic Propers* | *Оу҆чн҃кѡ́мъ* | **Let us go up with the disciples** | "*Sticheron 1:* Having passed a blessed life in the world,..." |
 | 118 | `p453` (p453) | T1 | Second Sunday of Great Lent — *Hymnographic Propers* | *Нб҃нымъ чи́нѡмъ* | **Joy of the heavenly ranks** | "*Sticheron 1:* Having passed a blessed life in the world,..." |
 | 119 | `p454` (p454) | T8 | On that Same Second Sunday of Holy Lent, at Vespers — *Hymnographic Propers* | *Неисче́тенъ* | **Innumerable** | "*Sticheron 1:* Having sinned innumerably against Thee, I await innumerable..." |
 | 120 | `p454` (p454) | T8 | On that Same Second Sunday of Holy Lent, at Vespers — *Hymnographic Propers* | *Пресла́вное* | **O most marvelous wonder** | "*Sticheron 3:* Having begun the third week of the Fast,..." |
@@ -331,7 +331,7 @@
 | 219 | `p814` (p814) | T1 | TUESDAY OF PALM WEEK (THE SIXTH WEEK OF THE FAST)[^2694] — *Hymnographic Propers* | *Прехва́льнымъ* | **O all-lauded martyrs** | — |
 | 220 | `p814` (p814) | T2 | WEDNESDAY OF PALM WEEK, AT MATINS[^2792] — *Hymnographic Propers* | *Ка́мень гро́бный* | **The stone of the tomb** | — |
 | 221 | `p815` (p815) | T2 | WEDNESDAY OF PALM WEEK, AT MATINS[^2792] — *Hymnographic Propers* | *Милосе́рдїѧ* | **Being the wellspring of loving-kindness** | "*Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ,..." |
-| 222 | `p815` (p815) | T2 | WEDNESDAY OF PALM WEEK, AT MATINS[^2792] — *Hymnographic Propers* | *Красотѣ̀* | **Let us go up with the disciples** | "*Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ,..." |
+| 222 | `p815` (p815) | T3 | WEDNESDAY OF PALM WEEK, AT MATINS[^2792] — *Hymnographic Propers* | *Красотѣ̀* | **Beholding the beauty of thy virginity** | "*Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ,..." |
 | 223 | `p820` (p820) | T1 | WEDNESDAY OF PALM WEEK, AT MATINS[^2792] — *Hymnographic Propers* | *Прехва́льныи* | **O all-lauded martyrs** | "*Troparion of the Prophecy, Tone 5:* Work Thy mercies with..." |
 | 224 | `p822` (p822) | T5 | ON THE SAME WEDNESDAY OF THE SIXTH WEEK, AT VESPERS[^2852] — *Hymnographic Propers* | *Ра́дꙋйся по́стническихъ* | **Rejoice, O container of ascetics** | "Walking in the flesh on the other side of the..." |
 | 225 | `p823` (p823) | T6 | ON THE SAME WEDNESDAY OF THE SIXTH WEEK, AT VESPERS[^2852] — *Hymnographic Propers* | *Гдⷭ҇и на гро́(*бѣ Ла́заревѣ** | **O Lord, standing at the tomb** | "Lazarus has spent two days in the tomb; he sees..." |

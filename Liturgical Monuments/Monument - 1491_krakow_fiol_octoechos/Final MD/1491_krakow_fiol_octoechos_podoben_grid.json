@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1491_krakow_fiol_octoechos",
     "total_podoben_invocations": 43,
-    "distinct_model_families": 27,
+    "distinct_model_families": 26,
     "tones_represented": [
       1,
       2,
@@ -153,13 +153,15 @@
         ]
       },
       {
-        "model_id": "POD.T6.UPOVANIE_MIRA",
+        "model_id": "POD.T6.VSE_OTLOZHSHE",
         "tone": 6,
-        "prescribed_model": "The hope of the world",
-        "total_invocations": 2,
+        "prescribed_model": "Having laid aside all earthly hope",
+        "total_invocations": 5,
         "first_locus": "p162 (p162)",
         "attested_loci": [
-          "p162 (p162)"
+          "p162 (p162)",
+          "p273 (p273)",
+          "p274 (p274)"
         ]
       },
       {
@@ -245,17 +247,6 @@
         "attested_loci": [
           "p258 (p258)",
           "p259 (p259)"
-        ]
-      },
-      {
-        "model_id": "POD.T6.VSE_OTLOZHSHE",
-        "tone": 6,
-        "prescribed_model": "Having laid aside all earthly hope",
-        "total_invocations": 3,
-        "first_locus": "p273 (p273)",
-        "attested_loci": [
-          "p273 (p273)",
-          "p274 (p274)"
         ]
       },
       {
@@ -536,8 +527,8 @@
       "verbatim_1630_slavonic": "Всѐ упова́нїе",
       "verbatim_slavonic_witness": "Всѐ упова́нїе",
       "normalized_rubric": "*Podoben: \"Having laid aside all earthly hope\" (Всѐ упова́нїе):*",
-      "prescribed_model": "The hope of the world",
-      "model_id": "POD.T6.UPOVANIE_MIRA",
+      "prescribed_model": "Having laid aside all earthly hope",
+      "model_id": "POD.T6.VSE_OTLOZHSHE",
       "governed_hymn_opening": "*Sticheron 1:* I have sinned, O Lover of mankind; I..."
     },
     {
@@ -550,8 +541,8 @@
       "verbatim_1630_slavonic": "Гла́съ и҆ подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
       "normalized_rubric": "*Podoben: \"The same Tone and Podoben\" (Гла́съ и҆ подо́бенъ то́йже):*",
-      "prescribed_model": "The hope of the world",
-      "model_id": "POD.T6.UPOVANIE_MIRA",
+      "prescribed_model": "Having laid aside all earthly hope",
+      "model_id": "POD.T6.VSE_OTLOZHSHE",
       "governed_hymn_opening": "*Sticheron 1:* Most radiant ranks, ineffable servants of the Godhead,...",
       "resolved_via_backref": true
     },
