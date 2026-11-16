@@ -25,6 +25,8 @@ if sys.stdout and hasattr(sys.stdout, "reconfigure"):
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+if str(PROJECT_ROOT) not in sys.path:
+    sys.path.insert(0, str(PROJECT_ROOT))
 REGISTRY_FILE = PROJECT_ROOT / "data" / "liturgical_primitives_registry.json"
 CODEX_REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
 
@@ -238,7 +240,7 @@ SLAV_POD_RE = re.compile(
     re.IGNORECASE
 )
 SLAV_UNLABELED_POD_RE = re.compile(
-    r"(?:Сѣда́?л?н?а?|Сѣ̑да̑|Стїхи́?р?ы?|Стіхи́?р?ы?)\s*,?\s*(?:Гла́?с?ъ?|гла̑)\s*,?\s*[а-яіїєѡꙋ҃\d]+\s*[\.,:]\s*(.+)$",
+    r"(?:Сѣда́?л?н?а?|Сѣ̑да̑|Стїхи́?р?ы?|Стіхи́?р?ы?|Стїхи̑ры)(?:[^:\n]{0,65}?,\s*|\s*,?\s*)(?:Гла́съ|Гласъ|Гла́с|Глас|гла̑)\s*,?\s*[^\s\.,:]+\s*[\.,:]\s*(.+)$",
     re.IGNORECASE
 )
 SLAV_VERSE_RE = re.compile(
@@ -283,9 +285,10 @@ def extract_leaf_slavonic_primitives(
             if m_unlbl:
                 cand_inc = m_unlbl.group(1).strip().rstrip(".:*")
                 cand_t2 = normalize_slavonic_tier2(cand_inc)
-                if cand_t2 and any(
+                if len(cand_t2) >= 5 and any(
                     any(
-                        normalize_slavonic_tier2(pat) in cand_t2 or cand_t2 in normalize_slavonic_tier2(pat)
+                        len(normalize_slavonic_tier2(pat)) >= 5
+                        and (normalize_slavonic_tier2(pat) in cand_t2 or cand_t2 in normalize_slavonic_tier2(pat))
                         for pat in p.get("slavonic_patterns", [])
                     )
                     for p in podoben_models
@@ -446,7 +449,14 @@ class HymnographicNormalizer:
 
         label_used = m_lbl.group(1)
         prefix = stripped_no_fn[:m_lbl.start()].strip().strip("*").rstrip(".,:")
-        rest_after_lbl = m_lbl.group(2).strip().strip("*")
+        raw_after_lbl = m_lbl.group(2).strip()
+        inline_hymn_tail = ""
+        m_inline_close = re.match(r"^(.+?:\*)\s+(.+)$", raw_after_lbl)
+        if m_inline_close:
+            rest_after_lbl = m_inline_close.group(1).strip().strip("*")
+            inline_hymn_tail = m_inline_close.group(2).strip()
+        else:
+            rest_after_lbl = raw_after_lbl.strip("*")
 
         # Check if rest_after_lbl has a trailing clause like "Composition of..." or "Verse: ..."
         m_existing_slav = re.search(r"\(([^)]*[\u0400-\u04FF][^)]*)\)", rest_after_lbl)
@@ -459,6 +469,11 @@ class HymnographicNormalizer:
         else:
             raw_eng_incipit = re.sub(r"\s*\([^)]*[\u0400-\u04FF][^)]*\)\s*:?\*?$", "", rest_after_lbl).strip()
             raw_eng_incipit = raw_eng_incipit.strip('"\'“”.:*')
+        if inline_hymn_tail and not trailing_clause and re.match(
+            r"^\*?(?:Composition\s+of|Verse:|Stichos:)", inline_hymn_tail, re.IGNORECASE
+        ):
+            trailing_clause = inline_hymn_tail.strip("*")
+            inline_hymn_tail = ""
 
         # Match against self.podobens (prioritizing current_tone, then any tone)
         matched_model = None
@@ -467,40 +482,67 @@ class HymnographicNormalizer:
             + [p for p in self.podobens if p["tone"] != current_tone]
         )
 
-        # 4a. Match by exact English alias first, then substring match
+        def _match_slavonic_witness(slav_str: str) -> Optional[Dict[str, Any]]:
+            sp_clean_check = re.sub(r"^(?:\[Подо́бенъ:\]|Подо́?б?е?н?ъ?\s*[:\.,]?|По̀?\s*[,:\.])\s*", "", slav_str, flags=re.IGNORECASE)
+            sp_stem = normalize_slavonic_tier2(sp_clean_check)
+            if len(sp_stem) < 4:
+                return None
+            sp_words = sp_stem.split()
+            for pod in candidates_ordered:
+                for pat in pod.get("slavonic_patterns", []):
+                    pat_norm = normalize_slavonic_tier2(pat)
+                    if pat_norm and pat_norm == sp_stem:
+                        return pod
+            ranked_pats: List[Tuple[int, int, str, Dict[str, Any]]] = []
+            for pod in candidates_ordered:
+                same_t = 1 if pod["tone"] == current_tone else 0
+                for pat in pod.get("slavonic_patterns", []):
+                    pat_norm = normalize_slavonic_tier2(pat)
+                    if len(pat_norm) >= 4:
+                        ranked_pats.append((same_t, len(pat_norm), pat_norm, pod))
+            ranked_pats.sort(key=lambda item: (item[0], item[1]), reverse=True)
+            for same_t, _, pat_norm, pod in ranked_pats:
+                pat_words = pat_norm.split()
+                if not same_t and len(pat_words) == 1 and len(sp_words) >= 2:
+                    continue
+                if pat_norm in sp_stem or sp_stem in pat_norm:
+                    return pod
+            return None
+
+        # 4a. Match by explicit line-local Slavonic witness or unique leaf Slavonic witness (Rule 16 Physical Ink Primacy)
+        if existing_slav:
+            matched_model = _match_slavonic_witness(existing_slav)
+        elif len(s_pods) == 1:
+            matched_model = _match_slavonic_witness(s_pods[0])
+
+        # 4b. Match by exact English alias first, then bounded multi-word substring (>= 10 chars)
         raw_eng_clean = raw_eng_incipit.lower().rstrip(".")
-        for pod in candidates_ordered:
-            aliases = [pod["english_canonical"].lower()] + [a.lower() for a in pod.get("english_aliases", [])]
-            if any(a == raw_eng_clean for a in aliases if a):
-                matched_model = pod
-                break
         if not matched_model:
             for pod in candidates_ordered:
                 aliases = [pod["english_canonical"].lower()] + [a.lower() for a in pod.get("english_aliases", [])]
-                if any(a in raw_eng_clean or raw_eng_clean in a for a in aliases if a):
+                if any(a == raw_eng_clean for a in aliases if a):
+                    matched_model = pod
+                    break
+        if not matched_model and len(raw_eng_clean) >= 10:
+            for pod in candidates_ordered:
+                aliases = [pod["english_canonical"].lower()] + [a.lower() for a in pod.get("english_aliases", [])]
+                if any(len(a) >= 10 and (a in raw_eng_clean or raw_eng_clean in a) for a in aliases if a):
                     matched_model = pod
                     break
 
-        # 4b. Fallback match by leaf-aligned Slavonic Podoben
+        # 4c. Fallback match by multi-item leaf-aligned Slavonic Podoben
         if not matched_model and s_pods:
             for sp in s_pods:
-                sp_clean_check = re.sub(r"^\[Подо́бенъ:\]\s*", "", sp)
-                sp_stem = normalize_slavonic_tier2(sp_clean_check)
-                for pod in candidates_ordered:
-                    if any(
-                        normalize_slavonic_tier2(pat) in sp_stem or sp_stem in normalize_slavonic_tier2(pat)
-                        for pat in pod.get("slavonic_patterns", [])
-                    ):
-                        matched_model = pod
-                        break
+                matched_model = _match_slavonic_witness(sp)
                 if matched_model:
                     break
 
-        # 4c. Diachronic 5-stratum matcher fallback via generate_podoben_grid
+        # 4d. Diachronic 5-stratum matcher fallback via generate_podoben_grid
         if not matched_model:
             from scripts.generate_podoben_grid import match_podoben_model
+            bounded_probe = f"{label_used}: {rest_after_lbl}"
             slav_probe = existing_slav or (re.sub(r"^\[Подо́бенъ:\]\s*", "", s_pods[0]) if len(s_pods) == 1 else "")
-            m_id, _, _ = match_podoben_model(stripped_no_fn, slav_probe, current_tone, self.pod_dict)
+            m_id, _, _ = match_podoben_model(bounded_probe, slav_probe, current_tone, self.pod_dict)
             if m_id in self.pod_dict:
                 matched_model = self.pod_dict[m_id]
 
@@ -508,8 +550,10 @@ class HymnographicNormalizer:
             return line, None
 
         self.office_last_by_tone[matched_model["tone"]] = matched_model
+        self.office_last_by_tone[current_tone] = matched_model
         self.office_last_active = matched_model
         self.part_last_by_tone[matched_model["tone"]] = matched_model
+        self.part_last_by_tone[current_tone] = matched_model
         self.part_last_active = matched_model
 
         canonical_eng = matched_model["english_canonical"]
@@ -552,6 +596,8 @@ class HymnographicNormalizer:
                 parts_out.append(norm_v)
             else:
                 parts_out.append(f"*{trailing_clause}*")
+        if inline_hymn_tail:
+            parts_out.append(inline_hymn_tail)
 
         normalized_line = "\n\n".join(parts_out)
 
@@ -1727,32 +1773,34 @@ def generate_father_paul_digest(
                 if vid not in verse_slav_by_id and ev.get("slavonic_source"):
                     verse_slav_by_id[vid] = ev["slavonic_source"]
 
-    # Dynamically aggregate Podobens attested in this monument
+    # Dynamically aggregate Podobens attested in this monument (including stateful 'The same' back-references)
     pod_loci_by_id: Dict[str, List[str]] = {}
     pod_slav_by_id: Dict[str, str] = {}
-    same_pod_loci: List[str] = []
+    same_pod_events: List[Dict[str, Any]] = []
+    explicit_pod_count = 0
     for ev in events:
         ev_type = ev.get("type", "")
         if ev_type == "PODOBEN_NORMALIZED":
             pid = ev.get("primitive_id", "")
             loc = ev.get("locus", "")
             if pid:
+                explicit_pod_count += 1
                 pod_loci_by_id.setdefault(pid, []).append(loc)
                 if pid not in pod_slav_by_id and ev.get("slavonic_source"):
                     pod_slav_by_id[pid] = ev["slavonic_source"]
         elif ev_type == "PODOBEN_SAME_NORMALIZED":
-            same_pod_loci.append(ev.get("locus", ""))
+            same_pod_events.append(ev)
 
-    attested_stichoi = [st for st in normalizer.stichoi if verse_loci_by_id.get(st["id"])]
-    unattested_stichoi = [st for st in normalizer.stichoi if not verse_loci_by_id.get(st["id"])]
+    same_pod_loci = [ev.get("locus", "") for ev in same_pod_events if ev.get("locus")]
 
-    attested_podobens = [pod for pod in normalizer.podobens if pod_loci_by_id.get(pod["id"])]
-    unattested_podobens_in_monument = [pod for pod in normalizer.podobens if not pod_loci_by_id.get(pod["id"])]
-
-    total_pod_invocations = sum(len(v) for v in pod_loci_by_id.values()) + len(same_pod_loci)
+    total_pod_invocations = explicit_pod_count + len(same_pod_events)
     ws_dir = PROJECT_ROOT / mon_meta["workspace_dir"]
     complete_file = ws_dir / "Final MD" / f"{monument_id}_complete.md"
-    if stitched_cohorts:
+    if complete_file.exists() and mon_meta.get("opening_geometry") == "1-up":
+        comp_txt = complete_file.read_text(encoding="utf-8")
+        comp_body = re.split(r"\n#\s*FOOTNOTES AND SCHOLARLY COMMENTARY", comp_txt, flags=re.IGNORECASE)[0]
+        total_pod_invocations = sum(1 for ln in comp_body.splitlines() if re.search(r"\bpodoben:", ln, re.IGNORECASE))
+    elif stitched_cohorts:
         total_pod_invocations = sum(
             1
             for txt in stitched_cohorts
@@ -1773,6 +1821,24 @@ def generate_father_paul_digest(
         )
         if cohorts_pod_count > 0:
             total_pod_invocations = cohorts_pod_count
+
+    fold_same_into_models = explicit_pod_count < total_pod_invocations
+    if fold_same_into_models:
+        for ev in same_pod_events:
+            pid = ev.get("primitive_id", "")
+            loc = ev.get("locus", "")
+            if pid and pid in normalizer.pod_dict and loc:
+                pod_loci_by_id.setdefault(pid, []).append(loc)
+
+    attested_stichoi = [st for st in normalizer.stichoi if verse_loci_by_id.get(st["id"])]
+    unattested_stichoi = [st for st in normalizer.stichoi if not verse_loci_by_id.get(st["id"])]
+
+    attested_podobens = [pod for pod in normalizer.podobens if pod_loci_by_id.get(pod["id"])]
+    unattested_podobens_in_monument = [
+        pod
+        for pod in normalizer.podobens
+        if not pod_loci_by_id.get(pod["id"]) and pod.get("subtype", "automelon") != "local_idiomelon_model"
+    ]
 
     # Build dynamic lookup of Sunday Resurrectional Canon Heirmoi from corpus_items
     dynamic_heirmoi_by_key: Dict[Tuple[int, int], Dict[str, Any]] = {}
@@ -1815,6 +1881,25 @@ def generate_father_paul_digest(
             f"*No recurring Vespers or Matins Psalm Stichoi are prescribed in the physical leaves of `{monument_id}` (`0` attested loci; see Section 4 for comparative registry scope).*"
         )
 
+    if same_pod_loci:
+        if fold_same_into_models:
+            parity_note = (
+                f"> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `{len(attested_podobens)}` canonical Tones 1–8 models below "
+                f"(comprising `{total_pod_invocations}` total Podoben invocations, including `{len(same_pod_loci)}` *\"The same\"* (*то́йже*) continuation "
+                f"rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `{monument_id}`."
+            )
+        else:
+            parity_note = (
+                f"> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `{len(attested_podobens)}` canonical Tones 1–8 models below "
+                f"(`{total_pod_invocations}` explicit `Podoben:` headings, plus `{len(same_pod_loci)}` inline *\"Tone and Podoben the same\"* (*то́йже*) "
+                f"continuation rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `{monument_id}`."
+            )
+    else:
+        parity_note = (
+            f"> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `{len(attested_podobens)}` canonical Tones 1–8 models below "
+            f"(`{total_pod_invocations}` total Podoben invocations) are physically attested and prescribed within `{monument_id}`."
+        )
+
     lines.extend([
         "",
         "---",
@@ -1822,31 +1907,32 @@ def generate_father_paul_digest(
         "## 2. Model Hymns (Podobens / Automela — Tones 1 to 8)",
         "",
         "> [!NOTE]",
-        f"> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `{len(attested_podobens)}` models below (plus `{len(same_pod_loci)}` *\"The same\"* continuation rubrics = `{total_pod_invocations}` total Podoben invocations) are physically attested and prescribed within `{monument_id}`.",
+        parity_note,
         f"> For the complete chronological invocation log across all `{total_pod_invocations}` occurrences, see [{monument_id}_podoben_grid.md]({monument_id}_podoben_grid.md).",
         "",
     ])
-    if attested_podobens or same_pod_loci:
+    if attested_podobens:
         lines.extend([
             f"| ID | Tone | {pub_year} Church Slavonic Incipit | Canonical English Incipit | Attested Loci |",
             "| :--- | :---: | :--- | :--- | :--- |",
         ])
         for pod in attested_podobens:
-            loci_list = pod_loci_by_id.get(pod["id"], [])
-            assert len(loci_list) > 0, f"SGC-06 violation: unattested podoben {pod['id']}"
+            pid_val = pod["id"]
+            assert (
+                pid_val.startswith(tuple(f"POD.T{t}." for t in range(1, 9)))
+                and ".SAME" not in pid_val
+                and ".EXT_" not in pid_val
+                and "POD.EXAP." not in pid_val
+            ), f"Non-canonical Podoben ID in primitives review: {pid_val}"
+            loci_list = pod_loci_by_id.get(pid_val, [])
+            assert len(loci_list) > 0, f"SGC-06 violation: unattested podoben {pid_val}"
             loci_cnt = len(loci_list)
             loci_sample = ", ".join(loci_list[:4])
             if loci_cnt > 4:
                 loci_sample += f" (+{loci_cnt - 4} more)"
-            slav_w = pod_slav_by_id.get(pod["id"]) or pod.get("slavonic_canonical", "")
+            slav_w = pod_slav_by_id.get(pid_val) or pod.get("slavonic_canonical", "")
             lines.append(
-                f"| `{pod['id']}` | Tone {pod['tone']} | *{slav_w}* | **{pod['english_canonical']}** | `{loci_sample}` ({loci_cnt}x) |"
-            )
-        if same_pod_loci:
-            same_cnt = len(same_pod_loci)
-            same_sample = ", ".join(same_pod_loci[:4]) + (f" (+{same_cnt - 4} more)" if same_cnt > 4 else "")
-            lines.append(
-                f"| `POD.SAME.TOIZHE` | Tones 1–8 | *то́йже / Гла́съ и҆ подо́бенъ то́йже* | **The same / The same Tone and Podoben** | `{same_sample}` ({same_cnt}x) |"
+                f"| `{pid_val}` | Tone {pod['tone']} | *{slav_w}* | **{pod['english_canonical']}** | `{loci_sample}` ({loci_cnt}x) |"
             )
     else:
         lines.append(f"*No Podoben model invocations are attested in the physical leaves of `{monument_id}`.*")
@@ -1927,10 +2013,15 @@ def generate_father_paul_digest(
                 if u["id"] in seen_uninv:
                     continue
                 seen_uninv.add(u["id"])
-                note = notes_map.get(
-                    u["id"],
-                    f"Prescribed in full 8-week weekday Octoechos recensions; not invoked in the {short_title} cycle."
-                )
+                u_sub = u.get("subtype", "automelon")
+                if u["id"] in notes_map:
+                    note = notes_map[u["id"]]
+                elif u_sub == "exapostilarion":
+                    note = f"Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the {short_title} cycle."
+                elif u_sub == "kontakion_prooimion":
+                    note = f"Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the {short_title} cycle."
+                else:
+                    note = f"Classical Automelon in the shared corpus registry; not invoked in the {short_title} cycle."
                 lines.append(
                     f"| Tone {u['tone']} | `{u['id']}` | **{u['english_canonical']}** | {note} |"
                 )
@@ -2044,16 +2135,232 @@ def generate_propers_corpus(
     }
 
 
-if __name__ == "__main__":
-    import argparse
-    parser = argparse.ArgumentParser(description="Hymnographic Gold Normalizer")
-    parser.add_argument("--monument", default="1630_lviv_octoechos", help="Monument ID")
-    args = parser.parse_args()
+def refresh_monument_primitives_and_drift_companions(
+    monument_id: str,
+    sync_hub: bool = True,
+) -> Dict[str, Any]:
+    """
+    Refreshes _primitives_review.md (and existing _drift_ledger.json / _drift_report.md companions)
+    using the current canonical POD.T<1..8>.* registry and stateful 'The same' back-reference engine
+    without mutating Cohorts/, Source Text/, *_complete.md, *_part*.md, or *_atomic_corpus.json.
+    """
+    import shutil
 
-    mon_meta = load_monument_metadata(args.monument)
+    normalizer = HymnographicNormalizer()
+    mon_meta = load_monument_metadata(monument_id)
     ws_dir = PROJECT_ROOT / mon_meta["workspace_dir"]
     cohorts_dir = ws_dir / "Cohorts"
     source_dir = ws_dir / "Source Text"
     final_md_dir = ws_dir / "Final MD"
+    final_md_dir.mkdir(parents=True, exist_ok=True)
 
-    process_monument_cohorts(args.monument, cohorts_dir, source_dir, final_md_dir)
+    cohort_files = sorted(
+        list(cohorts_dir.glob("*.md")),
+        key=lambda p: int(re.search(r"cohort(\d+)", p.name).group(1)) if re.search(r"cohort(\d+)", p.name) else 999,
+    )
+    source_files = sorted(
+        list(source_dir.glob("*source.txt")),
+        key=lambda p: int(re.search(r"cohort(\d+)", p.name).group(1)) if re.search(r"cohort(\d+)", p.name) else 999,
+    )
+
+    pre_norm_cohorts: List[str] = []
+    all_drift_events: List[Dict[str, Any]] = []
+    current_tone = 1
+    current_ode = 1
+
+    for idx, c_file in enumerate(cohort_files):
+        c_idx = idx + 1
+        c_text = c_file.read_text(encoding="utf-8-sig")
+        s_text = source_files[idx].read_text(encoding="utf-8-sig") if idx < len(source_files) else ""
+
+        s_by_leaf: Dict[int, List[str]] = {}
+        curr_s_leaf = 0
+        for sl in s_text.splitlines():
+            m_lf = RE_LEAF_BANNER.match(sl.strip())
+            if m_lf:
+                curr_s_leaf = int(m_lf.group(1))
+                s_by_leaf[curr_s_leaf] = []
+            elif curr_s_leaf > 0:
+                s_by_leaf.setdefault(curr_s_leaf, []).append(sl)
+
+        s_primitives_by_leaf: Dict[int, Tuple[List[str], List[str], List[str]]] = {}
+        for lf_num, s_lns in s_by_leaf.items():
+            s_primitives_by_leaf[lf_num] = extract_leaf_slavonic_primitives(s_lns, normalizer.podobens)
+
+        norm_lines: List[str] = [f"=== COHORT_BOUNDARY {c_idx} ==="]
+        curr_c_leaf = 1
+        for raw_c_line in c_text.splitlines():
+            c_line = raw_c_line.strip()
+            m_lf = RE_LEAF_BANNER.match(c_line)
+            if m_lf:
+                curr_c_leaf = int(m_lf.group(1))
+                norm_lines.append(raw_c_line)
+                continue
+
+            if c_line.startswith("# "):
+                normalizer.reset_office_state(reset_part=True)
+            elif c_line.startswith("## "):
+                normalizer.reset_office_state(reset_part=False)
+
+            m_t = re.search(r"\bTONE\s+(\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT)\b", c_line, re.IGNORECASE)
+            if m_t:
+                word_to_num = {
+                    "one": 1, "two": 2, "three": 3, "four": 4,
+                    "five": 5, "six": 6, "seven": 7, "eight": 8,
+                }
+                t_val = m_t.group(1).lower()
+                current_tone = word_to_num.get(t_val, int(t_val) if t_val.isdigit() else current_tone)
+
+            m_o = re.search(r"\bOde\s+(\d+)\b", c_line, re.IGNORECASE)
+            if m_o:
+                current_ode = int(m_o.group(1))
+
+            s_pods, s_verses, _ = s_primitives_by_leaf.get(curr_c_leaf, ([], [], []))
+            if POD_TRIGGER_RE.search(c_line):
+                norm_l, event = normalizer.normalize_podoben_line(c_line, s_pods, current_tone, c_idx, curr_c_leaf)
+                if event:
+                    all_drift_events.append(event)
+                norm_lines.append(norm_l)
+                continue
+            if re.match(r"^\*?(?:Verse|Stichos):", c_line, re.IGNORECASE):
+                norm_l, event = normalizer.normalize_verse_line(c_line, s_verses, c_idx, curr_c_leaf)
+                if event:
+                    all_drift_events.append(event)
+                norm_lines.append(norm_l)
+                continue
+            if "Heirmos:" in c_line:
+                norm_l, event = normalizer.normalize_weekday_heirmos_line(
+                    c_line, current_tone, current_ode, c_idx, curr_c_leaf
+                )
+                if event:
+                    all_drift_events.append(event)
+                norm_lines.append(norm_l)
+                continue
+            norm_lines.append(raw_c_line)
+
+        pre_norm_cohorts.append("\n".join(norm_lines))
+
+    combined_pre_norm = "\n".join(pre_norm_cohorts)
+    stitched_codex, stitch_log = stitch_2up_hymnographic_stream(combined_pre_norm)
+    total_stitch_count = len(stitch_log)
+    for s_ev in stitch_log:
+        if s_ev.get("deduplicated"):
+            all_drift_events.append({
+                "type": "SEAM_OVERLAP_DEDUPLICATED",
+                "locus": s_ev.get("milestone", ""),
+                "prev_tail": s_ev.get("prev_tail", ""),
+                "curr_head": s_ev.get("curr_head", ""),
+                "is_ai_drift": True,
+            })
+
+    formatted_codex = format_hymnographic_stanzas_and_headings(stitched_codex)
+    all_stitched_cohorts = [
+        chunk.strip()
+        for chunk in re.split(r"(?m)^===\s*COHORT_BOUNDARY\s+\d+\s*===$", formatted_codex)
+        if chunk.strip()
+    ]
+
+    seam_dedup_count = sum(1 for e in all_drift_events if e.get("type") == "SEAM_OVERLAP_DEDUPLICATED")
+    ledger_data = {
+        "monument_id": monument_id,
+        "title": mon_meta["title"],
+        "publication_year": mon_meta["publication_year"],
+        "total_physical_pages": mon_meta["total_physical_pages"],
+        "total_stitches": total_stitch_count,
+        "seam_overlaps_deduplicated": seam_dedup_count,
+        "total_drift_records": len(all_drift_events),
+        "events": all_drift_events,
+    }
+    ledger_json_str = json.dumps(ledger_data, indent=2, ensure_ascii=False) + "\n"
+
+    drift_ledger_md_dir = final_md_dir / f"{monument_id}_drift_ledger.json"
+    drift_ledger_audit_dir = ws_dir / "Audit_Reports" / f"{monument_id}_drift_ledger.json"
+    drift_report_path = final_md_dir / f"{monument_id}_drift_report.md"
+    root_audit_ledger = PROJECT_ROOT / "Audit_Reports" / f"{monument_id}_drift_ledger.json"
+
+    if drift_ledger_md_dir.exists() or drift_ledger_audit_dir.exists():
+        drift_ledger_md_dir.write_text(ledger_json_str, encoding="utf-8")
+        drift_ledger_audit_dir.parent.mkdir(parents=True, exist_ok=True)
+        drift_ledger_audit_dir.write_text(ledger_json_str, encoding="utf-8")
+        if root_audit_ledger.exists():
+            root_audit_ledger.write_text(ledger_json_str, encoding="utf-8")
+
+    if drift_report_path.exists():
+        drift_report = generate_drift_report(monument_id, mon_meta, total_stitch_count, all_drift_events)
+        drift_report_path.write_text(drift_report, encoding="utf-8")
+
+    propers_path = final_md_dir / f"{monument_id}_propers_corpus.json"
+    corpus_items = json.loads(propers_path.read_text(encoding="utf-8")).get("items", []) if propers_path.exists() else []
+    stitched_arg: Optional[List[str]] = None if mon_meta.get("opening_geometry") == "1-up" else all_stitched_cohorts
+
+    primitives_review = generate_father_paul_digest(
+        monument_id=monument_id,
+        mon_meta=mon_meta,
+        normalizer=normalizer,
+        events=all_drift_events,
+        corpus_items=corpus_items,
+        stitched_cohorts=stitched_arg,
+    )
+    rev_path = final_md_dir / f"{monument_id}_primitives_review.md"
+    rev_path.write_text(primitives_review, encoding="utf-8")
+    print(f"  [Refresh] Emitted {rev_path.relative_to(PROJECT_ROOT)} ({len(primitives_review):,} chars)")
+
+    if sync_hub and CODEX_REGISTRY_FILE.is_file():
+        hub_root = PROJECT_ROOT.parent / "Typikon Coded" / "Data" / "Inbox"
+        if hub_root.is_dir():
+            from scripts.assemble_and_sync_hub import get_hub_inbox
+            reg = json.loads(CODEX_REGISTRY_FILE.read_text(encoding="utf-8-sig"))
+            mon_cfg = reg.get("monuments", {}).get(monument_id, {})
+            hub_folder = mon_cfg.get("publication_spec", {}).get("hub_inbox_folder", monument_id)
+            hub_dir = get_hub_inbox(hub_folder)
+            if hub_dir.is_dir():
+                for cname in (
+                    f"{monument_id}_primitives_review.md",
+                    f"{monument_id}_drift_ledger.json",
+                    f"{monument_id}_drift_report.md",
+                ):
+                    src_p = final_md_dir / cname
+                    if src_p.is_file():
+                        shutil.copy2(src_p, hub_dir / cname)
+
+    return {
+        "monument_id": monument_id,
+        "drift_events_count": len(all_drift_events),
+        "primitives_review_chars": len(primitives_review),
+    }
+
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description="Hymnographic Gold Normalizer")
+    parser.add_argument("--monument", default="1630_lviv_octoechos", help="Monument ID")
+    parser.add_argument(
+        "--refresh-companions",
+        action="store_true",
+        help="Refresh _primitives_review.md and drift companions without re-emitting corpora",
+    )
+    parser.add_argument(
+        "--all-octoechos",
+        action="store_true",
+        help="With --refresh-companions, refresh all completed monuments that have a _primitives_review.md companion",
+    )
+    args = parser.parse_args()
+
+    if args.refresh_companions and args.all_octoechos:
+        reg = json.loads(CODEX_REGISTRY_FILE.read_text(encoding="utf-8-sig"))
+        for m_id, m_cfg in reg.get("monuments", {}).items():
+            if m_cfg.get("status") != "completed":
+                continue
+            rev_cand = PROJECT_ROOT / m_cfg.get("workspace_dir", f"Liturgical Monuments/{m_id}") / "Final MD" / f"{m_id}_primitives_review.md"
+            if rev_cand.is_file():
+                refresh_monument_primitives_and_drift_companions(m_id, sync_hub=True)
+    elif args.refresh_companions:
+        refresh_monument_primitives_and_drift_companions(args.monument, sync_hub=True)
+    else:
+        mon_meta = load_monument_metadata(args.monument)
+        ws_dir = PROJECT_ROOT / mon_meta["workspace_dir"]
+        cohorts_dir = ws_dir / "Cohorts"
+        source_dir = ws_dir / "Source Text"
+        final_md_dir = ws_dir / "Final MD"
+
+        process_monument_cohorts(args.monument, cohorts_dir, source_dir, final_md_dir)

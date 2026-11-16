@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 17th-Century Carpathian-Galician Manuscript Octoechos (`9` recurring Psalm *Stichoi*, `14` distinct *Podoben* / *Automelon* models invoked `20` times across Tones 1–8, and `54` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 17th-Century Carpathian-Galician Manuscript Octoechos (`9` recurring Psalm *Stichoi*, `13` distinct *Podoben* / *Automelon* models invoked `20` times across Tones 1–8, and `54` attested Canon *Heirmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -13,7 +13,7 @@
 | :--- | :--- | :--- | :--- | :---: |
 | `PRIM.VERSE.PS92_1A` | **Ps. 92:1a** | *Госпо́дь воцари́ся, въ лѣ́потꙋ ѡ҆блече́ся* | *Verse: The Lord is King, He is robed in majesty.* | 7 leaves |
 | `PRIM.VERSE.PS92_1B` | **Ps. 92:1b** | ** Ибо оутверди вселенную, ꙗже неподвижется.* | *Verse: For He has established the world, so that it cannot be moved.* | 7 leaves |
-| `PRIM.VERSE.PS92_5` | **Ps. 92:5** | ** Дому твоему подобаетъ стстыня, Гди, въ долготу днїй.* | *Verse: Holiness becomes Thine house, O Lord, unto length of days.* | 7 leaves |
+| `PRIM.VERSE.PS92_5` | **Ps. 92:5** | *До́мꙋ твоемꙋ̀ подоба́етъ святы́ня Го́споди, въ долготꙋ̀ дні́й* | *Verse: Holiness befits Thy house, O Lord, unto length of days.* | 7 leaves |
 | `PRIM.VERSE.PS9_33` | **Ps. 9:33** | *Воскреснѝ Го́споди Бо́же мо́й, да вознесе́тся рꙋка̀ твоя̀, не забꙋ́ди оу҆бо́гихъ твои́хъ до конца̀* | *Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the end.* | 6 leaves |
 | `PRIM.VERSE.PS9_2` | **Ps. 9:2** | *И҆сповѣ́мся тебѣ̀ Го́споди всѣ́мъ се́рдцемъ мои́мъ, повѣ́мъ вся̑ чꙋдеса̀ твоя̑* | *Verse: I will give thanks unto Thee, O Lord, with my whole heart; I will speak of all Thy marvelous works.* | 6 leaves |
 | `PRIM.VERSE.PS122_1` | **Ps. 122:1** | *К тебѣ́ возведо́хъ ѻ҆чи мои́, живꙋ́щему на нб҃си́...* | *Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.* | 2 leaves |
@@ -26,15 +26,15 @@
 ## 2. Model Hymns (Podobens / Automela — Tones 1 to 8)
 
 > [!NOTE]
-> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `14` models below (plus `1` *"The same"* continuation rubrics = `20` total Podoben invocations) are physically attested and prescribed within `1600s_prykarpattia_ms_octoechos`.
+> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `13` canonical Tones 1–8 models below (comprising `20` total Podoben invocations, including `1` *"The same"* (*то́йже*) continuation rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `1600s_prykarpattia_ms_octoechos`.
 > For the complete chronological invocation log across all `20` occurrences, see [1600s_prykarpattia_ms_octoechos_podoben_grid.md](1600s_prykarpattia_ms_octoechos_podoben_grid.md).
 
 | ID | Tone | 1630 Church Slavonic Incipit | Canonical English Incipit | Attested Loci |
 | :--- | :---: | :--- | :--- | :--- |
-| `POD.T1.NEBESNYKH_CHINOV` | Tone 1 | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | `C02:p11` (1x) |
 | `POD.T1.GROB_TVOI_SPASE` | Tone 1 | *Гробъ твои* | **While the soldiers were guarding Thy tomb** | `C01:p9` (1x) |
-| `POD.T2.EGDA_OT_DREVA` | Tone 2 | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | `C16:p157` (1x) |
+| `POD.T2.EGDA_OT_DREVA` | Tone 2 | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | `C16:p157, C16:p157` (2x) |
 | `POD.T3.VELIA_KRESTA_TVOEGO` | Tone 3 | *Велїа крта твоего* | **Great is the power of Thy Cross, O Lord** | `C17:p169` (1x) |
+| `POD.T3.DEVA_DNESS` | Tone 3 | *Дѣвая днесь* | **Today the Virgin** | `C19:p183` (1x) |
 | `POD.T4.YAKO_DOBLYA` | Tone 4 | *Ꙗко добля* | **As one valiant among martyrs** | `C18:p179` (1x) |
 | `POD.T4.YAVILSYA_ESI_DNESS` | Tone 4 | *Явился еси* | **Thou hast appeared today** | `C07:p70` (1x) |
 | `POD.T6.EZHE_O_NAS` | Tone 6 | *"Еже ѡ насъ" (Исполнивъ смотрѣніе)* | **Fulfilling the dispensation for our sake** | `C10:p96, C10:p97` (2x) |
@@ -42,10 +42,8 @@
 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | Tone 8 | *Яко начатки естества* | **As first-fruits of nature** | `C21:p202` (1x) |
 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | Tone 8 | *Господи, аще и на судищи* | **O Lord, though Thou didst stand before the tribunal** | `C15:p146` (1x) |
 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | Tone 8 | *О преслав* | **O most marvelous wonder** | `C21:p208` (1x) |
-| `POD.T8.PREMUDROSTI_NASTAVNICHE` | Tone 8 | *Премудрости* | **Guiding unto wisdom** | `C21:p201` (1x) |
+| `POD.T8.PREMUDROSTI_NASTAVNICHE` | Tone 8 | *Премудрости* | **Guiding unto wisdom** | `C14:p133, C21:p201` (2x) |
 | `POD.T8.CHTO_VAS_NARECHEM` | Tone 8 | *Что вы наречемъ* | **What shall we call you, O holy ones** | `C20:p199, C21:p207` (2x) |
-| `POD.T3.DEVA_DNESS` | Tone 3 | *Дѣвая днесь* | **Today the Virgin** | `C19:p183` (1x) |
-| `POD.SAME.TOIZHE` | Tones 1–8 | *то́йже / Гла́съ и҆ подо́бенъ то́йже* | **The same / The same Tone and Podoben** | `C16:p157` (1x) |
 
 ---
 
@@ -158,38 +156,89 @@ The following classical Automela exist in the shared liturgical registry (`data/
 
 | Tone | Model ID | Classical English Title | Liturgical Provenance / Reason for Non-Invocation |
 | :---: | :--- | :--- | :--- |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 1 | `POD.T1.EGDA_PRIIDESHI` | **When Thou shalt come** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 3 | `POD.T3.DELA_DNIA` | **The works of the day** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 3 | `POD.T3.VELIA_MUCHENIK_TVOIKH` | **Great is the power of Thy martyrs** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 3 | `POD.T3.KRESTOOBRAZNO` | **In the likeness of the Cross** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 3 | `POD.T3.POSTAVISHA_TRIDESYATE` | **They weighed thirty pieces of silver** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 4 | `POD.T4.KHOTEKH_SLEZAMI` | **With tears I desired** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 6 | `POD.T6.YAKO_POSUKHU_KHODIV` | **Having walked as on dry land** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 6 | `POD.T6.OGNYA_OSTROV` | **The island of fire** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 7 | `POD.T7.NE_KTOMU_VOZBRANENI` | **No longer are we forbidden** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 7 | `POD.T7.DNES_BDIT_IUDA` | **Today Judas watches** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 7 | `POD.T7.PLOD_CHREVA` | **Fruit of thy womb** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | Horologion Troparion of the Holy Cross; chanted as a Sessional model in some recensions. |
-| Tone 7 | `POD.T7.IZHE_MENE_RADI` | **He Who for my sake** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 7 | `POD.T7.OGNYA_SVETLEE` | **Brighter than fire** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
-| Tone 1 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.EGDA_PRIIDESHI` | **When Thou shalt come** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.O_DIVNOE_CHUDO` | **O marvelous wonder** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.OBLAK_TYA_SVETA` | **Thee, the cloud of light** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.V_UTROBE` | **In the womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.VOSKRESENIYA_DEN` | **The Day of Resurrection** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.MILOSERDIA_SUSHCHI` | **Being the wellspring of loving-kindness** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | Menaion December cycle (Forefeast of the Nativity); not used in the weekly Octoechos. |
+| Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.BLAGOOBRAZNYI_IOSIF` | **The noble Joseph** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.PREBLAGOSLOVENNA_ESI` | **Most blessed art thou** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.PRECHISTOMU_TVOEMU_OBRAZU` | **Unto Thy most pure icon** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.KROVEI_TVOIKH` | **In the streams of thy blood** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.V_VYSHNIKH_ZHIVYI` | **Living in the highest** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.DELA_DNIA` | **The works of the day** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.VELIA_MUCHENIK_TVOIKH` | **Great is the power of Thy martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.KRESTOOBRAZNO` | **In the likeness of the Cross** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.BOZHESTVENNYYA_VERY` | **Of the divine faith** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.POSTAVISHA_TRIDESYATE` | **They weighed thirty pieces of silver** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.ORUZHIE_NEPOBEDIMOE` | **An invincible weapon** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.PREDUGOTOVISYA` | **Make ready beforehand** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 4 | `POD.T4.DALS_ESI_ZNAMENIE` | **Thou hast given a sign** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | Horologion Troparion of the Holy Cross; chanted as a Sessional model in some recensions. |
+| Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 4 | `POD.T4.KHOTEKH_SLEZAMI` | **With tears I desired** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | Tone 4 Sessional Hymn model; omitted when weekday cycles are condensed. |
+| Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 4 | `POD.T4.KREST_KHRANITEL` | **The Cross is the preserver** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 4 | `POD.T4.SAM_UCHENIKI` | **The disciples themselves** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 5 | `POD.T5.RADUISYA_POSTNIKOV` | **Rejoice, O container of ascetics** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 5 | `POD.T5.SLOVO_SOBEZNACHALNOE` | **The Word co-unoriginate** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 5 | `POD.T5.PREPODOBNE_OTCHE` | **O venerable father** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 5 | `POD.T5.VOSTRUBIM_TRUBOYU` | **Let us sound the trumpet of song** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.YAKO_POSUKHU_KHODIV` | **Having walked as on dry land** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.OGNYA_OSTROV` | **The island of fire** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.OTCHAYANNAYA` | **Despairing on account of her life** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.UPOVANIE_MIRA` | **The hope of the world** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.MILOSERDIYA_DVERI` | **The doors of compassion** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.POMILUI_NAS_GOSPODI` | **Have mercy on us, O Lord, have mercy on us** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.ARKHANGELSKI_VOSPOIM` | **Archangelically let us hymn** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.RUKOPISANNAGO_OBRAZA` | **Disdaining the image made by hands** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.NA_SPASENIYA_STEZI` | **Guide me onto the paths of salvation** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.VKOPNENNAGO` | **He who closed the abyss** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.TVORETS_I_IZBAVITEL` | **My Maker and Redeemer** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 6 | `POD.T6.ZASTUPNITSE_KHRISTIAN` | **Protection of Christians** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 7 | `POD.T7.NE_KTOMU_VOZBRANENI` | **No longer are we forbidden** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 7 | `POD.T7.DNES_BDIT_IUDA` | **Today Judas watcheth** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 7 | `POD.T7.PLOD_CHREVA` | **Fruit of thy womb** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
 | Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | Cross-tone borrowed model heading. |
+| Tone 7 | `POD.T7.IZHE_MENE_RADI` | **He Who for my sake** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 7 | `POD.T7.OGNYA_SVETLEE` | **Brighter than fire** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.SVIRELEI_PASTYRSKIKH` | **The shepherds' pipes** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.V_EDEME_RAI` | **The Paradise in Eden** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.VOSKRES_IZ_MERTVYKH` | **Having risen from the dead** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.VODU_PROSHED` | **Having traversed the water** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.DOSTOINO_EST` | **It is truly meet** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.ANGEL_PREDSTATEL` | **An Angel of the first rank** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.V_OBRAZ` | **In the image** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.VELITSYI_MUCHENITSY` | **The great martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |
+| Tone 7 | `POD.T7.NERADIVSHE` | **Having disregarded temporal things** | Classical Automelon in the shared corpus registry; not invoked in the 17th-Century Carpathian-Galician Manuscript Octoechos cycle. |

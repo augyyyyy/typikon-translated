@@ -131,7 +131,7 @@ def has_active_stage1a_sprint_lease() -> bool:
         candidate_paths: List[Path] = []
         try:
             candidate_paths.append(get_state_file_path(mid))
-        except Exception:
+        except (OSError, ValueError, RuntimeError, KeyError, TypeError, json.JSONDecodeError):
             pass
         ws_state = _resolve_workspace_dir(mid, minfo) / "orchestrator_state.json"
         if ws_state not in candidate_paths:

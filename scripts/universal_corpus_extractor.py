@@ -3695,6 +3695,9 @@ def extract_monument_atomic_corpus(
                 f"{monument_id}_propers_corpus.json",
                 f"{monument_id}_podoben_grid.json",
                 f"{monument_id}_podoben_grid.md",
+                f"{monument_id}_primitives_review.md",
+                f"{monument_id}_drift_ledger.json",
+                f"{monument_id}_drift_report.md",
             ):
                 src_f = final_md_dir / comp_name
                 if src_f.exists():

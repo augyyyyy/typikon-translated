@@ -2,7 +2,7 @@
 
 > [!IMPORTANT]
 > **For Pastoral and Liturgical Review by Father Paul**
-> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1895 Lviv Complete Octoechos (`14` recurring Psalm *Stichoi*, `42` distinct *Podoben* / *Automelon* models invoked `193` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
+> This document collects all recurring liturgical primitives physically attested across **all 8 Tones** of the 1895 Lviv Complete Octoechos (`14` recurring Psalm *Stichoi*, `49` distinct *Podoben* / *Automelon* models invoked `193` times across Tones 1–8, and `64` attested Canon *Heirmoi* across Tones 1–8).
 > Any revision made to a canonical English rendering in `data/liturgical_primitives_registry.json` will automatically propagate across every service in the codex via a single re-compile.
 
 ---
@@ -13,12 +13,12 @@
 | :--- | :--- | :--- | :--- | :---: |
 | `PRIM.VERSE.PS92_1A` | **Ps. 92:1a** | *Госпо́дь воцари́ся, въ лѣ́потꙋ ѡ҆блече́ся* | *Verse: The Lord is King, He is robed in majesty.* | 7 leaves |
 | `PRIM.VERSE.PS92_1B` | **Ps. 92:1b** | *И҆́бо оу҆твердѝ вселе́нную, я҆́же не подви́жится.* | *Verse: For He has established the world, so that it cannot be moved.* | 8 leaves |
-| `PRIM.VERSE.PS92_5` | **Ps. 92:5** | *До́мꙋ твоемꙋ̀ подоба́етъ сты́нѧ Гд҃и, въ долготꙋ̀ дні́й.* | *Verse: Holiness becomes Thine house, O Lord, unto length of days.* | 8 leaves |
-| `PRIM.VERSE.PS9_33` | **Ps. 9:33** | *Воскреснѝ Го́споди Бо́же мо́й, да вознесе́тся рꙋка̀ твоя̀, не забꙋ́ди оу҆бо́гихъ твои́хъ до конца̀* | *Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the end.* | 15 leaves |
-| `PRIM.VERSE.PS9_2` | **Ps. 9:2** | *И҆сповѣ́мся тебѣ̀ Го́споди всѣ́мъ се́рдцемъ мои́мъ, повѣ́мъ вся̑ чꙋдеса̀ твоя̑* | *Verse: I will give thanks unto Thee, O Lord, with my whole heart; I will speak of all Thy marvelous works.* | 18 leaves |
-| `PRIM.VERSE.PS122_1` | **Ps. 122:1** | *Къ тебѣ̀ возведо́хъ ѻ҆́чи мои́, живꙋ́щемꙋ на небесѝ* | *Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.* | 42 leaves |
+| `PRIM.VERSE.PS92_5` | **Ps. 92:5** | *До́мꙋ твоемꙋ̀ подоба́етъ святы́ня Го́споди, въ долготꙋ̀ дні́й* | *Verse: Holiness befits Thy house, O Lord, unto length of days.* | 8 leaves |
+| `PRIM.VERSE.PS9_33` | **Ps. 9:33** | *Воскреснѝ Гдⷭи Бж҃е мо́й, да вознесе́тсѧ рꙋка̀ твоѧ̀, не забꙋ́ди ᲂу҆бо́гихъ твои́хъ до конца̀.* | *Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor unto the end.* | 15 leaves |
+| `PRIM.VERSE.PS9_2` | **Ps. 9:2** | *И҆сповѣ́мсѧ тебѣ̀ Гдⷭ҇и всѣ́мъ се́рдцемъ мои́мъ, повѣ́мъ всѧ̑ чꙋдеса̀ твоѧ̑.* | *Verse: I will give thanks unto Thee, O Lord, with my whole heart; I will speak of all Thy marvelous works.* | 18 leaves |
+| `PRIM.VERSE.PS122_1` | **Ps. 122:1** | *Къ тебѣ̀ возведо́хъ ѻ҆́чи моѝ - - - Та́кѡ ѻ҆́чи на́ши къ Гдⷭ҇ꙋ Бг҃ꙋ на́шемꙋ, до́ндеже ᲂу҆ще́дритъ ны̀.* | *Verse: Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven.* | 42 leaves |
 | `PRIM.VERSE.PS122_3` | **Ps. 122:3** | *Поми́лꙋй на́съ Гдⷭ҇и, поми́лꙋй на́съ, ꙗ҆́ко по мно́гꙋ и҆спо́лнихомся:* | *Verse: Have mercy on us, O Lord, have mercy on us, for we are utterly filled with contempt.* | 39 leaves |
-| `PRIM.VERSE.PS64_5A` | **Ps. 64:5a** | *Блаже́ни, я҆̀же и҆збра́лъ и҆ прія́лъ е҆сѝ, Го́споди* | *Verse: Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.* | 17 leaves |
+| `PRIM.VERSE.PS64_5A` | **Ps. 64:5a** | *Блаже́ни, ꙗ҆̀же и҆збра́лъ, и҆ прїѧ́лъ є҆сѝ Гдⷭ҇и.* | *Verse: Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.* | 17 leaves |
 | `PRIM.VERSE.PS24_13A` | **Ps. 24:13a** | *Дꙋ́шы и҆́хъ во благи́хъ водворя́тся* | *Verse: Their souls shall dwell among good things.* | 13 leaves |
 | `PRIM.VERSE.PS44_11` | **Ps. 44:11** | *Слы́ши дщѝ и҆ ви́ждь, и҆ приклонѝ оу҆́хо твоѐ* | *Verse: Hear, O daughter, and see, and incline thine ear.* | 8 leaves |
 | `PRIM.VERSE.PS44_13` | **Ps. 44:13** | *Лицꙋ̀ твоемꙋ̀ помо́лѧтсѧ бога́тїи лю́дстїи.* | *Verse: The rich among the people shall entreat thy countenance.* | 3 leaves |
@@ -31,54 +31,60 @@
 ## 2. Model Hymns (Podobens / Automela — Tones 1 to 8)
 
 > [!NOTE]
-> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `42` models below (plus `15` *"The same"* continuation rubrics = `193` total Podoben invocations) are physically attested and prescribed within `1895_lviv_octoechos`.
+> **Internal Attestation & Mathematical Parity Guarantee:** 100% of the `49` canonical Tones 1–8 models below (`193` explicit `Podoben:` headings, plus `15` inline *"Tone and Podoben the same"* (*то́йже*) continuation rubrics resolved via stateful antecedent back-reference) are physically attested and prescribed within `1895_lviv_octoechos`.
 > For the complete chronological invocation log across all `193` occurrences, see [1895_lviv_octoechos_podoben_grid.md](1895_lviv_octoechos_podoben_grid.md).
 
 | ID | Tone | 1895 Church Slavonic Incipit | Canonical English Incipit | Attested Loci |
 | :--- | :---: | :--- | :--- | :--- |
-| `POD.T1.NEBESNYKH_CHINOV` | Tone 1 | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | `C01:p4, C04:p33, C07:p66, C07:p67 (+2 more)` (6x) |
-| `POD.T1.VSEKHVALNII_MUCHENITSY` | Tone 1 | *Прехва́льнїи мꙋ́ченици* | **O all-lauded martyrs** | `C04:p32, C05:p49, C07:p65, C09:p82 (+7 more)` (11x) |
+| `POD.T1.NEBESNYKH_CHINOV` | Tone 1 | *Небе́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | `C01:p4, C04:p33, C05:p48, C07:p66 (+3 more)` (7x) |
+| `POD.T1.VSEKHVALNII_MUCHENITSY` | Tone 1 | *Прехва́льніи мꙋ́ченици* | **O all-lauded martyrs** | `C04:p32, C05:p49, C07:p65, C09:p82 (+7 more)` (11x) |
 | `POD.T1.KAMENI_ZAPECHATLENU` | Tone 1 | *Ка́мени запеча́танꙋ* | **When the stone had been sealed** | `C02:p18` (1x) |
 | `POD.T1.GROB_TVOI_SPASE` | Tone 1 | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | `C02:p14, C02:p16, C02:p19, C04:p36 (+8 more)` (12x) |
 | `POD.T1.EGDA_PRIIDESHI` | Tone 1 | *Є҆гда̀ прїи́деши* | **When Thou shalt come** | `C03:p26` (1x) |
-| `POD.T2.EGDA_OT_DREVA` | Tone 2 | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | `C14:p135, C16:p158, C18:p173, C19:p190 (+13 more)` (17x) |
+| `POD.T2.EGDA_OT_DREVA` | Tone 2 | *Є҆гда̀ ѿ дре́ва тѧ̀* | **When from the Tree** | `C14:p135, C16:p158, C18:p173, C19:p190 (+13 more)` (17x) |
 | `POD.T2.VYSHNIKH_ISHCHA` | Tone 2 | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | `C20:p196` (1x) |
-| `POD.T2.MILOSERDIA_SUSHCHI` | Tone 2 | *Милосе́рдія сꙋ́щи и҆сто́чникъ* | **Being the wellspring of loving-kindness** | `C15:p143, C15:p145, C17:p162, C17:p164 (+7 more)` (11x) |
-| `POD.T3.KRASOTE_DEVSTVA` | Tone 3 | *Красотѣ̀ дѣ́вства твоегѡ̀* | **Beholding the beauty of thy virginity** | `C27:p265, C27:p269, C29:p287, C30:p300 (+3 more)` (7x) |
-| `POD.T3.VELIA_MUCHENIK_TVOIKH` | Tone 3 | *Ве́лія мꙋ́ченикъ твои́хъ* | **Great is the power of Thy martyrs** | `C29:p281, C32:p313, C33:p329, C37:p362` (4x) |
+| `POD.T2.MILOSERDIA_SUSHCHI` | Tone 2 | *Благоꙋтро́бїа* | **Being the wellspring of loving-kindness** | `C15:p143, C15:p145, C17:p162, C17:p164 (+7 more)` (11x) |
+| `POD.T2.ZHENY_USLYSHITE` | Tone 2 | *Жены̀ оу҆слы́шите* | **Give ear, ye women** | `C101:p1006, C101:p1007, C101:p1007` (3x) |
+| `POD.T2.NEBO_ZVEZDAMI` | Tone 2 | *Не́бо ѕвѣзда́ми оу҆краси́вый* | **Having adorned heaven with stars** | `C10:p97, C12:p114, C101:p1006, C101:p1008` (4x) |
+| `POD.T2.BOZHESTVENNAGO_BYKHOM` | Tone 2 | *Бж҃твеннагѡ бы́хомъ* | **We have become partakers of the divine** | `C21:p210` (1x) |
+| `POD.T3.KRASOTE_DEVSTVA` | Tone 3 | *Красотѣ̀ дѣ́вства* | **Beholding the beauty of thy virginity** | `C27:p265, C27:p269, C29:p287, C30:p300 (+3 more)` (7x) |
+| `POD.T3.VELIA_MUCHENIK_TVOIKH` | Tone 3 | *Ве́лїа мч҃никъ твои́хъ* | **Great is the power of Thy martyrs** | `C29:p281, C32:p313, C33:p329, C37:p362` (4x) |
 | `POD.T3.VELIA_KRESTA_TVOEGO` | Tone 3 | *Ве́лїа крⷭ҇та̀ твоегѡ̀* | **Great is the power of Thy Cross, O Lord** | `C38:p378` (1x) |
-| `POD.T3.KRESTOOBRAZNO` | Tone 3 | *Крⷭ҇тоѡбра́зно* | **In the likeness of the Cross** | `C30:p296` (1x) |
+| `POD.T3.KRESTOOBRAZNO` | Tone 3 | *Крⷭ҇тообра́знѡ* | **In the likeness of the Cross** | `C30:p296` (1x) |
 | `POD.T3.BOZHESTVENNYYA_VERY` | Tone 3 | *Бж҃твенныя* | **Of the divine faith** | `C29:p284` (1x) |
 | `POD.T3.POSTAVISHA_TRIDESYATE` | Tone 3 | *Поста́виша трї́десѧте* | **They weighed thirty pieces of silver** | `C35:p345` (1x) |
-| `POD.T4.ZVANNYI_SVYSHE` | Tone 4 | *Зва́нный свы́ше* | **Being called from on high** | `C39:p381, C43:p422, C44:p440, C48:p472` (4x) |
-| `POD.T4.YAKO_DOBLYA` | Tone 4 | *Я҆́кѡ до́бля* | **As one valiant among martyrs** | `C41:p406, C44:p439, C44:p439, C44:p440 (+5 more)` (9x) |
+| `POD.T3.DEVA_DNESS` | Tone 3 | *Дѣ́ва дне́сь* | **Today the Virgin** | `C27:p267, C28:p275` (2x) |
+| `POD.T4.ZVANNYI_SVYSHE` | Tone 4 | *Зва́нный свь́ше* | **Being called from on high** | `C39:p381, C43:p422, C44:p440, C48:p472` (4x) |
+| `POD.T4.YAKO_DOBLYA` | Tone 4 | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | `C41:p406, C44:p439, C44:p439, C44:p440 (+5 more)` (9x) |
 | `POD.T4.DALS_ESI_ZNAMENIE` | Tone 4 | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | `C41:p406, C48:p471, C49:p488, C51:p503` (4x) |
+| `POD.T4.VOZNESYISYA_NA_KREST` | Tone 4 | *Вознесы́йся на крⷭ҇тъ во́лею* | **Thou Who wast lifted up upon the Cross** | `C40:p391` (1x) |
 | `POD.T4.SKORO_PREDVARI` | Tone 4 | *Ско́рѡ предварѝ* | **Speedily anticipate** | `C39:p389, C42:p412, C47:p461, C47:p462` (4x) |
-| `POD.T4.YAVILSYA_ESI_DNESS` | Tone 4 | *Я҆ви́лся е҆сѝ дне́сь* | **Thou hast appeared today** | `C40:p399` (1x) |
+| `POD.T4.YAVILSYA_ESI_DNESS` | Tone 4 | *Я҆ви́лся є҆сѝ дне́сь* | **Thou hast appeared today** | `C40:p399` (1x) |
 | `POD.T4.KHOTEKH_SLEZAMI` | Tone 4 | *Хотѣ́хъ слеза́ми* | **With tears I desired** | `C43:p422` (1x) |
-| `POD.T5.RADUISYA_POSTNIKOV` | Tone 5 | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | `C51:p506, C53:p530, C54:p531, C55:p545 (+7 more)` (11x) |
-| `POD.T5.SLOVO_SOBEZNACHALNOE` | Tone 5 | *Собезнача́льное Сло́во* | **The Word co-unoriginate** | `C53:p524, C54:p537, C55:p550, C56:p552 (+4 more)` (8x) |
+| `POD.T4.UDIVISYA_IOSIF` | Tone 4 | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | `C40:p393` (1x) |
+| `POD.T5.RADUISYA_POSTNIKOV` | Tone 5 | *Ра́дꙋйся по́стникѡвъ* | **Rejoice, O container of ascetics** | `C51:p506, C53:p530, C54:p531, C55:p545 (+5 more)` (9x) |
+| `POD.T5.SLOVO_SOBEZNACHALNOE` | Tone 5 | *Собезначáлное Сло́во* | **The Word co-unoriginate** | `C52:p514, C52:p516, C53:p524, C54:p537 (+6 more)` (10x) |
 | `POD.T5.PREPODOBNE_OTCHE` | Tone 5 | *Преподо́бне Ѻ҆́ч҃е* | **O venerable father** | `C57:p564, C60:p593` (2x) |
-| `POD.T6.VSE_OTLOZHSHE` | Tone 6 | *Всѐ ѿло́жше* | **Having laid aside all earthly hope** | `C63:p626, C66:p658, C68:p672, C69:p688 (+4 more)` (8x) |
+| `POD.T6.VSE_OTLOZHSHE` | Tone 6 | *Всѐ возло́жше* | **Having laid aside all earthly hope** | `C63:p626, C68:p672, C69:p688, C70:p697 (+3 more)` (7x) |
 | `POD.T6.EZHE_O_NAS` | Tone 6 | *Є҆́же ѡ҆ на́съ соверши́въ* | **Fulfilling the dispensation for our sake** | `C64:p634, C64:p636` (2x) |
 | `POD.T6.ANGELSKIYA_SILY` | Tone 6 | *А҆́гг҃лскїѧ си́лы* | **The Angelic Powers** | `C66:p651, C72:p712` (2x) |
 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | Tone 6 | *Тридне́внѡ воскре́слъ є҆сѝ* | **Having risen on the third day** | `C66:p652, C69:p682, C70:p697, C72:p713` (4x) |
-| `POD.T7.NE_KTOMU_VOZBRANENI` | Tone 7 | *Не ктомꙋ̀ возбране́ни е҆смы̀* | **No longer are we forbidden** | `C78:p772, C81:p801, C82:p817, C84:p832 (+1 more)` (5x) |
-| `POD.T7.DNES_BDIT_IUDA` | Tone 7 | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watches** | `C78:p771, C79:p786, C81:p802, C84:p833` (4x) |
+| `POD.T6.OTCHAYANNAYA` | Tone 6 | *Ѿча́ѧннаѧ житїѧ̀ ра́ди* | **Despairing on account of her life** | `C67:p665` (1x) |
+| `POD.T6.UPOVANIE_MIRA` | Tone 6 | *Оу҆пова́нїе* | **The hope of the world** | `C66:p658, C69:p687, C74:p735` (3x) |
+| `POD.T7.NE_KTOMU_VOZBRANENI` | Tone 7 | *Не ктомꙋ̀ возбрани́ми* | **No longer are we forbidden** | `C78:p772, C81:p801, C82:p817, C84:p832 (+1 more)` (5x) |
+| `POD.T7.DNES_BDIT_IUDA` | Tone 7 | *Дне́сь бди́тъ І҆ꙋ́да* | **Today Judas watcheth** | `C78:p771, C79:p786, C81:p802, C84:p833` (4x) |
 | `POD.T7.PLOD_CHREVA` | Tone 7 | *Пло́дъ чре́ва* | **Fruit of thy womb** | `C78:p777, C80:p791, C83:p823` (3x) |
-| `POD.T8.POVELENNOE_TAINSTVENNO` | Tone 8 | *Повелѣ́нное та́инственно* | **That which was commanded mystically** | `C88:p873, C88:p875, C90:p898, C93:p929 (+2 more)` (6x) |
-| `POD.T8.YAKO_NACHATKI_ESTESTVA` | Tone 8 | *Я҆́кѡ нача́тки е҆стества̀* | **As first-fruits of nature** | `C89:p884` (1x) |
-| `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | Tone 8 | *Гдⷭ҇и, а҆́ще и҆ на сꙋди́щи* | **O Lord, though Thou didst stand before the tribunal** | `C89:p890, C90:p891, C93:p924, C94:p940` (4x) |
-| `POD.T8.O_PRESLAVNAGO_CHUDESE` | Tone 8 | *Ѡ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | `C39:p383, C87:p864, C90:p891, C90:p892 (+4 more)` (8x) |
-| `POD.T8.MUCHENITSY_GOSPODNI` | Tone 8 | *Мч҃ницы Гдⷭ҇ни* | **Martyrs of the Lord** | `C93:p923` (1x) |
-| `POD.T8.PREMUDROSTI_NASTAVNICHE` | Tone 8 | *Премꙋ́дрости* | **Guiding unto wisdom** | `C93:p928, C98:p980` (2x) |
-| `POD.T8.CHTO_VAS_NARECHEM` | Tone 8 | *Что̀ ва́съ нарече́мъ* | **What shall we call you, O holy ones** | `C98:p974` (1x) |
-| `POD.T3.DEVA_DNESS` | Tone 3 | *Дѣ́ва дне́сь* | **Today the Virgin** | `C27:p267, C28:p275` (2x) |
-| `POD.T4.VOZNESYISYA_NA_KREST` | Tone 4 | *Вознесы́йся на Крⷭ҇тъ во́лею* | **Thou Who wast lifted up upon the Cross** | `C40:p391` (1x) |
+| `POD.T7.RADUISYA` | Tone 7 | *Ра́дꙋйсѧ* | **Rejoice** | `C60:p594, C63:p623` (2x) |
 | `POD.T7.IZHE_MENE_RADI` | Tone 7 | *И҆́же менѐ ра́ди* | **He Who for my sake** | `C76:p755` (1x) |
 | `POD.T7.OGNYA_SVETLEE` | Tone 7 | *О҆гнѧ̀ свѣтлѣ́йши* | **Brighter than fire** | `C76:p756` (1x) |
-| `POD.T2.ZHENY_USLYSHITE` | Tone 1 | *Жены̀ оу҆слы́шите* | **Give ear, ye women** | `C101:p1006, C101:p1006, C101:p1007, C101:p1007` (4x) |
-| `POD.SAME.TOIZHE` | Tones 1–8 | *то́йже / Гла́съ и҆ подо́бенъ то́йже* | **The same / The same Tone and Podoben** | `C04:p32, C05:p49, C16:p158, C18:p174 (+11 more)` (15x) |
+| `POD.T8.POVELENNOE_TAINSTVENNO` | Tone 8 | *Повелѣ́нное та́йнѡ* | **That which was commanded mystically** | `C88:p873, C88:p875, C90:p898, C92:p913 (+3 more)` (7x) |
+| `POD.T8.YAKO_NACHATKI_ESTESTVA` | Tone 8 | *Ꙗ҆́кѡ нача́тки: Воскре́съ и҆зъ гро́ба, ꙋ҆ме́ршіѧ воздви́глъ є҆сѝ, и҆ А҆да́ма воскреси́лъ є҆сѝ, и҆ Є҆́ѵа ликꙋ́етъ въ твое́мъ воскресе́ніи, и҆ мі́рстіи концы̀ торжествꙋ́ютъ, є҆́же и҆зъ ме́ртвыхъ вовста́ніемъ твои́мъ, Многоми́лостиве* | **As first-fruits of nature** | `C89:p884` (1x) |
+| `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | Tone 8 | *Гдⷭ҇и, а҆́ще и҆ сꙋди́лищꙋ* | **O Lord, though Thou didst stand before the tribunal** | `C89:p890, C90:p891, C93:p924, C94:p940` (4x) |
+| `POD.T8.O_PRESLAVNAGO_CHUDESE` | Tone 8 | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | `C39:p383, C87:p864, C90:p891, C90:p892 (+4 more)` (8x) |
+| `POD.T8.MUCHENITSY_GOSPODNI` | Tone 8 | *Мꙋ́ченици Гдⷭ҇ни* | **Martyrs of the Lord** | `C93:p923` (1x) |
+| `POD.T8.PREMUDROSTI_NASTAVNICHE` | Tone 8 | *Премꙋ́дрости* | **Guiding unto wisdom** | `C93:p928, C98:p980` (2x) |
+| `POD.T8.CHTO_VAS_NARECHEM` | Tone 8 | *Что̀ ва́съ нарече́мъ* | **What shall we call you, O holy ones** | `C98:p974` (1x) |
+| `POD.T7.NERADIVSHE` | Tone 7 | *Неради́вше ѡ҆ вре́менныхъ* | **Having disregarded temporal things** | `C75:p747, C87:p861` (2x) |
 
 ---
 
@@ -197,10 +203,54 @@ The following classical Automela exist in the shared liturgical registry (`data/
 
 | Tone | Model ID | Classical English Title | Liturgical Provenance / Reason for Non-Invocation |
 | :---: | :--- | :--- | :--- |
-| Tone 3 | `POD.T3.DELA_DNIA` | **The works of the day** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 6 | `POD.T6.YAKO_POSUKHU_KHODIV` | **Having walked as on dry land** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 1895 Lviv Complete Octoechos cycle. |
-| Tone 6 | `POD.T6.OGNYA_OSTROV` | **The island of fire** | Prescribed in full 8-week weekday Octoechos recensions; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 1 | `POD.T1.O_DIVNOE_CHUDO` | **O marvelous wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 1 | `POD.T1.OBLAK_TYA_SVETA` | **Thee, the cloud of light** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 1 | `POD.T1.V_UTROBE` | **In the womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 1 | `POD.T1.VOSKRESENIYA_DEN` | **The Day of Resurrection** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | Menaion December cycle (Forefeast of the Nativity); not used in the weekly Octoechos. |
-| Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | Tone 4 Sessional Hymn model; omitted when weekday cycles are condensed. |
-| Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | Cross-tone borrowed model heading. |
+| Tone 2 | `POD.T2.DUKHOM_VO_SVYATILISHCHI` | **By the Spirit in the sanctuary** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.SVETE_NEIZMENNYI` | **O Light immutable** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.UCHENIKOM_ZRYASHCHIM` | **While the disciples looked on** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.SO_UCHENIKI_VZYDEM` | **Let us go up with the disciples** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.TVERDYYA` | **The firm and God-proclaiming preachers** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.V_MOLITVAKH` | **In prayers** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.KIIMI_POKHVALNYMI` | **With what crowns of praise** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.BLAGOOBRAZNYI_IOSIF` | **The noble Joseph** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.PREBLAGOSLOVENNA_ESI` | **Most blessed art thou** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.PRECHISTOMU_TVOEMU_OBRAZU` | **Unto Thy most pure icon** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.KROVEI_TVOIKH` | **In the streams of thy blood** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.V_VYSHNIKH_ZHIVYI` | **Living in the highest** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 3 | `POD.T3.DELA_DNIA` | **The works of the day** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 3 | `POD.T3.POSETIL_NY_EST` | **He hath visited us** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 3 | `POD.T3.ORUZHIE_NEPOBEDIMOE` | **An invincible weapon** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 3 | `POD.T3.PREDUGOTOVISYA` | **Make ready beforehand** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 4 | `POD.T4.KREST_KHRANITEL` | **The Cross is the preserver** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 4 | `POD.T4.SAM_UCHENIKI` | **The disciples themselves** | Pan-Byzantine Exapostilarion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 5 | `POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE` | **Rejoice, O life-bearing Cross** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 5 | `POD.T5.VOSTRUBIM_TRUBOYU` | **Let us sound the trumpet of song** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.YAKO_POSUKHU_KHODIV` | **Having walked as on dry land** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.OGNYA_OSTROV` | **The island of fire** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.MILOSERDIYA_DVERI` | **The doors of compassion** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.POMILUI_NAS_GOSPODI` | **Have mercy on us, O Lord, have mercy on us** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.ARKHANGELSKI_VOSPOIM` | **Archangelically let us hymn** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.RUKOPISANNAGO_OBRAZA` | **Disdaining the image made by hands** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.NA_SPASENIYA_STEZI` | **Guide me onto the paths of salvation** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.VKOPNENNAGO` | **He who closed the abyss** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.TVORETS_I_IZBAVITEL` | **My Maker and Redeemer** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 6 | `POD.T6.ZASTUPNITSE_KHRISTIAN` | **Protection of Christians** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.SVIRELEI_PASTYRSKIKH` | **The shepherds' pipes** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.V_EDEME_RAI` | **The Paradise in Eden** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.VOSKRES_IZ_MERTVYKH` | **Having risen from the dead** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.VODU_PROSHED` | **Having traversed the water** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.DOSTOINO_EST` | **It is truly meet** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.ANGEL_PREDSTATEL` | **An Angel of the first rank** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.V_OBRAZ` | **In the image** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 1 | `POD.T1.UTROBU_DEVICHU` | **Thou Who didst sanctify the virginal womb** | Festal Kontakion Prooimion model in the shared corpus registry; not prescribed in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.VELITSYI_MUCHENITSY` | **The great martyrs** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 2 | `POD.T2.EGDA_SNIZSHEL_ESI` | **When Thou didst descend unto death** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 3 | `POD.T3.VELIE_CHUDO` | **A great wonder** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |
+| Tone 4 | `POD.T4.DAZHD_MI_SLEZNY` | **Grant me clouds of tears** | Classical Automelon in the shared corpus registry; not invoked in the 1895 Lviv Complete Octoechos cycle. |

@@ -5,7 +5,7 @@
   "total_physical_pages": 246,
   "total_stitches": 105,
   "seam_overlaps_deduplicated": 7,
-  "total_drift_records": 15,
+  "total_drift_records": 18,
   "events": [
     {
       "type": "PODOBEN_NORMALIZED",
@@ -78,14 +78,20 @@
       "primitive_id": "POD.T2.MILOSERDIA_SUSHCHI",
       "locus": "C05:p48",
       "tone": 2,
-      "slavonic_source": "Милосе́рдїа сꙋ́щи",
+      "slavonic_source": "Млⷵрдїа сꙋ́щи",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.9,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.4,
       "drift_info": {
-        "t2_source": "милосердиа сущи",
-        "t2_canonical": "милосердия сущи источник",
-        "details": "Scribal incipit truncation (2 vs 3 words)"
+        "similarity": 0.4,
+        "tokens_only_in_a": [
+          "млрдиа"
+        ],
+        "tokens_only_in_b": [
+          "милосердия",
+          "источник"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 40.0%)"
       },
       "raw_cohort_english": "Podoben: Being the wellspring of loving-kindness",
       "canonical_english": "Being the wellspring of loving-kindness",
@@ -93,17 +99,46 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T2.BOZHESTVENNAGO_BYKHOM",
+      "locus": "C06:p55",
+      "tone": 2,
+      "slavonic_source": "Бж҃їю бы́хомъ",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
+      "drift_info": {
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "бжию"
+        ],
+        "tokens_only_in_b": [
+          "бжественнаго"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+      },
+      "raw_cohort_english": "Podoben: We have become partakers of the divine",
+      "canonical_english": "We have become partakers of the divine",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
       "primitive_id": "POD.T2.MILOSERDIA_SUSHCHI",
       "locus": "C06:p59",
       "tone": 2,
-      "slavonic_source": "Милосе́рдїа сꙋ́щи",
+      "slavonic_source": "Млⷭ҇рдїа сꙋ́щи",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.9,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.4,
       "drift_info": {
-        "t2_source": "милосердиа сущи",
-        "t2_canonical": "милосердия сущи источник",
-        "details": "Scribal incipit truncation (2 vs 3 words)"
+        "similarity": 0.4,
+        "tokens_only_in_a": [
+          "млрдиа"
+        ],
+        "tokens_only_in_b": [
+          "милосердия",
+          "источник"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 40.0%)"
       },
       "raw_cohort_english": "Podoben: Being the wellspring of loving-kindness",
       "canonical_english": "Being the wellspring of loving-kindness",
@@ -148,6 +183,40 @@
       },
       "raw_cohort_english": "Podoben: The Beauty of Thy Virginity",
       "canonical_english": "Beholding the beauty of thy virginity",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T8.VOZBRANNOI_VOEVODE",
+      "locus": "C20:p195",
+      "tone": 8,
+      "slavonic_source": "Возбра́нной Воево́дѣ",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
+      "drift_info": {
+        "t2": "возбранной воеводе",
+        "details": "Ruthenian spelling / phonological reflex variance"
+      },
+      "raw_cohort_english": "Podoben: To thee, the Champion Leader",
+      "canonical_english": "To thee, the Champion Leader",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T8.VOZBRANNOI_VOEVODE",
+      "locus": "C20:p199",
+      "tone": 8,
+      "slavonic_source": "Возбра́нной Воево́дѣ",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
+      "drift_info": {
+        "t2": "возбранной воеводе",
+        "details": "Ruthenian spelling / phonological reflex variance"
+      },
+      "raw_cohort_english": "Podoben: To thee, the Champion Leader",
+      "canonical_english": "To thee, the Champion Leader",
       "is_ai_drift": false
     },
     {

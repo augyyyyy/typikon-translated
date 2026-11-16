@@ -83,7 +83,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T1.SAME",
+      "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "resolved_via_backref": true,
       "locus": "C03:p27",
       "tone": 1,
       "slavonic_source": "то́йже",
@@ -164,7 +165,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C05:p50",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -348,12 +350,19 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C10:p98",
       "tone": 4,
-      "slavonic_source": "Я҆́кѡ до́бля",
+      "slavonic_source": "ꙗ҆́ко доб",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "доб"
+        ],
+        "tokens_only_in_b": [
+          "добля"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
       "raw_cohort_english": "Model: As one noble",
       "canonical_english": "As one valiant among martyrs",
@@ -438,7 +447,7 @@
       "tone": 5,
       "ode": 9,
       "raw_incipit": "\"Rejoice, O Isaiah, for the Virgin...\"",
-      "canonical_english": "Rejoice, O Isaiah! For a Virgin has conceived",
+      "canonical_english": "Rejoice, O Isaiah! For a Virgin hath conceived",
       "is_ai_drift": true
     },
     {
@@ -446,19 +455,12 @@
       "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
       "locus": "C13:p122",
       "tone": 5,
-      "slavonic_source": "Ра́дꙋйсѧ по́стническїи",
+      "slavonic_source": "Ра́дꙋйся по́стникѡвъ",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "постническии"
-        ],
-        "tokens_only_in_b": [
-          "постников"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Podoben: Rejoice, thou bearer of the ascetic life",
       "canonical_english": "Rejoice, O container of ascetics",
@@ -466,7 +468,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T5.SAME",
+      "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "resolved_via_backref": true,
       "locus": "C13:p123",
       "tone": 5,
       "slavonic_source": "то́йже",
@@ -680,7 +683,7 @@
         "details": "Lexical/syntactic variation (token similarity: 66.7%)"
       },
       "raw_cohort_english": "Model melody: Today Judas watches",
-      "canonical_english": "Today Judas watches",
+      "canonical_english": "Today Judas watcheth",
       "is_ai_drift": true
     },
     {
@@ -817,14 +820,12 @@
       "primitive_id": "POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI",
       "locus": "C20:p196",
       "tone": 8,
-      "slavonic_source": "Гдⷭ҇и а҆́ще на сꙋди́щи",
+      "slavonic_source": "Гдⷭ҇и, а҆́ще и҆ на сꙋди́щи",
       "scribal_omitted_label": false,
       "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.9,
+      "drift_similarity": 0.0,
       "drift_info": {
-        "t2_source": "господи аще на судищи",
-        "t2_canonical": "господи аще и на судищи",
-        "details": "Scribal incipit truncation (4 vs 5 words)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model melody: O Lord, though before the judgment seat",
       "canonical_english": "O Lord, though Thou didst stand before the tribunal",
@@ -854,7 +855,7 @@
       "type": "PODOBEN_NORMALIZED",
       "primitive_id": "POD.T2.ZHENY_USLYSHITE",
       "locus": "C21:p208",
-      "tone": 1,
+      "tone": 2,
       "slavonic_source": "Же́ны оу҆слы́шите",
       "scribal_omitted_label": false,
       "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
@@ -905,10 +906,10 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
+      "primitive_id": "POD.T2.VELITSYI_MUCHENITSY",
       "locus": "C23:p226",
-      "tone": 3,
-      "slavonic_source": "Ве́лія мꙋ́ченикъ твои́хъ",
+      "tone": 2,
+      "slavonic_source": "Вели́цыи мч҃ницы",
       "scribal_omitted_label": false,
       "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
       "drift_similarity": 0.0,
@@ -916,7 +917,7 @@
         "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Podoben: The great martyrs",
-      "canonical_english": "Great is the power of Thy martyrs",
+      "canonical_english": "The great martyrs",
       "is_ai_drift": false
     },
     {
@@ -983,7 +984,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T5.SAME",
+      "primitive_id": "POD.T5.PREPODOBNE_OTCHE",
+      "resolved_via_backref": true,
       "locus": "C26:p254",
       "tone": 5,
       "slavonic_source": "то́йже",
@@ -1049,7 +1051,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T6.SAME",
+      "primitive_id": "POD.T6.VSE_OTLOZHSHE",
+      "resolved_via_backref": true,
       "locus": "C27:p268",
       "tone": 6,
       "slavonic_source": "то́йже",

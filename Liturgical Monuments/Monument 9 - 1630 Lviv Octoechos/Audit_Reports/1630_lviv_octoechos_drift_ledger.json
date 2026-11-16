@@ -36,9 +36,9 @@
       "lxx_ref": "Ps. 92:5",
       "slavonic_source": "",
       "raw_english": "Holiness becomes Thine house, O Lord, unto length of days.",
-      "canonical_english": "*Verse: Holiness becomes Thine house, O Lord, unto length of days.*",
+      "canonical_english": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
-      "is_ai_drift": false
+      "is_ai_drift": true
     },
     {
       "type": "PODOBEN_NORMALIZED",
@@ -136,19 +136,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C02:p12",
       "tone": 1,
-      "slavonic_source": "Прехвальніи мч̃нци",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мчнци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -156,7 +149,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T1.SAME",
+      "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "resolved_via_backref": true,
       "locus": "C02:p12",
       "tone": 1,
       "slavonic_source": "то́йже",
@@ -192,19 +186,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C02:p16",
       "tone": 1,
-      "slavonic_source": "Прехвальніи мч̃нци",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мчнци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -212,7 +199,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T1.SAME",
+      "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "resolved_via_backref": true,
       "locus": "C02:p17",
       "tone": 1,
       "slavonic_source": "то́йже",
@@ -249,19 +237,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C03:p21",
       "tone": 1,
-      "slavonic_source": "Прехвальніи мчнци",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мчнци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -320,19 +301,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C03:p25",
       "tone": 1,
-      "slavonic_source": "Прехвальніи мꙋнци",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мунци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -359,19 +333,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C03:p29",
       "tone": 1,
-      "slavonic_source": "Прехвальніи, мꙋнци",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мунци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -379,7 +346,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T1.SAME",
+      "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+      "resolved_via_backref": true,
       "locus": "C03:p29",
       "tone": 1,
       "slavonic_source": "то́йже",
@@ -393,19 +361,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C04:p32",
       "tone": 1,
-      "slavonic_source": "Прехвальніи мꙋнцы",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мунци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -416,19 +377,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C04:p33",
       "tone": 1,
-      "slavonic_source": "Прехвальніи мꙋнци",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мунци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -566,19 +520,12 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C04:p38",
       "tone": 1,
-      "slavonic_source": "Прехвальніи мꙋнцы",
+      "slavonic_source": "Прехва́льніи мꙋ́ченицы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.5,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.5,
-        "tokens_only_in_a": [
-          "мунци"
-        ],
-        "tokens_only_in_b": [
-          "мученици"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: O all-lauded martyrs",
       "canonical_english": "O all-lauded martyrs",
@@ -629,26 +576,15 @@
       "is_ai_drift": true
     },
     {
-      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
+      "type": "PSALM_VERSE_NORMALIZED",
       "id": "PRIM.VERSE.PS92_5",
       "locus": "C04:p39",
       "lxx_ref": "Ps. 92:5",
+      "slavonic_source": "",
       "raw_english": "Holiness becomes Thy house, O Lord, unto length of days.",
-      "slavonic_source": "До́мꙋ твоемꙋ подоба́етъ ст҃ыни Гд̃и въ долготꙋ дн̃іи.",
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "info": {
-        "similarity": 0.75,
-        "tokens_only_in_a": [
-          "стини",
-          "днии"
-        ],
-        "tokens_only_in_b": [
-          "святиня",
-          "дний"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 75.0%)"
-      },
-      "is_ai_drift": false
+      "canonical_english": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
+      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "is_ai_drift": true
     },
     {
       "type": "PODOBEN_NORMALIZED",
@@ -731,7 +667,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C05:p44",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -790,7 +727,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C05:p48",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -863,7 +801,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C06:p52",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -944,7 +883,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C06:p56",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -1001,7 +941,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C06:p60",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -1067,7 +1008,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C07:p65",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -1383,7 +1325,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T3.SAME",
+      "primitive_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
+      "resolved_via_backref": true,
       "locus": "C09:p89",
       "tone": 3,
       "slavonic_source": "то́йже",
@@ -1435,7 +1378,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T3.SAME",
+      "primitive_id": "POD.T3.VELIA_MUCHENIK_TVOIKH",
+      "resolved_via_backref": true,
       "locus": "C10:p97",
       "tone": 3,
       "slavonic_source": "то́йже",
@@ -1565,31 +1509,22 @@
       "id": "PRIM.VERSE.PS92_1B",
       "locus": "C11:p104",
       "lxx_ref": "Ps. 92:1b",
-      "slavonic_source": "",
+      "slavonic_source": "Ибо ѹтвердѝ вселе́ннꙋю, я́же не подви́жится.",
       "raw_english": "For He hath established the world, which shall not be shaken.",
       "canonical_english": "*Verse: For He has established the world, so that it cannot be moved.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
       "is_ai_drift": true
     },
     {
-      "type": "PSALM_VERSE_TIER3_SOURCE_VARIANT",
+      "type": "PSALM_VERSE_NORMALIZED",
       "id": "PRIM.VERSE.PS92_5",
       "locus": "C11:p104",
       "lxx_ref": "Ps. 92:5",
+      "slavonic_source": "",
       "raw_english": "Holiness becomes Thy house, O Lord, unto length of days.",
-      "slavonic_source": "До́мꙋ твое́мꙋ подоба́етъ ст҃ы́ни Гдⷭ҇и въ долготꙋ дні́й.",
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "info": {
-        "similarity": 0.875,
-        "tokens_only_in_a": [
-          "стини"
-        ],
-        "tokens_only_in_b": [
-          "святиня"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 87.5%)"
-      },
-      "is_ai_drift": false
+      "canonical_english": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
+      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "is_ai_drift": true
     },
     {
       "type": "PODOBEN_NORMALIZED",
@@ -1656,12 +1591,13 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C11:p110",
       "tone": 4,
-      "slavonic_source": "Я҆́кѡ до́бля",
+      "slavonic_source": "Ꙗ́кѡ до́блѧ",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "t2": "яко добля",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "To: As one noble",
       "canonical_english": "As one valiant among martyrs",
@@ -1698,12 +1634,13 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C12:p119",
       "tone": 4,
-      "slavonic_source": "Я҆́кѡ до́бля",
+      "slavonic_source": "Ꙗ́кѡ до́бля",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "t2": "яко добля",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "To: As one noble",
       "canonical_english": "As one valiant among martyrs",
@@ -1711,7 +1648,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T4.SAME",
+      "primitive_id": "POD.T4.YAKO_DOBLYA",
+      "resolved_via_backref": true,
       "locus": "C12:p119",
       "tone": 4,
       "slavonic_source": "то́йже",
@@ -1725,12 +1663,19 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C13:p122",
       "tone": 4,
-      "slavonic_source": "Я҆́кѡ до́бля",
+      "slavonic_source": "Ꙗ́кѡ до́бла",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "добла"
+        ],
+        "tokens_only_in_b": [
+          "добля"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
       "raw_cohort_english": "To: As one noble",
       "canonical_english": "As one valiant among martyrs",
@@ -1738,7 +1683,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T4.SAME",
+      "primitive_id": "POD.T4.YAKO_DOBLYA",
+      "resolved_via_backref": true,
       "locus": "C13:p123",
       "tone": 4,
       "slavonic_source": "то́йже",
@@ -1785,12 +1731,19 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C13:p128",
       "tone": 4,
-      "slavonic_source": "Я҆́кѡ до́бля",
+      "slavonic_source": "Ꙗ́кѡ до́бла",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "добла"
+        ],
+        "tokens_only_in_b": [
+          "добля"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
       "raw_cohort_english": "To: As one noble",
       "canonical_english": "As one valiant among martyrs",
@@ -1801,16 +1754,17 @@
       "primitive_id": "POD.T4.YAKO_DOBLYA",
       "locus": "C14:p132",
       "tone": 4,
-      "slavonic_source": "Я҆́кѡ до́бля",
+      "slavonic_source": "Ꙗ́кѡ до́бля",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "t2": "яко добля",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Podoben: As one valiant",
       "canonical_english": "As one valiant among martyrs",
-      "is_ai_drift": false
+      "is_ai_drift": true
     },
     {
       "type": "PODOBEN_NORMALIZED",
@@ -1831,7 +1785,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T4.SAME",
+      "primitive_id": "POD.T4.DALS_ESI_ZNAMENIE",
+      "resolved_via_backref": true,
       "locus": "C14:p132",
       "tone": 4,
       "slavonic_source": "то́йже",
@@ -1944,10 +1899,10 @@
       "id": "PRIM.VERSE.PS92_1B",
       "locus": "C14:p138",
       "lxx_ref": "Ps. 92:1b",
-      "slavonic_source": "",
+      "slavonic_source": "И҆́бо ѹ҆твердѝ вселе́ннꙋю, ꙗ҆́же неподви́жится.",
       "raw_english": "For He hath established the world, which shall not be shaken.",
       "canonical_english": "*Verse: For He has established the world, so that it cannot be moved.*",
-      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
       "is_ai_drift": true
     },
     {
@@ -1957,7 +1912,7 @@
       "lxx_ref": "Ps. 92:5",
       "slavonic_source": "",
       "raw_english": "Holiness becomes Thy house, O Lord, unto length of days.",
-      "canonical_english": "*Verse: Holiness becomes Thine house, O Lord, unto length of days.*",
+      "canonical_english": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "is_ai_drift": true
     },
@@ -2112,7 +2067,7 @@
       "tone": 5,
       "ode": 9,
       "raw_incipit": "Rejoice, O Isaiah",
-      "canonical_english": "Rejoice, O Isaiah! For a Virgin has conceived",
+      "canonical_english": "Rejoice, O Isaiah! For a Virgin hath conceived",
       "is_ai_drift": true
     },
     {
@@ -2236,7 +2191,7 @@
       "tone": 5,
       "ode": 9,
       "raw_incipit": "Rejoice, O Isaiah",
-      "canonical_english": "Rejoice, O Isaiah! For a Virgin has conceived",
+      "canonical_english": "Rejoice, O Isaiah! For a Virgin hath conceived",
       "is_ai_drift": true
     },
     {
@@ -2425,7 +2380,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T5.SAME",
+      "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "resolved_via_backref": true,
       "locus": "C16:p157",
       "tone": 5,
       "slavonic_source": "то́йже",
@@ -2608,12 +2564,19 @@
       "primitive_id": "POD.T6.VSE_OTLOZHSHE",
       "locus": "C17:p169",
       "tone": 6,
-      "slavonic_source": "Всѐ ѿло́жше",
+      "slavonic_source": "Все ѹ҆пова́нїе",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "упование"
+        ],
+        "tokens_only_in_b": [
+          "отложше"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
       "raw_cohort_english": "Melodic model: Having laid all their hope",
       "canonical_english": "Having laid aside all earthly hope",
@@ -2681,7 +2644,7 @@
       "lxx_ref": "Ps. 92:5",
       "slavonic_source": "",
       "raw_english": "Holiness becomes Thine house, O Lord, unto length of days [LXX Ps. 92:5].",
-      "canonical_english": "*Verse: Holiness becomes Thine house, O Lord, unto length of days.*",
+      "canonical_english": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "is_ai_drift": true
     },
@@ -2936,7 +2899,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T6.SAME",
+      "primitive_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
+      "resolved_via_backref": true,
       "locus": "C19:p185",
       "tone": 6,
       "slavonic_source": "то́йже",
@@ -3035,20 +2999,12 @@
       "primitive_id": "POD.T6.ANGELSKIYA_SILY",
       "locus": "C19:p188",
       "tone": 6,
-      "slavonic_source": "А҆́ггл҃скїѧ пред̾и́дꙋтъ си́лы",
+      "slavonic_source": "А҆́гг҃льскія си́лы",
       "scribal_omitted_label": false,
-      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.4,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.0,
       "drift_info": {
-        "similarity": 0.4,
-        "tokens_only_in_a": [
-          "агглския",
-          "предидут"
-        ],
-        "tokens_only_in_b": [
-          "аггльския"
-        ],
-        "details": "Lexical/syntactic variation (token similarity: 40.0%)"
+        "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: The angelic hosts shall go before",
       "canonical_english": "The Angelic Powers",
@@ -3056,7 +3012,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T6.SAME",
+      "primitive_id": "POD.T6.ANGELSKIYA_SILY",
+      "resolved_via_backref": true,
       "locus": "C19:p188",
       "tone": 6,
       "slavonic_source": "то́йже",
@@ -3083,7 +3040,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T6.SAME",
+      "primitive_id": "POD.T6.VSE_OTLOZHSHE",
+      "resolved_via_backref": true,
       "locus": "C20:p193",
       "tone": 6,
       "slavonic_source": "то́йже",
@@ -3181,7 +3139,7 @@
       "lxx_ref": "Ps. 92:5",
       "slavonic_source": "",
       "raw_english": "Holiness becomes Thy house, O Lord, unto length of days.",
-      "canonical_english": "*Verse: Holiness becomes Thine house, O Lord, unto length of days.*",
+      "canonical_english": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
       "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "is_ai_drift": true
     },
@@ -3255,7 +3213,7 @@
         "details": "Accents, titla, or contractions variance"
       },
       "raw_cohort_english": "Model: Today Judas watches",
-      "canonical_english": "Today Judas watches",
+      "canonical_english": "Today Judas watcheth",
       "is_ai_drift": true
     },
     {
@@ -3317,7 +3275,7 @@
         "details": "Accents, titla, or contractions variance"
       },
       "raw_cohort_english": "Model: Today Judas watches",
-      "canonical_english": "Today Judas watches",
+      "canonical_english": "Today Judas watcheth",
       "is_ai_drift": true
     },
     {
@@ -3388,7 +3346,7 @@
         "details": "Scribal incipit truncation (2 vs 3 words)"
       },
       "raw_cohort_english": "Model: Today Judas",
-      "canonical_english": "Today Judas watches",
+      "canonical_english": "Today Judas watcheth",
       "is_ai_drift": true
     },
     {
@@ -3409,7 +3367,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T7.SAME",
+      "primitive_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+      "resolved_via_backref": true,
       "locus": "C22:p217",
       "tone": 7,
       "slavonic_source": "то́йже",
@@ -3476,7 +3435,7 @@
         "details": "Scribal incipit truncation (2 vs 3 words)"
       },
       "raw_cohort_english": "Model: Today Judas",
-      "canonical_english": "Today Judas watches",
+      "canonical_english": "Today Judas watcheth",
       "is_ai_drift": true
     },
     {
@@ -3538,10 +3497,10 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.T5.RADUISYA_POSTNIKOV",
+      "primitive_id": "POD.T7.RADUISYA",
       "locus": "C23:p227",
-      "tone": 5,
-      "slavonic_source": "Ра́дꙋйся по́стникѡвъ",
+      "tone": 7,
+      "slavonic_source": "Ра́дꙋйся",
       "scribal_omitted_label": false,
       "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
       "drift_similarity": 0.0,
@@ -3549,7 +3508,7 @@
         "details": "No parenthetical Slavonic witness on line"
       },
       "raw_cohort_english": "Model: Rejoice",
-      "canonical_english": "Rejoice, O container of ascetics",
+      "canonical_english": "Rejoice",
       "is_ai_drift": true
     },
     {
@@ -3601,10 +3560,10 @@
       "id": "PRIM.VERSE.PS92_5",
       "locus": "C23:p228",
       "lxx_ref": "Ps. 92:5",
-      "slavonic_source": "До́мꙋ твое́му подоба́етъ,",
+      "slavonic_source": "",
       "raw_english": "Holiness becomes Thy house, O Lord, unto length of days [Ps. 92:5].",
-      "canonical_english": "*Verse: Holiness becomes Thine house, O Lord, unto length of days.*",
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "canonical_english": "*Verse: Holiness befits Thy house, O Lord, unto length of days.*",
+      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
       "is_ai_drift": true
     },
     {
@@ -3666,12 +3625,13 @@
       "primitive_id": "POD.T8.YAKO_NACHATKI_ESTESTVA",
       "locus": "C24:p232",
       "tone": 8,
-      "slavonic_source": "Я҆́кѡ нача́тки е҆стества̀",
+      "slavonic_source": "Ꙗ҆́кѡ нача́тки є҆стества̀",
       "scribal_omitted_label": false,
-      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
-      "drift_similarity": 0.0,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
       "drift_info": {
-        "details": "No parenthetical Slavonic witness on line"
+        "t2": "яко начатки естества",
+        "details": "Ruthenian spelling / phonological reflex variance"
       },
       "raw_cohort_english": "Model: As first-fruits of nature",
       "canonical_english": "As first-fruits of nature",
@@ -3757,7 +3717,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T8.SAME",
+      "primitive_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
+      "resolved_via_backref": true,
       "locus": "C24:p238",
       "tone": 8,
       "slavonic_source": "то́йже",

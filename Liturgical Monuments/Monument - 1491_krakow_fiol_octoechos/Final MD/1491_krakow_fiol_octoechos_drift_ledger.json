@@ -3,9 +3,9 @@
   "title": "1491 Krakow Octoechos of Schweipolt Fiol (Осмогласник / Октоїх Швайпольта Фіоля, Краків, 1491)",
   "publication_year": "1491",
   "total_physical_pages": 345,
-  "total_stitches": 256,
+  "total_stitches": 260,
   "seam_overlaps_deduplicated": 11,
-  "total_drift_records": 71,
+  "total_drift_records": 82,
   "events": [
     {
       "type": "PSALM_VERSE_NORMALIZED",
@@ -75,7 +75,7 @@
       "primitive_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "locus": "C04:p32",
       "tone": 1,
-      "slavonic_source": "прехвалнїи ц̃ї",
+      "slavonic_source": "Прехвалнїи м̃ц̃и",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
       "drift_similarity": 0.0,
@@ -83,7 +83,7 @@
         "similarity": 0.0,
         "tokens_only_in_a": [
           "прехвалнии",
-          "ци"
+          "мци"
         ],
         "tokens_only_in_b": [
           "прехвальнии",
@@ -192,7 +192,7 @@
         "t2": "красоте девства твоего",
         "details": "Ruthenian spelling / phonological reflex variance"
       },
-      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity\" (Красотѣ дѣвства твоего):* Undivided and consubstantial Trinity, have mercy on them that bow down before Thee and hymn Thee piously, and who cry unceasingly; graciously gather by Thy mercy into the church of Thy possession",
+      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity",
       "canonical_english": "Beholding the beauty of thy virginity",
       "is_ai_drift": true
     },
@@ -219,9 +219,26 @@
         "t2": "красоте девства твоего",
         "details": "Ruthenian spelling / phonological reflex variance"
       },
-      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity\" (Красотѣ дѣвства твоего):* Awed by the beauty of thy virginity and by thy most radiant purity, Gabriel marvelled and cried unto thee, O Birthgiver of God: \"What worthy praise can I offer unto thee? And what shall I call thee? I am in doubt and astonished! Therefore, as I was commanded, I cry unto thee: Rejoice, full of grace, the Lord is with thee!",
+      "raw_cohort_english": "Podoben: Awed by the beauty of thy virginity",
       "canonical_english": "Beholding the beauty of thy virginity",
       "is_ai_drift": true
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T3.VSYAKO_ESTESTVO",
+      "locus": "C08:p71",
+      "tone": 3,
+      "slavonic_source": "Всяко естество",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_1_TYPOGRAPHIC_TITLO",
+      "drift_similarity": 0.98,
+      "drift_info": {
+        "t1": "всяко естество",
+        "details": "Accents, titla, or contractions variance"
+      },
+      "raw_cohort_english": "Podoben: Every nature bends the knee",
+      "canonical_english": "Every nature bends the knee",
+      "is_ai_drift": false
     },
     {
       "type": "WEEKDAY_HEIRMOS_ALIGNED",
@@ -290,6 +307,23 @@
       "is_ai_drift": true
     },
     {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T4.UDIVISYA_IOSIF",
+      "locus": "C10:p96",
+      "tone": 4,
+      "slavonic_source": "Удивися Иосиф",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
+      "drift_info": {
+        "t2": "удивися иосиф",
+        "details": "Ruthenian spelling / phonological reflex variance"
+      },
+      "raw_cohort_english": "Podoben: Joseph marveled",
+      "canonical_english": "Joseph was amazed",
+      "is_ai_drift": true
+    },
+    {
       "type": "WEEKDAY_HEIRMOS_ALIGNED",
       "id": "HEIRMOS.T4.ODE4",
       "locus": "C10:p100",
@@ -323,6 +357,48 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T4.DAZHD_MI_SLEZNY",
+      "locus": "C12:p111",
+      "tone": 4,
+      "slavonic_source": "Даждь нам",
+      "scribal_omitted_label": false,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.9,
+      "drift_info": {
+        "t2_source": "дажд нам",
+        "t2_canonical": "дажд ми слезния тучи",
+        "details": "Scribal incipit truncation (2 vs 4 words)"
+      },
+      "raw_cohort_english": "Podoben: Give us",
+      "canonical_english": "Grant me clouds of tears",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T4.YAKO_DOBLYA",
+      "locus": "C12:p112",
+      "tone": 4,
+      "slavonic_source": "· ꙗ́ко доблꙗ въ мꙋченницѣхь :~",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
+      "drift_info": {
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "·",
+          "в",
+          "мученницех",
+          "~"
+        ],
+        "tokens_only_in_b": [],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+      },
+      "raw_cohort_english": "Podoben: As noble among the martyrs",
+      "canonical_english": "As one valiant among martyrs",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
       "primitive_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
       "locus": "C12:p118",
       "tone": 5,
@@ -335,7 +411,7 @@
         "t2_canonical": "собезначальное слово",
         "details": "Scribal incipit truncation (1 vs 2 words)"
       },
-      "raw_cohort_english": "Podoben: Co-unoriginate\" (Собезначальное):* Let us fall down in faith, crying from the heart: Have mercy on us, Thine unworthy servants, O most good Trinity: Father, Son, and Holy Spirit! Have compassion, O Merciful One, upon Thine own flock which Thou hast acquired, that it may unceasingly glorify Thy goodness!",
+      "raw_cohort_english": "Podoben: Co-unoriginate",
       "canonical_english": "The Word co-unoriginate",
       "is_ai_drift": false
     },
@@ -374,7 +450,7 @@
       "tone": 5,
       "ode": 9,
       "raw_incipit": "Rejoice, O Isaiah: a Virgin hath conceived in the womb... (Исаие, ликуй, Дѣва имѣ во утробѣ...)",
-      "canonical_english": "Rejoice, O Isaiah! For a Virgin has conceived",
+      "canonical_english": "Rejoice, O Isaiah! For a Virgin hath conceived",
       "is_ai_drift": true
     },
     {
@@ -411,7 +487,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T5.SAME",
+      "primitive_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
+      "resolved_via_backref": true,
       "locus": "C14:p137",
       "tone": 5,
       "slavonic_source": "то́йже",
@@ -450,7 +527,7 @@
         ],
         "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
-      "raw_cohort_english": "Podoben: The Angelic Hosts\" (Ангельскыя силы):* As God look down from heaven and behold our lowliness, as Thou art compassionate, and have mercy, O Lover of mankind, most good One, and as from rain grant us hope to receive forgiveness of our evil transgressions; therefore be Thou our Savior [and be with us], and none shall be against us!",
+      "raw_cohort_english": "Podoben: The Angelic Hosts",
       "canonical_english": "The Angelic Powers",
       "is_ai_drift": false
     },
@@ -474,7 +551,7 @@
         ],
         "details": "Lexical/syntactic variation (token similarity: 57.1%)"
       },
-      "raw_cohort_english": "Podoben: Having Fulfilled the Dispensation\" (Иже о нас съвръшив):* O Father, with the Son [and] with the Holy Spirit: look upon us who cry unto Thee with faith, glorifying Thy dominion, O greatly Merciful, with fiery tongues; knowing no other nature beside Thee, have mercy upon those who glorify Thee: if Thou art with us, none shall be against us!",
+      "raw_cohort_english": "Podoben: Having Fulfilled the Dispensation",
       "canonical_english": "Fulfilling the dispensation for our sake",
       "is_ai_drift": false
     },
@@ -502,32 +579,34 @@
     },
     {
       "type": "PODOBEN_NORMALIZED",
-      "primitive_id": "POD.T6.VSE_OTLOZHSHE",
+      "primitive_id": "POD.T6.UPOVANIE_MIRA",
       "locus": "C17:p162",
       "tone": 6,
-      "slavonic_source": "Всѐ упова́нїе",
+      "slavonic_source": "· вь се оупованіе : ~",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
-      "drift_similarity": 0.0,
+      "drift_similarity": 0.286,
       "drift_info": {
-        "similarity": 0.0,
+        "similarity": 0.286,
         "tokens_only_in_a": [
-          "всѐ",
-          "упование"
+          "·",
+          "в",
+          "се",
+          "~"
         ],
         "tokens_only_in_b": [
-          "все",
-          "отложше"
+          "мира"
         ],
-        "details": "Lexical/syntactic variation (token similarity: 0.0%)"
+        "details": "Lexical/syntactic variation (token similarity: 28.6%)"
       },
       "raw_cohort_english": "Podoben: Having laid aside all earthly hope",
-      "canonical_english": "Having laid aside all earthly hope",
+      "canonical_english": "The hope of the world",
       "is_ai_drift": false
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T6.SAME",
+      "primitive_id": "POD.T6.UPOVANIE_MIRA",
+      "resolved_via_backref": true,
       "locus": "C17:p162",
       "tone": 6,
       "slavonic_source": "то́йже",
@@ -558,8 +637,35 @@
       "is_ai_drift": true
     },
     {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+      "locus": "C19:p187",
+      "tone": 7,
+      "slavonic_source": "Оуже не възбранни",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.286,
+      "drift_info": {
+        "similarity": 0.286,
+        "tokens_only_in_a": [
+          "уже",
+          "възбранни"
+        ],
+        "tokens_only_in_b": [
+          "ктому",
+          "возбранени",
+          "есми"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 28.6%)"
+      },
+      "raw_cohort_english": "Podoben: No longer am I hindered",
+      "canonical_english": "No longer are we forbidden",
+      "is_ai_drift": false
+    },
+    {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T7.SAME",
+      "primitive_id": "POD.T7.NE_KTOMU_VOZBRANENI",
+      "resolved_via_backref": true,
       "locus": "C19:p187",
       "tone": 7,
       "slavonic_source": "то́йже",
@@ -580,8 +686,27 @@
       "is_ai_drift": true
     },
     {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI",
+      "locus": "C22:p213",
+      "tone": 8,
+      "slavonic_source": "Господи аще на судищи",
+      "scribal_omitted_label": false,
+      "drift_tier": "SCRIBAL_INCIPIT_TRUNCATION",
+      "drift_similarity": 0.9,
+      "drift_info": {
+        "t2_source": "господи аще на судищи",
+        "t2_canonical": "господи аще и на судищи",
+        "details": "Scribal incipit truncation (4 vs 5 words)"
+      },
+      "raw_cohort_english": "Podoben: Lord, even though at the judgment seat",
+      "canonical_english": "O Lord, though Thou didst stand before the tribunal",
+      "is_ai_drift": false
+    },
+    {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T8.SAME",
+      "primitive_id": "POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI",
+      "resolved_via_backref": true,
       "locus": "C22:p214",
       "tone": 8,
       "slavonic_source": "то́йже",
@@ -609,7 +734,8 @@
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T2.SAME",
+      "primitive_id": "POD.T2.EGDA_OT_DREVA",
+      "resolved_via_backref": true,
       "locus": "C23:p229",
       "tone": 2,
       "slavonic_source": "то́йже",
@@ -631,7 +757,7 @@
         "t1": "дѣва днесь",
         "details": "Accents, titla, or contractions variance"
       },
-      "raw_cohort_english": "Melodic Model: Today the Virgin\" (Дѣва днесь):* Today the barren woman gives birth to the Forerunner of Christ, and he is the fulfillment of all prophecy; for Whom",
+      "raw_cohort_english": "Melodic Model: Today the Virgin",
       "canonical_english": "Today the Virgin",
       "is_ai_drift": true
     },
@@ -639,7 +765,7 @@
       "type": "PODOBEN_NORMALIZED",
       "primitive_id": "POD.T2.ZHENY_USLYSHITE",
       "locus": "C24:p239",
-      "tone": 1,
+      "tone": 2,
       "slavonic_source": "Женъ оуслыши",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
@@ -656,7 +782,7 @@
         ],
         "details": "Lexical/syntactic variation (token similarity: 0.0%)"
       },
-      "raw_cohort_english": "Podoben: Hear, Ye Women\" (Женъ оуслыши):* O most glorious prophet and Forerunner of grace, who didst preach repentance of salvation unto all, and didst point out the Lamb Who takes away the transgressions of the world, O blessed one: pray Him now to have mercy upon the world!",
+      "raw_cohort_english": "Podoben: Hear, Ye Women",
       "canonical_english": "Give ear, ye women",
       "is_ai_drift": false
     },
@@ -676,6 +802,46 @@
       },
       "raw_cohort_english": "Podoben: Great Is the Power of Thy Cross",
       "canonical_english": "Great is the power of Thy Cross, O Lord",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T3.ORUZHIE_NEPOBEDIMOE",
+      "locus": "C26:p255",
+      "tone": 3,
+      "slavonic_source": "Оружіе непобѣдимое",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
+      "drift_info": {
+        "t2": "оружие непобедимое",
+        "details": "Ruthenian spelling / phonological reflex variance"
+      },
+      "raw_cohort_english": "Podoben: An Invincible Weapon",
+      "canonical_english": "An invincible weapon",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T3.PREDSTOYASHCHI_U_KRESTA",
+      "locus": "C26:p255",
+      "tone": 3,
+      "slavonic_source": "Предстоящи у креста",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.667,
+      "drift_info": {
+        "similarity": 0.667,
+        "tokens_only_in_a": [
+          "креста"
+        ],
+        "tokens_only_in_b": [
+          "крта"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 66.7%)"
+      },
+      "raw_cohort_english": "Podoben: Standing by the Cross",
+      "canonical_english": "Standing by the Cross",
       "is_ai_drift": false
     },
     {
@@ -710,6 +876,23 @@
       },
       "raw_cohort_english": "Podoben: Called from on High",
       "canonical_english": "Being called from on high",
+      "is_ai_drift": true
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T2.ZHENY_USLYSHITE",
+      "locus": "C27:p270",
+      "tone": 2,
+      "slavonic_source": "Жены услышите",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
+      "drift_info": {
+        "t2": "жени услишите",
+        "details": "Ruthenian spelling / phonological reflex variance"
+      },
+      "raw_cohort_english": "Podoben: Women, give ear",
+      "canonical_english": "Give ear, ye women",
       "is_ai_drift": true
     },
     {
@@ -754,13 +937,14 @@
         ],
         "details": "Lexical/syntactic variation (token similarity: 50.0%)"
       },
-      "raw_cohort_english": "Podoben: Having placed all their hope\" (Все упование):* Rejoice, O life-bearing Cross, invincible victory of piety, gate of Paradise, confirmation of the faithful, rampart of the Church,",
+      "raw_cohort_english": "Podoben: Having placed all their hope",
       "canonical_english": "Having laid aside all earthly hope",
       "is_ai_drift": false
     },
     {
       "type": "PODOBEN_SAME_NORMALIZED",
-      "primitive_id": "POD.T6.SAME",
+      "primitive_id": "POD.T6.VSE_OTLOZHSHE",
+      "resolved_via_backref": true,
       "locus": "C28:p274",
       "tone": 6,
       "slavonic_source": "то́йже",
@@ -783,7 +967,7 @@
         "t2_canonical": "вознесийся на крт волею",
         "details": "Scribal incipit truncation (3 vs 4 words)"
       },
-      "raw_cohort_english": "Podoben: Thou Who wast lifted up upon the Cross\" (Вознесыйся на Крестъ):* Thou Who wast lifted up upon the Cross of Thine own will, grant Thy compassions unto Thy new community that is named after Thee, O Christ God; make glad our faithful rulers by Thy power, granting them victories over their adversaries, having Thine alliance, a weapon of peace, an invincible trophy!",
+      "raw_cohort_english": "Podoben: Thou Who wast lifted up upon the Cross",
       "canonical_english": "Thou Who wast lifted up upon the Cross",
       "is_ai_drift": false
     },
@@ -791,7 +975,7 @@
       "type": "PODOBEN_NORMALIZED",
       "primitive_id": "POD.T2.ZHENY_USLYSHITE",
       "locus": "C29:p287",
-      "tone": 1,
+      "tone": 2,
       "slavonic_source": "Жены услышите",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
@@ -800,9 +984,9 @@
         "t2": "жени услишите",
         "details": "Ruthenian spelling / phonological reflex variance"
       },
-      "raw_cohort_english": "Podoben: Give ear, ye women\" (Жены услышите):* Rejoice, O most holy Cross, unconquerable wall of the world, refuge of the afflicted, and guardian of sacred men, defense of soldiers, conquering barbarians, crown of the Apostles, and salvation of the faithful!",
+      "raw_cohort_english": "Podoben: Give ear, ye women",
       "canonical_english": "Give ear, ye women",
-      "is_ai_drift": true
+      "is_ai_drift": false
     },
     {
       "type": "PODOBEN_NORMALIZED",
@@ -850,8 +1034,25 @@
         ],
         "details": "Lexical/syntactic variation (token similarity: 33.3%)"
       },
-      "raw_cohort_english": "Podoben: O most marvelous wonder\" (О преславное чудо):* Shining with spiritual rays, ye choirs, proclaim the noetic Sun rising from the overshadowed mountain, from the all-pure Virgin; and now receiving the fulfillment thereof with joy, through your all-pure prayers beseech Him to deliver all from condemnation and cruel torment on the fearful Day, by your supplications!",
+      "raw_cohort_english": "Podoben: O most marvelous wonder",
       "canonical_english": "O most marvelous wonder",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T2.KIIMI_POKHVALNYMI",
+      "locus": "C29:p289",
+      "tone": 2,
+      "slavonic_source": "Кыими похвальными вѣнцы",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",
+      "drift_similarity": 0.92,
+      "drift_info": {
+        "t2": "киими похвальними венци",
+        "details": "Ruthenian spelling / phonological reflex variance"
+      },
+      "raw_cohort_english": "Podoben: With what crowns of praise",
+      "canonical_english": "With what crowns of praise",
       "is_ai_drift": false
     },
     {
@@ -875,15 +1076,38 @@
         ],
         "details": "Lexical/syntactic variation (token similarity: 0.0%)"
       },
-      "raw_cohort_english": "Podoben: Martyrs of the Lord\" (Мученицы Господни):* Martyrs of the Lord, every place ye sanctify",
+      "raw_cohort_english": "Podoben: Martyrs of the Lord",
       "canonical_english": "Martyrs of the Lord",
+      "is_ai_drift": false
+    },
+    {
+      "type": "PODOBEN_NORMALIZED",
+      "primitive_id": "POD.T8.POVELENNOE_TAINSTVENNO",
+      "locus": "C30:p293",
+      "tone": 8,
+      "slavonic_source": "Повеленное тайно",
+      "scribal_omitted_label": false,
+      "drift_tier": "TIER_3_LEXICAL_RECENSIONAL",
+      "drift_similarity": 0.5,
+      "drift_info": {
+        "similarity": 0.5,
+        "tokens_only_in_a": [
+          "тайно"
+        ],
+        "tokens_only_in_b": [
+          "таинственно"
+        ],
+        "details": "Lexical/syntactic variation (token similarity: 50.0%)"
+      },
+      "raw_cohort_english": "Podoben: Having secretly received the command",
+      "canonical_english": "That which was commanded mystically",
       "is_ai_drift": false
     },
     {
       "type": "PODOBEN_NORMALIZED",
       "primitive_id": "POD.T2.ZHENY_USLYSHITE",
       "locus": "C31:p301",
-      "tone": 1,
+      "tone": 2,
       "slavonic_source": "Жены услышите",
       "scribal_omitted_label": false,
       "drift_tier": "TIER_2_ORTHOGRAPHIC_PHONOLOGICAL",

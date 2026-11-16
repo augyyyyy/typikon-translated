@@ -287,3 +287,75 @@ def test_accented_slavonic_podoben_and_same_model_clause_do_not_mint_ext_ben() -
     assert mid_same == "POD.T1.SAME"
 
 
+def test_primitives_review_digest_zero_pod_same_and_cross_tone_backref() -> None:
+    """Verifies Father Paul primitives digests emit 0 POD.SAME.TOIZHE/.SAME/.EXT_/POD.EXAP. and preserve inline stanzas."""
+    from pathlib import Path
+    from scripts.hymnographic_gold_normalizer import (
+        HymnographicNormalizer,
+        generate_father_paul_digest,
+        load_monument_metadata,
+    )
+
+    norm = HymnographicNormalizer()
+
+    # 1. Inline hymn prose following ':*' containing 'Rejoice' must neither be deleted nor hijacked by POD.T7.RADUISYA
+    inline_line = (
+        '*Tone 8, Podoben: "Having secretly received the command" (Повеленное тайно):* '
+        "Having received the secret command into his mind, I cry unto thee: Rejoice, unwedded Bride!"
+    )
+    norm_inline, ev_inline = norm.normalize_podoben_line(inline_line, [], current_tone=8, c_idx=30, leaf_num=293)
+    assert ev_inline is not None
+    assert ev_inline["primitive_id"] == "POD.T8.POVELENNOE_TAINSTVENNO"
+    assert "Rejoice, unwedded Bride!" in norm_inline
+
+    # 2. Cross-tone borrowed model under governing Tone 8 updates Tone 8 stateful antecedent for subsequent 'the same'
+    _, ev_borrowed = norm.normalize_podoben_line(
+        '*Tone 8, Podoben: "When from the Tree" (Егда ѿ древа):*',
+        ["Егда ѿ древа"],
+        current_tone=8,
+        c_idx=16,
+        leaf_num=157,
+    )
+    assert ev_borrowed is not None
+    assert ev_borrowed["primitive_id"] == "POD.T2.EGDA_OT_DREVA"
+
+    _, ev_same_after_borrowed = norm.normalize_podoben_line(
+        "*Other Stichera, Tone and Podoben the same:*",
+        [],
+        current_tone=8,
+        c_idx=16,
+        leaf_num=157,
+    )
+    assert ev_same_after_borrowed is not None
+    assert ev_same_after_borrowed["primitive_id"] == "POD.T2.EGDA_OT_DREVA"
+    assert ev_same_after_borrowed["resolved_via_backref"] is True
+
+    # 3. Synthetic digest generation emits 0 POD.SAME.TOIZHE and folds back-refs into canonical POD.T<1..8>.* row
+    digest_md = generate_father_paul_digest(
+        monument_id="1630_lviv_octoechos",
+        mon_meta=load_monument_metadata("1630_lviv_octoechos"),
+        normalizer=norm,
+        events=[ev_borrowed, ev_same_after_borrowed],
+        corpus_items=[],
+        stitched_cohorts=['*Podoben: "When from the Tree" (Егда ѿ древа):*\n*Podoben: "The same Tone and Podoben" (Гла́съ и҆ подо́бенъ то́йже):*'],
+    )
+    assert "POD.SAME" not in digest_md
+    assert ".SAME" not in digest_md
+    assert ".EXT_" not in digest_md
+    assert "POD.EXAP." not in digest_md
+    assert "`POD.T2.EGDA_OT_DREVA`" in digest_md
+    assert "(2x)" in digest_md
+
+    # 4. Live companion _primitives_review.md files across all Octoechoi contain 0 non-canonical pseudo-IDs
+    project_root = Path(__file__).resolve().parent.parent
+    review_files = sorted((project_root / "Liturgical Monuments").rglob("*_primitives_review.md"))
+    assert len(review_files) >= 6
+    for rf in review_files:
+        txt = rf.read_text(encoding="utf-8")
+        assert "POD.SAME" not in txt, f"Stale POD.SAME in {rf.name}"
+        assert ".SAME" not in txt, f"Stale .SAME in {rf.name}"
+        assert ".EXT_" not in txt, f"Stale .EXT_ in {rf.name}"
+        assert "POD.EXAP." not in txt, f"Stale POD.EXAP. in {rf.name}"
+
+
+
