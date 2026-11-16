@@ -10,6 +10,9 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-04T00:19:00.409189+00:00"
   },
   "corpus_schema": "4.0.0",
@@ -25611,8 +25614,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
-        "podoben_label_raw": "Rejoice, O container of ascetics",
-        "podoben_slavonic_incipit": "Ра́дꙋйсѧ по́стникѡвъ"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 5,
       "cohort": 6,
@@ -25627,8 +25630,8 @@
       "hymn_type": "THEOTOKION",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
-      "podoben_id": "POD.T5.RADUISYA_POSTNIKOV",
-      "podoben_slavonic_witness": "Ра́дꙋйсѧ по́стникѡвъ",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": "GLORY_BOTH_NOW",

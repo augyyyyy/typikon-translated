@@ -254,3 +254,39 @@ def test_discover_cohort_transcript_skips_adversarial_review_envelopes(tmp_path:
     (rev_log_dir / "transcript.jsonl").write_text(json.dumps(reviewer_step0) + "\n", encoding="utf-8")
     assert discover_cohort_subagent_transcript("1899_dolnytsky_typikon", 15, brain_dir=brain_root) is None
 
+
+def test_discover_cohort_transcript_prefers_transcript_full_when_step0_truncated(tmp_path: Path) -> None:
+    """Verifies SGC-08a middle-truncated transcript.jsonl prompts still resolve via transcript_full.jsonl."""
+    brain_root = tmp_path / "brain"
+    log_dir = brain_root / "worker-truncated-001" / ".system_generated" / "logs"
+    log_dir.mkdir(parents=True)
+
+    full_step0 = {
+        "step_index": 0,
+        "source": "SYSTEM",
+        "type": "USER_INPUT",
+        "created_at": "2026-11-15T12:00:00Z",
+        "content": (
+            "You are ephemeral_translator.\n"
+            + ("MANDATORY HOUSE-STYLE PREAMBLE RULE LINE.\n" * 160)
+            + "Execute Work_Orders/cohort_01_work_order.md for 1895_dmitrievsky_vol1 "
+            + "(Draft/1895_dmitrievsky_vol1_cohort1_raw_draft.md).\n"
+            + ("CLOSING CHECKLIST LINE.\n" * 40)
+        ),
+    }
+    compact_step0 = {
+        "step_index": 0,
+        "source": "SYSTEM",
+        "type": "USER_INPUT",
+        "created_at": "2026-11-15T12:00:00Z",
+        "truncated_fields": ["content"],
+        "content": "You are ephemeral_translator.\n<truncated 6200 bytes>\nCLOSING CHECKLIST LINE.\n",
+    }
+    (log_dir / "transcript.jsonl").write_text(json.dumps(compact_step0) + "\n", encoding="utf-8")
+    (log_dir / "transcript_full.jsonl").write_text(json.dumps(full_step0) + "\n", encoding="utf-8")
+
+    found = discover_cohort_subagent_transcript("1895_dmitrievsky_vol1", 1, brain_dir=brain_root)
+    assert found is not None
+    assert found.name == "transcript_full.jsonl"
+
+

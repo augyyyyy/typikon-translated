@@ -11,10 +11,13 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-04T00:18:45.436568+00:00"
   },
   "corpus_schema": "4.0.0",
-  "generated_at": "2026-11-15T22:47:33.859864+00:00",
+  "generated_at": "2026-11-16T00:20:17.860766+00:00",
   "source_provenance": {
     "workspace_dir": "Liturgical Monuments/Monument 22.06 - 1761 Pochayiv Menaion February",
     "total_physical_pages": 279,
@@ -3916,7 +3919,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "Beholding the beauty of thy virginity",
-        "podoben_slavonic_incipit": "*Красотѣ̀ дѣ́вства*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -3930,7 +3933,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T3.KRASOTE_DEVSTVA",
-        "podoben_slavonic_witness": "*Красотѣ̀ дѣ́вства*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -4228,7 +4231,7 @@
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
         "podoben_label_raw": "The pastoral pipes",
-        "podoben_slavonic_incipit": "*Свирѣ́лей па́стырскихъ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -4242,7 +4245,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T8.SVIRELEI_PASTYRSKIKH",
-        "podoben_slavonic_witness": "*Свирѣ́лей па́стырскихъ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": "GLORY_BOTH_NOW",
@@ -7339,7 +7342,7 @@
         "canon_number": null,
         "local_slot_suffix": "_kontakion",
         "podoben_label_raw": "As first-fruits of nature",
-        "podoben_slavonic_incipit": "*Ꙗ҆́кѡ нача́тки*"
+        "podoben_slavonic_incipit": "Ꙗ҆́кѡ нача́тки: Трⷪ́ическою тве́рдостїю, * многобо́жїе"
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -7353,7 +7356,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T8.YAKO_NACHATKI_ESTESTVA",
-        "podoben_slavonic_witness": "*Ꙗ҆́кѡ нача́тки*",
+        "podoben_slavonic_witness": "Ꙗ҆́кѡ нача́тки: Трⷪ́ическою тве́рдостїю, * многобо́жїе",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -7540,7 +7543,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "Speedily anticipate",
-        "podoben_slavonic_incipit": "*Ско́рѡ предварѝ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -7554,7 +7557,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T4.SKORO_PREDVARI",
-        "podoben_slavonic_witness": "*Ско́рѡ предварѝ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -7748,7 +7751,7 @@
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
         "podoben_label_raw": "When the stone had been sealed",
-        "podoben_slavonic_incipit": "*Ка́мени запеча́танꙋ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -7762,7 +7765,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T1.KAMENI_ZAPECHATLENU",
-        "podoben_slavonic_witness": "*Ка́мени запеча́танꙋ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": "GLORY_BOTH_NOW",
@@ -14918,7 +14921,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "In spirit in the sanctuary",
-        "podoben_slavonic_incipit": "*Дх҃омъ во ст҃и́лище*"
+        "podoben_slavonic_incipit": "Дх҃омъ во ст҃и́лище: Пи́щи наслажда́ѧсѧ пресла́вныѧ"
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -14932,7 +14935,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.DUKHOM_VO_SVYATILISHCHI",
-        "podoben_slavonic_witness": "*Дх҃омъ во ст҃и́лище*",
+        "podoben_slavonic_witness": "Дх҃омъ во ст҃и́лище: Пи́щи наслажда́ѧсѧ пресла́вныѧ",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -15329,7 +15332,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "O House of Ephratha",
-        "podoben_slavonic_incipit": "*До́ме є҆ѵфра́ѳовъ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -15343,7 +15346,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.DOM_EVFRATOV",
-        "podoben_slavonic_witness": "*До́ме є҆ѵфра́ѳовъ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -21800,7 +21803,7 @@
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
         "podoben_label_raw": "Of the heavenly hosts",
-        "podoben_slavonic_incipit": "*Нб҃ныхъ чинѡ́въ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -21814,7 +21817,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T1.NEBESNYKH_CHINOV",
-        "podoben_slavonic_witness": "*Нб҃ныхъ чинѡ́въ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": "HEIRMOS.T1.ODE3",
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -22421,7 +22424,7 @@
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
         "podoben_label_raw": "O House of Ephratha",
-        "podoben_slavonic_incipit": "*До́ме є҆ѵфра́ѳовъ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -22435,7 +22438,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.DOM_EVFRATOV",
-        "podoben_slavonic_witness": "*До́ме є҆ѵфра́ѳовъ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": "HEIRMOS.T2.ODE3",
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -22922,7 +22925,7 @@
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
         "podoben_label_raw": "O House of Ephratha",
-        "podoben_slavonic_incipit": "*До́ме є҆ѵфра́ѳовъ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -22936,7 +22939,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.DOM_EVFRATOV",
-        "podoben_slavonic_witness": "*До́ме є҆ѵфра́ѳовъ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": "HEIRMOS.T2.ODE3",
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -23129,7 +23132,7 @@
         "canon_number": 1,
         "local_slot_suffix": "_c1_4",
         "podoben_label_raw": "O House of Ephratha",
-        "podoben_slavonic_incipit": "*До́ме є҆ѵфра́ѳовъ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -23143,7 +23146,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.DOM_EVFRATOV",
-        "podoben_slavonic_witness": "*До́ме є҆ѵфра́ѳовъ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": "HEIRMOS.T2.ODE3",
         "preceding_stichos": "Verse: A light to lighten the Gentiles, and the glory of Thy people Israel.*[^49]",
         "doxology_tag": null,
@@ -29816,7 +29819,7 @@
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
         "podoben_label_raw": "The angelic choir",
-        "podoben_slavonic_incipit": "*Ли́къ а҆́гглскїй*"
+        "podoben_slavonic_incipit": "Ли́къ а҆́гглскїй: Сы́й со ѻ҆ц҃е́мъ на"
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -29830,7 +29833,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T1.LIK_ANGELSKII",
-        "podoben_slavonic_witness": "*Ли́къ а҆́гглскїй*",
+        "podoben_slavonic_witness": "Ли́къ а҆́гглскїй: Сы́й со ѻ҆ц҃е́мъ на",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": "GLORY_BOTH_NOW",
@@ -30123,7 +30126,7 @@
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
         "podoben_label_raw": "Joseph marveled",
-        "podoben_slavonic_incipit": "*Оу҆диви́сѧ і҆ѡ́сифъ*"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -30137,7 +30140,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T4.UDIVISYA_IOSIF",
-        "podoben_slavonic_witness": "*Оу҆диви́сѧ і҆ѡ́сифъ*",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": "GLORY_BOTH_NOW",
@@ -32082,7 +32085,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "Joseph marveled",
-        "podoben_slavonic_incipit": "*Оу҆диви́сѧ і҆ѡ́сифъ*"
+        "podoben_slavonic_incipit": "Оу҆диви́сѧ і҆ѡ́сифъ: На горѣ̀ сїна́йстѣй дре́вле"
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -32096,7 +32099,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T4.UDIVISYA_IOSIF",
-        "podoben_slavonic_witness": "*Оу҆диви́сѧ і҆ѡ́сифъ*",
+        "podoben_slavonic_witness": "Оу҆диви́сѧ і҆ѡ́сифъ: На горѣ̀ сїна́йстѣй дре́вле",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -37804,7 +37807,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "Thou hast given a sign",
-        "podoben_slavonic_incipit": "*Да́лъ є҆сѝ зна́менїе*"
+        "podoben_slavonic_incipit": "Да́лъ є҆сѝ зна́менїе"
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -37818,7 +37821,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T4.DALS_ESI_ZNAMENIE",
-        "podoben_slavonic_witness": "*Да́лъ є҆сѝ зна́менїе*",
+        "podoben_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -171760,8 +171763,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
-        "podoben_label_raw": "As one valiant among martyrs",
-        "podoben_slavonic_incipit": "*Tone 4, Podoben: \"As one valiant among martyrs\" (Ꙗ҆́кѡ до́блѧ"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -171774,8 +171777,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T4.YAKO_DOBLYA",
-        "podoben_slavonic_witness": "*Tone 4, Podoben: \"As one valiant among martyrs\" (Ꙗ҆́кѡ до́блѧ",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -171864,8 +171867,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
-        "podoben_label_raw": "As one valiant among martyrs",
-        "podoben_slavonic_incipit": "*Tone 4, Podoben: \"As one valiant among martyrs\" (Ꙗ҆́кѡ до́блѧ"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -171878,8 +171881,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T4.YAKO_DOBLYA",
-        "podoben_slavonic_witness": "*Tone 4, Podoben: \"As one valiant among martyrs\" (Ꙗ҆́кѡ до́блѧ",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -171970,8 +171973,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
-        "podoben_label_raw": "As one valiant among martyrs",
-        "podoben_slavonic_incipit": "*Tone 4, Podoben: \"As one valiant among martyrs\" (Ꙗ҆́кѡ до́блѧ"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -171984,8 +171987,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T4.YAKO_DOBLYA",
-        "podoben_slavonic_witness": "*Tone 4, Podoben: \"As one valiant among martyrs\" (Ꙗ҆́кѡ до́блѧ",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,

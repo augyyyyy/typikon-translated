@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-15T23:05:14.538044+00:00",
+  "generated_at": "2026-11-16T00:20:44.172102+00:00",
   "corpus_schema": "4.0.0",
   "canonical_recension_witness_id": "kyivan_ruthenian_critical",
   "canonical_recension_title": "Kyivan-Galician Ruthenian Critical Recension",
@@ -20,8 +20,8 @@
     "PROPER_HYMN": 80590,
     "SACERDOTAL_PRAYER": 803,
     "LITANY_OR_DIALOGUE": 3932,
-    "FIXED_ORDINARY_OR_LECTION": 17850,
-    "RUBRIC_OR_STATUTE": 79912
+    "FIXED_ORDINARY_OR_LECTION": 17839,
+    "RUBRIC_OR_STATUTE": 79923
   },
   "global_counts_by_target_shard": {
     "01_ordinarium_primitives.json": 102497,
@@ -284,9 +284,9 @@
       "PROPER_HYMN": 5021,
       "SACERDOTAL_PRAYER": 0,
       "LITANY_OR_DIALOGUE": 0,
-      "FIXED_ORDINARY_OR_LECTION": 227,
-      "RUBRIC_OR_STATUTE": 3778,
-      "euchological_units_count": 227,
+      "FIXED_ORDINARY_OR_LECTION": 223,
+      "RUBRIC_OR_STATUTE": 3782,
+      "euchological_units_count": 223,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1630_lviv_octoechos.ready.json",
       "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Final MD/1630_lviv_octoechos_atomic_corpus.json",
       "propers_corpus_path": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Final MD/1630_lviv_octoechos_propers_corpus.json"
@@ -307,9 +307,9 @@
       "PROPER_HYMN": 2059,
       "SACERDOTAL_PRAYER": 0,
       "LITANY_OR_DIALOGUE": 0,
-      "FIXED_ORDINARY_OR_LECTION": 180,
-      "RUBRIC_OR_STATUTE": 569,
-      "euchological_units_count": 180,
+      "FIXED_ORDINARY_OR_LECTION": 179,
+      "RUBRIC_OR_STATUTE": 570,
+      "euchological_units_count": 179,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1629_kyiv_octoechos.ready.json",
       "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 8 - 1629 Kyiv Octoechos/Final MD/1629_kyiv_octoechos_atomic_corpus.json",
       "propers_corpus_path": "Translation/Liturgical Monuments/Monument 8 - 1629 Kyiv Octoechos/Final MD/1629_kyiv_octoechos_propers_corpus.json"
@@ -353,9 +353,9 @@
       "PROPER_HYMN": 4087,
       "SACERDOTAL_PRAYER": 0,
       "LITANY_OR_DIALOGUE": 137,
-      "FIXED_ORDINARY_OR_LECTION": 1328,
-      "RUBRIC_OR_STATUTE": 3288,
-      "euchological_units_count": 1465,
+      "FIXED_ORDINARY_OR_LECTION": 1322,
+      "RUBRIC_OR_STATUTE": 3294,
+      "euchological_units_count": 1459,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1906_lviv_triodion_lenten.ready.json",
       "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 11 - 1906 Lviv Lenten Triodion/Final MD/1906_lviv_triodion_lenten_atomic_corpus.json",
       "propers_corpus_path": "Translation/Liturgical Monuments/Monument 11 - 1906 Lviv Lenten Triodion/Final MD/1906_lviv_triodion_lenten_propers_corpus.json"

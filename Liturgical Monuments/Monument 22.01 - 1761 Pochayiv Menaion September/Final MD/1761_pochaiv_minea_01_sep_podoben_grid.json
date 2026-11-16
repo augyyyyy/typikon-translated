@@ -227,13 +227,15 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 4,
+        "total_invocations": 6,
         "first_locus": "p33 (p33)",
         "attested_loci": [
           "p33 (p33)",
           "p70 (p70)",
           "p210 (p210)",
-          "p314 (p314)"
+          "p306 (p306)",
+          "p314 (p314)",
+          "p341 (p341)"
         ]
       },
       {
@@ -612,12 +614,10 @@
         "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
         "tone": 8,
         "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 3,
+        "total_invocations": 1,
         "first_locus": "p249 (p249)",
         "attested_loci": [
-          "p249 (p249)",
-          "p306 (p306)",
-          "p341 (p341)"
+          "p249 (p249)"
         ]
       },
       {
@@ -3563,7 +3563,7 @@
     },
     {
       "index": 205,
-      "tone": 8,
+      "tone": 1,
       "locus": "p306",
       "leaf": "p306",
       "office": "MONTH OF SEPTEMBER",
@@ -3571,8 +3571,8 @@
       "verbatim_1630_slavonic": "Всехва́льніи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льніи мꙋ́ченицы",
       "normalized_rubric": "*Both now... Theotokion, or Stavrotheotokion. Podoben: \"O all-lauded martyrs\" (Всехва́льніи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "A sword has pierced my heart, * O Son,\" the..."
     },
     {
@@ -3955,7 +3955,7 @@
     },
     {
       "index": 233,
-      "tone": 8,
+      "tone": 1,
       "locus": "p341",
       "leaf": "p341",
       "office": "The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions",
@@ -3963,8 +3963,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*At the Aposticha, Stichera of the Venerable One, Tone 4, Podoben: \"O all-lauded martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "O most praised Chariton, thou didst offer up Thy life..."
     },
     {

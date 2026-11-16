@@ -19,7 +19,7 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 13 | `p16 (p16)` | p16 (p16), p22 (p22), p26 (p26), p55 (p55), p61 (p61) (+8 more) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 6 | `p13 (p13)` | p13 (p13), p22 (p22), p58 (p58), p124 (p124), p130 (p130) (+1 more) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 5 | `p45 (p45)` | p45 (p45), p50 (p50), p71 (p71), p89 (p89), p111 (p111) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 6 | `p45 (p45)` | p45 (p45), p50 (p50), p71 (p71), p89 (p89), p100 (p100) (+1 more) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 3 | `p32 (p32)` | p32 (p32), f. 30v (p45), p72 (p72) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 8 | `p11 (p11)` | p11 (p11), p13 (p13), p40 (p40), p87 (p87), p105 (p105) (+3 more) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 3 | `p31 (p31)` | p31 (p31), p81 (p81), p99 (p99) |
@@ -45,11 +45,11 @@
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 2 | `p5 (p5)` | p5 (p5), p123 (p123) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 10 | `p7 (p7)` | p7 (p7), p33 (p33), p46 (p46), f. 1v (p51), p84 (p84) (+4 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 7 | `p21 (p21)` | p21 (p21), p66 (p66), p83 (p83), p106 (p106), p122 (p122) (+2 more) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 2 | `p100 (p100)` | p100 (p100), p148 (p148) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 2 | `p103 (p103)` | p103 (p103), p132 (p132) |
 | Tone 8 | `POD.T8.VOZLEG_NA_PERSI` | **Leaning upon the breast** | 1 | `p14 (p14)` | p14 (p14) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 1 | `p23 (p23)` | p23 (p23) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 1 | `p32 (p32)` | p32 (p32) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p148 (p148)` | p148 (p148) |
 
 ---
 
@@ -135,7 +135,7 @@
 | 76 | `p99` (p99) | T2 | MONTH OF JULY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "Gloriously hast thou departed from earthly unto heavenly mansions, O..." |
 | 77 | `p99` (p99) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Зва́нный свы́ше* | **Being called from on high** | "When divine desire came upon thee, O venerable one, then..." |
 | 78 | `p99` (p99) | T5 | MONTH OF JULY — *Hymnographic Propers* | *Прпб́не ѻ́ч҃е* | **O venerable father** | "O venerable Father Anthony, having illuminated thy mind by the..." |
-| 79 | `p100` (p100) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "Thou didst follow the footsteps of great Anthony, O venerable..." |
+| 79 | `p100` (p100) | T1 | MONTH OF JULY — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "Thou didst follow the footsteps of great Anthony, O venerable..." |
 | 80 | `p101` (p101) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Thy most radiant and light-bearing feast, O God-wise Anthony, hath..." |
 | 81 | `p101` (p101) | T4 | MONTH OF JULY — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "Thou wast a converser and fellow-minister with the fathers of..." |
 | 82 | `p101` (p101) | T8 | MONTH OF JULY — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Thou didst enter into the underground caves, O venerable one,..." |

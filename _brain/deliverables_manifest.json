@@ -1,21 +1,21 @@
 {
   "schema_version": "4.2.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-11-15T23:05:14.538044+00:00",
+  "generated_at_utc": "2026-11-16T00:22:58.311051+00:00",
   "total_deliverables_indexed": 6,
   "deliverables": [
     {
       "deliverable_id": "CODEX_REGISTRY",
       "path": "Liturgical Monuments/codex_registry.json",
       "description": "Master 132-Monument Historical Liturgical Translation Registry (40 Sealed DR1 Monuments + #41 Phase-0 Vaulted)",
-      "sha256": "61a2904da9ff756e0056a7001f83a2dcf708b1ffacf8e6b38252cc36b4e4d430",
+      "sha256": "ebf193191763628cc6e7d2cefa664595779e86b6536fdf41baefcd61e12f7fe1",
       "size_bytes": 325091
     },
     {
       "deliverable_id": "ATOMIC_CORPUS_LEDGER",
       "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.md",
       "description": "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger (40 Monuments, 183,087 Units, 0 EXT_*/SAME Orphans)",
-      "sha256": "f858fdac06b29c5d885a634ac92c408bddb25ccc09d77f3d7b6808826a0f6fc3",
+      "sha256": "a15182bde08cac6d244945dd912e5c824e1031bf1975bacaa934d889f99541dd",
       "size_bytes": 5512
     },
     {
@@ -28,9 +28,9 @@
     {
       "deliverable_id": "LITURGICAL_PRIMITIVES_REGISTRY",
       "path": "data/liturgical_primitives_registry.json",
-      "description": "Canonical POD.T1..8.* Diachronic Primitives Registry v2.2.0 (153 100% Attested Podoben Models, 64 Sunday Heirmoi, 14 Stichoi)",
-      "sha256": "ea759f0ec4e8e22d8833988ca6fd0f15f96057b7fa5c5adb7289c836019c5f1c",
-      "size_bytes": 401837
+      "description": "Canonical POD.T1..8.* Diachronic Primitives Registry v2.2.0 (155 100% Attested Podoben Models, 64 Sunday Heirmoi, 14 Stichoi)",
+      "sha256": "b764c10f6da4af1b6dbda0d570fa3590a2527827679e8ad583685391a9126408",
+      "size_bytes": 404247
     },
     {
       "deliverable_id": "EPOCH_PIN",

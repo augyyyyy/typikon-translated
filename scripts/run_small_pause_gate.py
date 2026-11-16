@@ -50,6 +50,7 @@ from concurrency_lock import atomic_write_json, atomic_append_jsonl
 from orchestrator_state import (
     resolve_monument_id,
     resolve_monument_type,
+    resolve_monument_model_epoch,
     load_monument_scaffold,
     load_state,
 )
@@ -627,6 +628,7 @@ def run_gate(
         "monument_type": monument_type,
         "cohort": cohort_num,
         "target_file": str(target_text.name),
+        "google_model_epoch": resolve_monument_model_epoch(monument_id, ws, mon_info),
         "overall_status": "PENDING",
         "cohort_telemetry": cohort_telemetry,
         "gates": {}

@@ -4,7 +4,7 @@
   "summary": {
     "monument_id": "1761_pochaiv_minea_07_mar",
     "total_podoben_invocations": 110,
-    "distinct_model_families": 33,
+    "distinct_model_families": 32,
     "tones_represented": [
       1,
       2,
@@ -80,13 +80,16 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 1,
+        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "tone": 1,
+        "prescribed_model": "O all-lauded martyrs",
+        "total_invocations": 4,
         "first_locus": "p13 (p13)",
         "attested_loci": [
-          "p13 (p13)"
+          "p13 (p13)",
+          "p40 (p40)",
+          "p101 (p101)",
+          "p102 (p102)"
         ]
       },
       {
@@ -209,18 +212,6 @@
         "first_locus": "p38 (p38)",
         "attested_loci": [
           "p38 (p38)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 1,
-        "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 3,
-        "first_locus": "p40 (p40)",
-        "attested_loci": [
-          "p40 (p40)",
-          "p101 (p101)",
-          "p102 (p102)"
         ]
       },
       {
@@ -476,7 +467,7 @@
     },
     {
       "index": 5,
-      "tone": 8,
+      "tone": 1,
       "locus": "p13",
       "leaf": "p13",
       "office": "MONTH OF MARCH",
@@ -484,8 +475,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мч҃ницы",
       "verbatim_slavonic_witness": "Всехва́льнїи мч҃ницы",
       "normalized_rubric": "*Tone 4, Podoben: \"O All-Praised Martyrs\" (Всехва́льнїи мч҃ницы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Appearing as three in number, O martyrs, ye contended against..."
     },
     {

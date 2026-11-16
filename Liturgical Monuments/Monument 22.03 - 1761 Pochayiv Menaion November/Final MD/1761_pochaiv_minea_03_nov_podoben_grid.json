@@ -183,14 +183,11 @@
         "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
         "tone": 8,
         "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 6,
+        "total_invocations": 2,
         "first_locus": "f. 8r (p17)",
         "attested_loci": [
           "f. 8r (p17)",
-          "f. 26r (p53)",
-          "f. 60v (p122)",
-          "p309 (p309)",
-          "p310 (p310)"
+          "f. 60v (p122)"
         ]
       },
       {
@@ -373,6 +370,23 @@
         ]
       },
       {
+        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "tone": 1,
+        "prescribed_model": "O all-lauded martyrs",
+        "total_invocations": 9,
+        "first_locus": "f. 26r (p53)",
+        "attested_loci": [
+          "f. 26r (p53)",
+          "f. 34v (p70)",
+          "f. 50v (p102)",
+          "p193 (p193)",
+          "p309 (p309)",
+          "p310 (p310)",
+          "p320 (p320)",
+          "p321 (p321)"
+        ]
+      },
+      {
         "model_id": "POD.T5.RADUISYA_POSTNIKOV",
         "tone": 5,
         "prescribed_model": "Rejoice, O container of ascetics",
@@ -460,20 +474,6 @@
           "f. 59r (p119)",
           "f. 64v (p130)",
           "p165 (p165)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 1,
-        "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 5,
-        "first_locus": "f. 34v (p70)",
-        "attested_loci": [
-          "f. 34v (p70)",
-          "f. 50v (p102)",
-          "p193 (p193)",
-          "p320 (p320)",
-          "p321 (p321)"
         ]
       },
       {
@@ -1261,7 +1261,7 @@
     },
     {
       "index": 43,
-      "tone": 8,
+      "tone": 1,
       "locus": "f. 26r",
       "leaf": "p53",
       "office": "MONTH OF NOVEMBER",
@@ -1269,8 +1269,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*Both now, Theotokion, or Stavrotheotokion, Podoben: \"O all-praised martyrs\" (Всехва́льнїи мꙋ́ченицы):*[^243]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Beholding Thy unjust slaughter, O Christ, the Virgin wept and..."
     },
     {
@@ -4107,7 +4107,7 @@
     },
     {
       "index": 246,
-      "tone": 8,
+      "tone": 1,
       "locus": "p309",
       "leaf": "p309",
       "office": "MONTH OF NOVEMBER",
@@ -4115,13 +4115,13 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*At \"Lord, I have cried\", Stichera of the Octoechos, or of the Theotokos; then of the Saint, Tone 4, Podoben: \"All-praised martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "All-blessed Alypius, from thy youth thou didst dedicate thy life..."
     },
     {
       "index": 247,
-      "tone": 8,
+      "tone": 1,
       "locus": "p309",
       "leaf": "p309",
       "office": "MONTH OF NOVEMBER",
@@ -4129,14 +4129,14 @@
       "verbatim_1630_slavonic": "Подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Подо́бенъ то́йже",
       "normalized_rubric": "*Glory, both now, Theotokion, Podoben: The same (Подо́бенъ то́йже):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Rejoice, bush unconsumed,[^1086] who truly didst bear the Angel of...",
       "resolved_via_backref": true
     },
     {
       "index": 248,
-      "tone": 8,
+      "tone": 1,
       "locus": "p310",
       "leaf": "p310",
       "office": "MONTH OF NOVEMBER",
@@ -4144,8 +4144,8 @@
       "verbatim_1630_slavonic": "Подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Подо́бенъ то́йже",
       "normalized_rubric": "*Staurotheotokion, Podoben: The same (Подо́бенъ то́йже):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "When the ewe-lamb and undefiled Lady saw her Lamb upon...",
       "resolved_via_backref": true
     },

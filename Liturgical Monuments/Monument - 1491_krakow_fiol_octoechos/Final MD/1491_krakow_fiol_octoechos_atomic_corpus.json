@@ -11,10 +11,13 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-10-30T18:02:51.517999+00:00"
   },
   "corpus_schema": "4.0.0",
-  "generated_at": "2026-11-15T22:46:33.815561+00:00",
+  "generated_at": "2026-11-16T00:19:19.216749+00:00",
   "source_provenance": {
     "workspace_dir": "Liturgical Monuments/Monument - 1491_krakow_fiol_octoechos",
     "total_physical_pages": 345,
@@ -208512,8 +208515,8 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_katavasia",
-        "podoben_label_raw": "An Invincible Weapon",
-        "podoben_slavonic_incipit": "Оружіе непобѣдимое"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -208526,8 +208529,8 @@
         "ode": 9
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T3.ORUZHIE_NEPOBEDIMOE",
-        "podoben_slavonic_witness": "Оружіе непобѣдимое",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": "HEIRMOS.T3.ODE9",
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -234664,8 +234667,8 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_katavasia",
-        "podoben_label_raw": "Give ear, ye women",
-        "podoben_slavonic_incipit": "Жены услышите"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -234678,8 +234681,8 @@
         "ode": 9
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T2.ZHENY_USLYSHITE",
-        "podoben_slavonic_witness": "Жены услышите",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": "HEIRMOS.T6.ODE9",
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -234770,8 +234773,8 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_stavrotheotokion",
-        "podoben_label_raw": "Give ear, ye women",
-        "podoben_slavonic_incipit": "Жены услышите"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -234784,8 +234787,8 @@
         "ode": 9
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T2.ZHENY_USLYSHITE",
-        "podoben_slavonic_witness": "Жены услышите",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": "HEIRMOS.T6.ODE9",
         "preceding_stichos": null,
         "doxology_tag": null,

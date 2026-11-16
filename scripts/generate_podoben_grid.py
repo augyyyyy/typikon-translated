@@ -381,6 +381,75 @@ def normalize_english_incipit(text: str) -> str:
     return " ".join(s.split())
 
 
+GREEK_SLUG_MAP: Dict[str, str] = {
+    "α": "a", "β": "v", "γ": "g", "δ": "d", "ε": "e", "ζ": "z",
+    "η": "i", "θ": "th", "ι": "i", "κ": "k", "λ": "l", "μ": "m",
+    "ν": "n", "ξ": "x", "ο": "o", "π": "p", "ρ": "r", "σ": "s",
+    "ς": "s", "τ": "t", "υ": "u", "φ": "ph", "χ": "ch", "ψ": "ps",
+    "ω": "o",
+}
+
+CYRILLIC_SLUG_MAP: Dict[str, str] = {
+    "а": "a", "б": "b", "в": "v", "г": "g", "ґ": "g", "д": "d",
+    "е": "e", "ё": "yo", "є": "e", "ѥ": "e", "ѣ": "e", "ж": "zh",
+    "з": "z", "ѕ": "z", "и": "i", "і": "i", "ї": "i", "ѵ": "i",
+    "ꙑ": "y", "ы": "y", "й": "i", "к": "k", "л": "l", "м": "m",
+    "н": "n", "о": "o", "Ѻ": "o", "ѻ": "o", "ѡ": "o", "п": "p",
+    "р": "r", "с": "s", "т": "t", "у": "u", "ꙋ": "u", "ѹ": "u",
+    "ѫ": "u", "ф": "f", "ѳ": "f", "х": "kh", "ц": "ts", "ч": "ch",
+    "ш": "sh", "щ": "shch", "ъ": "", "ь": "", "э": "e", "ю": "yu",
+    "ѭ": "yu", "я": "ya", "Ꙗ": "ya", "ꙗ": "ya", "ѧ": "ya", "ѩ": "ya",
+    "ѿ": "ot", "ѯ": "ks", "ѱ": "ps",
+}
+
+PODOBEN_LINE_LABEL_RE = re.compile(
+    r"\b(?:podoben|prosomoion|model\s+melody|melodic\s+model|special\s+melody)\s*:",
+    re.IGNORECASE,
+)
+
+
+def _has_podoben_rubric_on_line(ln: str) -> bool:
+    """Detects Podoben / Prosomoion / Model rubrics while excluding plain scholarly prose or bullet lists."""
+    if PODOBEN_LINE_LABEL_RE.search(ln):
+        return True
+    if ln.startswith("*") and not ln.startswith("* ") and re.search(r"\bmodel\s*:", ln, re.IGNORECASE):
+        return True
+    return False
+
+
+def transliterate_to_ascii_slug(text: str, max_words: int = 5, max_chars: int = 36) -> str:
+    """Transliterates Latin, Slavonic/Ukrainian Cyrillic, or polytonic Greek text into a deterministic ASCII slug."""
+    if not text:
+        return ""
+    cleaned = re.sub(r"\[\^\d+\]", "", text)
+    decomposed = unicodedata.normalize("NFD", cleaned.lower())
+    stripped = DIACRITICS_RE.sub("", decomposed)
+    stripped = stripped.replace("\u1c82у", "у").replace("оу", "у").replace("\u1c82", "о").replace("\u1c8a", "у")
+    out_chars: List[str] = []
+    for ch in stripped:
+        if "a" <= ch <= "z" or "0" <= ch <= "9" or ch.isspace():
+            out_chars.append(ch)
+        elif ch in CYRILLIC_SLUG_MAP:
+            out_chars.append(CYRILLIC_SLUG_MAP[ch])
+        elif ch in GREEK_SLUG_MAP:
+            out_chars.append(GREEK_SLUG_MAP[ch])
+        else:
+            out_chars.append(" ")
+    tokens: List[str] = []
+    total_len = 0
+    for tok in "".join(out_chars).split():
+        if not tok:
+            continue
+        if len(tokens) >= max_words:
+            break
+        projected = total_len + (1 if tokens else 0) + len(tok)
+        if tokens and projected > max_chars:
+            break
+        tokens.append(tok.upper())
+        total_len = projected
+    return "_".join(tokens)
+
+
 def is_delegated_or_pokoin_podoben(ln: str) -> bool:
     """Returns True when 'Podoben:' is a delegated folio pointer, bare label, or Pokoin ('For the Departed:') mis-expansion."""
     cleaned = re.sub(r"\[\^\d+\]", "", ln).strip()
@@ -413,7 +482,7 @@ def extract_podoben_clause_and_tone(ln: str, default_tone: int) -> Tuple[str, in
     """
     cleaned_ln = re.sub(r"\[\^\d+\]", "", ln).strip()
     label_re = re.compile(
-        r"\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model)\s*:",
+        r"\b(?:(?:(?:the\s+)?same\s+(?:tone\s+and\s+)?)?(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model)|(?:the\s+)?same\s+(?:tone\s+and\s+)?melody)\s*:",
         re.IGNORECASE,
     )
     matches = list(label_re.finditer(cleaned_ln))
@@ -472,6 +541,11 @@ def extract_podoben_clause_and_tone(ln: str, default_tone: int) -> Tuple[str, in
     return bounded_clause, resolved_tone, quoted_eng
 
 
+def _fold_slavonic_yers(text: str) -> str:
+    """Folds medial/final Church Slavonic yers (ъ/ь) so early-print 'всехвалнии' and Synodal 'всехвальнии' converge."""
+    return text.replace("ъ", "").replace("ь", "")
+
+
 def _match_against_candidates(
     cands: List[Tuple[str, Dict[str, Any]]],
     quoted_eng_low: str,
@@ -482,6 +556,7 @@ def _match_against_candidates(
     """Evaluates a candidate list (same-tone or cross-tone) across Slavonic, Ukrainian, Greek, and English strata."""
     # Step 1: Exact Slavonic / Ukrainian normalized match
     if slav_norm and slav_norm not in ("тойже", "тоиже"):
+        slav_folded = _fold_slavonic_yers(slav_norm)
         for cand_id, cand in cands:
             slav_cands = [cand.get("slavonic_canonical", ""), cand.get("slavonic_stem", "")]
             slav_cands.extend(cand.get("slavonic_patterns", []))
@@ -490,7 +565,8 @@ def _match_against_candidates(
             for sc in slav_cands:
                 sc_head = re.split(r"[:.;/]", sc, maxsplit=1)[0]
                 sc_norm = normalize_slavonic_tier2(sc_head)
-                if sc_norm and sc_norm == slav_norm:
+                sc_folded = _fold_slavonic_yers(sc_norm)
+                if sc_folded and sc_folded == slav_folded:
                     return cand_id, cand["english_canonical"], cand.get("greek", "—")
 
         # Step 2: Longest Slavonic / Ukrainian pattern containment (sorted descending by pattern length)
@@ -503,14 +579,15 @@ def _match_against_candidates(
             for sc in slav_cands:
                 sc_head = re.split(r"[:.;/]", sc, maxsplit=1)[0]
                 sc_norm = normalize_slavonic_tier2(sc_head)
-                if len(sc_norm) >= 5:
-                    slav_ranked.append((len(sc_norm), sc_norm, cand_id, cand))
+                sc_folded = _fold_slavonic_yers(sc_norm)
+                if len(sc_folded) >= 5:
+                    slav_ranked.append((len(sc_folded), sc_folded, cand_id, cand))
         slav_ranked.sort(key=lambda item: item[0], reverse=True)
-        for _, sc_norm, cand_id, cand in slav_ranked:
+        for _, sc_folded, cand_id, cand in slav_ranked:
             if (
-                re.search(rf"(?:^|\s){re.escape(sc_norm)}(?:\s|$)", slav_norm)
-                or slav_norm.startswith(sc_norm)
-                or (len(slav_norm) >= 5 and sc_norm.startswith(slav_norm))
+                re.search(rf"(?:^|\s){re.escape(sc_folded)}(?:\s|$)", slav_folded)
+                or slav_folded.startswith(sc_folded)
+                or (len(slav_folded) >= 5 and sc_folded.startswith(slav_folded))
             ):
                 return cand_id, cand["english_canonical"], cand.get("greek", "—")
 
@@ -555,16 +632,18 @@ def _match_against_candidates(
                 ):
                     return cand_id, cand["english_canonical"], cand.get("greek", "—")
 
-    # Step 6: Same-tone first-word Slavonic stem match for abbreviated Slavonic witnesses
-    if allow_first_word_stem and slav_norm and slav_norm not in ("тойже", "тоиже"):
-        slav_words = slav_norm.split()
-        if slav_words and len(slav_words[0]) >= 5:
+    # Step 6: Same-tone single-word abbreviated Slavonic witness prefix match (only when no contradicting English incipit is present)
+    if allow_first_word_stem and not quoted_eng_low and slav_norm and slav_norm not in ("тойже", "тоиже"):
+        slav_words = _fold_slavonic_yers(slav_norm).split()
+        if len(slav_words) == 1 and len(slav_words[0]) >= 5:
             first_w = slav_words[0]
             for cand_id, cand in cands:
-                cand_stem = normalize_slavonic_tier2(cand.get("slavonic_stem", "") or cand.get("slavonic_canonical", ""))
+                cand_stem = _fold_slavonic_yers(
+                    normalize_slavonic_tier2(cand.get("slavonic_stem", "") or cand.get("slavonic_canonical", ""))
+                )
                 cand_words = cand_stem.split()
                 if cand_words and len(cand_words[0]) >= 5 and (
-                    cand_words[0].startswith(first_w[:5]) or first_w.startswith(cand_words[0][:5])
+                    cand_words[0].startswith(first_w) or first_w.startswith(cand_words[0])
                 ):
                     return cand_id, cand["english_canonical"], cand.get("greek", "—")
 
@@ -580,7 +659,7 @@ def match_podoben_model(
     """
     Resolves (model_id, model_title, greek_automelon) for a Podoben rubric line using:
       1. Bounded Podoben clause parsing + local Tone resolution
-      2. Explicit Same-model ('The same' / 'тойже') check
+      2. Explicit Same-model ('The same' / 'тойже' / 'Τὸ αὐτό') check
       3. Same-tone 5-stratum diachronic lookup -> Cross-tone fallback (returning canonical POD.T<true_tone>.* ID)
       4. Dynamic POD.T{tone}.EXT_{slug} minting strictly reserved for unseen future hapax rubrics
     """
@@ -590,7 +669,14 @@ def match_podoben_model(
     slav_clean = re.sub(r"^\[Подо́бенъ:\]\s*", "", (slav_witness or "").strip())
     slav_head = re.split(r"[:.;/]", slav_clean, maxsplit=1)[0]
     slav_norm = normalize_slavonic_tier2(slav_head)
-    greek_norm = normalize_greek_stem(f"{bounded_clause} {slav_witness}")
+    greek_clause_norm = normalize_greek_stem(bounded_clause)
+    greek_witness_norm = normalize_greek_stem(slav_witness)
+    if greek_witness_norm and greek_witness_norm in greek_clause_norm:
+        greek_norm = greek_clause_norm
+    elif greek_clause_norm and greek_clause_norm in greek_witness_norm:
+        greek_norm = greek_witness_norm
+    else:
+        greek_norm = greek_witness_norm or greek_clause_norm
 
     is_explicit_same_eng = quoted_eng_low in (
         "the same",
@@ -611,9 +697,11 @@ def match_podoben_model(
             re.IGNORECASE,
         )
     )
-    if is_explicit_same_eng or (
-        (not quoted_eng_low and slav_norm in ("тойже", "тоиже"))
-        or (not quoted_eng_low and has_same_backref_phrase)
+    if (
+        is_explicit_same_eng
+        or greek_norm in ("το αυτο", "τω αυτω")
+        or (not quoted_eng_low and slav_norm in ("тойже", "тоиже"))
+        or (not quoted_eng_low and not greek_norm and has_same_backref_phrase)
     ):
         return f"POD.T{local_tone}.SAME", "The same (то́йже)", "Τὸ αὐτό"
 
@@ -641,11 +729,15 @@ def match_podoben_model(
 
     # Pass 4: Dynamic codex-attested Automelon minting strictly for unseen future hapax rubrics
     if quoted_eng and quoted_eng_low not in ("the same", "same"):
-        slug_words = quoted_eng_low.split()[:3]
-        slug = "_".join(slug_words).upper() or "AUTOMELON"
+        slug = transliterate_to_ascii_slug(quoted_eng) or "AUTOMELON"
         return f"POD.T{local_tone}.EXT_{slug}", quoted_eng, "—"
     if slav_norm and slav_norm not in ("тойже", "тоиже"):
-        return f"POD.T{local_tone}.EXT_SLAV", slav_witness, "—"
+        slug = transliterate_to_ascii_slug(slav_head) or "SLAV"
+        return f"POD.T{local_tone}.EXT_{slug}", slav_witness, "—"
+    if greek_norm and greek_norm not in ("το αυτο", "τω αυτω"):
+        slug = transliterate_to_ascii_slug(greek_norm) or "GREEK"
+        greek_display = (slav_witness or quoted_eng or greek_norm).strip()
+        return f"POD.T{local_tone}.EXT_{slug}", greek_display, "—"
 
     return f"POD.T{local_tone}.SAME", "The same (то́йже)", "Τὸ αὐτό"
 
@@ -759,7 +851,7 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
                     curr_locus = cand_locus
 
         # Track Tone from major headings or non-Podoben lines (on Podoben lines, local Tone is resolved per clause)
-        has_podoben_on_line = bool(re.search(r"\bpodoben:", ln, re.IGNORECASE)) and not is_delegated_or_pokoin_podoben(ln)
+        has_podoben_on_line = _has_podoben_rubric_on_line(ln) and not is_delegated_or_pokoin_podoben(ln)
         if not has_podoben_on_line:
             all_tones = list(
                 re.finditer(
@@ -812,7 +904,7 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
             governed_hymn = ""
             for look in range(idx + 1, min(idx + 6, len(lines))):
                 nxt = lines[look].strip()
-                if nxt and not nxt.startswith("#") and not re.search(r"\bpodoben:", nxt, re.IGNORECASE) and not nxt.startswith("*Verse:") and nxt != "---":
+                if nxt and not nxt.startswith("#") and not _has_podoben_rubric_on_line(nxt) and not nxt.startswith("*Verse:") and nxt != "---":
                     nxt_key = normalize_line_key(nxt)
                     if nxt_key in line_key_coords:
                         coords_list = line_key_coords[nxt_key]
@@ -826,7 +918,12 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
                     break
 
             _, _, after_clause_probe = extract_podoben_clause_and_tone(ln, curr_tone)
-            m_paren_all = list(re.finditer(r"\(([^)]*[\u0400-\u04ff\ua640-\ua69f\u1c80-\u1c8f][^)]*)\)", ln))
+            m_paren_all = list(
+                re.finditer(
+                    r"\(([^)]*[\u0370-\u03ff\u1f00-\u1fff\u0400-\u04ff\ua640-\ua69f\u1c80-\u1c8f][^)]*)\)",
+                    ln,
+                )
+            )
             if m_paren_all:
                 slav_witness = m_paren_all[-1].group(1).strip()
             else:

@@ -20,16 +20,16 @@
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 3 | `f. 2v (p5)` | f. 2v (p5), f. 6v (p9), f. 6v (p10) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 1 | `f. 3v (p6)` | f. 3v (p6) |
 | Tone 1 | `POD.T1.O_DIVNOE_CHUDO` | **O marvelous wonder** | 1 | `f. 4v (p7)` | f. 4v (p7) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 1 | `f. 13r (p15)` | f. 13r (p15) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 6 | `f. 5v (p8)` | f. 5v (p8), f. 7r (p9), f. 8r (p10), f. 6v (p10), f. 8v (p11) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 1 | `f. 9r (p11)` | f. 9r (p11) |
-| Tone 2 | `POD.T2.ANGELI_TVOI_PRIIDUT` | **Thine Angels shall go forth, O Savior** | 1 | `f. 12r (p14)` | f. 12r (p14) |
 | Tone 3 | `POD.T3.KRASOTE_DEVSTVA` | **Beholding the beauty of thy virginity** | 1 | `f. 3r (p5)` | f. 3r (p5) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 3 | `f. 2v (p5)` | f. 2v (p5), f. 16v (p19) |
 | Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 3 | `f. 7r (p9)` | f. 7r (p9), f. 10r (p12), f. 15r (p17) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 1 | `f. 15v (p18)` | f. 15v (p18) |
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 1 | `f. 6r (p8)` | f. 6r (p8) |
+| Tone 6 | `POD.T6.ANGELSKIYA_SILY` | **The Angelic Powers** | 1 | `f. 12r (p14)` | f. 12r (p14) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 4 | `f. 10v (p13)` | f. 10v (p13), f. 15v (p18), f. 13v (p18) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `f. 13r (p15)` | f. 13r (p15) |
 
 ---
 
@@ -56,8 +56,8 @@
 | 17 | `f. 10r` (p12) | T4 | PART II: OFFICE FOR THE FEAST OF THE COMPASSION OF THE MOST HOLY BIRTHGIVER OF GOD — *Hymnographic Propers* | *Прихва́льнїи мꙋ́ченицы* | **As one valiant among martyrs** | "*Sticheron 1:* Standing by the Cross of her Son and..." |
 | 18 | `f. 10v` (p13) | T8 | PART II: OFFICE FOR THE FEAST OF THE COMPASSION OF THE MOST HOLY BIRTHGIVER OF GOD — *Hymnographic Propers* | *Пове́лѣнное та́йнѡ* | **That which was commanded mystically** | "*Glory... Now and ever... The same.*" |
 | 19 | `f. 10v` (p13) | T8 | PART II: OFFICE FOR THE FEAST OF THE COMPASSION OF THE MOST HOLY BIRTHGIVER OF GOD — *Hymnographic Propers* | *Гла́съ и҆ подо́бенъ то́йже* | **That which was commanded mystically** | "*Megalynarion:* We magnify thee, O all-blameless Virgin, Mother of Christ..." |
-| 20 | `f. 12r` (p14) | T2 | PART II: OFFICE FOR THE FEAST OF THE COMPASSION OF THE MOST HOLY BIRTHGIVER OF GOD — *Hymnographic Propers* | *А҆́гг҃льскїѧ пред̾иди́те си́лы* | **Thine Angels shall go forth, O Savior** | "*Sticheron 1:* Vivify my soul, slain by many passions, O..." |
-| 21 | `f. 13r` (p15) | T8 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Прихва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "*Sticheron 1:* Having stained thy sacred vestment with martyr's blood,..." |
+| 20 | `f. 12r` (p14) | T6 | PART II: OFFICE FOR THE FEAST OF THE COMPASSION OF THE MOST HOLY BIRTHGIVER OF GOD — *Hymnographic Propers* | *А҆́гг҃льскїѧ пред̾иди́те си́лы* | **The Angelic Powers** | "*Sticheron 1:* Vivify my soul, slain by many passions, O..." |
+| 21 | `f. 13r` (p15) | T1 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Прихва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "*Sticheron 1:* Having stained thy sacred vestment with martyr's blood,..." |
 | 22 | `f. 15r` (p17) | T4 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Sticheron 1:* As a most radiant sun, thou didst spiritually..." |
 | 23 | `f. 15v` (p18) | T8 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Пове́лѣнное та́йнѡ* | **That which was commanded mystically** | "*Glory... Now and ever... of the Feast:* Joshua the son..." |
 | 24 | `f. 15v` (p18) | T4 | PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49] — *Hymnographic Propers* | *Оу҆диви́ся І҆ѡ́сифъ* | **Joseph was amazed** | "*Glory... Now and ever... of the Feast:* Moses having stretched..." |

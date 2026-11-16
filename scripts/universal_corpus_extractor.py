@@ -54,7 +54,11 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 from scripts.concurrency_lock import atomic_update_registry
-from scripts.orchestrator_state import resolve_monument_type
+from scripts.orchestrator_state import (
+    load_epoch_pin,
+    resolve_monument_model_epoch as _shared_resolve_monument_model_epoch,
+    resolve_monument_type,
+)
 from scripts.generate_podoben_grid import (
     emit_podoben_grid,
     extract_podoben_clause_and_tone,
@@ -188,7 +192,7 @@ RE_PLAIN_SERVICE_RUBRIC_HEADER = re.compile(
     r"^(?:(?:ON|IN\s+THE\s+EVENING[,]?\s+ON)\s+(?:SATURDAY|SUNDAY|MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY)\b[^\n]{0,130}|(?i:(?:On\s+|In\s+the\s+evening[,]?\s+on\s+)?(?:Saturday|Sunday|Monday|Tuesday|Wednesday|Thursday|Friday)(?:\s+evening)?[,:\s]+(?:at\s+(?:Small\s+Vespers|Little\s+Vespers|Great\s+Vespers|Vespers|Matins|Compline|the\s+Midnight\s+Office|the\s+Liturgy|\"?Lord,\s+I\s+(?:have\s+cried|call)|the\s+Aposticha|the\s+Praises|the\s+Beatitudes)|the\s+Beatitudes|Vespers|Matins)\b[^\n]{0,90})|(?:AT|ON)\s+(?:SMALL\s+VESPERS|LITTLE\s+VESPERS|GREAT\s+VESPERS|VESPERS|MATINS|COMPLINE|THE\s+MIDNIGHT\s+OFFICE|THE\s+LITURGY|\"?LORD,\s+I\s+(?:HAVE\s+CRIED|CALL)|THE\s+APOSTICHA|THE\s+PRAISES|THE\s+BEATITUDES)\b[^\n]{0,90}|(?i:After\s+the\s+(?:First|Second|Third|1st|2nd|3rd)\s+(?:Kathisma|Stichologia)\b[^:\n]{0,90}[:\.]))\s*(?:\[\^\d+\])*$"
 )
 RE_PODOBEN_HEADER = re.compile(
-    r"^\*[^*\n]*?\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody):\s*(?:\"([^\"]+)\"|([^*\(\n]+))(?:\s*\(([^\)]+)\))?[^*\n]*\*",
+    r"^\*[^*\n]*?\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody|Model):\s*(?:\"([^\"]+)\"|([^*\(\n]+))(?:\s*\(([^\)]+)\))?[^*\n]*\*",
     re.IGNORECASE,
 )
 RE_VERSE_HEADER = re.compile(
@@ -2110,18 +2114,20 @@ def extract_podoben_slavonic_incipit(eng_txt: str, slav_txt: str = "") -> Option
     Extracts the diplomatic Slavonic Podoben incipit from parenthetical Cyrillic in the English
     rubric or from the aligned Slavonic rubric after 'Подобенъ:' (never falling back to hymn body).
     """
-    m_paren = re.search(r"\(([^)]*[\u0400-\u04ff\ua640-\ua69f][^)]*)\)", eng_txt)
+    m_paren = re.search(r"\(([^)]*[\u0370-\u03ff\u1f00-\u1fff\u0400-\u04ff\ua640-\ua69f][^)]*)\)", eng_txt)
     if m_paren:
         return m_paren.group(1).strip()
     if slav_txt:
         m_slav = re.search(
-            r"(?:подобенъ|подобен|подоб|подо|под)\s*[:\.]?\s*([^\.\n]{3,90})",
+            r"\bпод[\u0300-\u036f\u0483-\u0489]*(?:[оѡ][\u0300-\u036f\u0483-\u0489]*(?:б[\u0300-\u036f\u0483-\u0489]*(?:е[\u0300-\u036f\u0483-\u0489]*н[\u0300-\u036f\u0483-\u0489]*ъ?)?)?)?(?:\s*[:\.]\s*|\s+)([^\.\n]{3,90})",
             slav_txt,
             re.IGNORECASE,
         )
         if m_slav:
             words = m_slav.group(1).strip().split()
-            return " ".join(words[:6]).rstrip(",:;.")
+            cand = " ".join(words[:6]).rstrip(",:;.")
+            if cand and not re.match(r"^[\u0300-\u036f\u0483-\u0489]", cand):
+                return cand
     return None
 
 
@@ -2358,57 +2364,19 @@ def resolve_monument_model_epoch(
     Stamps SME-03 'google_model_epoch' provenance distinguishing DR1 (40 pre-Hydrogen
     bookend-sealed monuments) vs. DR2 (Hydrogen-pinned extraction from Monument #41 onward).
     """
-    pin_cfg: Dict[str, Any] = {}
-    if EPOCH_PIN_FILE.is_file():
+    default_pin_file = PROJECT_ROOT / "_brain" / "EPOCH_PIN.json"
+    pin_override: Optional[Dict[str, Any]] = None
+    if EPOCH_PIN_FILE != default_pin_file and EPOCH_PIN_FILE.is_file():
         try:
-            pin_cfg = json.loads(EPOCH_PIN_FILE.read_text(encoding="utf-8"))
+            pin_override = json.loads(EPOCH_PIN_FILE.read_text(encoding="utf-8"))
         except (OSError, json.JSONDecodeError):
-            pin_cfg = {}
-
-    orch_state: Dict[str, Any] = {}
-    orch_file = ws_dir / "orchestrator_state.json"
-    if orch_file.is_file():
-        try:
-            orch_state = json.loads(orch_file.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
-            orch_state = {}
-
-    extracted_ts = (
-        str(orch_state.get("updated_at") or "").strip()
-        or str(orch_state.get("completed_at") or "").strip()
-        or str(mon_info.get("completed_at") or "").strip()
-        or str((mon_info.get("pipeline_sync_state") or {}).get("last_extracted_at") or "").strip()
+            pin_override = {}
+    return _shared_resolve_monument_model_epoch(
+        monument_id=monument_id,
+        ws_dir=ws_dir,
+        mon_info=mon_info,
+        pin_override=pin_override,
     )
-    if not extracted_ts:
-        comp_f = ws_dir / "Final MD" / f"{monument_id}_complete.md"
-        ref_f = comp_f if comp_f.is_file() else orch_file
-        if ref_f.is_file():
-            extracted_ts = datetime.fromtimestamp(ref_f.stat().st_mtime, tz=timezone.utc).isoformat()
-        else:
-            extracted_ts = datetime.now(timezone.utc).isoformat()
-
-    is_dr2 = (
-        orch_state.get("epoch_stratum") == "DR2_HYDROGEN_PINNED"
-        or "hydrogen" in str(orch_state.get("pinned_model_id", "")).lower()
-        or "hydrogen" in str(orch_state.get("routing_phase", "")).lower()
-        or (mon_info.get("status") != "completed" and "hydrogen" in str(pin_cfg.get("pinned_model_id", "")).lower())
-    )
-    if is_dr2:
-        return {
-            "epoch_stratum": "DR2_HYDROGEN_PINNED",
-            "model_id": pin_cfg.get("pinned_model_id", "gemini-4-hydrogen-high"),
-            "thinking_tier": pin_cfg.get("thinking_tier", "high"),
-            "subagent_model_parameter": pin_cfg.get("subagent_model_parameter", "inherit"),
-            "calibration_bench_id": pin_cfg.get("calibration_bench_id", "BENCH_B_1895_DMITRIEVSKY_VOL1_COHORT_15"),
-            "pinned_at_utc": pin_cfg.get("pinned_at_utc", "2026-11-14T00:00:00Z"),
-            "extracted_at_utc": extracted_ts,
-        }
-    return {
-        "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
-        "model_id": "gemini-3.8-flash+gemini-4-argon-high",
-        "thinking_tier": "bookend_flash_sprint_argon_audit",
-        "extracted_at_utc": extracted_ts,
-    }
 
 
 def extract_monument_atomic_corpus(
@@ -2554,6 +2522,8 @@ def extract_monument_atomic_corpus(
                 p_id = ant[0]
                 if not pod_slav:
                     pod_slav = ant[2] or None
+            else:
+                return None, None, None
         elif ".EXT_" not in p_id:
             rec_tone = pod_catalog[p_id]["tone"] if p_id in pod_catalog else local_tone
             ant_tuple = (p_id, p_eng, pod_slav or p_slav_cat)
@@ -2952,7 +2922,11 @@ def extract_monument_atomic_corpus(
                 active_doxology_tag = "GLORY"
             else:
                 active_doxology_tag = "BOTH_NOW"
-            if re.search(r"\b(?:podoben|prosomoion|model\s+melody|melodic\s+model|special\s+melody)\s*:", txt, re.IGNORECASE):
+            if re.search(
+                r"\b(?:podoben|prosomoion|model\s+melody|melodic\s+model|special\s+melody|model|same\s+(?:tone\s+and\s+)?(?:model|melody))\s*:",
+                txt,
+                re.IGNORECASE,
+            ):
                 m_pod_dox = RE_PODOBEN_HEADER.search(txt)
                 pod_lbl = (m_pod_dox.group(1) or m_pod_dox.group(2) or "").strip() if m_pod_dox else ""
                 p_id, pod_slav, ext_eng = _resolve_block_podoben(txt, slav_text, current_tone or 1)
@@ -3291,15 +3265,17 @@ def extract_monument_atomic_corpus(
                 raw_verbatim_lines = (blk.get("provenance", {}).get("verbatim_source") or "").splitlines()
                 raw_rubric_ln = raw_verbatim_lines[0].strip() if raw_verbatim_lines else ""
                 pod_cue_re = re.compile(
-                    r"\b(?:podoben|prosomoion|model\s+melody|melodic\s+model|special\s+melody|same\s+(?:tone\s+and\s+)?model)\s*:",
+                    r"\b(?:podoben|prosomoion|model\s+melody|melodic\s+model|special\s+melody|model|same\s+(?:tone\s+and\s+)?(?:model|melody))\s*:",
                     re.IGNORECASE,
                 )
-                pod_probe_ln = (
+                cand_probe_ln = (
                     raw_rubric_ln
                     if (len(raw_verbatim_lines) >= 2 and pod_cue_re.search(raw_rubric_ln))
                     else first_line
                 )
-                if pod_cue_re.search(pod_probe_ln):
+                m_lead_rubric = re.match(r"^\*[^*\n]+\*", cand_probe_ln)
+                pod_probe_ln = m_lead_rubric.group(0) if m_lead_rubric else (cand_probe_ln if is_pure_italic_rubric(cand_probe_ln) else "")
+                if pod_probe_ln and pod_cue_re.search(pod_probe_ln):
                     m_pod_in = RE_PODOBEN_HEADER.search(pod_probe_ln)
                     pod_lbl = (m_pod_in.group(1) or m_pod_in.group(2) or "").strip() if m_pod_in else ""
                     p_id, pod_slav, ext_eng = _resolve_block_podoben(pod_probe_ln, slav_text, current_tone or 1)

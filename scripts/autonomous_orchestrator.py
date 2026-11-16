@@ -86,6 +86,7 @@ from orchestrator_state import (
     load_epoch_pin,
     resolve_worker_subagent_model,
     set_epoch_pre_invocation_pin,
+    sync_epoch_pre_invocation_pin,
 )
 from chronicle_manager import ChronicleManager
 
@@ -445,7 +446,6 @@ def unlock_flash_sprint(monument_id: Optional[str] = None) -> Dict[str, Any]:
     if state.get("small_pause_gate_status") in ("PHASE_0_ARGON_PLANNING_LOCKED", "READY_FOR_STARTUP_PROMPT", "UNKNOWN"):
         state["small_pause_gate_status"] = "READY_FOR_NEXT_COHORT"
     save_state(state, monument_id=resolved_id)
-    set_epoch_pre_invocation_pin(True)
 
     def _lease_in_registry(reg: Dict[str, Any]) -> None:
         if resolved_id in reg.get("monuments", {}):
@@ -457,6 +457,7 @@ def unlock_flash_sprint(monument_id: Optional[str] = None) -> Dict[str, Any]:
             atomic_update_registry(_lease_in_registry, registry_path=REGISTRY_FILE)
         except OSError:
             pass
+    sync_epoch_pre_invocation_pin()
 
     print("=" * 70)
     print(f"  PHASE 1 SPRINT UNLOCKED: {mon_info.get('short_title', resolved_id)}")
@@ -552,10 +553,11 @@ def prepare_cohort(
         state.get("routing_phase") == "PHASE_0_ARGON_PLANNING"
         or state.get("small_pause_gate_status") == "PHASE_0_ARGON_PLANNING_LOCKED"
     ):
+        pinned_display = load_epoch_pin().get("pinned_model_display") or "Gemini 4 Hydrogen (High)"
         err_msg = (
             "PHASE_0_ARGON_PLANNING_LOCKED: Refusing to generate Cohort 1 subagent manifest "
             "while in Phase 0 (Argon Planning & /grill-me). Complete the plan and /grill-me first, "
-            "have the user switch the Main Window UI dropdown from Argon to Gemini 3.8 Flash, "
+            f"have the user switch the Main Window UI dropdown from Argon to {pinned_display}, "
             f"and run 'py scripts/autonomous_orchestrator.py --unlock-flash-sprint --monument {resolved_id}'."
         )
         print(f"\n[CIRCUIT BREAKER BLOCKED] {err_msg}", file=sys.stderr)
@@ -1557,7 +1559,7 @@ def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Opt
         state["routing_phase"] = "PHASE_2_AWAITING_ARGON_AUDIT"
         state["small_pause_gate_status"] = "AWAITING_ARGON_POST_SPRINT_AUDIT"
         save_state(state, monument_id=resolved_id)
-        set_epoch_pre_invocation_pin(False)
+        sync_epoch_pre_invocation_pin()
 
         print("\n" + "=" * 70)
         print("  PHASE 1 FLASH COHORT SPRINT 100% COMPLETE!")
@@ -1604,7 +1606,7 @@ def run_argon_post_sprint_audit(monument_id: Optional[str] = None) -> Dict[str, 
     state["routing_phase"] = "PHASE_2_ARGON_DEEP_AUDIT"
     state["active_subagent_model"] = "inherit"
     save_state(state, monument_id=resolved_id)
-    set_epoch_pre_invocation_pin(False)
+    sync_epoch_pre_invocation_pin()
 
     active_items: List[Dict[str, Any]] = []
     if queue_file.exists():
@@ -2414,8 +2416,6 @@ def approve_grand_pause(
     state["active_monument"] = f"{short_title} (SEALED)"
     state["remaining_pages"] = 0
     save_state(state, monument_id=resolved_id)
-    if not get_active_leased_monuments():
-        set_epoch_pre_invocation_pin(False)
 
     def _mark_completed(reg: Dict[str, Any]) -> None:
         if resolved_id in reg.get("monuments", {}):
@@ -2423,6 +2423,7 @@ def approve_grand_pause(
             reg["monuments"][resolved_id]["active"] = False
 
     registry = atomic_update_registry(_mark_completed, registry_path=REGISTRY_FILE)
+    sync_epoch_pre_invocation_pin()
 
     # 4. Chronicle Bench Sync
     try:
@@ -2532,8 +2533,7 @@ def defer_monument_to_back_of_queue(
     if reason:
         state["deferral_reason"] = reason
     save_state(state, monument_id=resolved_id)
-    if not get_active_leased_monuments():
-        set_epoch_pre_invocation_pin(False)
+    sync_epoch_pre_invocation_pin()
 
     # 2. Atomically reorder codex_registry.json
     def _defer_in_registry(reg: Dict[str, Any]) -> None:

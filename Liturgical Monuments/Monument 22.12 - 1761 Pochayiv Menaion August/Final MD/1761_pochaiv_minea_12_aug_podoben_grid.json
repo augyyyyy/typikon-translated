@@ -35,11 +35,12 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "p6 (p6)",
         "attested_loci": [
           "p6 (p6)",
           "p98 (p98)",
+          "f. 103r (p209)",
           "p306 (p306)"
         ]
       },
@@ -213,11 +214,10 @@
         "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
         "tone": 8,
         "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 3,
+        "total_invocations": 2,
         "first_locus": "p35 (p35)",
         "attested_loci": [
           "p35 (p35)",
-          "f. 103r (p209)",
           "p283 (p283)"
         ]
       },
@@ -2718,7 +2718,7 @@
     },
     {
       "index": 150,
-      "tone": 8,
+      "tone": 1,
       "locus": "f. 103r",
       "leaf": "p209",
       "office": "MONTH OF AUGUST",
@@ -2726,8 +2726,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мч҃ницы",
       "verbatim_slavonic_witness": "Всехва́льнїи мч҃ницы",
       "normalized_rubric": "*Other Stichera of the Saint, Tone 4, Podoben: \"O all-praised martyrs\" (Всехва́льнїи мч҃ницы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Showing forth an image of manly courage, in the assembly..."
     },
     {

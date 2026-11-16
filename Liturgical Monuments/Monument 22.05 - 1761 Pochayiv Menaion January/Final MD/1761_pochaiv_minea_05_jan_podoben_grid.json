@@ -440,17 +440,14 @@
         "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
         "tone": 8,
         "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 8,
+        "total_invocations": 5,
         "first_locus": "f. 27r (p55)",
         "attested_loci": [
           "f. 27r (p55)",
           "p300 (p300)",
-          "p335 (p335)",
           "p336 (p336)",
           "p346 (p346)",
-          "p358 (p358)",
-          "p410 (p410)",
-          "f. 207r (p415)"
+          "p358 (p358)"
         ]
       },
       {
@@ -558,12 +555,15 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 4,
+        "total_invocations": 7,
         "first_locus": "f. 135r (p149)",
         "attested_loci": [
           "f. 135r (p149)",
           "f. 143r (p165)",
           "p199 (p199)",
+          "p335 (p335)",
+          "p410 (p410)",
+          "f. 207r (p415)",
           "p421 (p421)"
         ]
       },
@@ -3580,7 +3580,7 @@
     },
     {
       "index": 205,
-      "tone": 8,
+      "tone": 1,
       "locus": "p335",
       "leaf": "p335",
       "office": "MONTH OF JANUARY",
@@ -3588,8 +3588,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мч҃ницы",
       "verbatim_slavonic_witness": "Всехва́льнїи мч҃ницы",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera of the Apostle, Tone 4, Podoben: \"O all-praised martyrs\" (Всехва́льнїи мч҃ницы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Manifestly enlightened by the rays of the Spirit, O divinely-manifested..."
     },
     {
@@ -4308,7 +4308,7 @@
     },
     {
       "index": 257,
-      "tone": 8,
+      "tone": 1,
       "locus": "p410",
       "leaf": "p410",
       "office": "MONTH OF JANUARY",
@@ -4316,8 +4316,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*Both now..., Theotokion or Stavrotheotokion, Podoben: \"All-praised martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Standing by the Cross of thy Son and God, and..."
     },
     {
@@ -4364,7 +4364,7 @@
     },
     {
       "index": 261,
-      "tone": 8,
+      "tone": 1,
       "locus": "f. 207r",
       "leaf": "p415",
       "office": "MONTH OF JANUARY",
@@ -4372,8 +4372,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*Both now..., from the same; or Stavrotheotokion, Podoben: \"All-praised martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Beholding Thy wrongful slaying, O Christ, the Virgin, weeping, cried..."
     },
     {

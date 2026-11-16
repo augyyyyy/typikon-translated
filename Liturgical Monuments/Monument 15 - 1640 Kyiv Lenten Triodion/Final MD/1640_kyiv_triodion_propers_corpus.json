@@ -10,6 +10,9 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-10-29T11:02:17.589659+00:00"
   },
   "corpus_schema": "4.0.0",
@@ -8559,8 +8562,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
-        "podoben_label_raw": null,
-        "podoben_slavonic_incipit": null
+        "podoben_label_raw": "Theotokion, the same melody:",
+        "podoben_slavonic_incipit": "Дѣ́ва дне́сь"
       },
       "tone": 2,
       "cohort": 5,
@@ -8575,8 +8578,8 @@
       "hymn_type": "THEOTOKION",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
-      "podoben_id": null,
-      "podoben_slavonic_witness": null,
+      "podoben_id": "POD.T3.DEVA_DNESS",
+      "podoben_slavonic_witness": "Дѣ́ва дне́сь",
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -20078,8 +20081,8 @@
         "ode_number": 1,
         "canon_number": 2,
         "local_slot_suffix": "_c2_katavasia",
-        "podoben_label_raw": "Thy tomb, O Savior",
-        "podoben_slavonic_incipit": "Гро́бъ тво́й"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 4,
       "cohort": 8,
@@ -20094,8 +20097,8 @@
       "hymn_type": "KATAVASIA",
       "target_shard": "03_irmologion.json",
       "codex_domain": "IRMOLOGION",
-      "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-      "podoben_slavonic_witness": "Гро́бъ тво́й",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": "HEIRMOS.T4.ODE1",
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -20153,8 +20156,8 @@
         "ode_number": 1,
         "canon_number": 2,
         "local_slot_suffix": "_c2_theotokion",
-        "podoben_label_raw": "Thy tomb, O Savior",
-        "podoben_slavonic_incipit": "Гро́бъ тво́й"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 4,
       "cohort": 8,
@@ -20169,8 +20172,8 @@
       "hymn_type": "THEOTOKION",
       "target_shard": "04_kanonnik.json",
       "codex_domain": "KANONNIK",
-      "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-      "podoben_slavonic_witness": "Гро́бъ тво́й",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": "HEIRMOS.T4.ODE1",
       "preceding_stichos": null,
       "doxology_tag": "GLORY_BOTH_NOW",
@@ -20228,8 +20231,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_18",
-        "podoben_label_raw": "Thy tomb, O Savior",
-        "podoben_slavonic_incipit": "Гро́бъ тво́й"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 6,
       "cohort": 8,
@@ -20244,8 +20247,8 @@
       "hymn_type": "SESSIONAL_HYMN",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
-      "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-      "podoben_slavonic_witness": "Гро́бъ тво́й",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -20303,8 +20306,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
-        "podoben_label_raw": "Thy tomb, O Savior",
-        "podoben_slavonic_incipit": "Гро́бъ тво́й"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 6,
       "cohort": 8,
@@ -20319,8 +20322,8 @@
       "hymn_type": "STICHERON",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
-      "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-      "podoben_slavonic_witness": "Гро́бъ тво́й",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": "GLORY",
@@ -20378,8 +20381,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
-        "podoben_label_raw": "Thy tomb, O Savior",
-        "podoben_slavonic_incipit": "Гро́бъ тво́й"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 6,
       "cohort": 8,
@@ -20394,8 +20397,8 @@
       "hymn_type": "THEOTOKION",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
-      "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-      "podoben_slavonic_witness": "Гро́бъ тво́й",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": "BOTH_NOW",
@@ -51053,8 +51056,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_kontakion",
-        "podoben_label_raw": "Speedily anticipate",
-        "podoben_slavonic_incipit": "Ско́ро предварѝ"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 4,
       "cohort": 16,
@@ -51069,8 +51072,8 @@
       "hymn_type": "KONTAKION",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
-      "podoben_id": "POD.T4.SKORO_PREDVARI",
-      "podoben_slavonic_witness": "Ско́ро предварѝ",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -58819,7 +58822,7 @@
         "canon_number": null,
         "local_slot_suffix": "_3",
         "podoben_label_raw": "Surpassing understanding",
-        "podoben_slavonic_incipit": "Па́че (*ᲂу҆ма̀*"
+        "podoben_slavonic_incipit": null
       },
       "tone": 2,
       "cohort": 19,
@@ -58835,7 +58838,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T2.PACHE_UMA",
-      "podoben_slavonic_witness": "Па́че (*ᲂу҆ма̀*",
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -58894,7 +58897,7 @@
         "canon_number": null,
         "local_slot_suffix": "_4",
         "podoben_label_raw": "Surpassing understanding",
-        "podoben_slavonic_incipit": "Па́че (*ᲂу҆ма̀*"
+        "podoben_slavonic_incipit": null
       },
       "tone": 2,
       "cohort": 19,
@@ -58910,7 +58913,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T2.PACHE_UMA",
-      "podoben_slavonic_witness": "Па́че (*ᲂу҆ма̀*",
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -143596,7 +143599,7 @@
         "canon_number": null,
         "local_slot_suffix": "_3",
         "podoben_label_raw": "The Word co-unoriginate",
-        "podoben_slavonic_incipit": "Собезнача́лное (*Сло́во*"
+        "podoben_slavonic_incipit": "Собезначя́лное: Възнесе́нна на древѣ̀, ꙗ҆́кѡ оу҆зрѣ̀"
       },
       "tone": 5,
       "cohort": 42,
@@ -143612,7 +143615,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
-      "podoben_slavonic_witness": "Собезнача́лное (*Сло́во*",
+      "podoben_slavonic_witness": "Собезначя́лное: Възнесе́нна на древѣ̀, ꙗ҆́кѡ оу҆зрѣ̀",
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -143673,7 +143676,7 @@
         "canon_number": null,
         "local_slot_suffix": "_4",
         "podoben_label_raw": "The Word co-unoriginate",
-        "podoben_slavonic_incipit": "Собезнача́лное (*Сло́во*"
+        "podoben_slavonic_incipit": "Собезначя́лное: Възнесе́нна на древѣ̀, ꙗ҆́кѡ оу҆зрѣ̀"
       },
       "tone": 5,
       "cohort": 42,
@@ -143689,7 +143692,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
-      "podoben_slavonic_witness": "Собезнача́лное (*Сло́во*",
+      "podoben_slavonic_witness": "Собезначя́лное: Възнесе́нна на древѣ̀, ꙗ҆́кѡ оу҆зрѣ̀",
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -287169,7 +287172,7 @@
         "canon_number": null,
         "local_slot_suffix": "_6",
         "podoben_label_raw": "Lord, [standing] at the tomb of Lazarus",
-        "podoben_slavonic_incipit": "Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*"
+        "podoben_slavonic_incipit": null
       },
       "tone": 6,
       "cohort": 83,
@@ -287185,7 +287188,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T6.GOSPODI_NA_GROBE",
-      "podoben_slavonic_witness": "Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*",
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -287244,7 +287247,7 @@
         "canon_number": null,
         "local_slot_suffix": "_7",
         "podoben_label_raw": "Lord, [standing] at the tomb of Lazarus",
-        "podoben_slavonic_incipit": "Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*"
+        "podoben_slavonic_incipit": null
       },
       "tone": 6,
       "cohort": 83,
@@ -287260,7 +287263,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T6.GOSPODI_NA_GROBE",
-      "podoben_slavonic_witness": "Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*",
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -287319,7 +287322,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "The Word co-unoriginate",
-        "podoben_slavonic_incipit": "Собезнача́льное (*Сло́во*"
+        "podoben_slavonic_incipit": null
       },
       "tone": 5,
       "cohort": 83,
@@ -287335,7 +287338,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
-      "podoben_slavonic_witness": "Собезнача́льное (*Сло́во*",
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,
@@ -287394,7 +287397,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "The Word co-unoriginate",
-        "podoben_slavonic_incipit": "Собезнача́льное (*Сло́во*"
+        "podoben_slavonic_incipit": null
       },
       "tone": 5,
       "cohort": 83,
@@ -287410,7 +287413,7 @@
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
       "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
-      "podoben_slavonic_witness": "Собезнача́льное (*Сло́во*",
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,

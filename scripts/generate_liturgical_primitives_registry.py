@@ -476,7 +476,10 @@ def build_primitives_registry() -> Dict[str, Any]:
                     if mt:
                         tr = mt.group(1).lower()
                         curr_tone = TONE_WORD_MAP.get(tr, int(tr) if tr.isdigit() else curr_tone)
-                    if re.search(r"\bPodoben\s*:", ln, re.IGNORECASE) and not is_delegated_or_pokoin_podoben(ln):
+                    if (
+                        re.search(r"\b(?:Podoben|Prosomoion|Model\s+melody|Melodic\s+model|Special\s+Melody)\s*:", ln, re.IGNORECASE)
+                        or (ln.startswith("*") and not ln.startswith("* ") and re.search(r"\bModel\s*:", ln, re.IGNORECASE))
+                    ) and not is_delegated_or_pokoin_podoben(ln):
                         _, local_tone, ext_eng = extract_podoben_clause_and_tone(ln, curr_tone)
                         m_paren = re.search(r"\(([^)]*[\u0400-\u04FF\u1C80-\u1C8F\uA640-\uA69F][^)]*)\)", ln)
                         slav_hint = m_paren.group(1).strip() if m_paren else ""

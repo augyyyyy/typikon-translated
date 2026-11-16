@@ -126,9 +126,9 @@
         ]
       },
       {
-        "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
-        "tone": 2,
-        "prescribed_model": "Thine Angels shall go forth, O Savior",
+        "model_id": "POD.T6.ANGELSKIYA_SILY",
+        "tone": 6,
+        "prescribed_model": "The Angelic Powers",
         "total_invocations": 1,
         "first_locus": "f. 12r (p14)",
         "attested_loci": [
@@ -136,9 +136,9 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
+        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "tone": 1,
+        "prescribed_model": "O all-lauded martyrs",
         "total_invocations": 1,
         "first_locus": "f. 13r (p15)",
         "attested_loci": [
@@ -428,7 +428,7 @@
     },
     {
       "index": 20,
-      "tone": 2,
+      "tone": 6,
       "locus": "f. 12r",
       "leaf": "p14",
       "office": "PART II: OFFICE FOR THE FEAST OF THE COMPASSION OF THE MOST HOLY BIRTHGIVER OF GOD",
@@ -436,13 +436,13 @@
       "verbatim_1630_slavonic": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
       "verbatim_slavonic_witness": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
       "normalized_rubric": "*At the Praises, Stichera, on 4, Tone 2. Podoben: \"Ye angelic powers, go before\" (А҆́гг҃льскїѧ пред̾иди́те си́лы):*",
-      "prescribed_model": "Thine Angels shall go forth, O Savior",
-      "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
+      "prescribed_model": "The Angelic Powers",
+      "model_id": "POD.T6.ANGELSKIYA_SILY",
       "governed_hymn_opening": "*Sticheron 1:* Vivify my soul, slain by many passions, O..."
     },
     {
       "index": 21,
-      "tone": 8,
+      "tone": 1,
       "locus": "f. 13r",
       "leaf": "p15",
       "office": "PART III: OFFICE FOR THE FEAST OF THE BLESSED HIEROMARTYR JOSAPHAT [^49]",
@@ -450,8 +450,8 @@
       "verbatim_1630_slavonic": "Прихва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Прихва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*If it fall on a Sunday, on Saturday at Vespers we chant the kathisma: \"Blessed is the man\": All of the Resurrection. At \"Lord, I have cried\", Resurrection Stichera on 4, and to the Saint on 6. But if it fall on another day, we sing the Stichera of the Feast of the Exaltation [of the Cross], and to the Saint, Stichera, Tone 1. Podoben: \"As noble among martyrs\" (Прихва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "*Sticheron 1:* Having stained thy sacred vestment with martyr's blood,..."
     },
     {

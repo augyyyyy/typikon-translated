@@ -18,8 +18,8 @@
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 6 | `p18 (p18)` | p18 (p18), f. 234v (p25), p37 (p37), p86 (p86), f. 84v (p91) (+1 more) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 5 | `p31 (p31)` | p31 (p31), p47 (p47), p59 (p59), p65 (p65), p72 (p72) |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 4 | `f. 1v (p36)` | f. 1v (p36), p97 (p97), p102 (p102), f. 54v (p121) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 2 | `p59 (p59)` | p59 (p59), p72 (p72) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 1 | `f. 234v (p49)` | f. 234v (p49) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 1 | `p68 (p68)` | p68 (p68) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 7 | `p27 (p27)` | p27 (p27), p39 (p39), p45 (p45), p51 (p51), p58 (p58) (+2 more) |
@@ -48,8 +48,8 @@
 | Tone 6 | `POD.T6.VSE_OTLOZHSHE` | **Having laid aside all earthly hope** | 1 | `p22 (p22)` | p22 (p22) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 13 | `p12 (p12)` | p12 (p12), p19 (p19), f. 234v (p25), p43 (p43), p61 (p61) (+8 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 7 | `p9 (p9)` | p9 (p9), p29 (p29), p41 (p41), p59 (p59), f. 111r (p113) (+2 more) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 6 | `p31 (p31)` | p31 (p31), f. 29r (p35), p47 (p47), p65 (p65), f. 54v (p78) (+1 more) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 3 | `p10 (p10)` | p10 (p10), p78 (p78), p108 (p108) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 3 | `f. 29r (p35)` | f. 29r (p35), f. 54v (p78), p96 (p96) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 2 | `p98 (p98)` | p98 (p98), p103 (p103) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 1 | `p22 (p22)` | p22 (p22) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 1 | `p34 (p34)` | p34 (p34) |
@@ -90,7 +90,7 @@
 | 28 | `p29` (p29) | T3 | Common Service to a Single Hierarch[^87] — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "Gloriously adorned today is this radiant solemnity, as thou standest..." |
 | 29 | `p29` (p29) | T8 | Common Service to a Single Hierarch[^87] — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "*Sticheron 1:*" |
 | 30 | `p29` (p29) | T4 | Common Service to Two and Many Hierarchs[^121] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Sticheron 1:*" |
-| 31 | `p31` (p31) | T8 | Common Service to Two and Many Hierarchs[^121] — *Hymnographic Propers* | *Похва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "*Sticheron 1:*" |
+| 31 | `p31` (p31) | T1 | Common Service to Two and Many Hierarchs[^121] — *Hymnographic Propers* | *Похва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "*Sticheron 1:*" |
 | 32 | `f. 234v` (p31) | T5 | Common Service to Two and Many Hierarchs[^121] — *Hymnographic Propers* | *Собезнача́льное Сло́во* | **The Word co-unoriginate** | "As the adornment of the Church, let us all praise..." |
 | 33 | `p32` (p32) | T3 | Common Service to Two and Many Hierarchs[^121] — *Hymnographic Propers* | *Бж҃е́ственныя вѣ́ры* | **Of the divine faith** | "Ye appeared as pillars of the Church and an unstealable..." |
 | 34 | `p34` (p34) | T8 | Common Service to Two and Many Hierarchs[^121] — *Hymnographic Propers* | *Ꙗ҆́кѡ нача́тки* | **As first-fruits of nature** | "As teachers of virtues and adornment of hierarchs, the Church..." |
@@ -111,7 +111,7 @@
 | 49 | `p45` (p45) | T2 | Common Service to Two and Many Monastics[^186] — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Passing dry-shod through the multitude of waves, by the streams..." |
 | 50 | `p46` (p46) | T3 | Common Service to Two and Many Monastics[^186] — *Hymnographic Propers* | *Посѣти́лъ ны є҆́сть* | **He hath visited us** | "Ye blossomed like a palm tree according to David, O..." |
 | 51 | `p46` (p46) | T4 | Common Service to Two and Many Monastics[^186] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:*" |
-| 52 | `p47` (p47) | T8 | Common Service to a Single Martyr[^219] — *Hymnographic Propers* | *Всехва́льнїи мч҃нцы* | **Martyrs of the Lord** | "*Sticheron 1:*" |
+| 52 | `p47` (p47) | T1 | Common Service to a Single Martyr[^219] — *Hymnographic Propers* | *Всехва́льнїи мч҃нцы* | **O all-lauded martyrs** | "*Sticheron 1:*" |
 | 53 | `p48` (p48) | T4 | Common Service to a Single Martyr[^219] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́бля* | **As one valiant among martyrs** | "*Sticheron 1:*" |
 | 54 | `f. 234v` (p49) | T1 | Common Service to a Single Martyr[^219] — *Hymnographic Propers* | *Ли́къ а҆́ггелскїй* | **The angelic choir** | "Having hated the earthly army, O martyr, thou didst desire..." |
 | 55 | `f. 234v` (p49) | T4 | Common Service to a Single Martyr[^219] — *Hymnographic Propers* | *Ꙗ҆ви́лся є҆сѝ* | **Thou hast appeared today** | "Having finished the true course, thou didst conquer all the..." |
@@ -132,7 +132,7 @@
 | 70 | `p63` (p63) | T4 | Common Service to a Single Hieromartyr[^292] — *Hymnographic Propers* | *Вознесы́йсѧ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "Having lived piously among hierarchs, and passed through the path..." |
 | 71 | `p65` (p65) | T2 | Common Service to a Single Hieromartyr[^292] — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "As a hieromartyr having authority to bind and loose, loose..." |
 | 72 | `p65` (p65) | T4 | Common Service to a Single Hieromartyr[^292] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:*" |
-| 73 | `p65` (p65) | T8 | Common Service to Two and Many Hieromartyrs[^329] — *Hymnographic Propers* | *Всехва́льніи мꙋ́нцы* | **Martyrs of the Lord** | "*Sticheron 1:*" |
+| 73 | `p65` (p65) | T1 | Common Service to Two and Many Hieromartyrs[^329] — *Hymnographic Propers* | *Всехва́льніи мꙋ́нцы* | **O all-lauded martyrs** | "*Sticheron 1:*" |
 | 74 | `f. 51v` (p66) | T4 | Common Service to Two and Many Hieromartyrs[^329] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́бла* | **As one valiant among martyrs** | "*Sticheron 1:*" |
 | 75 | `p67` (p67) | T4 | Common Service to Two and Many Hieromartyrs[^329] — *Hymnographic Propers* | *Ꙗ҆́кѡ до́бла* | **As one valiant among martyrs** | "Beholding Christ the Lover of mankind crucified and pierced in..." |
 | 76 | `p67` (p67) | T8 | Common Service to Two and Many Hieromartyrs[^329] — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Teaching the deeps of wisdom, the spiritual depths, ye proclaimed..." |

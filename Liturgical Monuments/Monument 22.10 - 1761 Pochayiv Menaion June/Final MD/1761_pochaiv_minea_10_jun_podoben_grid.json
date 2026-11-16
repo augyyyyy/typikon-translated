@@ -149,11 +149,12 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 3,
+        "total_invocations": 4,
         "first_locus": "p14 (p14)",
         "attested_loci": [
           "p14 (p14)",
           "p63 (p63)",
+          "p135 (p135)",
           "p200 (p200)"
         ]
       },
@@ -224,11 +225,10 @@
         "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
         "tone": 8,
         "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 2,
+        "total_invocations": 1,
         "first_locus": "p24 (p24)",
         "attested_loci": [
-          "p24 (p24)",
-          "p135 (p135)"
+          "p24 (p24)"
         ]
       },
       {
@@ -2088,7 +2088,7 @@
     },
     {
       "index": 109,
-      "tone": 8,
+      "tone": 1,
       "locus": "p135",
       "leaf": "p135",
       "office": "MONTH OF JUNE",
@@ -2096,8 +2096,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*Tone 4, Podoben: \"O all-lauded martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "O all-lauded Jude, thy sound went forth like lightning unto..."
     },
     {

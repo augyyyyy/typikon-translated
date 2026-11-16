@@ -138,11 +138,16 @@ def discover_cohort_subagent_transcript(
         for conv_dir in root.iterdir():
             if not conv_dir.is_dir():
                 continue
-            t_path = conv_dir / ".system_generated" / "logs" / "transcript.jsonl"
+            logs_dir = conv_dir / ".system_generated" / "logs"
+            t_full = logs_dir / "transcript_full.jsonl"
+            t_compact = logs_dir / "transcript.jsonl"
+            t_path = t_full if t_full.exists() else t_compact
             if not t_path.exists():
                 continue
             try:
                 mtime = t_path.stat().st_mtime
+                if t_compact.exists():
+                    mtime = max(mtime, t_compact.stat().st_mtime)
                 candidates.append((mtime, t_path))
             except OSError:
                 continue
@@ -156,10 +161,10 @@ def discover_cohort_subagent_transcript(
     for mtime, t_path in candidates:
         try:
             with open(t_path, "r", encoding="utf-8", errors="ignore") as tf:
-                line0_low = tf.readline().lower()
+                head_low = "".join(tf.readline() for _ in range(3)).lower()
         except OSError:
             continue
-        if mon_low in line0_low:
+        if mon_low in head_low:
             monument_candidates.append((mtime, t_path))
             if len(monument_candidates) >= 300:
                 break

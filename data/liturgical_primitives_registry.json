@@ -16,7 +16,7 @@
       7,
       8
     ],
-    "attested_podoben_models_count": 153,
+    "attested_podoben_models_count": 155,
     "unattested_byzantine_automela_count": 0
   },
   "rubrical_calls": {
@@ -512,6 +512,7 @@
         "1906_lviv_triodion_lenten:C16:p160",
         "1906_lviv_triodion_lenten:C53:p530",
         "1906_lviv_triodion_lenten:C54:p532",
+        "1906_lviv_triodion_lenten:L1897",
         "1906_lviv_triodion_lenten:L5630",
         "1906_lviv_triodion_lenten:L5698",
         "1906_lviv_triodion_lenten:L16696",
@@ -540,8 +541,7 @@
         "1907_lviv_pentecostarion:L18666",
         "1907_lviv_pentecostarion:L18824",
         "1907_lviv_pentecostarion:L19553",
-        "1907_lviv_pentecostarion:L20037",
-        "1907_lviv_pentecostarion:L20160"
+        "1907_lviv_pentecostarion:L20037"
       ],
       "attested_slavonic_variants": [
         "Небнымъ чиномъ",
@@ -649,6 +649,7 @@
         "1906_lviv_triodion_lenten:C44:p438",
         "1906_lviv_triodion_lenten:C47:p463",
         "1906_lviv_triodion_lenten:C53:p529",
+        "1906_lviv_triodion_lenten:L1643",
         "1906_lviv_triodion_lenten:L6134",
         "1906_lviv_triodion_lenten:L6475",
         "1906_lviv_triodion_lenten:L7593",
@@ -665,8 +666,7 @@
         "1907_lviv_pentecostarion:C27:p265",
         "1907_lviv_pentecostarion:C29:p282",
         "1907_lviv_pentecostarion:C59:p587",
-        "1907_lviv_pentecostarion:C65:p647",
-        "1907_lviv_pentecostarion:C65:p648"
+        "1907_lviv_pentecostarion:C65:p647"
       ],
       "attested_slavonic_variants": [
         "Прехва́лныи",
@@ -692,10 +692,12 @@
         "O all-praised martyrs.",
         "O All-praised Martyrs",
         "O praised martyrs",
+        "As noble among martyrs",
         "All-Praised Martyrs",
         "O all-laudable martyrs",
         "All-lauded martyrs",
-        "O All-Lauded Martyrs"
+        "O All-Lauded Martyrs",
+        "O Most Praised Martyrs"
       ]
     },
     {
@@ -729,6 +731,7 @@
         "1906_lviv_triodion_lenten:C25:p247",
         "1906_lviv_triodion_lenten:C42:p420",
         "1906_lviv_triodion_lenten:C43:p421",
+        "1906_lviv_triodion_lenten:L1418",
         "1906_lviv_triodion_lenten:L7633",
         "1906_lviv_triodion_lenten:L8189",
         "1906_lviv_triodion_lenten:L13318",
@@ -759,8 +762,7 @@
         "1907_lviv_pentecostarion:L16935",
         "1907_lviv_pentecostarion:L19668",
         "1642_lviv_slozka_pentecostarion:C02:p15",
-        "1642_lviv_slozka_pentecostarion:C03:p28",
-        "1642_lviv_slozka_pentecostarion:C21:p208"
+        "1642_lviv_slozka_pentecostarion:C03:p28"
       ],
       "attested_slavonic_variants": [
         "Камени запечат",
@@ -842,6 +844,7 @@
         "1906_lviv_triodion_lenten:C29:p285",
         "1906_lviv_triodion_lenten:C39:p388",
         "1906_lviv_triodion_lenten:C41:p401",
+        "1906_lviv_triodion_lenten:L546",
         "1906_lviv_triodion_lenten:L9282",
         "1906_lviv_triodion_lenten:L12290",
         "1906_lviv_triodion_lenten:L12723",
@@ -863,8 +866,7 @@
         "1907_lviv_pentecostarion:L1746",
         "1907_lviv_pentecostarion:L2390",
         "1907_lviv_pentecostarion:L2706",
-        "1907_lviv_pentecostarion:L5685",
-        "1907_lviv_pentecostarion:L5693"
+        "1907_lviv_pentecostarion:L5685"
       ],
       "attested_slavonic_variants": [
         "Гробъ твои Сп̃се",
@@ -1288,6 +1290,8 @@
         "1906_lviv_triodion_lenten:C24:p236",
         "1906_lviv_triodion_lenten:C44:p432",
         "1906_lviv_triodion_lenten:C47:p467",
+        "1906_lviv_triodion_lenten:L2074",
+        "1906_lviv_triodion_lenten:L2998",
         "1906_lviv_triodion_lenten:L7805",
         "1906_lviv_triodion_lenten:L7937",
         "1906_lviv_triodion_lenten:L13627",
@@ -1305,9 +1309,7 @@
         "1907_lviv_pentecostarion:C49:p486",
         "1907_lviv_pentecostarion:C65:p645",
         "1907_lviv_pentecostarion:C65:p646",
-        "1907_lviv_pentecostarion:L4149",
-        "1907_lviv_pentecostarion:L9058",
-        "1907_lviv_pentecostarion:L9590"
+        "1907_lviv_pentecostarion:L4149"
       ],
       "attested_slavonic_variants": [
         "Егда́ ѡ҆ дре́ва",
@@ -1467,6 +1469,7 @@
       "english_aliases": [
         "being the wellspring of loving-kindness",
         "being full of compassion",
+        "being full of mercy",
         "being compassionate",
         "being tenderly compassionate",
         "since thou art compassionate",
@@ -1480,9 +1483,11 @@
         "C06:p57",
         "1629_kyiv_octoechos:C22:p213",
         "1629_kyiv_octoechos:L5106",
+        "1906_lviv_triodion_lenten:C12:p113",
         "1906_lviv_triodion_lenten:C14:p138",
         "1906_lviv_triodion_lenten:C24:p233",
         "1906_lviv_triodion_lenten:C44:p435",
+        "1906_lviv_triodion_lenten:L4035",
         "1906_lviv_triodion_lenten:L4981",
         "1906_lviv_triodion_lenten:L7821",
         "1906_lviv_triodion_lenten:L13676",
@@ -1511,14 +1516,13 @@
         "1895_lviv_octoechos:C17:p162",
         "1895_lviv_octoechos:C17:p164",
         "1895_lviv_octoechos:C18:p177",
-        "1895_lviv_octoechos:C18:p179",
-        "1895_lviv_octoechos:C20:p197",
-        "1895_lviv_octoechos:C22:p213"
+        "1895_lviv_octoechos:C18:p179"
       ],
       "attested_slavonic_variants": [
         "Милосердіа сꙋщи исто",
         "Милосе́рдїа сꙋ́щи",
         "Милосе́рдія сꙋ́щи и҆сто́чникъ",
+        "Милосе́рдїѧ сꙋ́щи",
         "Милосе́рдїѧ",
         "Милосе́рдїа (*сꙋ́щи*",
         "Милосе́рдїа",
@@ -1531,7 +1535,6 @@
         "Милосердія",
         "Благоутро́бїа сꙋ́щи и҆сто́чникъ",
         "Милосе́рдїа сꙋ́щи и҆сто́чникъ",
-        "Милосе́рдїѧ сꙋ́щи",
         "Млⷭ҇рдїа сꙋ́щи"
       ],
       "attested_english_variants": [
@@ -1539,6 +1542,7 @@
         "Being full of compassion",
         "Being tenderly compassionate",
         "Being the wellspring of loving-kindness",
+        "Being full of mercy",
         "Compassion",
         "Of compassion",
         "Being a wellspring of loving-kindness",
@@ -1659,6 +1663,10 @@
         "1906_lviv_triodion_lenten:C08:p75",
         "1906_lviv_triodion_lenten:C33:p325",
         "1906_lviv_triodion_lenten:C41:p409",
+        "1906_lviv_triodion_lenten:L1032",
+        "1906_lviv_triodion_lenten:L1364",
+        "1906_lviv_triodion_lenten:L2734",
+        "1906_lviv_triodion_lenten:L2960",
         "1906_lviv_triodion_lenten:L10505",
         "1906_lviv_triodion_lenten:L12999",
         "1907_lviv_pentecostarion:C35:p347",
@@ -1687,11 +1695,7 @@
         "1640_kyiv_triodion:C05:p41",
         "1640_kyiv_triodion:C07:p61",
         "1640_kyiv_triodion:C09:p83",
-        "1640_kyiv_triodion:C17:p161",
-        "1640_kyiv_triodion:C18:p179",
-        "1640_kyiv_triodion:C64:p633",
-        "1640_kyiv_triodion:C78:p774",
-        "1640_kyiv_triodion:L454"
+        "1640_kyiv_triodion:C17:p161"
       ],
       "attested_slavonic_variants": [
         "Же́ны оу҆слы́шите",
@@ -1777,6 +1781,7 @@
       "attested_loci": [
         "1906_lviv_triodion_lenten:C03:p23",
         "1906_lviv_triodion_lenten:C42:p418",
+        "1906_lviv_triodion_lenten:L1028",
         "1906_lviv_triodion_lenten:L13259",
         "1907_lviv_pentecostarion:C26:p251",
         "1907_lviv_pentecostarion:C38:p372",
@@ -1813,8 +1818,7 @@
         "1773_pochaiv_general_menaion:L2732",
         "1773_pochaiv_general_menaion:L4672",
         "1785_kyiv_caves_fathers_services:C14:p132",
-        "1785_kyiv_caves_fathers_services:L5362",
-        "1761_pochaiv_minea_01_sep:C06:p52"
+        "1785_kyiv_caves_fathers_services:L5362"
       ],
       "attested_slavonic_variants": [
         "Не́бо ѕвѣзда́ми",
@@ -1885,20 +1889,26 @@
       "slavonic_stem": "духом во святилищи",
       "attested_loci": [
         "1905_lviv_nativity_theophany:C17:p169",
+        "1905_lviv_nativity_theophany:C21:p203",
         "1905_lviv_nativity_theophany:L2381",
+        "1905_lviv_nativity_theophany:L2801",
         "1906_lviv_triodion_lenten:C30:p291",
         "1906_lviv_triodion_lenten:L9498",
         "1640_kyiv_triodion:C58:p574",
         "1640_kyiv_triodion:L10269",
         "1773_pochaiv_general_menaion:C09:p83",
         "1773_pochaiv_general_menaion:L3354",
+        "1761_pochaiv_minea_01_sep:C15:p142",
         "1761_pochaiv_minea_01_sep:C17:p161",
         "1761_pochaiv_minea_01_sep:C27:p270",
+        "1761_pochaiv_minea_01_sep:C29:p290",
         "1761_pochaiv_minea_01_sep:C32:p313",
         "1761_pochaiv_minea_01_sep:C33:p330",
         "1761_pochaiv_minea_01_sep:C36:p357",
+        "1761_pochaiv_minea_01_sep:L4277",
         "1761_pochaiv_minea_01_sep:L4802",
         "1761_pochaiv_minea_01_sep:L7392",
+        "1761_pochaiv_minea_01_sep:L7951",
         "1761_pochaiv_minea_01_sep:L8607",
         "1761_pochaiv_minea_01_sep:L9123",
         "1761_pochaiv_minea_01_sep:L9928",
@@ -1917,23 +1927,18 @@
         "1761_pochaiv_minea_03_nov:C06:p58",
         "1761_pochaiv_minea_03_nov:C09:p86",
         "1761_pochaiv_minea_03_nov:C15:p147",
-        "1761_pochaiv_minea_03_nov:C16:p157",
-        "1761_pochaiv_minea_03_nov:C20:p193",
-        "1761_pochaiv_minea_03_nov:C30:p291",
-        "1761_pochaiv_minea_03_nov:C33:p325",
-        "1761_pochaiv_minea_03_nov:C34:p338",
-        "1761_pochaiv_minea_03_nov:C37:p370",
-        "1761_pochaiv_minea_03_nov:L423"
+        "1761_pochaiv_minea_03_nov:C16:p157"
       ],
       "attested_slavonic_variants": [
         "Дх҃омъ во ст҃и́лищи",
+        "Дх҃омъ во ст҃и́лище",
         "Дх҃омъ / Πνεύματι",
         "Дх҃омъ",
+        "Дх҃омъ во ст҃или́щи",
         "Дꙋ́хомъ во ст҃и́лищи",
         "Дꙋ́хомъ во ст҃и́лищи ",
         "Дꙋ́хомъ во ст҃или́щи",
         "Дꙋ́хомъ",
-        "Дх҃омъ во ст҃или́щи",
         "Дх҃омъ во ст҃и́лищи ",
         "Дх҃омъ во святи́лищи",
         "Дх҃омъ во святи́лищи:*",
@@ -1944,16 +1949,15 @@
         "Дх҃омъ во ст҃илищи",
         "Дꙋ́хомъ во свѧти́лищи",
         "Дꙋ́хомъ во ст҃или́щи ",
-        "*Дх҃омъ во ст҃и́лище*",
-        "Дх҃омъ во ст҃и́лище"
+        "*Дх҃омъ во ст҃и́лище*"
       ],
       "attested_english_variants": [
         "In the spirit in the sanctuary",
-        "In the Spirit",
         "By the Spirit in the sanctuary",
+        "In the Spirit",
+        "In the Spirit in the sanctuary",
         "In spirit in the sanctuary",
         "By the Spirit",
-        "In the Spirit in the sanctuary",
         "In Spirit in the Sanctuary",
         "In the Spirit in the Sanctuary"
       ]
@@ -2179,6 +2183,10 @@
         "1906_lviv_triodion_lenten:C17:p168",
         "1906_lviv_triodion_lenten:C27:p266",
         "1906_lviv_triodion_lenten:C53:p528",
+        "1906_lviv_triodion_lenten:L443",
+        "1906_lviv_triodion_lenten:L1361",
+        "1906_lviv_triodion_lenten:L2737",
+        "1906_lviv_triodion_lenten:L2963",
         "1906_lviv_triodion_lenten:L5623",
         "1906_lviv_triodion_lenten:L5944",
         "1906_lviv_triodion_lenten:L8778",
@@ -2204,11 +2212,7 @@
         "1761_pochaiv_minea_02_oct:L4847",
         "1761_pochaiv_minea_02_oct:L5044",
         "1761_pochaiv_minea_03_nov:C09:p86",
-        "1761_pochaiv_minea_03_nov:L2565",
-        "1761_pochaiv_minea_04_dec:C16:p157",
-        "1761_pochaiv_minea_04_dec:C27:p262",
-        "1761_pochaiv_minea_04_dec:C28:p278",
-        "1761_pochaiv_minea_04_dec:C35:p344"
+        "1761_pochaiv_minea_03_nov:L2565"
       ],
       "attested_slavonic_variants": [
         "Съ оу҆ченикѝ взы́демъ",
@@ -2502,6 +2506,7 @@
       "attested_loci": [
         "1906_lviv_triodion_lenten:C12:p113",
         "1906_lviv_triodion_lenten:C14:p138",
+        "1906_lviv_triodion_lenten:L4032",
         "1906_lviv_triodion_lenten:L4976",
         "1640_kyiv_triodion:C25:p241",
         "1640_kyiv_triodion:C29:p282",
@@ -2544,6 +2549,7 @@
       "attested_loci": [
         "1906_lviv_triodion_lenten:C10:p100",
         "1906_lviv_triodion_lenten:C34:p334",
+        "1906_lviv_triodion_lenten:L3605",
         "1906_lviv_triodion_lenten:L10761",
         "1907_lviv_pentecostarion:C32:p320",
         "1907_lviv_pentecostarion:L10729",
@@ -2582,23 +2588,28 @@
       "english_canonical": "Unto Thy most pure icon",
       "english_aliases": [
         "unto thy most pure icon",
-        "we venerate thine all-pure icon"
+        "we venerate thine all-pure icon",
+        "before thine immaculate image"
       ],
       "slavonic_stem": "пречистому твоему образу",
       "attested_loci": [
+        "1906_lviv_triodion_lenten:C09:p81",
         "1906_lviv_triodion_lenten:C34:p334",
         "1906_lviv_triodion_lenten:C35:p341",
+        "1906_lviv_triodion_lenten:L3123",
         "1906_lviv_triodion_lenten:L10764",
         "1906_lviv_triodion_lenten:L10972",
         "1640_kyiv_triodion:C19:p188",
         "1640_kyiv_triodion:L3412"
       ],
       "attested_slavonic_variants": [
+        "Пречтⷭ҇омꙋ твоемꙋ̀ ѻ҆́бразꙋ:*",
         "Пречи́стомꙋ",
         "Пречи́стомꙋ твоемꙋ̀ ѻ҆́бразꙋ",
         "Пречи́стомꙋ ти ѻ҆́бразꙋ покланя́емся"
       ],
       "attested_english_variants": [
+        "Before Thine immaculate image",
         "Unto Thy most pure icon",
         "We venerate Thine all-pure icon"
       ]
@@ -2906,20 +2917,28 @@
       "subtype": "local_idiomelon_model",
       "slavonic_canonical": "Съдѣ́ланныхъ ми",
       "slavonic_patterns": [
-        "сделанных ми"
+        "сделанных ми",
+        "соделанных ми",
+        "соделанних ми"
       ],
       "greek": "",
       "english_canonical": "For the deeds done by me",
       "english_aliases": [
-        "for the deeds done by me"
+        "for the deeds done by me",
+        "for my deeds"
       ],
       "slavonic_stem": "съделанних ми",
       "attested_loci": [
+        "1906_lviv_triodion_lenten:C11:p105",
+        "1906_lviv_triodion_lenten:L3744",
         "1640_kyiv_triodion:C23:p228",
         "1640_kyiv_triodion:L4371"
       ],
-      "attested_slavonic_variants": [],
+      "attested_slavonic_variants": [
+        "Содѣ́ланныхъ мѝ"
+      ],
       "attested_english_variants": [
+        "For my deeds",
         "For the deeds done by me"
       ]
     },
@@ -3097,20 +3116,14 @@
       "slavonic_stem": "ангели твои приидут",
       "attested_loci": [
         "1738_univ_festal_offices:C02:p14",
-        "1738_univ_festal_offices:L715",
-        "1757_pochaiv_festal_offices:C02:p14",
-        "1757_pochaiv_festal_offices:L843",
-        "1761_pochaiv_minea_04_dec:C39:p385",
-        "1761_pochaiv_minea_04_dec:L9507"
+        "1738_univ_festal_offices:L715"
       ],
       "attested_slavonic_variants": [
         "А҆́гг҃ли твоѝ прїи́дꙋтъ",
         "А҆́гг҃ли Твои прии́дꙋтъ, сп҃с"
       ],
       "attested_english_variants": [
-        "Thine Angels shall go forth, O Savior",
-        "Ye angelic powers, go before",
-        "Angel-like"
+        "Thine Angels shall go forth, O Savior"
       ]
     },
     {
@@ -3119,22 +3132,28 @@
       "subtype": "local_idiomelon_model",
       "slavonic_canonical": "Животворя́щемꙋ Крⷭ҇тꙋ̀",
       "slavonic_patterns": [
-        "животворящему кресту"
+        "животворящему кресту",
+        "животворящий"
       ],
       "greek": "",
       "english_canonical": "Unto the Life-giving Cross",
       "english_aliases": [
-        "unto the life-giving cross"
+        "unto the life-giving cross",
+        "life-creating"
       ],
       "slavonic_stem": "животворящему кресту",
       "attested_loci": [
+        "1906_lviv_triodion_lenten:C12:p113",
+        "1906_lviv_triodion_lenten:L4038",
         "1640_kyiv_triodion:C25:p241",
         "1640_kyiv_triodion:L4628"
       ],
       "attested_slavonic_variants": [
+        "Животворѧ́щїй",
         "Животворѧ́щему Крестꙋ̀"
       ],
       "attested_english_variants": [
+        "Life-creating",
         "Unto the Life-giving Cross"
       ]
     },
@@ -3671,6 +3690,8 @@
         "1906_lviv_triodion_lenten:C01:p8",
         "1906_lviv_triodion_lenten:C02:p14",
         "1906_lviv_triodion_lenten:C42:p416",
+        "1906_lviv_triodion_lenten:L359",
+        "1906_lviv_triodion_lenten:L606",
         "1906_lviv_triodion_lenten:L13191",
         "1907_lviv_pentecostarion:C35:p344",
         "1907_lviv_pentecostarion:L11592",
@@ -3693,9 +3714,7 @@
         "1491_krakow_fiol_horologion:C34:p334",
         "1491_krakow_fiol_horologion:C34:p340",
         "1491_krakow_fiol_horologion:C36:p353",
-        "1491_krakow_fiol_horologion:C36:p359",
-        "1491_krakow_fiol_horologion:C39:p386",
-        "1491_krakow_fiol_horologion:C39:p388"
+        "1491_krakow_fiol_horologion:C36:p359"
       ],
       "attested_slavonic_variants": [
         "Дв҃аа",
@@ -4170,6 +4189,7 @@
         "1906_lviv_triodion_lenten:C27:p266",
         "1906_lviv_triodion_lenten:C41:p409",
         "1906_lviv_triodion_lenten:C53:p528",
+        "1906_lviv_triodion_lenten:L3028",
         "1906_lviv_triodion_lenten:L4723",
         "1906_lviv_triodion_lenten:L8784",
         "1906_lviv_triodion_lenten:L13002",
@@ -4190,8 +4210,7 @@
         "1907_lviv_pentecostarion:L14056",
         "1907_lviv_pentecostarion:L14187",
         "1907_lviv_pentecostarion:L14324",
-        "1907_lviv_pentecostarion:L19442",
-        "1907_lviv_pentecostarion:L20098"
+        "1907_lviv_pentecostarion:L19442"
       ],
       "attested_slavonic_variants": [
         "Ꙗ́кѡ до́блѧ",
@@ -4376,6 +4395,7 @@
         "1906_lviv_triodion_lenten:C31:p302",
         "1906_lviv_triodion_lenten:C32:p320",
         "1906_lviv_triodion_lenten:C33:p321",
+        "1906_lviv_triodion_lenten:L2840",
         "1906_lviv_triodion_lenten:L9763",
         "1906_lviv_triodion_lenten:L10326",
         "1906_lviv_triodion_lenten:L10329",
@@ -4407,8 +4427,7 @@
         "1642_lviv_slozka_pentecostarion:C29:p284",
         "1642_lviv_slozka_pentecostarion:C30:p298",
         "1642_lviv_slozka_pentecostarion:C31:p302",
-        "1642_lviv_slozka_pentecostarion:C32:p314",
-        "1642_lviv_slozka_pentecostarion:C32:p320"
+        "1642_lviv_slozka_pentecostarion:C32:p314"
       ],
       "attested_slavonic_variants": [
         "Вознесы́йся на Кр́тъ",
@@ -4493,6 +4512,8 @@
         "1906_lviv_triodion_lenten:C20:p200",
         "1906_lviv_triodion_lenten:C31:p303",
         "1906_lviv_triodion_lenten:C45:p449",
+        "1906_lviv_triodion_lenten:L289",
+        "1906_lviv_triodion_lenten:L2560",
         "1906_lviv_triodion_lenten:L6876",
         "1906_lviv_triodion_lenten:L9767",
         "1906_lviv_triodion_lenten:L14024",
@@ -4519,9 +4540,7 @@
         "1642_lviv_slozka_pentecostarion:L8583",
         "1642_lviv_slozka_pentecostarion:L8790",
         "1642_lviv_slozka_pentecostarion:L12582",
-        "1640_kyiv_triodion:C03:p21",
-        "1640_kyiv_triodion:C16:p152",
-        "1640_kyiv_triodion:C42:p415"
+        "1640_kyiv_triodion:C03:p21"
       ],
       "attested_slavonic_variants": [
         "Ско́ро предварѝ",
@@ -4593,6 +4612,7 @@
         "1905_lviv_nativity_theophany:L2695",
         "1906_lviv_triodion_lenten:C01:p8",
         "1906_lviv_triodion_lenten:C33:p322",
+        "1906_lviv_triodion_lenten:L355",
         "1906_lviv_triodion_lenten:L10410",
         "1907_lviv_pentecostarion:C04:p33",
         "1907_lviv_pentecostarion:C05:p42",
@@ -4624,8 +4644,7 @@
         "1642_lviv_slozka_pentecostarion:L10824",
         "1642_lviv_slozka_pentecostarion:L11913",
         "1640_kyiv_triodion:C63:p624",
-        "1640_kyiv_triodion:L11127",
-        "1895_lviv_octoechos:C40:p399"
+        "1640_kyiv_triodion:L11127"
       ],
       "attested_slavonic_variants": [
         "Ꙗви́лся есѝ дне́сь",
@@ -4741,6 +4760,7 @@
         "1905_lviv_nativity_theophany:L3616",
         "1906_lviv_triodion_lenten:C08:p71",
         "1906_lviv_triodion_lenten:C18:p174",
+        "1906_lviv_triodion_lenten:L2836",
         "1906_lviv_triodion_lenten:L6148",
         "1907_lviv_pentecostarion:C03:p21",
         "1907_lviv_pentecostarion:C04:p33",
@@ -4767,8 +4787,7 @@
         "1642_lviv_slozka_pentecostarion:L996",
         "1642_lviv_slozka_pentecostarion:L1002",
         "1642_lviv_slozka_pentecostarion:L1714",
-        "1642_lviv_slozka_pentecostarion:L1989",
-        "1640_kyiv_triodion:C17:p170"
+        "1642_lviv_slozka_pentecostarion:L1989"
       ],
       "attested_slavonic_variants": [
         "Оу҆диви́ся І҆ѡ́сифъ",
@@ -4944,14 +4963,8 @@
       ],
       "slavonic_stem": "духом прозря",
       "attested_loci": [
-        "1905_lviv_nativity_theophany:C21:p203",
-        "1905_lviv_nativity_theophany:L2801",
         "1773_pochaiv_general_menaion:C02:p15",
         "1773_pochaiv_general_menaion:L621",
-        "1761_pochaiv_minea_01_sep:C15:p142",
-        "1761_pochaiv_minea_01_sep:C29:p290",
-        "1761_pochaiv_minea_01_sep:L4277",
-        "1761_pochaiv_minea_01_sep:L7951",
         "1761_pochaiv_minea_02_oct:C08:p71",
         "1761_pochaiv_minea_02_oct:C26:p253",
         "1761_pochaiv_minea_02_oct:L1774",
@@ -4978,15 +4991,14 @@
         "Дꙋ́хомъ:*"
       ],
       "attested_english_variants": [
-        "By the Spirit in the sanctuary",
         "Having seen in spirit",
-        "In the Spirit in the sanctuary",
-        "In the spirit in the sanctuary",
         "In the Spirit",
         "In the spirit",
+        "In the Spirit in the sanctuary",
         "In spirit in the sanctuary",
         "By the Spirit in the Sanctuary",
-        "In the Spirit in the Sanctuary"
+        "In the Spirit in the Sanctuary",
+        "In the spirit in the sanctuary"
       ]
     },
     {
@@ -5035,12 +5047,10 @@
       ],
       "slavonic_stem": "безневестная",
       "attested_loci": [
-        "1906_lviv_triodion_lenten:C02:p13",
         "1642_lviv_slozka_pentecostarion:C37:p366",
         "1642_lviv_slozka_pentecostarion:L10819"
       ],
       "attested_slavonic_variants": [
-        "Безневѣ́стнаѧ Чтⷭ῀аѧ Бцⷣе Дв҃о, * є҆ди́на вѣ́рныхъ предста́тельнице и҆ покро́ве, * бѣ́дъ, и҆ скорбе́й, и҆ лю́тыхъ ѡ҆бстоя́ній, всѣ́хъ свободѝ, * на тѧ̀ наде́жды Ѻ҆трокови́це, и҆мꙋ́щихъ, * и҆ дꙋ́шы на́шѧ спасѝ бж҃е́ственными моли́твами твои́ми",
         "Без̾неве́сная"
       ],
       "attested_english_variants": [
@@ -5381,6 +5391,9 @@
         "1906_lviv_triodion_lenten:C21:p201",
         "1906_lviv_triodion_lenten:C25:p246",
         "1906_lviv_triodion_lenten:C45:p442",
+        "1906_lviv_triodion_lenten:L874",
+        "1906_lviv_triodion_lenten:L1952",
+        "1906_lviv_triodion_lenten:L3618",
         "1906_lviv_triodion_lenten:L6885",
         "1906_lviv_triodion_lenten:L8183",
         "1906_lviv_triodion_lenten:L13848",
@@ -5393,10 +5406,7 @@
         "1907_lviv_pentecostarion:C46:p456",
         "1907_lviv_pentecostarion:C48:p474",
         "1907_lviv_pentecostarion:C53:p528",
-        "1907_lviv_pentecostarion:C54:p539",
-        "1907_lviv_pentecostarion:C59:p584",
-        "1907_lviv_pentecostarion:L716",
-        "1907_lviv_pentecostarion:L8779"
+        "1907_lviv_pentecostarion:C54:p539"
       ],
       "attested_slavonic_variants": [
         "Собезнача́лно Сло́во",
@@ -5478,6 +5488,8 @@
         "1629_kyiv_octoechos:L5942",
         "1906_lviv_triodion_lenten:C09:p90",
         "1906_lviv_triodion_lenten:C12:p117",
+        "1906_lviv_triodion_lenten:L3372",
+        "1906_lviv_triodion_lenten:L4199",
         "1907_lviv_pentecostarion:C46:p452",
         "1907_lviv_pentecostarion:C46:p457",
         "1907_lviv_pentecostarion:L14942",
@@ -5509,9 +5521,7 @@
         "1761_pochaiv_minea_05_jan:C20:p194",
         "1761_pochaiv_minea_05_jan:C22:p213",
         "1761_pochaiv_minea_05_jan:L4675",
-        "1761_pochaiv_minea_05_jan:L5258",
-        "1761_pochaiv_minea_08_apr:C10:p96",
-        "1761_pochaiv_minea_08_apr:C12:p115"
+        "1761_pochaiv_minea_05_jan:L5258"
       ],
       "attested_slavonic_variants": [
         "Преподо́бне ѻ҆́ч҃е",
@@ -5736,6 +5746,7 @@
       "slavonic_stem": "господи чашу муки",
       "attested_loci": [
         "1906_lviv_triodion_lenten:C11:p101",
+        "1906_lviv_triodion_lenten:L3614",
         "1640_kyiv_triodion:C23:p221",
         "1640_kyiv_triodion:L4234"
       ],
@@ -5798,6 +5809,8 @@
         "1906_lviv_triodion_lenten:C43:p425",
         "1906_lviv_triodion_lenten:C49:p488",
         "1906_lviv_triodion_lenten:C53:p528",
+        "1906_lviv_triodion_lenten:L1088",
+        "1906_lviv_triodion_lenten:L2766",
         "1906_lviv_triodion_lenten:L5730",
         "1906_lviv_triodion_lenten:L6665",
         "1906_lviv_triodion_lenten:L7963",
@@ -5814,9 +5827,7 @@
         "1907_lviv_pentecostarion:C61:p603",
         "1907_lviv_pentecostarion:L16248",
         "1907_lviv_pentecostarion:L16835",
-        "1907_lviv_pentecostarion:L17782",
-        "1907_lviv_pentecostarion:L18993",
-        "1907_lviv_pentecostarion:L19039"
+        "1907_lviv_pentecostarion:L17782"
       ],
       "attested_slavonic_variants": [
         "Все ѹ҆пова́нїе",
@@ -6033,8 +6044,8 @@
         "1491_krakow_fiol_octoechos:L2639",
         "1741_pochaiv_festal_offices:C03:p21",
         "1741_pochaiv_festal_offices:L699",
-        "1761_pochaiv_minea_02_oct:C27:p263",
-        "1761_pochaiv_minea_02_oct:C27:p270"
+        "1757_pochaiv_festal_offices:C02:p14",
+        "1757_pochaiv_festal_offices:L843"
       ],
       "attested_slavonic_variants": [
         "А҆́гг҃лскїѧ си́лы",
@@ -6063,10 +6074,10 @@
         "А҆́ггелскїя предиди́те",
         "А҆́гг҃льскїя предиди́те",
         "А҆́гг҃льскїя предиди́те:",
+        "А҆́ггелскїѧ",
+        "А҆́ггелскїѧ ",
         "А҆́гглскїѧ",
-        "А҆́ггелстїи",
-        "А҆́ггелскїѧ си̑лы",
-        "А҆́гг҃лскїѧ"
+        "А҆́ггелстїи"
       ],
       "attested_english_variants": [
         "The Angelic Hosts",
@@ -6078,11 +6089,13 @@
         "The angelic powers",
         "Angelic hosts",
         "Ye Angelic Powers, go before",
+        "Ye angelic powers, go before",
         "Go Before, Ye Angelic Hosts",
         "Ye angelic hosts, go before",
         "Angelic hosts, go before",
         "Go before, ye Angelic Powers:",
         "Ye angelic forces",
+        "Angel-like",
         "Angelic [hosts]",
         "Ye angelic hosts",
         "Angelic Hosts",
@@ -6613,6 +6626,8 @@
       "attested_loci": [
         "1906_lviv_triodion_lenten:C03:p26",
         "1906_lviv_triodion_lenten:C22:p213",
+        "1906_lviv_triodion_lenten:L507",
+        "1906_lviv_triodion_lenten:L1126",
         "1906_lviv_triodion_lenten:L7274"
       ],
       "attested_slavonic_variants": [
@@ -6655,22 +6670,29 @@
       "subtype": "kontakion_prooimion",
       "slavonic_canonical": "Творе́цъ и҆ и҆зба́витель мо́й",
       "slavonic_patterns": [
-        "творец и избавитель мой"
+        "творец и избавитель мой",
+        "творец и избавитель"
       ],
       "greek": "Ὁ Πλάστης καὶ Λυτρωτής μου",
       "english_canonical": "My Maker and Redeemer",
       "english_aliases": [
-        "my maker and redeemer"
+        "my maker and redeemer",
+        "maker and redeemer",
+        "maker and deliverer"
       ],
       "slavonic_stem": "творец и избавител мой",
       "attested_loci": [
+        "1906_lviv_triodion_lenten:C07:p70",
+        "1906_lviv_triodion_lenten:L2796",
         "1761_pochaiv_minea_01_sep:C32:p318",
         "1761_pochaiv_minea_01_sep:L8708"
       ],
       "attested_slavonic_variants": [
+        "Творе́цъ и҆ И҆зба́витель",
         "Творе́цъ и҆ и҆зба́витель мо́й"
       ],
       "attested_english_variants": [
+        "Maker and Deliverer",
         "My Maker and Redeemer"
       ]
     },
@@ -7043,6 +7065,8 @@
         "1906_lviv_triodion_lenten:C26:p260",
         "1906_lviv_triodion_lenten:C35:p341",
         "1906_lviv_triodion_lenten:C37:p361",
+        "1906_lviv_triodion_lenten:L2454",
+        "1906_lviv_triodion_lenten:L2467",
         "1906_lviv_triodion_lenten:L7448",
         "1906_lviv_triodion_lenten:L7454",
         "1906_lviv_triodion_lenten:L8575",
@@ -7065,9 +7089,7 @@
         "1907_lviv_pentecostarion:L18765",
         "1907_lviv_pentecostarion:L19063",
         "1907_lviv_pentecostarion:L20351",
-        "1907_lviv_pentecostarion:L20358",
-        "1642_lviv_slozka_pentecostarion:C03:p28",
-        "1642_lviv_slozka_pentecostarion:C35:p348"
+        "1907_lviv_pentecostarion:L20358"
       ],
       "attested_slavonic_variants": [
         "Пове́лѣнное та́инственно",
@@ -7101,6 +7123,7 @@
         "Having received mystically",
         "That which was commanded:",
         "Having received the command mystically",
+        "That which was commanded secretly:",
         "That which was commanded secretly",
         "That which was mystically commanded",
         "What was commanded mystically",
@@ -7145,6 +7168,7 @@
         "C24:p232",
         "1906_lviv_triodion_lenten:C07:p65",
         "1906_lviv_triodion_lenten:C28:p277",
+        "1906_lviv_triodion_lenten:L2644",
         "1906_lviv_triodion_lenten:L9082",
         "1907_lviv_pentecostarion:C05:p46",
         "1907_lviv_pentecostarion:C40:p400",
@@ -7180,8 +7204,7 @@
         "1491_krakow_fiol_horologion:L2394",
         "1491_krakow_fiol_horologion:L2395",
         "1600s_prykarpattia_ms_octoechos:C21:p202",
-        "1600s_prykarpattia_ms_octoechos:L8832",
-        "1773_pochaiv_general_menaion:C04:p34"
+        "1600s_prykarpattia_ms_octoechos:L8832"
       ],
       "attested_slavonic_variants": [
         "Ꙗ҆́кѡ нача́тки є҆стества̀",
@@ -7229,7 +7252,8 @@
       "greek": "Κύριε, εἰ καὶ κριτηρίῳ παρέστης",
       "english_canonical": "O Lord, though Thou didst stand before the tribunal",
       "english_aliases": [
-        "o lord, though thou didst stand before the tribunal"
+        "o lord, though thou didst stand before the tribunal",
+        "lord, even though at the judgment seat"
       ],
       "slavonic_stem": "господи аще и на судищи",
       "attested_loci": [
@@ -7336,6 +7360,7 @@
         "1906_lviv_triodion_lenten:C40:p391",
         "1906_lviv_triodion_lenten:C45:p449",
         "1906_lviv_triodion_lenten:C50:p499",
+        "1906_lviv_triodion_lenten:L2439",
         "1906_lviv_triodion_lenten:L5103",
         "1906_lviv_triodion_lenten:L7417",
         "1906_lviv_triodion_lenten:L10239",
@@ -7364,8 +7389,7 @@
         "1640_kyiv_triodion:L2652",
         "1640_kyiv_triodion:L2676",
         "1640_kyiv_triodion:L5533",
-        "1640_kyiv_triodion:L8386",
-        "1640_kyiv_triodion:L10943"
+        "1640_kyiv_triodion:L8386"
       ],
       "attested_slavonic_variants": [
         "Ѽ пресла́вное чꙋ́до",
@@ -7467,21 +7491,21 @@
         "1761_pochaiv_minea_04_dec:L4668",
         "1761_pochaiv_minea_05_jan:C06:p55",
         "1761_pochaiv_minea_05_jan:C30:p300",
-        "1761_pochaiv_minea_05_jan:C34:p335",
         "1761_pochaiv_minea_05_jan:C34:p336",
         "1761_pochaiv_minea_05_jan:C35:p346",
         "1761_pochaiv_minea_05_jan:C36:p358",
-        "1761_pochaiv_minea_05_jan:C41:p410",
-        "1761_pochaiv_minea_05_jan:C42:p415",
         "1761_pochaiv_minea_05_jan:L1527",
         "1761_pochaiv_minea_05_jan:L7728",
-        "1761_pochaiv_minea_05_jan:L8799",
         "1761_pochaiv_minea_05_jan:L8819",
         "1761_pochaiv_minea_05_jan:L9079",
         "1761_pochaiv_minea_05_jan:L9411",
-        "1761_pochaiv_minea_05_jan:L10784",
-        "1761_pochaiv_minea_05_jan:L10967",
-        "1761_pochaiv_minea_06_feb:C18:p172"
+        "1761_pochaiv_minea_06_feb:C18:p172",
+        "1761_pochaiv_minea_06_feb:L4849",
+        "1761_pochaiv_minea_08_apr:C05:p46",
+        "1761_pochaiv_minea_08_apr:C17:p163",
+        "1761_pochaiv_minea_08_apr:L1501",
+        "1761_pochaiv_minea_08_apr:L5265",
+        "1761_pochaiv_minea_09_may:C12:p119"
       ],
       "attested_slavonic_variants": [
         "Мч҃нци Гдⷭ҇ни",
@@ -7519,12 +7543,7 @@
         "O Martyrs",
         "Thy Martyrs, O Lord",
         "O all-praised martyrs",
-        "All-praised martyrs",
-        "O All-Praised Martyrs",
-        "O all-lauded martyrs",
-        "O Most Praised Martyrs",
         "The Martyrs of the Lord",
-        "All-lauded martyrs",
         "O Thy martyrs"
       ]
     },
@@ -7559,6 +7578,7 @@
         "1906_lviv_triodion_lenten:C04:p36",
         "1906_lviv_triodion_lenten:C16:p151",
         "1906_lviv_triodion_lenten:C42:p414",
+        "1906_lviv_triodion_lenten:L1532",
         "1906_lviv_triodion_lenten:L5409",
         "1906_lviv_triodion_lenten:L13125",
         "1907_lviv_pentecostarion:C03:p21",
@@ -7587,8 +7607,7 @@
         "1907_lviv_pentecostarion:L12788",
         "1907_lviv_pentecostarion:L12924",
         "1907_lviv_pentecostarion:L13705",
-        "1907_lviv_pentecostarion:L13839",
-        "1907_lviv_pentecostarion:L14632"
+        "1907_lviv_pentecostarion:L13839"
       ],
       "attested_slavonic_variants": [
         "Премꙋдрости напꙋтл",
@@ -7828,6 +7847,7 @@
         "пастырский сопль",
         "овчелей пастирских",
         "окровлей пастирских",
+        "скорей пастирских",
         "обновив пастирску"
       ],
       "ukrainian_aliases": [
@@ -7845,11 +7865,14 @@
         "the pastoral pipes",
         "the pastoral reed-pipe",
         "the shepherd flutes",
-        "overcome by the pastoral pipes"
+        "overcome by the pastoral pipes",
+        "speedily of pastoral"
       ],
       "slavonic_stem": "свирелей пастирских",
       "attested_loci": [
+        "1906_lviv_triodion_lenten:C06:p60",
         "1906_lviv_triodion_lenten:C19:p181",
+        "1906_lviv_triodion_lenten:L2463",
         "1906_lviv_triodion_lenten:L6344",
         "1640_kyiv_triodion:C15:p146",
         "1640_kyiv_triodion:C39:p384",
@@ -7881,6 +7904,7 @@
         "1761_pochaiv_minea_12_aug:L8668"
       ],
       "attested_slavonic_variants": [
+        "Ско́рѣй па́стырскихъ",
         "Па́стырскаѧ свирѣ́ль",
         "Свирѣ́лей па́стырскихъ",
         "Па́стырскїй сопль",
@@ -7892,6 +7916,7 @@
         "Свирѣлей пастырскихъ"
       ],
       "attested_english_variants": [
+        "Speedily of pastoral:",
         "The shepherd's pipe",
         "The pastoral reed-pipe",
         "The shepherd's pipe of thy preaching",
@@ -7913,6 +7938,7 @@
       "slavonic_canonical": "И҆́же во Е҆де́мѣ ра́й",
       "slavonic_patterns": [
         "в едеме рай",
+        "во едеме рай",
         "иже во едеме",
         "иже в едеме"
       ],
@@ -7920,6 +7946,7 @@
       "english_canonical": "The Paradise in Eden",
       "english_aliases": [
         "the paradise in eden",
+        "in eden a paradise",
         "in eden of old",
         "he who in eden",
         "those in eden"
@@ -7928,8 +7955,12 @@
       "attested_loci": [
         "1906_lviv_triodion_lenten:C02:p17",
         "1906_lviv_triodion_lenten:C03:p23",
+        "1906_lviv_triodion_lenten:C07:p68",
         "1906_lviv_triodion_lenten:C18:p179",
         "1906_lviv_triodion_lenten:C45:p447",
+        "1906_lviv_triodion_lenten:L719",
+        "1906_lviv_triodion_lenten:L1040",
+        "1906_lviv_triodion_lenten:L2740",
         "1906_lviv_triodion_lenten:L6301",
         "1906_lviv_triodion_lenten:L13987",
         "1907_lviv_pentecostarion:C54:p532",
@@ -7955,6 +7986,9 @@
         "1761_pochaiv_minea_04_dec:L3089"
       ],
       "attested_slavonic_variants": [
+        "Во Є҆де́мѣ ра́й",
+        "Во є҆де́мѣ ра́й",
+        "Во Е҆де́мѣ ра́й",
         "Въ Е҆де́мѣ ра́й",
         "И҆́же во Е҆де́мѣ",
         "И҆́же во Є҆де́мѣ",
@@ -7967,6 +8001,7 @@
       ],
       "attested_english_variants": [
         "Paradise in Eden:",
+        "In Eden a paradise",
         "In Eden of old",
         "He Who in Eden",
         "The Paradise in Eden",
@@ -8622,6 +8657,57 @@
       "attested_english_variants": [
         "Taking no heed",
         "Having disregarded temporal things"
+      ]
+    },
+    {
+      "id": "POD.T2.VSYA_PREIDE",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Всѧ̑ преидѐ",
+      "slavonic_patterns": [
+        "вся прейде",
+        "вся преиде"
+      ],
+      "greek": "Πάντα παρῆλθεν",
+      "english_canonical": "All things have passed away",
+      "english_aliases": [
+        "all things have passed away"
+      ],
+      "slavonic_stem": "вся преид",
+      "attested_loci": [
+        "1906_lviv_triodion_lenten:C09:p90",
+        "1906_lviv_triodion_lenten:L3365"
+      ],
+      "attested_slavonic_variants": [
+        "Всѧ̑ преидѐ:*"
+      ],
+      "attested_english_variants": [
+        "All things have passed away"
+      ]
+    },
+    {
+      "id": "POD.T7.YAKO_IMUSHCHE",
+      "tone": 7,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Ꙗ҆́кѡ и҆мꙋ́ще",
+      "slavonic_patterns": [
+        "яко имуще"
+      ],
+      "greek": "Ὡς ἔχοντες",
+      "english_canonical": "As having",
+      "english_aliases": [
+        "as having"
+      ],
+      "slavonic_stem": "яко имуще",
+      "attested_loci": [
+        "1906_lviv_triodion_lenten:C05:p50",
+        "1906_lviv_triodion_lenten:L2085"
+      ],
+      "attested_slavonic_variants": [
+        "Ꙗ҆́кѡ и҆мꙋ́ще"
+      ],
+      "attested_english_variants": [
+        "As having:"
       ]
     }
   ],

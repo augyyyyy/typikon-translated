@@ -103,6 +103,158 @@ def set_epoch_pre_invocation_pin(enabled: bool) -> bool:
     except (OSError, json.JSONDecodeError):
         return False
 
+
+NON_SPRINT_GATE_STATUSES = {
+    "MONUMENT_SEALED_AND_HANDED_OFF",
+    "MONUMENT_DEFERRED_GATE_0",
+    "MONUMENT_PAUSED",
+    "PHASE_0_ARGON_PLANNING_LOCKED",
+    "AWAITING_ARGON_POST_SPRINT_AUDIT",
+    "GRAND_PAUSE_READY_FOR_HUMAN_INSPECTION",
+}
+
+
+def has_active_stage1a_sprint_lease() -> bool:
+    """
+    Returns True iff at least one leased monument is actively in PHASE_1_FLASH_SPRINT
+    (Stage-1A cohort extraction), ensuring multi-monument concurrency never prematurely
+    drops or sticks enforce_pre_invocation_pin.
+    """
+    try:
+        registry = load_registry()
+    except FileNotFoundError:
+        return False
+    monuments = registry.get("monuments", {})
+    for mid, minfo in monuments.items():
+        if minfo.get("status", "") in INACTIVE_MONUMENT_STATUSES:
+            continue
+        candidate_paths: List[Path] = []
+        try:
+            candidate_paths.append(get_state_file_path(mid))
+        except Exception:
+            pass
+        ws_state = _resolve_workspace_dir(mid, minfo) / "orchestrator_state.json"
+        if ws_state not in candidate_paths:
+            candidate_paths.append(ws_state)
+        for spath in candidate_paths:
+            if not spath.exists():
+                continue
+            try:
+                st = json.loads(spath.read_text(encoding="utf-8"))
+            except (OSError, json.JSONDecodeError):
+                continue
+            if st.get("monument_id") and st.get("monument_id") != mid:
+                continue
+            if st.get("active_lease", True) is False:
+                break
+            if st.get("status", "") in INACTIVE_MONUMENT_STATUSES:
+                break
+            if (
+                st.get("routing_phase") == "PHASE_1_FLASH_SPRINT"
+                and st.get("small_pause_gate_status", "") not in NON_SPRINT_GATE_STATUSES
+            ):
+                return True
+            break
+    return False
+
+
+def sync_epoch_pre_invocation_pin() -> bool:
+    """Synchronizes _brain/EPOCH_PIN.json enforce_pre_invocation_pin with live Stage-1A sprint leases."""
+    return set_epoch_pre_invocation_pin(has_active_stage1a_sprint_lease())
+
+
+def resolve_monument_model_epoch(
+    monument_id: str,
+    ws_dir: Path,
+    mon_info: Optional[Dict[str, Any]] = None,
+    pin_override: Optional[Dict[str, Any]] = None,
+) -> Dict[str, Any]:
+    """
+    Stamps SME-03 'google_model_epoch' provenance distinguishing DR1 (40 pre-Hydrogen
+    bookend-sealed monuments) vs. DR2 (Hydrogen-pinned extraction from Monument #41 onward),
+    recording all 6 required SME-03 fields (model_id, thinking_tier, routing_mode,
+    sub_batch_units, calibration_bench_id, extracted_at_utc).
+    """
+    info = mon_info or {}
+    pin_cfg = pin_override if pin_override is not None else load_epoch_pin()
+
+    orch_state: Dict[str, Any] = {}
+    orch_file = ws_dir / "orchestrator_state.json"
+    if orch_file.is_file():
+        try:
+            orch_state = json.loads(orch_file.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            orch_state = {}
+
+    queue_ts = ""
+    queue_file = ws_dir / "Audit_Reports" / "argon_review_queue.json"
+    if queue_file.is_file():
+        try:
+            q_obj = json.loads(queue_file.read_text(encoding="utf-8"))
+            queue_ts = str(q_obj.get("updated_at") or q_obj.get("created_at") or "").strip()
+        except (OSError, json.JSONDecodeError):
+            queue_ts = ""
+
+    cohort_report_ts = ""
+    audit_dir = ws_dir / "Audit_Reports"
+    if not queue_ts and audit_dir.is_dir():
+        for rpt in sorted(audit_dir.glob("cohort*_small_pause_report.json"), reverse=True):
+            try:
+                r_obj = json.loads(rpt.read_text(encoding="utf-8"))
+                cand_ts = str(r_obj.get("timestamp") or "").strip()
+                if cand_ts:
+                    cohort_report_ts = cand_ts
+                    break
+            except (OSError, json.JSONDecodeError):
+                continue
+
+    extracted_ts = (
+        str(orch_state.get("updated_at") or "").strip()
+        or str(orch_state.get("updated_at_utc") or "").strip()
+        or str(orch_state.get("completed_at") or "").strip()
+        or str(info.get("completed_at") or "").strip()
+        or queue_ts
+        or cohort_report_ts
+        or str((info.get("pipeline_sync_state") or {}).get("last_extracted_at") or "").strip()
+    )
+    if not extracted_ts:
+        comp_f = ws_dir / "Final MD" / f"{monument_id}_complete.md"
+        ref_f = comp_f if comp_f.is_file() else orch_file
+        if ref_f.is_file():
+            extracted_ts = datetime.fromtimestamp(ref_f.stat().st_mtime, tz=timezone.utc).isoformat()
+        else:
+            extracted_ts = datetime.now(timezone.utc).isoformat()
+
+    sub_batch_units = int(info.get("default_cohort_size") or pin_cfg.get("sub_batch_units") or 10)
+    is_dr2 = (
+        orch_state.get("epoch_stratum") == "DR2_HYDROGEN_PINNED"
+        or "hydrogen" in str(orch_state.get("google_model_epoch", "")).lower()
+        or "hydrogen" in str(orch_state.get("pinned_model_id", "")).lower()
+        or "hydrogen" in str(orch_state.get("routing_phase", "")).lower()
+        or (info.get("status") != "completed" and "hydrogen" in str(pin_cfg.get("pinned_model_id", "")).lower())
+    )
+    if is_dr2:
+        return {
+            "epoch_stratum": "DR2_HYDROGEN_PINNED",
+            "model_id": pin_cfg.get("pinned_model_id", "gemini-4-hydrogen-high"),
+            "thinking_tier": pin_cfg.get("thinking_tier", "high"),
+            "routing_mode": "pinned_hydrogen_sprint_argon_bookend",
+            "sub_batch_units": sub_batch_units,
+            "subagent_model_parameter": pin_cfg.get("subagent_model_parameter", "inherit"),
+            "calibration_bench_id": pin_cfg.get("calibration_bench_id", "BENCH_B_1895_DMITRIEVSKY_VOL1_COHORT_15"),
+            "pinned_at_utc": pin_cfg.get("pinned_at_utc", "2026-11-14T00:00:00Z"),
+            "extracted_at_utc": extracted_ts,
+        }
+    return {
+        "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
+        "model_id": "gemini-3.8-flash+gemini-4-argon-high",
+        "thinking_tier": "bookend_flash_sprint_argon_audit",
+        "routing_mode": "bookend_hybrid",
+        "sub_batch_units": sub_batch_units,
+        "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
+        "extracted_at_utc": extracted_ts,
+    }
+
 VALID_MONUMENT_TYPES = (
     "typikon",
     "octoechos",
@@ -528,8 +680,7 @@ def pause_monument(monument_id: str) -> Dict[str, Any]:
         atomic_update_registry(_mark_paused, registry_path=REGISTRY_FILE)
 
     save_state(state, monument_id=monument_id)
-    if not get_active_leased_monuments():
-        set_epoch_pre_invocation_pin(False)
+    sync_epoch_pre_invocation_pin()
 
     print(f"Paused monument '{monument_id}' (active_lease=False, completed_cohorts={len(state.get('completed_cohorts', []))}).")
     return state
@@ -560,12 +711,7 @@ def resume_monument(monument_id: str) -> Dict[str, Any]:
         atomic_update_registry(_mark_in_progress, registry_path=REGISTRY_FILE)
 
     save_state(state, monument_id=monument_id)
-    if state.get("routing_phase") == "PHASE_1_FLASH_SPRINT" and restored_gate not in (
-        "PHASE_0_ARGON_PLANNING_LOCKED",
-        "AWAITING_ARGON_POST_SPRINT_AUDIT",
-        "GRAND_PAUSE_READY_FOR_HUMAN_INSPECTION",
-    ):
-        set_epoch_pre_invocation_pin(True)
+    sync_epoch_pre_invocation_pin()
 
     print(f"Resumed monument '{monument_id}' (active_lease=True, gate={restored_gate}).")
     return state

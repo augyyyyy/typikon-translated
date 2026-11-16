@@ -3,8 +3,8 @@
   "description": "Comprehensive Physical Podoben Invocation Concordance for 1761 Pochaiv Menaion — Vol. 4: December (Pochaiv Lavra, 1761)",
   "summary": {
     "monument_id": "1761_pochaiv_minea_04_dec",
-    "total_podoben_invocations": 257,
-    "distinct_model_families": 54,
+    "total_podoben_invocations": 258,
+    "distinct_model_families": 53,
     "tones_represented": [
       1,
       2,
@@ -214,14 +214,16 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 5,
+        "total_invocations": 7,
         "first_locus": "f. 13v (p28)",
         "attested_loci": [
           "f. 13v (p28)",
           "f. 35v (p72)",
           "f. 45v (p92)",
+          "p121 (p121)",
           "p174 (p174)",
-          "p236 (p236)"
+          "p236 (p236)",
+          "p266 (p266)"
         ]
       },
       {
@@ -291,7 +293,7 @@
         "model_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
         "tone": 8,
         "prescribed_model": "Guiding unto wisdom",
-        "total_invocations": 21,
+        "total_invocations": 22,
         "first_locus": "f. 16r (p33)",
         "attested_loci": [
           "f. 16r (p33)",
@@ -515,18 +517,6 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 3,
-        "first_locus": "p121 (p121)",
-        "attested_loci": [
-          "p121 (p121)",
-          "p158 (p158)",
-          "p266 (p266)"
-        ]
-      },
-      {
         "model_id": "POD.T2.VYSHNIKH_ISHCHA",
         "tone": 2,
         "prescribed_model": "Seeking the highest",
@@ -596,6 +586,16 @@
         ]
       },
       {
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "tone": 8,
+        "prescribed_model": "Martyrs of the Lord",
+        "total_invocations": 1,
+        "first_locus": "p158 (p158)",
+        "attested_loci": [
+          "p158 (p158)"
+        ]
+      },
+      {
         "model_id": "POD.T4.DALS_ESI_ZNAMENIE",
         "tone": 4,
         "prescribed_model": "Thou hast given a sign",
@@ -662,7 +662,7 @@
         "model_id": "POD.T6.ANGELSKIYA_SILY",
         "tone": 6,
         "prescribed_model": "The Angelic Powers",
-        "total_invocations": 9,
+        "total_invocations": 10,
         "first_locus": "p235 (p235)",
         "attested_loci": [
           "p235 (p235)",
@@ -672,6 +672,7 @@
           "p278 (p278)",
           "p279 (p279)",
           "p361 (p361)",
+          "p385 (p385)",
           "p402 (p402)"
         ]
       },
@@ -737,16 +738,6 @@
         "first_locus": "p384 (p384)",
         "attested_loci": [
           "p384 (p384)"
-        ]
-      },
-      {
-        "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
-        "tone": 2,
-        "prescribed_model": "Thine Angels shall go forth, O Savior",
-        "total_invocations": 1,
-        "first_locus": "p385 (p385)",
-        "attested_loci": [
-          "p385 (p385)"
         ]
       }
     ]
@@ -1846,7 +1837,7 @@
     },
     {
       "index": 79,
-      "tone": 8,
+      "tone": 1,
       "locus": "p121",
       "leaf": "p121",
       "office": "MONTH OF DECEMBER",
@@ -1854,8 +1845,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мч҃ницы",
       "verbatim_slavonic_witness": "Всехва́льнїи мч҃ницы",
       "normalized_rubric": "*Both now, Theotokion, or Stavrotheotokion, Tone 4, Podoben: \"All-lauded martyrs\" (Всехва́льнїи мч҃ницы):*[^110]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Beholding Thy unjust slaughter, O Christ, * the Virgin weeping..."
     },
     {
@@ -2308,6 +2299,21 @@
     },
     {
       "index": 112,
+      "tone": 8,
+      "locus": "p166",
+      "leaf": "p166",
+      "office": "MONTH OF DECEMBER",
+      "section": "Hymnographic Propers",
+      "verbatim_1630_slavonic": "Премꙋ́дрости",
+      "verbatim_slavonic_witness": "Премꙋ́дрости",
+      "normalized_rubric": "*Glory... Another Sessional Hymn, the same model:*",
+      "prescribed_model": "Guiding unto wisdom",
+      "model_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
+      "governed_hymn_opening": "Enriched with the grace of prophecy, thou didst sacredly describe...",
+      "resolved_via_backref": true
+    },
+    {
+      "index": 113,
       "tone": 4,
       "locus": "p173",
       "leaf": "p173",
@@ -2321,7 +2327,7 @@
       "governed_hymn_opening": "*And where a vigil does not take place, at Compline..."
     },
     {
-      "index": 113,
+      "index": 114,
       "tone": 1,
       "locus": "p174",
       "leaf": "p174",
@@ -2335,7 +2341,7 @@
       "governed_hymn_opening": "With the dyed stainings of thy precious blood, O martyr,..."
     },
     {
-      "index": 114,
+      "index": 115,
       "tone": 4,
       "locus": "p176",
       "leaf": "p176",
@@ -2349,7 +2355,7 @@
       "governed_hymn_opening": "In the dye of thy blood thou didst steep the..."
     },
     {
-      "index": 115,
+      "index": 116,
       "tone": 6,
       "locus": "p181",
       "leaf": "p181",
@@ -2363,7 +2369,7 @@
       "governed_hymn_opening": "*(On the 18th day)*"
     },
     {
-      "index": 116,
+      "index": 117,
       "tone": 5,
       "locus": "p182",
       "leaf": "p182",
@@ -2377,7 +2383,7 @@
       "governed_hymn_opening": "*Sunday before the Nativity of Christ, of the Holy Fathers:*"
     },
     {
-      "index": 117,
+      "index": 118,
       "tone": 6,
       "locus": "p182",
       "leaf": "p182",
@@ -2391,7 +2397,7 @@
       "governed_hymn_opening": "The unwaning Sun goes forth to shine from the virginal..."
     },
     {
-      "index": 118,
+      "index": 119,
       "tone": 4,
       "locus": "p186",
       "leaf": "p186",
@@ -2405,7 +2411,7 @@
       "governed_hymn_opening": "Concerning the Fathers, O God, Thou didst mysteriously proclaim beforehand..."
     },
     {
-      "index": 119,
+      "index": 120,
       "tone": 8,
       "locus": "p187",
       "leaf": "p187",
@@ -2419,7 +2425,7 @@
       "governed_hymn_opening": "Let us the faithful celebrate the feast of the divine..."
     },
     {
-      "index": 120,
+      "index": 121,
       "tone": 8,
       "locus": "p187",
       "leaf": "p187",
@@ -2433,7 +2439,7 @@
       "governed_hymn_opening": "Let us all praise in hymns Abraham, Isaac, and Jacob,..."
     },
     {
-      "index": 121,
+      "index": 122,
       "tone": 1,
       "locus": "p194",
       "leaf": "p194",
@@ -2447,7 +2453,7 @@
       "governed_hymn_opening": "Be glad, O Bethlehem! Ephrathah, prepare thyself! For behold, the..."
     },
     {
-      "index": 122,
+      "index": 123,
       "tone": 2,
       "locus": "p197",
       "leaf": "p197",
@@ -2461,7 +2467,7 @@
       "governed_hymn_opening": "The chosen of the patriarchs and the fathers before the..."
     },
     {
-      "index": 123,
+      "index": 124,
       "tone": 5,
       "locus": "p198",
       "leaf": "p198",
@@ -2475,7 +2481,7 @@
       "governed_hymn_opening": "Lift up thy voice truly, O Zion, divine city, and..."
     },
     {
-      "index": 124,
+      "index": 125,
       "tone": 4,
       "locus": "p199",
       "leaf": "p199",
@@ -2489,7 +2495,7 @@
       "governed_hymn_opening": "A great voice is fulfilled: for behold, the Virgin carries..."
     },
     {
-      "index": 125,
+      "index": 126,
       "tone": 4,
       "locus": "p200",
       "leaf": "p200",
@@ -2503,7 +2509,7 @@
       "governed_hymn_opening": "Thou didst desire the good calling appointed for martyrs, O..."
     },
     {
-      "index": 126,
+      "index": 127,
       "tone": 4,
       "locus": "p201",
       "leaf": "p201",
@@ -2517,7 +2523,7 @@
       "governed_hymn_opening": "Seeing Christ, the Lover of mankind, being crucified, and His..."
     },
     {
-      "index": 127,
+      "index": 128,
       "tone": 4,
       "locus": "p202",
       "leaf": "p202",
@@ -2531,7 +2537,7 @@
       "governed_hymn_opening": "Sent unto the assembly of the martyrs, thou becamest a..."
     },
     {
-      "index": 128,
+      "index": 129,
       "tone": 4,
       "locus": "p208",
       "leaf": "p208",
@@ -2545,7 +2551,7 @@
       "governed_hymn_opening": "Giving over thy much-suffering and most patient body to be..."
     },
     {
-      "index": 129,
+      "index": 130,
       "tone": 2,
       "locus": "p209",
       "leaf": "p209",
@@ -2559,7 +2565,7 @@
       "governed_hymn_opening": "When the undefiled Ewe saw her Lamb voluntarily led to..."
     },
     {
-      "index": 130,
+      "index": 131,
       "tone": 6,
       "locus": "p209",
       "leaf": "p209",
@@ -2573,7 +2579,7 @@
       "governed_hymn_opening": "Seeing Thee crucified, O Christ, she that bare Thee cried..."
     },
     {
-      "index": 131,
+      "index": 132,
       "tone": 1,
       "locus": "p211",
       "leaf": "p211",
@@ -2587,7 +2593,7 @@
       "governed_hymn_opening": "Rejoice, O Bethlehem! Ephratha, make ready! For behold, the Ewe-lamb,..."
     },
     {
-      "index": 132,
+      "index": 133,
       "tone": 4,
       "locus": "p211",
       "leaf": "p211",
@@ -2601,7 +2607,7 @@
       "governed_hymn_opening": "O virgins, lead the maidenly rejoicing! O mothers, praise the..."
     },
     {
-      "index": 133,
+      "index": 134,
       "tone": 3,
       "locus": "p213",
       "leaf": "p213",
@@ -2615,7 +2621,7 @@
       "governed_hymn_opening": "Today the Virgin comes to the cave to give birth..."
     },
     {
-      "index": 134,
+      "index": 135,
       "tone": 3,
       "locus": "p214",
       "leaf": "p214",
@@ -2629,7 +2635,7 @@
       "governed_hymn_opening": "Ordained by Christ God, thou didst illumine thy sacred vesture,..."
     },
     {
-      "index": 135,
+      "index": 136,
       "tone": 8,
       "locus": "p214",
       "leaf": "p214",
@@ -2643,7 +2649,7 @@
       "governed_hymn_opening": "Shining forth from the east like a star, and illuminating..."
     },
     {
-      "index": 136,
+      "index": 137,
       "tone": 3,
       "locus": "p217",
       "leaf": "p217",
@@ -2657,7 +2663,7 @@
       "governed_hymn_opening": "The light-bearing day of thy radiant contests pre-proclaims unto all..."
     },
     {
-      "index": 137,
+      "index": 138,
       "tone": 2,
       "locus": "p220",
       "leaf": "p220",
@@ -2671,7 +2677,7 @@
       "governed_hymn_opening": "The pre-unoriginate Word, the Wisdom of God, having shared with..."
     },
     {
-      "index": 138,
+      "index": 139,
       "tone": 3,
       "locus": "p220",
       "leaf": "p220",
@@ -2685,7 +2691,7 @@
       "governed_hymn_opening": "Adorn thyself, O Bethlehem, the new dwelling, the manger and..."
     },
     {
-      "index": 139,
+      "index": 140,
       "tone": 5,
       "locus": "p224",
       "leaf": "p224",
@@ -2699,7 +2705,7 @@
       "governed_hymn_opening": "*Concerning the Forefeast of the Nativity of Christ, it is..."
     },
     {
-      "index": 140,
+      "index": 141,
       "tone": 4,
       "locus": "p224",
       "leaf": "p224",
@@ -2713,7 +2719,7 @@
       "governed_hymn_opening": "This is our God, and none other shall be accounted..."
     },
     {
-      "index": 141,
+      "index": 142,
       "tone": 4,
       "locus": "p224",
       "leaf": "p224",
@@ -2727,7 +2733,7 @@
       "governed_hymn_opening": "Having dyed for thyself the garment of salvation in the..."
     },
     {
-      "index": 142,
+      "index": 143,
       "tone": 2,
       "locus": "p225",
       "leaf": "p225",
@@ -2741,7 +2747,7 @@
       "governed_hymn_opening": "The prophecies of all the prophets are fulfilled: for Christ..."
     },
     {
-      "index": 143,
+      "index": 144,
       "tone": 2,
       "locus": "p227",
       "leaf": "p227",
@@ -2755,7 +2761,7 @@
       "governed_hymn_opening": "The inaccessible God, having voluntarily become accessible unto me for..."
     },
     {
-      "index": 144,
+      "index": 145,
       "tone": 1,
       "locus": "p227",
       "leaf": "p227",
@@ -2769,7 +2775,7 @@
       "governed_hymn_opening": "He Who bowed the heavens and dwelt in the Virgin..."
     },
     {
-      "index": 145,
+      "index": 146,
       "tone": 5,
       "locus": "p227",
       "leaf": "p227",
@@ -2783,7 +2789,7 @@
       "governed_hymn_opening": "O Bethlehem, make ready to meet the Virgin Mary and..."
     },
     {
-      "index": 146,
+      "index": 147,
       "tone": 3,
       "locus": "p227",
       "leaf": "p227",
@@ -2797,7 +2803,7 @@
       "governed_hymn_opening": "A most marvelous wonder is beheld today, for our Savior..."
     },
     {
-      "index": 147,
+      "index": 148,
       "tone": 3,
       "locus": "p229",
       "leaf": "p229",
@@ -2811,7 +2817,7 @@
       "governed_hymn_opening": "Purified with the beauties of virginity, O maiden, and crowned..."
     },
     {
-      "index": 148,
+      "index": 149,
       "tone": 4,
       "locus": "p229",
       "leaf": "p229",
@@ -2825,7 +2831,7 @@
       "governed_hymn_opening": "Having loved the Bridegroom, the Creator and God, thou didst..."
     },
     {
-      "index": 149,
+      "index": 150,
       "tone": 3,
       "locus": "p229",
       "leaf": "p229",
@@ -2839,7 +2845,7 @@
       "governed_hymn_opening": "[Joy...] Be filled with joy, all ye ends of the..."
     },
     {
-      "index": 150,
+      "index": 151,
       "tone": 2,
       "locus": "p232",
       "leaf": "p232",
@@ -2853,7 +2859,7 @@
       "governed_hymn_opening": "Beholding in Bethlehem Him Who holds all the earth in..."
     },
     {
-      "index": 151,
+      "index": 152,
       "tone": 3,
       "locus": "p234",
       "leaf": "p234",
@@ -2867,7 +2873,7 @@
       "governed_hymn_opening": "Come, all ye faithful, let us bring forefeast hymns of..."
     },
     {
-      "index": 152,
+      "index": 153,
       "tone": 6,
       "locus": "p235",
       "leaf": "p235",
@@ -2881,7 +2887,7 @@
       "governed_hymn_opening": "Creative Wisdom now comes forth: the prophetic clouds are opened,..."
     },
     {
-      "index": 153,
+      "index": 154,
       "tone": 2,
       "locus": "p235",
       "leaf": "p235",
@@ -2895,7 +2901,7 @@
       "governed_hymn_opening": "The star shines forth, signifying Him Who is already being..."
     },
     {
-      "index": 154,
+      "index": 155,
       "tone": 1,
       "locus": "p236",
       "leaf": "p236",
@@ -2909,7 +2915,7 @@
       "governed_hymn_opening": "All the earth, beholding the divine condescension, rejoices: the Magi..."
     },
     {
-      "index": 155,
+      "index": 156,
       "tone": 8,
       "locus": "p236",
       "leaf": "p236",
@@ -2923,7 +2929,7 @@
       "governed_hymn_opening": "Having despised the beauties of the world, and moreover not..."
     },
     {
-      "index": 156,
+      "index": 157,
       "tone": 2,
       "locus": "p237",
       "leaf": "p237",
@@ -2937,7 +2943,7 @@
       "governed_hymn_opening": "Christ comes to crush the deceitful one, to enlighten those..."
     },
     {
-      "index": 157,
+      "index": 158,
       "tone": 1,
       "locus": "p241",
       "leaf": "p241",
@@ -2951,7 +2957,7 @@
       "governed_hymn_opening": "Be enlightened, O creation, for the Creator comes forward to..."
     },
     {
-      "index": 158,
+      "index": 159,
       "tone": 4,
       "locus": "p241",
       "leaf": "p241",
@@ -2965,7 +2971,7 @@
       "governed_hymn_opening": "Divinely does all creation rejoice today; for Christ the Lord,..."
     },
     {
-      "index": 159,
+      "index": 160,
       "tone": 6,
       "locus": "p242",
       "leaf": "p242",
@@ -2979,7 +2985,7 @@
       "governed_hymn_opening": "The kings from Persia of old brought gold, myrrh, and..."
     },
     {
-      "index": 160,
+      "index": 161,
       "tone": 3,
       "locus": "p242",
       "leaf": "p242",
@@ -2993,7 +2999,7 @@
       "governed_hymn_opening": "Singing praise unto the Virgin who gives birth to the..."
     },
     {
-      "index": 161,
+      "index": 162,
       "tone": 3,
       "locus": "p243",
       "leaf": "p243",
@@ -3007,7 +3013,7 @@
       "governed_hymn_opening": "Today the Virgin comes to the cave to give birth..."
     },
     {
-      "index": 162,
+      "index": 163,
       "tone": 1,
       "locus": "p244",
       "leaf": "p244",
@@ -3021,7 +3027,7 @@
       "governed_hymn_opening": "As the bride of Christ we praise thee, O virgin;..."
     },
     {
-      "index": 163,
+      "index": 164,
       "tone": 8,
       "locus": "p244",
       "leaf": "p244",
@@ -3035,7 +3041,7 @@
       "governed_hymn_opening": "Celebrating the forefeast of the Nativity of Christ, let us..."
     },
     {
-      "index": 164,
+      "index": 165,
       "tone": 2,
       "locus": "p246",
       "leaf": "p246",
@@ -3049,7 +3055,7 @@
       "governed_hymn_opening": "Those who are in temptations and afflictions, fleeing unto thy..."
     },
     {
-      "index": 165,
+      "index": 166,
       "tone": 2,
       "locus": "p249",
       "leaf": "p249",
@@ -3063,7 +3069,7 @@
       "governed_hymn_opening": "Unto marvelous Chrysogonus shut up in prison Thou didst minister,..."
     },
     {
-      "index": 166,
+      "index": 167,
       "tone": 6,
       "locus": "p249",
       "leaf": "p249",
@@ -3077,7 +3083,7 @@
       "governed_hymn_opening": "Now the ancient visions are fulfilled; for the Virgin has..."
     },
     {
-      "index": 167,
+      "index": 168,
       "tone": 2,
       "locus": "p250",
       "leaf": "p250",
@@ -3091,7 +3097,7 @@
       "governed_hymn_opening": "Christ draws near, the star has foretold Him; the heavenly..."
     },
     {
-      "index": 168,
+      "index": 169,
       "tone": 4,
       "locus": "p251",
       "leaf": "p251",
@@ -3105,7 +3111,7 @@
       "governed_hymn_opening": "With uprightness of mind, let us herald the forefeast hymns..."
     },
     {
-      "index": 169,
+      "index": 170,
       "tone": 4,
       "locus": "p252",
       "leaf": "p252",
@@ -3119,7 +3125,7 @@
       "governed_hymn_opening": "The divinely-called decade and ten-branched lamp, illuminating the fullness of..."
     },
     {
-      "index": 170,
+      "index": 171,
       "tone": 6,
       "locus": "p252",
       "leaf": "p252",
@@ -3133,7 +3139,7 @@
       "governed_hymn_opening": "The immeasurable Wisdom of God, Christ, beyond understanding has built..."
     },
     {
-      "index": 171,
+      "index": 172,
       "tone": 3,
       "locus": "p255",
       "leaf": "p255",
@@ -3147,7 +3153,7 @@
       "governed_hymn_opening": "Today the Church rejoices, sings, is adorned, and truly celebrates..."
     },
     {
-      "index": 172,
+      "index": 173,
       "tone": 8,
       "locus": "p255",
       "leaf": "p255",
@@ -3161,7 +3167,7 @@
       "governed_hymn_opening": "From the bosom of the Father Thou didst descend, and..."
     },
     {
-      "index": 173,
+      "index": 174,
       "tone": 3,
       "locus": "p257",
       "leaf": "p257",
@@ -3175,7 +3181,7 @@
       "governed_hymn_opening": "Today the Virgin comes to the cave to give birth..."
     },
     {
-      "index": 174,
+      "index": 175,
       "tone": 1,
       "locus": "p257",
       "leaf": "p257",
@@ -3189,7 +3195,7 @@
       "governed_hymn_opening": "The radiant and honorable governors of Crete, having suffered steadfastly,..."
     },
     {
-      "index": 175,
+      "index": 176,
       "tone": 4,
       "locus": "p259",
       "leaf": "p259",
@@ -3203,7 +3209,7 @@
       "governed_hymn_opening": "The morning star has shone forth, the honorable contest of..."
     },
     {
-      "index": 176,
+      "index": 177,
       "tone": 2,
       "locus": "p262",
       "leaf": "p262",
@@ -3217,7 +3223,7 @@
       "governed_hymn_opening": "With Theodulus let us crown Zoticus, Agathopus, and Saturninus, Pompeius,..."
     },
     {
-      "index": 177,
+      "index": 178,
       "tone": 2,
       "locus": "p263",
       "leaf": "p263",
@@ -3231,7 +3237,7 @@
       "governed_hymn_opening": "The mystery hidden and untold unto the angels is about..."
     },
     {
-      "index": 178,
+      "index": 179,
       "tone": 6,
       "locus": "p263",
       "leaf": "p263",
@@ -3245,7 +3251,7 @@
       "governed_hymn_opening": "Foreordained by the Father before the ages, and foreannounced by..."
     },
     {
-      "index": 179,
+      "index": 180,
       "tone": 2,
       "locus": "p263",
       "leaf": "p263",
@@ -3259,7 +3265,7 @@
       "governed_hymn_opening": "Pour forth fragrance, O Zion, * the holy manger; *..."
     },
     {
-      "index": 180,
+      "index": 181,
       "tone": 5,
       "locus": "p265",
       "leaf": "p265",
@@ -3273,7 +3279,7 @@
       "governed_hymn_opening": "Thou bearest Adam's form, being all-perfect in the image of..."
     },
     {
-      "index": 181,
+      "index": 182,
       "tone": 8,
       "locus": "p265",
       "leaf": "p265",
@@ -3287,8 +3293,8 @@
       "governed_hymn_opening": "Having forsaken the beauty of the world, * by grace..."
     },
     {
-      "index": 182,
-      "tone": 8,
+      "index": 183,
+      "tone": 1,
       "locus": "p266",
       "leaf": "p266",
       "office": "MONTH OF DECEMBER",
@@ -3296,12 +3302,12 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*At the Aposticha, stichera of the forefeast, Tone 4, Podoben: \"O all-lauded martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Bringing gifts unto Thee, O Son, * the eastern kings..."
     },
     {
-      "index": 183,
+      "index": 184,
       "tone": 6,
       "locus": "p270",
       "leaf": "p270",
@@ -3315,7 +3321,7 @@
       "governed_hymn_opening": "The prophetic utterances are now fulfilled: for our God is..."
     },
     {
-      "index": 184,
+      "index": 185,
       "tone": 8,
       "locus": "p272",
       "leaf": "p272",
@@ -3329,7 +3335,7 @@
       "governed_hymn_opening": "*Having practiced self-control in the labors of ascetical struggle, thou..."
     },
     {
-      "index": 185,
+      "index": 186,
       "tone": 3,
       "locus": "p275",
       "leaf": "p275",
@@ -3343,7 +3349,7 @@
       "governed_hymn_opening": "*Today the Virgin comes to give birth ineffably in a..."
     },
     {
-      "index": 186,
+      "index": 187,
       "tone": 3,
       "locus": "p278",
       "leaf": "p278",
@@ -3357,7 +3363,7 @@
       "governed_hymn_opening": "*He Who dwells in unapproachable light, and upholds all things,..."
     },
     {
-      "index": 187,
+      "index": 188,
       "tone": 6,
       "locus": "p278",
       "leaf": "p278",
@@ -3371,7 +3377,7 @@
       "governed_hymn_opening": "*A star has shone forth from Jacob in the cave;[^348]..."
     },
     {
-      "index": 188,
+      "index": 189,
       "tone": 6,
       "locus": "p279",
       "leaf": "p279",
@@ -3386,7 +3392,7 @@
       "resolved_via_backref": true
     },
     {
-      "index": 189,
+      "index": 190,
       "tone": 6,
       "locus": "p279",
       "leaf": "p279",
@@ -3401,7 +3407,7 @@
       "resolved_via_backref": true
     },
     {
-      "index": 190,
+      "index": 191,
       "tone": 2,
       "locus": "p279",
       "leaf": "p279",
@@ -3415,7 +3421,7 @@
       "governed_hymn_opening": "*Thou hast been shown to be the house of the..."
     },
     {
-      "index": 191,
+      "index": 192,
       "tone": 2,
       "locus": "p279",
       "leaf": "p279",
@@ -3430,7 +3436,7 @@
       "resolved_via_backref": true
     },
     {
-      "index": 192,
+      "index": 193,
       "tone": 2,
       "locus": "p279",
       "leaf": "p279",
@@ -3445,7 +3451,7 @@
       "resolved_via_backref": true
     },
     {
-      "index": 193,
+      "index": 194,
       "tone": 8,
       "locus": "p281",
       "leaf": "p281",
@@ -3459,7 +3465,7 @@
       "governed_hymn_opening": "*After Ode 3, Hypakoe of the Fathers, Tone 8: \"The..."
     },
     {
-      "index": 194,
+      "index": 195,
       "tone": 4,
       "locus": "p281",
       "leaf": "p281",
@@ -3473,7 +3479,7 @@
       "governed_hymn_opening": "*The Great Doxology; the resurrectional troparion, and the rest, and..."
     },
     {
-      "index": 195,
+      "index": 196,
       "tone": 3,
       "locus": "p318",
       "leaf": "p318",
@@ -3487,7 +3493,7 @@
       "governed_hymn_opening": "*The eternal and incomprehensible One, co-eternal with the invisible Father,..."
     },
     {
-      "index": 196,
+      "index": 197,
       "tone": 4,
       "locus": "p318",
       "leaf": "p318",
@@ -3501,7 +3507,7 @@
       "governed_hymn_opening": "*Come, let us behold, O faithful, where Christ is born!..."
     },
     {
-      "index": 197,
+      "index": 198,
       "tone": 3,
       "locus": "p322",
       "leaf": "p322",
@@ -3515,7 +3521,7 @@
       "governed_hymn_opening": "*Today the Virgin gives birth to the Transcendent One, and..."
     },
     {
-      "index": 198,
+      "index": 199,
       "tone": 1,
       "locus": "p331",
       "leaf": "p331",
@@ -3529,7 +3535,7 @@
       "governed_hymn_opening": "Thou hast offered unto Christ, Who was born of the..."
     },
     {
-      "index": 199,
+      "index": 200,
       "tone": 8,
       "locus": "p332",
       "leaf": "p332",
@@ -3543,7 +3549,7 @@
       "governed_hymn_opening": "*Still dripping with blood and crimsoned with warmth, and thy..."
     },
     {
-      "index": 200,
+      "index": 201,
       "tone": 1,
       "locus": "p333",
       "leaf": "p333",
@@ -3557,7 +3563,7 @@
       "governed_hymn_opening": "*When Jesus was born in Bethlehem of Judea, creation was..."
     },
     {
-      "index": 201,
+      "index": 202,
       "tone": 4,
       "locus": "p333",
       "leaf": "p333",
@@ -3571,7 +3577,7 @@
       "governed_hymn_opening": "*\"Why art thou astonished, O Mary? Why art thou struck..."
     },
     {
-      "index": 202,
+      "index": 203,
       "tone": 1,
       "locus": "p336",
       "leaf": "p336",
@@ -3585,7 +3591,7 @@
       "governed_hymn_opening": "*...Joy of the heavenly ranks: \"Let us all praise the..."
     },
     {
-      "index": 203,
+      "index": 204,
       "tone": 3,
       "locus": "p339",
       "leaf": "p339",
@@ -3599,7 +3605,7 @@
       "governed_hymn_opening": "*Sunday after the Nativity of Christ. We celebrate the memory..."
     },
     {
-      "index": 204,
+      "index": 205,
       "tone": 3,
       "locus": "p339",
       "leaf": "p339",
@@ -3613,7 +3619,7 @@
       "governed_hymn_opening": "*Sunday after the Nativity of Christ. We celebrate the memory..."
     },
     {
-      "index": 205,
+      "index": 206,
       "tone": 1,
       "locus": "p339",
       "leaf": "p339",
@@ -3627,7 +3633,7 @@
       "governed_hymn_opening": "*Let us all praise the God-ancestor, David the king; for..."
     },
     {
-      "index": 206,
+      "index": 207,
       "tone": 3,
       "locus": "p341",
       "leaf": "p341",
@@ -3641,7 +3647,7 @@
       "governed_hymn_opening": "Unto righteous Joseph the Betrothed of the Virgin, and with..."
     },
     {
-      "index": 207,
+      "index": 208,
       "tone": 4,
       "locus": "p341",
       "leaf": "p341",
@@ -3655,7 +3661,7 @@
       "governed_hymn_opening": "The prophetic choir celebrates divinely; for the wonder that came..."
     },
     {
-      "index": 208,
+      "index": 209,
       "tone": 3,
       "locus": "p342",
       "leaf": "p342",
@@ -3669,7 +3675,7 @@
       "governed_hymn_opening": "Today the divine David is filled with gladness, and Joseph..."
     },
     {
-      "index": 209,
+      "index": 210,
       "tone": 2,
       "locus": "p344",
       "leaf": "p344",
@@ -3683,7 +3689,7 @@
       "governed_hymn_opening": "With glorious James, the Brother of the Lord, let us..."
     },
     {
-      "index": 210,
+      "index": 211,
       "tone": 4,
       "locus": "p347",
       "leaf": "p347",
@@ -3697,7 +3703,7 @@
       "governed_hymn_opening": "Having illuminated thy mind with the grace of the Spirit,..."
     },
     {
-      "index": 211,
+      "index": 212,
       "tone": 1,
       "locus": "p348",
       "leaf": "p348",
@@ -3711,7 +3717,7 @@
       "governed_hymn_opening": "Him Who shone forth from the Father before the ages,..."
     },
     {
-      "index": 212,
+      "index": 213,
       "tone": 3,
       "locus": "p349",
       "leaf": "p349",
@@ -3725,7 +3731,7 @@
       "governed_hymn_opening": "The seedless conception brings forth the Deliverer; and the Magi..."
     },
     {
-      "index": 213,
+      "index": 214,
       "tone": 4,
       "locus": "p349",
       "leaf": "p349",
@@ -3739,7 +3745,7 @@
       "governed_hymn_opening": "How was the Incomprehensible One everywhere contained in a womb?..."
     },
     {
-      "index": 214,
+      "index": 215,
       "tone": 1,
       "locus": "p352",
       "leaf": "p352",
@@ -3753,7 +3759,7 @@
       "governed_hymn_opening": "*Apostle of Christ, first among deacons, wise protomartyr, crown of..."
     },
     {
-      "index": 215,
+      "index": 216,
       "tone": 3,
       "locus": "p352",
       "leaf": "p352",
@@ -3767,7 +3773,7 @@
       "governed_hymn_opening": "*Thou wast a mouth of boldness, having high-mindedly put to..."
     },
     {
-      "index": 216,
+      "index": 217,
       "tone": 3,
       "locus": "p356",
       "leaf": "p356",
@@ -3781,7 +3787,7 @@
       "governed_hymn_opening": "*Yesterday the Master came to us in the flesh, and..."
     },
     {
-      "index": 217,
+      "index": 218,
       "tone": 4,
       "locus": "p360",
       "leaf": "p360",
@@ -3795,7 +3801,7 @@
       "governed_hymn_opening": "*Thou didst behold the Word without beginning standing at the..."
     },
     {
-      "index": 218,
+      "index": 219,
       "tone": 6,
       "locus": "p361",
       "leaf": "p361",
@@ -3809,7 +3815,7 @@
       "governed_hymn_opening": "*All creation keeps the feast of the Nativity with joy,..."
     },
     {
-      "index": 219,
+      "index": 220,
       "tone": 5,
       "locus": "p363",
       "leaf": "p363",
@@ -3823,7 +3829,7 @@
       "governed_hymn_opening": "*Thou bearest Adam's form, being all-perfect in the form of..."
     },
     {
-      "index": 220,
+      "index": 221,
       "tone": 4,
       "locus": "p363",
       "leaf": "p363",
@@ -3837,7 +3843,7 @@
       "governed_hymn_opening": "*By divine power and firmly strengthened, and by the commands..."
     },
     {
-      "index": 221,
+      "index": 222,
       "tone": 2,
       "locus": "p364",
       "leaf": "p364",
@@ -3851,7 +3857,7 @@
       "governed_hymn_opening": "*Purely and in a manner becoming God, having assumed the..."
     },
     {
-      "index": 222,
+      "index": 223,
       "tone": 1,
       "locus": "p365",
       "leaf": "p365",
@@ -3865,7 +3871,7 @@
       "governed_hymn_opening": "*Sitting on the fiery throne in the highest with the..."
     },
     {
-      "index": 223,
+      "index": 224,
       "tone": 3,
       "locus": "p365",
       "leaf": "p365",
@@ -3879,7 +3885,7 @@
       "governed_hymn_opening": "*The pre-eternal and incomprehensible One, co-ever-existing with the invisible Father,..."
     },
     {
-      "index": 224,
+      "index": 225,
       "tone": 2,
       "locus": "p367",
       "leaf": "p367",
@@ -3893,7 +3899,7 @@
       "governed_hymn_opening": "*Firm in soul according to faith, the holy ones, two..."
     },
     {
-      "index": 225,
+      "index": 226,
       "tone": 1,
       "locus": "p367",
       "leaf": "p367",
@@ -3907,7 +3913,7 @@
       "governed_hymn_opening": "*The army in number two myriad of martyrs, being honored,..."
     },
     {
-      "index": 226,
+      "index": 227,
       "tone": 3,
       "locus": "p369",
       "leaf": "p369",
@@ -3921,7 +3927,7 @@
       "governed_hymn_opening": "*Today the Virgin gives birth to Him Who is transcendent..."
     },
     {
-      "index": 227,
+      "index": 228,
       "tone": 4,
       "locus": "p372",
       "leaf": "p372",
@@ -3935,7 +3941,7 @@
       "governed_hymn_opening": "*Seeking the hidden Treasure, the lawless Herod slew the innocent..."
     },
     {
-      "index": 228,
+      "index": 229,
       "tone": 6,
       "locus": "p373",
       "leaf": "p373",
@@ -3949,7 +3955,7 @@
       "governed_hymn_opening": "*I behold an awesome mystery: for God Who holds all..."
     },
     {
-      "index": 229,
+      "index": 230,
       "tone": 5,
       "locus": "p374",
       "leaf": "p374",
@@ -3963,7 +3969,7 @@
       "governed_hymn_opening": "*Illumined by the shining of the star, the Magi came..."
     },
     {
-      "index": 230,
+      "index": 231,
       "tone": 8,
       "locus": "p375",
       "leaf": "p375",
@@ -3977,7 +3983,7 @@
       "governed_hymn_opening": "*The angelic host cries aloud the good song, having renewed..."
     },
     {
-      "index": 231,
+      "index": 232,
       "tone": 4,
       "locus": "p377",
       "leaf": "p377",
@@ -3991,7 +3997,7 @@
       "governed_hymn_opening": "*Unto Him Who is born today of the Virgin, the..."
     },
     {
-      "index": 232,
+      "index": 233,
       "tone": 4,
       "locus": "p377",
       "leaf": "p377",
@@ -4005,7 +4011,7 @@
       "governed_hymn_opening": "*Having pre-cleansed thy soul with the coals of purity, thou..."
     },
     {
-      "index": 233,
+      "index": 234,
       "tone": 4,
       "locus": "p377",
       "leaf": "p377",
@@ -4019,7 +4025,7 @@
       "governed_hymn_opening": "*Herod was astounded Herod was astounded, learning of it, the..."
     },
     {
-      "index": 234,
+      "index": 235,
       "tone": 4,
       "locus": "p381",
       "leaf": "p381",
@@ -4033,7 +4039,7 @@
       "governed_hymn_opening": "*A star sent the Magi unto Him that was born;..."
     },
     {
-      "index": 235,
+      "index": 236,
       "tone": 4,
       "locus": "p384",
       "leaf": "p384",
@@ -4047,8 +4053,8 @@
       "governed_hymn_opening": "*Fighting against God, the accursed Herod sent forth and reaped..."
     },
     {
-      "index": 236,
-      "tone": 2,
+      "index": 237,
+      "tone": 6,
       "locus": "p385",
       "leaf": "p385",
       "office": "MONTH OF DECEMBER",
@@ -4056,12 +4062,12 @@
       "verbatim_1630_slavonic": "А҆́ггелскїѧ",
       "verbatim_slavonic_witness": "А҆́ггелскїѧ",
       "normalized_rubric": "*At the Aposticha, Stichera, Tone 2. Podoben: \"Angel-like\" (А҆́ггелскїѧ):*[^669]",
-      "prescribed_model": "Thine Angels shall go forth, O Savior",
-      "model_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
+      "prescribed_model": "The Angelic Powers",
+      "model_id": "POD.T6.ANGELSKIYA_SILY",
       "governed_hymn_opening": "*The mountains, hills, valleys, and fields sang of Christ born..."
     },
     {
-      "index": 237,
+      "index": 238,
       "tone": 4,
       "locus": "p387",
       "leaf": "p387",
@@ -4075,7 +4081,7 @@
       "governed_hymn_opening": "*Enlightened by the splendor of virginity, O all-praised one, thou..."
     },
     {
-      "index": 238,
+      "index": 239,
       "tone": 4,
       "locus": "p387",
       "leaf": "p387",
@@ -4089,7 +4095,7 @@
       "governed_hymn_opening": "*Thou wast joined unto the angelic choirs when divine love..."
     },
     {
-      "index": 239,
+      "index": 240,
       "tone": 2,
       "locus": "p388",
       "leaf": "p388",
@@ -4103,7 +4109,7 @@
       "governed_hymn_opening": "*A Star from Jacob, Christ having shone forth, has enlightened..."
     },
     {
-      "index": 240,
+      "index": 241,
       "tone": 5,
       "locus": "p390",
       "leaf": "p390",
@@ -4117,7 +4123,7 @@
       "governed_hymn_opening": "*Thou didst quench the furnace of the passions with the..."
     },
     {
-      "index": 241,
+      "index": 242,
       "tone": 6,
       "locus": "p391",
       "leaf": "p391",
@@ -4131,7 +4137,7 @@
       "governed_hymn_opening": "*Like Abraham in thy ways, O wise one, thou wast..."
     },
     {
-      "index": 242,
+      "index": 243,
       "tone": 1,
       "locus": "p392",
       "leaf": "p392",
@@ -4145,7 +4151,7 @@
       "governed_hymn_opening": "*Being the Wisdom and Understanding before the ages, the Son..."
     },
     {
-      "index": 243,
+      "index": 244,
       "tone": 8,
       "locus": "p392",
       "leaf": "p392",
@@ -4159,7 +4165,7 @@
       "governed_hymn_opening": "*Let heaven rejoice, let the earth be glad, for the..."
     },
     {
-      "index": 244,
+      "index": 245,
       "tone": 8,
       "locus": "p392",
       "leaf": "p392",
@@ -4173,7 +4179,7 @@
       "governed_hymn_opening": "*O radiant and divine glory, Thou didst come forth from..."
     },
     {
-      "index": 245,
+      "index": 246,
       "tone": 4,
       "locus": "p394",
       "leaf": "p394",
@@ -4187,7 +4193,7 @@
       "governed_hymn_opening": "*Reigning over carnal passions, thou didst arm thyself with life-creating..."
     },
     {
-      "index": 246,
+      "index": 247,
       "tone": 4,
       "locus": "p395",
       "leaf": "p395",
@@ -4201,7 +4207,7 @@
       "governed_hymn_opening": "*Accomplishing the divine commandments with diligence, thou didst disperse and..."
     },
     {
-      "index": 247,
+      "index": 248,
       "tone": 3,
       "locus": "p398",
       "leaf": "p398",
@@ -4215,7 +4221,7 @@
       "governed_hymn_opening": "*Today the Virgin gives birth unto the Transcendent in essence,..."
     },
     {
-      "index": 248,
+      "index": 249,
       "tone": 6,
       "locus": "p402",
       "leaf": "p402",
@@ -4229,7 +4235,7 @@
       "governed_hymn_opening": "Behold, the Lamb of God, Who as God takes away..."
     },
     {
-      "index": 249,
+      "index": 250,
       "tone": 4,
       "locus": "p406",
       "leaf": "p406",
@@ -4243,7 +4249,7 @@
       "governed_hymn_opening": "Having adorned thyself with blood-dyed vesture, O glorious Barbara, holy..."
     },
     {
-      "index": 250,
+      "index": 251,
       "tone": 1,
       "locus": "p406",
       "leaf": "p406",
@@ -4257,7 +4263,7 @@
       "governed_hymn_opening": "Having despised an impious father and mother, O Barbara, thou..."
     },
     {
-      "index": 251,
+      "index": 252,
       "tone": 2,
       "locus": "p407",
       "leaf": "p407",
@@ -4271,7 +4277,7 @@
       "governed_hymn_opening": "When the all-blessed Juliana beheld the glorious martyr Barbara suffering..."
     },
     {
-      "index": 252,
+      "index": 253,
       "tone": 5,
       "locus": "p411",
       "leaf": "p411",
@@ -4285,7 +4291,7 @@
       "governed_hymn_opening": "Assembling in faith at the memory of the saints, we..."
     },
     {
-      "index": 253,
+      "index": 254,
       "tone": 4,
       "locus": "p411",
       "leaf": "p411",
@@ -4299,7 +4305,7 @@
       "governed_hymn_opening": "Having loved Christ Thy Bridegroom, and having brightly prepared Thy..."
     },
     {
-      "index": 254,
+      "index": 255,
       "tone": 4,
       "locus": "p411",
       "leaf": "p411",
@@ -4313,7 +4319,7 @@
       "governed_hymn_opening": "Having forsaken paternal wealth, and having loved Christ divinely, thou..."
     },
     {
-      "index": 255,
+      "index": 256,
       "tone": 2,
       "locus": "p413",
       "leaf": "p413",
@@ -4327,7 +4333,7 @@
       "governed_hymn_opening": "In thy suffering thou didst astonish all, in that thou..."
     },
     {
-      "index": 256,
+      "index": 257,
       "tone": 4,
       "locus": "p415",
       "leaf": "p415",
@@ -4341,7 +4347,7 @@
       "governed_hymn_opening": "Having followed God piously hymned in Trinity, O passion-bearer, thou..."
     },
     {
-      "index": 257,
+      "index": 258,
       "tone": 2,
       "locus": "p418",
       "leaf": "p418",

@@ -1517,6 +1517,11 @@ def process_monument_cohorts(
                 if f_str:
                     folio_to_leaf_map[f_str] = curr_c_leaf
 
+            if c_line.startswith("# "):
+                normalizer.reset_office_state(reset_part=True)
+            elif c_line.startswith("## "):
+                normalizer.reset_office_state(reset_part=False)
+
             m_t = re.search(r"\bTONE\s+(\d+|ONE|TWO|THREE|FOUR|FIVE|SIX|SEVEN|EIGHT)\b", c_line, re.IGNORECASE)
             if m_t:
                 word_to_num = {

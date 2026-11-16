@@ -18,7 +18,7 @@
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 10 | `p16 (p16)` | p16 (p16), p32 (p32), p41 (p41), p64 (p64), p77 (p77) (+5 more) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 3 | `p14 (p14)` | p14 (p14), p63 (p63), p200 (p200) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 4 | `p14 (p14)` | p14 (p14), p63 (p63), p135 (p135), p200 (p200) |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 2 | `p39 (p39)` | p39 (p39), p130 (p130) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 1 | `p198 (p198)` | p198 (p198) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 1 | `p217 (p217)` | p217 (p217) |
@@ -55,7 +55,7 @@
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 17 | `p10 (p10)` | p10 (p10), p20 (p20), p46 (p46), p64 (p64), p67 (p67) (+11 more) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 5 | `p119 (p119)` | p119 (p119), p120 (p120), p130 (p130), p155 (p155) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 3 | `p173 (p173)` | p173 (p173), p176 (p176), p186 (p186) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 2 | `p24 (p24)` | p24 (p24), p135 (p135) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p24 (p24)` | p24 (p24) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 1 | `p98 (p98)` | p98 (p98) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 1 | `p203 (p203)` | p203 (p203) |
 
@@ -173,7 +173,7 @@
 | 106 | `p132` (p132) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Taking up the Cross as a weapon, thou didst prepare..." |
 | 107 | `p133` (p133) | T3 | MONTH OF JUNE — *Hymnographic Propers* | *Дѣ́ва дне́сь* | **Today the Virgin** | "Thou didst put to shame the deceitful machinations of the..." |
 | 108 | `p134` (p134) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *Не́бо ѕвѣзда́ми* | **Having adorned heaven with stars** | "Having been tried Having been tried like gold by fire..." |
-| 109 | `p135` (p135) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "O all-lauded Jude, thy sound went forth like lightning unto..." |
+| 109 | `p135` (p135) | T1 | MONTH OF JUNE — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "O all-lauded Jude, thy sound went forth like lightning unto..." |
 | 110 | `p137` (p137) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Thou didst receive unconquerable authority and power over demons, O..." |
 | 111 | `p138` (p138) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "With the net of the word having drawn up the..." |
 | 112 | `p140` (p140) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Thou wast shown forth as a companion of Paul, O..." |

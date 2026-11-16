@@ -8,7 +8,7 @@
 
 - **Monument ID**: `1761_pochaiv_minea_07_mar`
 - **Total Physical Podoben Invocations**: `110`
-- **Distinct Model Families Prescribed**: `33` across Tones 1–8
+- **Distinct Model Families Prescribed**: `32` across Tones 1–8
 - **Attestation Purity**: `100% physically attested within codex source scans`
 
 ---
@@ -18,8 +18,8 @@
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 5 | `p67 (p67)` | p67 (p67), p83 (p83), p161 (p161), p166 (p166), p170 (p170) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 4 | `p13 (p13)` | p13 (p13), p40 (p40), p101 (p101), p102 (p102) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 3 | `p15 (p15)` | p15 (p15), p154 (p154), f. 103v (p208) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 3 | `p40 (p40)` | p40 (p40), p101 (p101), p102 (p102) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 2 | `p85 (p85)` | p85 (p85), f. 110r (p221) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 2 | `p89 (p89)` | p89 (p89), f. 112v (p226) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 4 | `p35 (p35)` | p35 (p35), p56 (p56), p160 (p160), f. 111v (p224) |
@@ -47,7 +47,6 @@
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 5 | `f. 48r (p97)` | f. 48r (p97) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 3 | `p75 (p75)` | p75 (p75), p130 (p130), p140 (p140) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 2 | `p118 (p118)` | p118 (p118), p156 (p156) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p13 (p13)` | p13 (p13) |
 | Tone 8 | `POD.T8.VOSKRES_IZ_MERTVYKH` | **Having risen from the dead** | 1 | `f. 46v (p94)` | f. 46v (p94) |
 | Tone 8 | `POD.T8.SVIRELEI_PASTYRSKIKH` | **The shepherds' pipes** | 1 | `p156 (p156)` | p156 (p156) |
 
@@ -61,7 +60,7 @@
 | 2 | `p6` (p6) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "A most sacred priest, the foundation of the Church, an..." |
 | 3 | `p7` (p7) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Illumined with divine light, thou didst forsake the darkness of..." |
 | 4 | `p10` (p10) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Having made the robe of thy hierarchal office more radiant..." |
-| 5 | `p13` (p13) | T8 | MONTH OF MARCH — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **Martyrs of the Lord** | "Appearing as three in number, O martyrs, ye contended against..." |
+| 5 | `p13` (p13) | T1 | MONTH OF MARCH — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **O all-lauded martyrs** | "Appearing as three in number, O martyrs, ye contended against..." |
 | 6 | `p15` (p15) | T1 | MONTH OF MARCH — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "The trinity of martyrs confessed their honorable contest before many..." |
 | 7 | `p18` (p18) | T8 | MONTH OF MARCH — *Hymnographic Propers* | *Ѽ пресла́внагѡ чꙋдесѐ* | **O most marvelous wonder** | "O God-wise father Gerasimus, united unto God through much self-control,..." |
 | 8 | `p20` (p20) | T4 | MONTH OF MARCH — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "Having overcome the wiles of the demons by strong grace..." |

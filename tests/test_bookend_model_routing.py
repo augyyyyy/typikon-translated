@@ -533,3 +533,79 @@ def test_zero_switch_end_of_sprint_auto_progression(monkeypatch, tmp_path):
     assert res["unresolved_quarantines"] == 0
 
 
+def test_multi_monument_concurrency_sync_epoch_pre_invocation_pin(monkeypatch, tmp_path):
+    """Verifies enforce_pre_invocation_pin tracks active PHASE_1_FLASH_SPRINT leases across concurrent monuments."""
+    fake_state_file = tmp_path / "ACTIVE_ORCHESTRATOR_STATE.json"
+    fake_reg_file = tmp_path / "codex_registry.json"
+    ws_a = tmp_path / "ws_a"
+    ws_b = tmp_path / "ws_b"
+    ws_c = tmp_path / "ws_c"
+    for w in (ws_a, ws_b, ws_c):
+        w.mkdir(parents=True)
+
+    fake_registry = {
+        "monuments": {
+            "mon_a": {
+                "monument_id": "mon_a",
+                "title": "Monument A",
+                "short_title": "Mon A",
+                "total_physical_pages": 20,
+                "default_cohort_size": 10,
+                "status": "in_progress",
+                "active": True,
+                "workspace_dir": str(ws_a),
+            },
+            "mon_b": {
+                "monument_id": "mon_b",
+                "title": "Monument B",
+                "short_title": "Mon B",
+                "total_physical_pages": 20,
+                "default_cohort_size": 10,
+                "status": "in_progress",
+                "active": True,
+                "workspace_dir": str(ws_b),
+            },
+            "mon_c": {
+                "monument_id": "mon_c",
+                "title": "Monument C",
+                "short_title": "Mon C",
+                "total_physical_pages": 20,
+                "default_cohort_size": 10,
+                "status": "in_progress",
+                "active": True,
+                "workspace_dir": str(ws_c),
+            },
+        }
+    }
+    fake_reg_file.write_text(json.dumps(fake_registry, indent=2), encoding="utf-8")
+    monkeypatch.setattr(orchestrator_state, "STATE_FILE", fake_state_file)
+    monkeypatch.setattr(autonomous_orchestrator, "STATE_FILE", fake_state_file)
+    monkeypatch.setattr(orchestrator_state, "REGISTRY_FILE", fake_reg_file)
+    monkeypatch.setattr(autonomous_orchestrator, "REGISTRY_FILE", fake_reg_file)
+
+    # Seed all 3 monuments in Phase 0 planning -> pin must remain False
+    for mid in ("mon_a", "mon_b", "mon_c"):
+        orchestrator_state.load_state(mid)
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is False
+
+    # Scenario 1: Unlock mon_a into Stage-1A while mon_b remains leased in Phase 0 -> pin becomes True;
+    # pausing mon_a must flip pin back to False so mon_b's Phase 0 planning is not blocked!
+    autonomous_orchestrator.unlock_flash_sprint("mon_a")
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is True
+    orchestrator_state.pause_monument("mon_a")
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is False
+
+    # Scenario 2: Resume mon_a AND unlock mon_c so two Stage-1A sprints run concurrently -> pin is True;
+    # when mon_a transitions to Phase 2 Argon audit, pin MUST stay True for mon_c until mon_c also pauses!
+    orchestrator_state.resume_monument("mon_a")
+    autonomous_orchestrator.unlock_flash_sprint("mon_c")
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is True
+
+    autonomous_orchestrator.run_argon_post_sprint_audit("mon_a")
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is True
+
+    orchestrator_state.pause_monument("mon_c")
+    assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is False
+
+
+

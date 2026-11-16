@@ -10,6 +10,9 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-02T13:16:42.838354+00:00"
   },
   "corpus_schema": "4.0.0",

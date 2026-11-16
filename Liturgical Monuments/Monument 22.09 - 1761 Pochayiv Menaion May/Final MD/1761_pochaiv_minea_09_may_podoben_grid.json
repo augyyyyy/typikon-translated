@@ -272,16 +272,16 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
+        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "tone": 1,
+        "prescribed_model": "O all-lauded martyrs",
         "total_invocations": 4,
         "first_locus": "p38 (p38)",
         "attested_loci": [
           "p38 (p38)",
-          "p119 (p119)",
-          "p206 (p206)",
-          "p210 (p210)"
+          "p98 (p98)",
+          "p110 (p110)",
+          "p206 (p206)"
         ]
       },
       {
@@ -389,17 +389,6 @@
         ]
       },
       {
-        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 1,
-        "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 2,
-        "first_locus": "p98 (p98)",
-        "attested_loci": [
-          "p98 (p98)",
-          "p110 (p110)"
-        ]
-      },
-      {
         "model_id": "POD.T3.BOZHESTVENNYYA_VERY",
         "tone": 3,
         "prescribed_model": "Of the divine faith",
@@ -452,6 +441,17 @@
         "attested_loci": [
           "p109 (p109)",
           "p203 (p203)"
+        ]
+      },
+      {
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "tone": 8,
+        "prescribed_model": "Martyrs of the Lord",
+        "total_invocations": 2,
+        "first_locus": "p119 (p119)",
+        "attested_loci": [
+          "p119 (p119)",
+          "p210 (p210)"
         ]
       },
       {
@@ -942,7 +942,7 @@
     },
     {
       "index": 29,
-      "tone": 8,
+      "tone": 1,
       "locus": "p38",
       "leaf": "p38",
       "office": "May 5. Holy and Glorious Martyr Irene",
@@ -950,8 +950,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мч҃ницы",
       "verbatim_slavonic_witness": "Всехва́льнїи мч҃ницы",
       "normalized_rubric": "*Tone 4, Podoben: \"O All-Praised Martyrs\" (Всехва́льнїи мч҃ницы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Radiantly clothed in a purple robe from thine own blood,..."
     },
     {
@@ -2468,7 +2468,7 @@
     },
     {
       "index": 138,
-      "tone": 8,
+      "tone": 1,
       "locus": "p206",
       "leaf": "p206",
       "office": "May 26. The Holy Apostle Carpus, One of the Seventy[^397]",
@@ -2476,8 +2476,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мч҃ницы",
       "verbatim_slavonic_witness": "Всехва́льнїи мч҃ницы",
       "normalized_rubric": "*At Vespers, Stichera of the Apostle, Tone 4, Podoben: \"O All-Praised Martyrs\" (Всехва́льнїи мч҃ницы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "*Sticheron:*"
     },
     {

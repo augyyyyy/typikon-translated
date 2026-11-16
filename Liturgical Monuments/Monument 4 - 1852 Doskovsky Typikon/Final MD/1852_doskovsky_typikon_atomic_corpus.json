@@ -11,10 +11,13 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-10-30T20:44:15.018868+00:00"
   },
   "corpus_schema": "4.0.0",
-  "generated_at": "2026-11-15T22:45:20.848951+00:00",
+  "generated_at": "2026-11-16T00:18:01.275666+00:00",
   "source_provenance": {
     "workspace_dir": "Liturgical Monuments/Monument 4 - 1852 Doskovsky Typikon",
     "total_physical_pages": 141,

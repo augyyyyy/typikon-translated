@@ -384,4 +384,37 @@ def test_step1_and_step2_generalized_subslicing_prefix_stripping_and_calendar_co
     assert detect_office_slug_from_text("ON FRIDAY, AT MATINS", "friday", "octoechos") == "matins"
 
 
+def test_sme03_google_model_epoch_6_fields_and_immutable_historical_timestamp() -> None:
+    """Verifies SME-03 6-key google_model_epoch schema on DR1/DR2 and immutable historical timestamp on 1905_lviv_nativity_theophany."""
+    from scripts.universal_corpus_extractor import REGISTRY_FILE, resolve_monument_model_epoch
+
+    required_sme03_keys = {
+        "model_id",
+        "thinking_tier",
+        "routing_mode",
+        "sub_batch_units",
+        "calibration_bench_id",
+        "extracted_at_utc",
+    }
+    reg = json.loads(REGISTRY_FILE.read_text(encoding="utf-8"))
+
+    # 1. DR1 sealed monument without orchestrator_state.updated_at (1905_lviv_nativity_theophany)
+    info_1905 = reg["monuments"]["1905_lviv_nativity_theophany"]
+    ws_1905 = PROJECT_ROOT / info_1905["workspace_dir"]
+    ep_1905 = resolve_monument_model_epoch("1905_lviv_nativity_theophany", ws_1905, info_1905)
+    assert ep_1905["epoch_stratum"] == "DR1_PRE_HYDROGEN_BOOKEND"
+    assert required_sme03_keys.issubset(ep_1905.keys())
+    assert ep_1905["extracted_at_utc"].startswith("2026-10-27")
+
+    # 2. DR2 Hydrogen-pinned Monument #41 (1895_dmitrievsky_vol1)
+    info_41 = reg["monuments"]["1895_dmitrievsky_vol1"]
+    ws_41 = PROJECT_ROOT / info_41["workspace_dir"]
+    ep_41 = resolve_monument_model_epoch("1895_dmitrievsky_vol1", ws_41, info_41)
+    assert ep_41["epoch_stratum"] == "DR2_HYDROGEN_PINNED"
+    assert required_sme03_keys.issubset(ep_41.keys())
+    assert ep_41["model_id"] == "gemini-4-hydrogen-high"
+    assert ep_41["subagent_model_parameter"] == "inherit"
+
+
+
 

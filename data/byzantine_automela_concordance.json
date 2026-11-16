@@ -338,6 +338,7 @@
       "english_aliases": [
         "being the wellspring of loving-kindness",
         "being full of compassion",
+        "being full of mercy",
         "being compassionate",
         "being tenderly compassionate",
         "since thou art compassionate",
@@ -651,7 +652,8 @@
       "english_canonical": "Unto Thy most pure icon",
       "english_aliases": [
         "unto thy most pure icon",
-        "we venerate thine all-pure icon"
+        "we venerate thine all-pure icon",
+        "before thine immaculate image"
       ]
     },
     {
@@ -809,12 +811,15 @@
       "subtype": "local_idiomelon_model",
       "slavonic_canonical": "Съдѣ́ланныхъ ми",
       "slavonic_patterns": [
-        "сделанных ми"
+        "сделанных ми",
+        "соделанных ми",
+        "соделанних ми"
       ],
       "greek": "",
       "english_canonical": "For the deeds done by me",
       "english_aliases": [
-        "for the deeds done by me"
+        "for the deeds done by me",
+        "for my deeds"
       ]
     },
     {
@@ -924,12 +929,14 @@
       "subtype": "local_idiomelon_model",
       "slavonic_canonical": "Животворя́щемꙋ Крⷭ҇тꙋ̀",
       "slavonic_patterns": [
-        "животворящему кресту"
+        "животворящему кресту",
+        "животворящий"
       ],
       "greek": "",
       "english_canonical": "Unto the Life-giving Cross",
       "english_aliases": [
-        "unto the life-giving cross"
+        "unto the life-giving cross",
+        "life-creating"
       ]
     },
     {
@@ -2082,12 +2089,15 @@
       "subtype": "kontakion_prooimion",
       "slavonic_canonical": "Творе́цъ и҆ и҆зба́витель мо́й",
       "slavonic_patterns": [
-        "творец и избавитель мой"
+        "творец и избавитель мой",
+        "творец и избавитель"
       ],
       "greek": "Ὁ Πλάστης καὶ Λυτρωτής μου",
       "english_canonical": "My Maker and Redeemer",
       "english_aliases": [
-        "my maker and redeemer"
+        "my maker and redeemer",
+        "maker and redeemer",
+        "maker and deliverer"
       ]
     },
     {
@@ -2298,7 +2308,8 @@
       "greek": "Κύριε, εἰ καὶ κριτηρίῳ παρέστης",
       "english_canonical": "O Lord, though Thou didst stand before the tribunal",
       "english_aliases": [
-        "o lord, though thou didst stand before the tribunal"
+        "o lord, though thou didst stand before the tribunal",
+        "lord, even though at the judgment seat"
       ]
     },
     {
@@ -2428,6 +2439,7 @@
         "пастырский сопль",
         "овчелей пастирских",
         "окровлей пастирских",
+        "скорей пастирских",
         "обновив пастирску"
       ],
       "ukrainian_aliases": [
@@ -2445,7 +2457,8 @@
         "the pastoral pipes",
         "the pastoral reed-pipe",
         "the shepherd flutes",
-        "overcome by the pastoral pipes"
+        "overcome by the pastoral pipes",
+        "speedily of pastoral"
       ]
     },
     {
@@ -2455,6 +2468,7 @@
       "slavonic_canonical": "И҆́же во Е҆де́мѣ ра́й",
       "slavonic_patterns": [
         "в едеме рай",
+        "во едеме рай",
         "иже во едеме",
         "иже в едеме"
       ],
@@ -2462,6 +2476,7 @@
       "english_canonical": "The Paradise in Eden",
       "english_aliases": [
         "the paradise in eden",
+        "in eden a paradise",
         "in eden of old",
         "he who in eden",
         "those in eden"
@@ -2815,6 +2830,35 @@
         "having disregarded temporal things",
         "taking no heed",
         "disregarding earthly things"
+      ]
+    },
+    {
+      "id": "POD.T2.VSYA_PREIDE",
+      "tone": 2,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Всѧ̑ преидѐ",
+      "slavonic_patterns": [
+        "вся прейде",
+        "вся преиде"
+      ],
+      "greek": "Πάντα παρῆλθεν",
+      "english_canonical": "All things have passed away",
+      "english_aliases": [
+        "all things have passed away"
+      ]
+    },
+    {
+      "id": "POD.T7.YAKO_IMUSHCHE",
+      "tone": 7,
+      "subtype": "local_idiomelon_model",
+      "slavonic_canonical": "Ꙗ҆́кѡ и҆мꙋ́ще",
+      "slavonic_patterns": [
+        "яко имуще"
+      ],
+      "greek": "Ὡς ἔχοντες",
+      "english_canonical": "As having",
+      "english_aliases": [
+        "as having"
       ]
     }
   ],

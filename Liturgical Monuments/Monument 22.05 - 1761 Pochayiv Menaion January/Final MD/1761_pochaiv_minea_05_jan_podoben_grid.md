@@ -19,8 +19,8 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 9 | `f. 36r (p73)` | f. 36r (p73), p183 (p183), p257 (p257), p306 (p306), p346 (p346) (+4 more) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 8 | `f. 4r (p9)` | f. 4r (p9), f. 13r (p27), f. 40r (p81), p244 (p244), p260 (p260) (+2 more) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 7 | `f. 135r (p149)` | f. 135r (p149), f. 143r (p165), p199 (p199), p335 (p335), p410 (p410) (+2 more) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 5 | `f. 38v (p78)` | f. 38v (p78), p207 (p207), p304 (p304), p341 (p341), p396 (p396) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 4 | `f. 135r (p149)` | f. 135r (p149), f. 143r (p165), p199 (p199), p421 (p421) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 3 | `f. 31r (p63)` | f. 31r (p63), f. 136r (p151), p203 (p203) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 13 | `f. 1v (p6)` | f. 1v (p6), f. 26r (p53), f. 35v (p72), f. 44v (p90), p182 (p182) (+7 more) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 11 | `f. 27r (p55)` | f. 27r (p55), p229 (p229), p257 (p257), p258 (p258), p274 (p274) (+6 more) |
@@ -56,8 +56,8 @@
 | Tone 6 | `POD.T6.EZHE_O_NAS` | **Fulfilling the dispensation for our sake** | 1 | `p331 (p331)` | p331 (p331) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 20 | `f. 4r (p9)` | f. 4r (p9), f. 4v (p10), f. 5v (p12), f. 14r (p29), f. 22r (p45) (+15 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `f. 11r (p23)` | f. 11r (p23), f. 18v (p38), p286 (p286), p319 (p319), p321 (p321) (+3 more) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 8 | `f. 27r (p55)` | f. 27r (p55), p300 (p300), p335 (p335), p336 (p336), p346 (p346) (+3 more) |
 | Tone 8 | `POD.T8.SVIRELEI_PASTYRSKIKH` | **The shepherds' pipes** | 5 | `f. 14v (p30)` | f. 14v (p30), f. 22r (p45), f. 145v (p170), p185 (p185), p231 (p231) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 5 | `f. 27r (p55)` | f. 27r (p55), p300 (p300), p336 (p336), p346 (p346), p358 (p358) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 3 | `f. 18r (p37)` | f. 18r (p37), p183 (p183), p229 (p229) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 2 | `f. 22r (p45)` | f. 22r (p45), p316 (p316) |
 | Tone 8 | `POD.T8.VOSKRES_IZ_MERTVYKH` | **Having risen from the dead** | 1 | `f. 29r (p59)` | f. 29r (p59) |
@@ -275,7 +275,7 @@
 | 202 | `p329` (p329) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Вознесы́йся на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "As a new-flowering garden thou didst bud forth in the..." |
 | 203 | `p331` (p331) | T6 | MONTH OF JANUARY — *Hymnographic Propers* | *Е҆́же ѡ҆ на́съ и҆спо́лнивъ* | **Fulfilling the dispensation for our sake** | "The thrice-radiant Light having taken up His abode in thy..." |
 | 204 | `p335` (p335) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O Light immutable** | "A trumpet of wisdom wast thou shown to be by..." |
-| 205 | `p335` (p335) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **Martyrs of the Lord** | "Manifestly enlightened by the rays of the Spirit, O divinely-manifested..." |
+| 205 | `p335` (p335) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **O all-lauded martyrs** | "Manifestly enlightened by the rays of the Spirit, O divinely-manifested..." |
 | 206 | `p336` (p336) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Мꙋ́ченицы гдⷭ҇ни* | **Martyrs of the Lord** | "The undefiled heifer, beholding the Young Bull willingly nailed to..." |
 | 207 | `p337` (p337) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "Having endured many sorrows at the crucifixion of thy Son..." |
 | 208 | `p339` (p339) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "Adorned with divine gifts, thou didst beautify the radiant metropolis..." |
@@ -327,11 +327,11 @@
 | 254 | `p409` (p409) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "Beholding the Creator of all, Who had endured many insults..." |
 | 255 | `p409` (p409) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Having been the foremost successor of the Theologians, thou didst..." |
 | 256 | `p410` (p410) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Ѡ҆ пресла́внагѡ чꙋдесѐ!* | **O most marvelous wonder** | "What is this visible sight which is seen by mine..." |
-| 257 | `p410` (p410) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "Standing by the Cross of thy Son and God, and..." |
+| 257 | `p410` (p410) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "Standing by the Cross of thy Son and God, and..." |
 | 258 | `f. 205v` (p412) | T3 | MONTH OF JANUARY — *Hymnographic Propers* | *Боже́ственныя вѣ́ры* | **Of the divine faith** | "Illumined by the Divine Spirit, with pastoral boldness thou didst..." |
 | 259 | `f. 206r` (p413) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ дне́сь* | **Thou hast appeared today** | "From the East thou didst shine forth today, and having..." |
 | 260 | `f. 207r` (p415) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *Свѣ́те неизмѣ́нный* | **O Light immutable** | "Christ's Church possesses thy bright feast as an inexhaustible treasure,..." |
-| 261 | `f. 207r` (p415) | T8 | MONTH OF JANUARY — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "Beholding Thy wrongful slaying, O Christ, the Virgin, weeping, cried..." |
+| 261 | `f. 207r` (p415) | T1 | MONTH OF JANUARY — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "Beholding Thy wrongful slaying, O Christ, the Virgin, weeping, cried..." |
 | 262 | `f. 207v` (p416) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Having ascended unto the height of the elevation of Christ's..." |
 | 263 | `f. 208r` (p417) | T2 | MONTH OF JANUARY — *Hymnographic Propers* | *До́ме є҆ѵфра́ѳовъ* | **O House of Ephratha** | "The grace of Christ's Church hath prevailed and is exceedingly..." |
 | 264 | `f. 208v` (p418) | T4 | MONTH OF JANUARY — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "*Stichera on "Lord, I have cried" (continued):*" |

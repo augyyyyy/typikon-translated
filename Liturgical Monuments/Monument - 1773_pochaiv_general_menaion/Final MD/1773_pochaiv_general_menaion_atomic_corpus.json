@@ -11,10 +11,13 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-02T03:32:56.814855+00:00"
   },
   "corpus_schema": "4.0.0",
-  "generated_at": "2026-11-15T22:46:43.770232+00:00",
+  "generated_at": "2026-11-16T00:19:29.123597+00:00",
   "source_provenance": {
     "workspace_dir": "Liturgical Monuments/Monument - 1773_pochaiv_general_menaion",
     "total_physical_pages": 152,
@@ -62188,7 +62191,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Похва́льнїи мꙋ́ченицы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -62389,7 +62392,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Похва́льнїи мꙋ́ченицы",
         "parent_heirmos_id": null,
         "preceding_stichos": "Verse: Precious in the sight of the Lord is the death of His venerable ones (Ps. 115:6).",
@@ -62590,7 +62593,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Похва́льнїи мꙋ́ченицы",
         "parent_heirmos_id": null,
         "preceding_stichos": "Verse: Thy priests shall clothe themselves with righteousness, and Thy venerable ones shall rejoice (Ps. 131:9).",
@@ -100238,7 +100241,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Всехва́льнїи мч҃нцы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -100342,7 +100345,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Всехва́льнїи мч҃нцы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -100446,7 +100449,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Всехва́льнїи мч҃нцы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -141509,7 +141512,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Всехва́льніи мꙋ́нцы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -141613,7 +141616,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Всехва́льніи мꙋ́нцы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -141717,7 +141720,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Всехва́льніи мꙋ́нцы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -141821,7 +141824,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": "Всехва́льніи мꙋ́нцы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,

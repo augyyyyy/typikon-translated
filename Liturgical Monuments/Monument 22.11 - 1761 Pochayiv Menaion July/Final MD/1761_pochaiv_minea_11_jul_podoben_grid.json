@@ -190,15 +190,18 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 4,
+        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "tone": 1,
+        "prescribed_model": "O all-lauded martyrs",
+        "total_invocations": 9,
         "first_locus": "p16 (p16)",
         "attested_loci": [
           "p16 (p16)",
           "p39 (p39)",
-          "p76 (p76)",
+          "p82 (p82)",
+          "p90 (p90)",
+          "p110 (p110)",
+          "p181 (p181)",
           "p235 (p235)"
         ]
       },
@@ -400,16 +403,13 @@
         ]
       },
       {
-        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 1,
-        "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 6,
-        "first_locus": "p82 (p82)",
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "tone": 8,
+        "prescribed_model": "Martyrs of the Lord",
+        "total_invocations": 1,
+        "first_locus": "p76 (p76)",
         "attested_loci": [
-          "p82 (p82)",
-          "p90 (p90)",
-          "p110 (p110)",
-          "p181 (p181)"
+          "p76 (p76)"
         ]
       },
       {
@@ -797,7 +797,7 @@
     },
     {
       "index": 14,
-      "tone": 8,
+      "tone": 1,
       "locus": "p16",
       "leaf": "p16",
       "office": "MONTH OF JULY",
@@ -805,8 +805,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*Tone 4, Podoben: \"O All-Praised Martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Thou alone wast the animate palace of God, and thy..."
     },
     {
@@ -1049,7 +1049,7 @@
     },
     {
       "index": 32,
-      "tone": 8,
+      "tone": 1,
       "locus": "p39",
       "leaf": "p39",
       "office": "MONTH OF JULY",
@@ -1057,8 +1057,8 @@
       "verbatim_1630_slavonic": "Всехва́льні́и мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льні́и мꙋ́ченицы",
       "normalized_rubric": "*At Small Vespers, stichera, on 4. Tone 1, Podoben: \"O Most Praised Martyrs\" (Всехва́льні́и мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Having become an ardent lover of divine peace, by this..."
     },
     {
@@ -2981,7 +2981,7 @@
     },
     {
       "index": 170,
-      "tone": 8,
+      "tone": 1,
       "locus": "p235",
       "leaf": "p235",
       "office": "MONTH OF JULY",
@@ -2989,8 +2989,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*At \"Lord, I have cried,\" Stichera, Tone 4, Podoben: \"All-lauded martyrs\" (Всехва́льнїи мꙋ́ченицы):*",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {

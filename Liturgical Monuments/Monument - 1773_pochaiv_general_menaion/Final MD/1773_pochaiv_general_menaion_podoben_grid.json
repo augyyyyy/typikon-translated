@@ -259,18 +259,17 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 6,
+        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "tone": 1,
+        "prescribed_model": "O all-lauded martyrs",
+        "total_invocations": 5,
         "first_locus": "p31 (p31)",
         "attested_loci": [
           "p31 (p31)",
-          "f. 29r (p35)",
           "p47 (p47)",
+          "p59 (p59)",
           "p65 (p65)",
-          "f. 54v (p78)",
-          "p96 (p96)"
+          "p72 (p72)"
         ]
       },
       {
@@ -300,6 +299,18 @@
         "first_locus": "p34 (p34)",
         "attested_loci": [
           "p34 (p34)"
+        ]
+      },
+      {
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "tone": 8,
+        "prescribed_model": "Martyrs of the Lord",
+        "total_invocations": 3,
+        "first_locus": "f. 29r (p35)",
+        "attested_loci": [
+          "f. 29r (p35)",
+          "f. 54v (p78)",
+          "p96 (p96)"
         ]
       },
       {
@@ -388,17 +399,6 @@
           "p99 (p99)",
           "f. 113r (p115)",
           "f. 122v (p123)"
-        ]
-      },
-      {
-        "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
-        "tone": 1,
-        "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 2,
-        "first_locus": "p59 (p59)",
-        "attested_loci": [
-          "p59 (p59)",
-          "p72 (p72)"
         ]
       },
       {
@@ -919,7 +919,7 @@
     },
     {
       "index": 31,
-      "tone": 8,
+      "tone": 1,
       "locus": "p31",
       "leaf": "p31",
       "office": "Common Service to Two and Many Hierarchs[^121]",
@@ -927,8 +927,8 @@
       "verbatim_1630_slavonic": "Похва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Похва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*Tone 4, Podoben: \"O praised martyrs\" (Похва́льнїи мꙋ́ченицы):*[^128]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -1213,7 +1213,7 @@
     },
     {
       "index": 52,
-      "tone": 8,
+      "tone": 1,
       "locus": "p47",
       "leaf": "p47",
       "office": "Common Service to a Single Martyr[^219]",
@@ -1221,8 +1221,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мч҃нцы",
       "verbatim_slavonic_witness": "Всехва́льнїи мч҃нцы",
       "normalized_rubric": "*Tone 4, Podoben: \"O all-lauded martyrs\" (Всехва́льнїи мч҃нцы):*[^220]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {
@@ -1507,7 +1507,7 @@
     },
     {
       "index": 73,
-      "tone": 8,
+      "tone": 1,
       "locus": "p65",
       "leaf": "p65",
       "office": "Common Service to Two and Many Hieromartyrs[^329]",
@@ -1515,8 +1515,8 @@
       "verbatim_1630_slavonic": "Всехва́льніи мꙋ́нцы",
       "verbatim_slavonic_witness": "Всехва́льніи мꙋ́нцы",
       "normalized_rubric": "*Tone 4, Podoben: \"O all-praised martyrs\" (Всехва́льніи мꙋ́нцы):*[^330]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "*Sticheron 1:*"
     },
     {

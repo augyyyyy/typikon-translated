@@ -11,10 +11,13 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-10-27T16:26:10.982239+00:00"
   },
   "corpus_schema": "4.0.0",
-  "generated_at": "2026-11-15T22:45:42.633688+00:00",
+  "generated_at": "2026-11-16T00:18:23.613184+00:00",
   "source_provenance": {
     "workspace_dir": "Liturgical Monuments/Monument 8 - 1629 Kyiv Octoechos",
     "total_physical_pages": 295,
@@ -27,8 +30,8 @@
       "PROPER_HYMN": 2059,
       "SACERDOTAL_PRAYER": 0,
       "LITANY_OR_DIALOGUE": 0,
-      "FIXED_ORDINARY_OR_LECTION": 180,
-      "RUBRIC_OR_STATUTE": 569
+      "FIXED_ORDINARY_OR_LECTION": 179,
+      "RUBRIC_OR_STATUTE": 570
     },
     "counts_by_target_shard": {
       "01_ordinarium_primitives.json": 749,
@@ -38,22 +41,22 @@
     },
     "counts_by_subtype": {
       "CANON_TROPARION": 666,
-      "CEREMONIAL_ACTION": 498,
-      "STICHERON": 422,
-      "THEOTOKION": 337,
+      "CEREMONIAL_ACTION": 489,
+      "STICHERON": 424,
+      "THEOTOKION": 336,
       "HEIRMOS": 224,
-      "DOXOLOGY_HEADER": 147,
+      "DOXOLOGY_HEADER": 146,
       "TRIADIKON": 94,
       "BEATITUDES_TROPARION": 84,
       "TROPARION": 82,
       "MARTYRIKON": 60,
       "FRONT_MATTER_PARATEXT": 27,
+      "PODOBEN_PRESCRIPTION": 27,
       "VISUAL_ORNAMENT_OR_MARGINALIA": 25,
       "NEKROSIMON": 25,
       "ANABATHMOS": 22,
       "OT_PAREMIA": 20,
-      "PODOBEN_PRESCRIPTION": 17,
-      "SESSIONAL_HYMN": 16,
+      "SESSIONAL_HYMN": 15,
       "PSALM_STICHOS": 11,
       "STAVROTHEOTOKION": 11,
       "EXAPOSTILARION": 9,
@@ -4835,7 +4838,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "Thy Tomb",
-        "podoben_slavonic_incipit": "́бенъ: Гро́бъ тво́й"
+        "podoben_slavonic_incipit": "Гро́бъ тво́й"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -4849,7 +4852,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-        "podoben_slavonic_witness": "́бенъ: Гро́бъ тво́й",
+        "podoben_slavonic_witness": "Гро́бъ тво́й",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -5045,7 +5048,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "Thy Tomb",
-        "podoben_slavonic_incipit": "́бенъ: Гро́бъ тво́й"
+        "podoben_slavonic_incipit": "Гро́бъ тво́й"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -5059,7 +5062,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-        "podoben_slavonic_witness": "́бенъ: Гро́бъ тво́й",
+        "podoben_slavonic_witness": "Гро́бъ тво́й",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -6500,7 +6503,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "Thy Tomb",
-        "podoben_slavonic_incipit": "́бенъ: Гро́бъ тво́й"
+        "podoben_slavonic_incipit": "Гро́бъ тво́й"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -6514,7 +6517,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-        "podoben_slavonic_witness": "́бенъ: Гро́бъ тво́й",
+        "podoben_slavonic_witness": "Гро́бъ тво́й",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -6606,7 +6609,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "Thy Tomb",
-        "podoben_slavonic_incipit": "́бенъ: Гро́бъ тво́й"
+        "podoben_slavonic_incipit": "Гро́бъ тво́й"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -6620,7 +6623,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T1.GROB_TVOI_SPASE",
-        "podoben_slavonic_witness": "́бенъ: Гро́бъ тво́й",
+        "podoben_slavonic_witness": "Гро́бъ тво́й",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -24594,7 +24597,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -24698,7 +24701,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -24802,7 +24805,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -24998,7 +25001,7 @@
         "canon_number": null,
         "local_slot_suffix": "_4",
         "podoben_label_raw": "the same",
-        "podoben_slavonic_incipit": "Οἱ Μάρτυρές σου Κύριε"
+        "podoben_slavonic_incipit": "Πανεύφημοι μάρτυρες"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -25011,8 +25014,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "podoben_slavonic_witness": "Οἱ Μάρτυρές σου Κύριε",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "podoben_slavonic_witness": "Πανεύφημοι μάρτυρες",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -25104,7 +25107,7 @@
         "canon_number": null,
         "local_slot_suffix": "_5",
         "podoben_label_raw": "the same",
-        "podoben_slavonic_incipit": "Οἱ Μάρτυρές σου Κύριε"
+        "podoben_slavonic_incipit": "Πανεύφημοι μάρτυρες"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -25117,8 +25120,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "podoben_slavonic_witness": "Οἱ Μάρτυρές σου Κύριε",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "podoben_slavonic_witness": "Πανεύφημοι μάρτυρες",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -25208,7 +25211,7 @@
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
         "podoben_label_raw": "the same",
-        "podoben_slavonic_incipit": "Οἱ Μάρτυρές σου Κύριε"
+        "podoben_slavonic_incipit": "Πανεύφημοι μάρτυρες"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -25221,8 +25224,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "podoben_slavonic_witness": "Οἱ Μάρτυρές σου Κύριε",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "podoben_slavonic_witness": "Πανεύφημοι μάρτυρες",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": "GLORY_BOTH_NOW",
@@ -25312,7 +25315,7 @@
         "canon_number": null,
         "local_slot_suffix": "_6",
         "podoben_label_raw": "the same",
-        "podoben_slavonic_incipit": "Οἱ Μάρτυρές σου Κύριε"
+        "podoben_slavonic_incipit": "Πανεύφημοι μάρτυρες"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -25325,8 +25328,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "podoben_slavonic_witness": "Οἱ Μάρτυρές σου Κύριε",
+        "podoben_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
+        "podoben_slavonic_witness": "Πανεύφημοι μάρτυρες",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -58041,8 +58044,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": "Awed by the beauty of thy virginity...",
-        "podoben_slavonic_incipit": "́бенъ , Красотѣ̀ дѣ́вьства"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -58055,8 +58058,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T3.KRASOTE_DEVSTVA",
-        "podoben_slavonic_witness": "́бенъ , Красотѣ̀ дѣ́вьства",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -58145,8 +58148,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": "Awed by the beauty of thy virginity...",
-        "podoben_slavonic_incipit": "́бенъ , Красотѣ̀ дѣ́вьства"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -58159,8 +58162,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T3.KRASOTE_DEVSTVA",
-        "podoben_slavonic_witness": "́бенъ , Красотѣ̀ дѣ́вьства",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -81883,7 +81886,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -82012,7 +82015,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Great is the power of Thy Cross, O Lord",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -82026,7 +82029,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T3.VELIA_KRESTA_TVOEGO",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -82118,7 +82121,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Great is the power of Thy Cross, O Lord",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -82132,7 +82135,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T3.VELIA_KRESTA_TVOEGO",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -82222,7 +82225,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Great is the power of Thy Cross, O Lord",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -82236,7 +82239,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T3.VELIA_KRESTA_TVOEGO",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -82430,7 +82433,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Great is the power of Thy Cross, O Lord",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -82444,7 +82447,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T3.VELIA_KRESTA_TVOEGO",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -82534,7 +82537,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Great is the power of Thy Cross, O Lord",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -82548,7 +82551,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T3.VELIA_KRESTA_TVOEGO",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -82638,7 +82641,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Great is the power of Thy Cross, O Lord",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -82652,7 +82655,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T3.VELIA_KRESTA_TVOEGO",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -86675,8 +86678,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
-        "podoben_slavonic_incipit": null
+        "podoben_label_raw": "Speedily anticipate",
+        "podoben_slavonic_incipit": ", Ско́ро прева́ри"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -86689,8 +86692,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
-        "podoben_slavonic_witness": null,
+        "podoben_id": "POD.T4.SKORO_PREDVARI",
+        "podoben_slavonic_witness": ", Ско́ро прева́ри",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -88241,7 +88244,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Thou Who wast lifted up upon the Cross",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -88255,7 +88258,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.VOZNESYISYA_NA_KREST",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -88347,7 +88350,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Thou Who wast lifted up upon the Cross",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -88361,7 +88364,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.VOZNESYISYA_NA_KREST",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -104643,7 +104646,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -104770,8 +104773,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
-        "podoben_slavonic_incipit": null
+        "podoben_label_raw": "Thou hast given a sign",
+        "podoben_slavonic_incipit": "Да́лъ є҆сѝ зна́менїе"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -104784,8 +104787,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
-        "podoben_slavonic_witness": null,
+        "podoben_id": "POD.T4.DALS_ESI_ZNAMENIE",
+        "podoben_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -104874,8 +104877,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": null,
-        "podoben_slavonic_incipit": null
+        "podoben_label_raw": "Thou hast given a sign",
+        "podoben_slavonic_incipit": "Да́лъ є҆сѝ зна́менїе"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -104888,8 +104891,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
-        "podoben_slavonic_witness": null,
+        "podoben_id": "POD.T4.DALS_ESI_ZNAMENIE",
+        "podoben_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -104978,8 +104981,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
-        "podoben_label_raw": null,
-        "podoben_slavonic_incipit": null
+        "podoben_label_raw": "Thou hast given a sign",
+        "podoben_slavonic_incipit": "Да́лъ є҆сѝ зна́менїе"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -104992,8 +104995,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
-        "podoben_slavonic_witness": null,
+        "podoben_id": "POD.T4.DALS_ESI_ZNAMENIE",
+        "podoben_slavonic_witness": "Да́лъ є҆сѝ зна́менїе",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -105059,7 +105062,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -105186,7 +105189,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -105200,7 +105203,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -105290,7 +105293,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -105304,7 +105307,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -105396,7 +105399,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -105410,7 +105413,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -109736,8 +109739,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
-        "podoben_slavonic_incipit": null
+        "podoben_label_raw": "Co-unoriginate Word",
+        "podoben_slavonic_incipit": "Собезнача́лное сло́во"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -109750,8 +109753,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
-        "podoben_slavonic_witness": null,
+        "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
+        "podoben_slavonic_witness": "Собезнача́лное сло́во",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -109840,8 +109843,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": null,
-        "podoben_slavonic_incipit": null
+        "podoben_label_raw": "Co-unoriginate Word",
+        "podoben_slavonic_incipit": "Собезнача́лное сло́во"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -109854,8 +109857,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
-        "podoben_slavonic_witness": null,
+        "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
+        "podoben_slavonic_witness": "Собезнача́лное сло́во",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -111196,7 +111199,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Co-unoriginate Word",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -111210,7 +111213,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -128679,7 +128682,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "Rejoice, thou bearer of the ascetic life",
-        "podoben_slavonic_incipit": "́бенъ : Ра́дꙋйсѧ по́стническїи"
+        "podoben_slavonic_incipit": "Ра́дꙋйсѧ по́стническїи"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -128693,7 +128696,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "podoben_slavonic_witness": "́бенъ : Ра́дꙋйсѧ по́стническїи",
+        "podoben_slavonic_witness": "Ра́дꙋйсѧ по́стническїи",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -128783,7 +128786,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "Rejoice, thou bearer of the ascetic life",
-        "podoben_slavonic_incipit": "́бенъ : Ра́дꙋйсѧ по́стническїи"
+        "podoben_slavonic_incipit": "Ра́дꙋйсѧ по́стническїи"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -128797,7 +128800,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "podoben_slavonic_witness": "́бенъ : Ра́дꙋйсѧ по́стническїи",
+        "podoben_slavonic_witness": "Ра́дꙋйсѧ по́стническїи",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -128888,7 +128891,7 @@
         "canon_number": null,
         "local_slot_suffix": "_3",
         "podoben_label_raw": "Rejoice, thou bearer of the ascetic life",
-        "podoben_slavonic_incipit": "́бенъ : Ра́дꙋйсѧ по́стническїи"
+        "podoben_slavonic_incipit": "Ра́дꙋйсѧ по́стническїи"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -128902,7 +128905,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "podoben_slavonic_witness": "́бенъ : Ра́дꙋйсѧ по́стническїи",
+        "podoben_slavonic_witness": "Ра́дꙋйсѧ по́стническїи",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -129098,7 +129101,7 @@
         "canon_number": null,
         "local_slot_suffix": "_4",
         "podoben_label_raw": "The same",
-        "podoben_slavonic_incipit": "́бенъ : то́йже"
+        "podoben_slavonic_incipit": "то́йже"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -129112,7 +129115,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "podoben_slavonic_witness": "́бенъ : то́йже",
+        "podoben_slavonic_witness": "то́йже",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -129202,7 +129205,7 @@
         "canon_number": null,
         "local_slot_suffix": "_5",
         "podoben_label_raw": "The same",
-        "podoben_slavonic_incipit": "́бенъ : то́йже"
+        "podoben_slavonic_incipit": "то́йже"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -129216,7 +129219,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "podoben_slavonic_witness": "́бенъ : то́йже",
+        "podoben_slavonic_witness": "то́йже",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -129307,7 +129310,7 @@
         "canon_number": null,
         "local_slot_suffix": "_6",
         "podoben_label_raw": "The same",
-        "podoben_slavonic_incipit": "́бенъ : то́йже"
+        "podoben_slavonic_incipit": "то́йже"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -129321,7 +129324,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T5.RADUISYA_POSTNIKOV",
-        "podoben_slavonic_witness": "́бенъ : то́йже",
+        "podoben_slavonic_witness": "то́йже",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -152151,7 +152154,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -152278,7 +152281,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "The angelic hosts go before",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -152292,7 +152295,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T6.ANGELSKIYA_SILY",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -152382,7 +152385,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "The angelic hosts go before",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -152396,7 +152399,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T6.ANGELSKIYA_SILY",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -152486,7 +152489,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "The angelic hosts go before",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -152500,7 +152503,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T6.ANGELSKIYA_SILY",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -152569,7 +152572,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -152696,7 +152699,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Risen on the third day",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -152710,7 +152713,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -152800,7 +152803,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Risen on the third day",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -152814,7 +152817,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -152904,7 +152907,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Risen on the third day",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -152918,7 +152921,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T6.TRIDNEVEN_VOSKRESL_ESI",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -156756,7 +156759,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "He Who for my sake",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -156770,7 +156773,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T7.IZHE_MENE_RADI",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -158608,7 +158611,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -158735,7 +158738,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Brighter than fire",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -158749,7 +158752,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T7.OGNYA_SVETLEE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -174988,7 +174991,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "Today Judas watches",
-        "podoben_slavonic_incipit": "́бенъ"
+        "podoben_slavonic_incipit": "Дне́сь бди́тъ І҆ꙋ́да"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -175002,7 +175005,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T7.DNES_BDIT_IUDA",
-        "podoben_slavonic_witness": "́бенъ",
+        "podoben_slavonic_witness": "Дне́сь бди́тъ І҆ꙋ́да",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -175092,7 +175095,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "Today Judas watches",
-        "podoben_slavonic_incipit": "́бенъ"
+        "podoben_slavonic_incipit": "Дне́сь бди́тъ І҆ꙋ́да"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -175106,7 +175109,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T7.DNES_BDIT_IUDA",
-        "podoben_slavonic_witness": "́бенъ",
+        "podoben_slavonic_witness": "Дне́сь бди́тъ І҆ꙋ́да",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -175196,7 +175199,7 @@
         "canon_number": null,
         "local_slot_suffix": "_3",
         "podoben_label_raw": "Today Judas watches",
-        "podoben_slavonic_incipit": "́бенъ"
+        "podoben_slavonic_incipit": "Дне́сь бди́тъ І҆ꙋ́да"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -175210,7 +175213,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T7.DNES_BDIT_IUDA",
-        "podoben_slavonic_witness": "́бенъ",
+        "podoben_slavonic_witness": "Дне́сь бди́тъ І҆ꙋ́да",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -175404,7 +175407,7 @@
         "canon_number": null,
         "local_slot_suffix": "_4",
         "podoben_label_raw": "No longer forbidden",
-        "podoben_slavonic_incipit": "́бенъ"
+        "podoben_slavonic_incipit": "Не ктомꙋ̀ возбранѧ́еми"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -175418,7 +175421,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T7.NE_KTOMU_VOZBRANENI",
-        "podoben_slavonic_witness": "́бенъ",
+        "podoben_slavonic_witness": "Не ктомꙋ̀ возбранѧ́еми",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -175508,7 +175511,7 @@
         "canon_number": null,
         "local_slot_suffix": "_5",
         "podoben_label_raw": "No longer forbidden",
-        "podoben_slavonic_incipit": "́бенъ"
+        "podoben_slavonic_incipit": "Не ктомꙋ̀ возбранѧ́еми"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -175522,7 +175525,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T7.NE_KTOMU_VOZBRANENI",
-        "podoben_slavonic_witness": "́бенъ",
+        "podoben_slavonic_witness": "Не ктомꙋ̀ возбранѧ́еми",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -175612,7 +175615,7 @@
         "canon_number": null,
         "local_slot_suffix": "_6",
         "podoben_label_raw": "No longer forbidden",
-        "podoben_slavonic_incipit": "́бенъ"
+        "podoben_slavonic_incipit": "Не ктомꙋ̀ возбранѧ́еми"
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -175626,7 +175629,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T7.NE_KTOMU_VOZBRANENI",
-        "podoben_slavonic_witness": "́бенъ",
+        "podoben_slavonic_witness": "Не ктомꙋ̀ возбранѧ́еми",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -207281,7 +207284,7 @@
         "canon_number": null,
         "local_slot_suffix": "_1",
         "podoben_label_raw": "Give ear, ye women",
-        "podoben_slavonic_incipit": "́бє, Жє́ны оу҆слы́шите"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -207295,7 +207298,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.ZHENY_USLYSHITE",
-        "podoben_slavonic_witness": "́бє, Жє́ны оу҆слы́шите",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -207385,7 +207388,7 @@
         "canon_number": null,
         "local_slot_suffix": "_2",
         "podoben_label_raw": "Give ear, ye women",
-        "podoben_slavonic_incipit": "́бє, Жє́ны оу҆слы́шите"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -207399,7 +207402,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.ZHENY_USLYSHITE",
-        "podoben_slavonic_witness": "́бє, Жє́ны оу҆слы́шите",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -209373,7 +209376,7 @@
         "canon_number": null,
         "local_slot_suffix": "_4",
         "podoben_label_raw": "When from the Tree",
-        "podoben_slavonic_incipit": "́бенъ, Е҆гда̀ ѿ дре́ва тя̀"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -209387,7 +209390,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.EGDA_OT_DREVA",
-        "podoben_slavonic_witness": "́бенъ, Е҆гда̀ ѿ дре́ва тя̀",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -209477,7 +209480,7 @@
         "canon_number": null,
         "local_slot_suffix": "_5",
         "podoben_label_raw": "When from the Tree",
-        "podoben_slavonic_incipit": "́бенъ, Е҆гда̀ ѿ дре́ва тя̀"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -209491,7 +209494,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.EGDA_OT_DREVA",
-        "podoben_slavonic_witness": "́бенъ, Е҆гда̀ ѿ дре́ва тя̀",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -209581,7 +209584,7 @@
         "canon_number": null,
         "local_slot_suffix": "_6",
         "podoben_label_raw": "When from the Tree",
-        "podoben_slavonic_incipit": "́бенъ, Е҆гда̀ ѿ дре́ва тя̀"
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "OCTOECHOS_8_TONE",
@@ -209595,7 +209598,7 @@
       },
       "hymnographic_metadata": {
         "podoben_id": "POD.T2.EGDA_OT_DREVA",
-        "podoben_slavonic_witness": "́бенъ, Е҆гда̀ ѿ дре́ва тя̀",
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -234849,7 +234852,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -234978,7 +234981,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -234992,7 +234995,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -235082,7 +235085,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -235096,7 +235099,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -235188,7 +235191,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -235202,7 +235205,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -235397,7 +235400,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -235411,7 +235414,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -235505,7 +235508,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -235519,7 +235522,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -235609,7 +235612,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "As one noble",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -235623,7 +235626,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T4.YAKO_DOBLYA",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -247185,7 +247188,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -247317,7 +247320,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "O venerable father",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -247331,7 +247334,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.PREPODOBNE_OTCHE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -247414,7 +247417,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "O venerable father",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -247428,7 +247431,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.PREPODOBNE_OTCHE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -247520,7 +247523,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "O venerable father",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -247534,7 +247537,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.PREPODOBNE_OTCHE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -247733,7 +247736,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "O venerable father",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -247747,7 +247750,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.PREPODOBNE_OTCHE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -247839,7 +247842,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "O venerable father",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -247853,7 +247856,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.PREPODOBNE_OTCHE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -247945,7 +247948,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "O venerable father",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -247959,7 +247962,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.PREPODOBNE_OTCHE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -248025,8 +248028,8 @@
       "historical_stratum": "PRE_NIKONIAN_KYIVAN_STAUROPEGION",
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
-      "unit_class": "FIXED_ORDINARY_OR_LECTION",
-      "unit_subtype": "DOXOLOGY_HEADER",
+      "unit_class": "RUBRIC_OR_STATUTE",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -248132,7 +248135,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "PROPER_HYMN",
-      "unit_subtype": "THEOTOKION",
+      "unit_subtype": "STICHERON",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
@@ -248155,8 +248158,8 @@
         "tone": 8,
         "ode_number": null,
         "canon_number": null,
-        "local_slot_suffix": "_glory_both_now",
-        "podoben_label_raw": null,
+        "local_slot_suffix": "_7",
+        "podoben_label_raw": "Rejoice, life-bearing",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -248170,12 +248173,12 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.RADUISYA_ZHIVONOSNYI_KRESTE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
-        "doxology_tag": "GLORY_BOTH_NOW",
-        "stamford_slug_suffix": "_glory_both_now"
+        "doxology_tag": null,
+        "stamford_slug_suffix": "_7"
       },
       "euchological_and_rubrical_metadata": {
         "rite": "TONE 8",
@@ -250012,7 +250015,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "RUBRIC_OR_STATUTE",
-      "unit_subtype": "CEREMONIAL_ACTION",
+      "unit_subtype": "PODOBEN_PRESCRIPTION",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "01_ordinarium_primitives.json",
       "codex_domain": "ORDINARIUM_PRIMITIVES",
@@ -250109,7 +250112,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "unit_class": "PROPER_HYMN",
-      "unit_subtype": "SESSIONAL_HYMN",
+      "unit_subtype": "STICHERON",
       "attestation_mode": "ATTESTED_FULL",
       "target_shard": "02_sticherarion.json",
       "codex_domain": "STICHERARION",
@@ -250132,7 +250135,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
-        "podoben_label_raw": null,
+        "podoben_label_raw": "Co-unoriginate",
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -250146,7 +250149,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": null,
+        "podoben_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,

@@ -11,10 +11,13 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-02T03:29:54.565484+00:00"
   },
   "corpus_schema": "4.0.0",
-  "generated_at": "2026-11-15T22:46:46.675497+00:00",
+  "generated_at": "2026-11-16T00:19:31.803446+00:00",
   "source_provenance": {
     "workspace_dir": "Liturgical Monuments/Monument - 1757_pochaiv_festal_offices",
     "total_physical_pages": 22,
@@ -40161,7 +40164,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
+        "podoben_id": "POD.T6.ANGELSKIYA_SILY",
         "podoben_slavonic_witness": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -40265,7 +40268,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
+        "podoben_id": "POD.T6.ANGELSKIYA_SILY",
         "podoben_slavonic_witness": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -40371,7 +40374,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
+        "podoben_id": "POD.T6.ANGELSKIYA_SILY",
         "podoben_slavonic_witness": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -40476,7 +40479,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T2.ANGELI_TVOI_PRIIDUT",
+        "podoben_id": "POD.T6.ANGELSKIYA_SILY",
         "podoben_slavonic_witness": "А҆́гг҃льскїѧ пред̾иди́те си́лы",
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -48762,8 +48765,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_kontakion",
-        "podoben_label_raw": "Speedily anticipate",
-        "podoben_slavonic_incipit": "Ско́рѡ предварѝ"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "coordinates": {
         "cycle": "FIXED_MENAION_ANTHOLOGION",
@@ -48776,8 +48779,8 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T4.SKORO_PREDVARI",
-        "podoben_slavonic_witness": "Ско́рѡ предварѝ",
+        "podoben_id": null,
+        "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
         "doxology_tag": null,
@@ -48882,7 +48885,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T4.SKORO_PREDVARI",
+        "podoben_id": "POD.T4.UDIVISYA_IOSIF",
         "podoben_slavonic_witness": "Гла́съ и҆ подо́бенъ то́йже",
         "parent_heirmos_id": null,
         "preceding_stichos": null,

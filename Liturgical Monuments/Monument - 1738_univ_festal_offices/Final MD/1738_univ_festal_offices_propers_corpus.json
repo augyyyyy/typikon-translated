@@ -10,6 +10,9 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-02T03:30:35.615496+00:00"
   },
   "corpus_schema": "4.0.0",
@@ -2436,8 +2439,8 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
-        "podoben_label_raw": "Though the Stone Was Sealed",
-        "podoben_slavonic_incipit": "Ка́мени зна́менанꙋ"
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
       },
       "tone": 1,
       "cohort": 1,
@@ -2452,8 +2455,8 @@
       "hymn_type": "KATAVASIA",
       "target_shard": "03_irmologion.json",
       "codex_domain": "IRMOLOGION",
-      "podoben_id": "POD.T1.KAMENI_ZAPECHATLENU",
-      "podoben_slavonic_witness": "Ка́мени зна́менанꙋ",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
       "parent_heirmos_id": null,
       "preceding_stichos": null,
       "doxology_tag": null,

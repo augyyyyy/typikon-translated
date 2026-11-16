@@ -277,13 +277,14 @@
         "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
         "tone": 1,
         "prescribed_model": "O all-lauded martyrs",
-        "total_invocations": 5,
+        "total_invocations": 6,
         "first_locus": "p45 (p45)",
         "attested_loci": [
           "p45 (p45)",
           "p50 (p50)",
           "p71 (p71)",
           "p89 (p89)",
+          "p100 (p100)",
           "p111 (p111)"
         ]
       },
@@ -383,17 +384,6 @@
         ]
       },
       {
-        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-        "tone": 8,
-        "prescribed_model": "Martyrs of the Lord",
-        "total_invocations": 2,
-        "first_locus": "p100 (p100)",
-        "attested_loci": [
-          "p100 (p100)",
-          "p148 (p148)"
-        ]
-      },
-      {
         "model_id": "POD.T8.VOZBRANNOI_VOEVODE",
         "tone": 8,
         "prescribed_model": "To thee, the Champion Leader",
@@ -432,6 +422,16 @@
         "first_locus": "p132 (p132)",
         "attested_loci": [
           "p132 (p132)"
+        ]
+      },
+      {
+        "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+        "tone": 8,
+        "prescribed_model": "Martyrs of the Lord",
+        "total_invocations": 1,
+        "first_locus": "p148 (p148)",
+        "attested_loci": [
+          "p148 (p148)"
         ]
       },
       {
@@ -1541,7 +1541,7 @@
     },
     {
       "index": 79,
-      "tone": 8,
+      "tone": 1,
       "locus": "p100",
       "leaf": "p100",
       "office": "MONTH OF JULY",
@@ -1549,8 +1549,8 @@
       "verbatim_1630_slavonic": "Всехва́льнїи мꙋ́ченицы",
       "verbatim_slavonic_witness": "Всехва́льнїи мꙋ́ченицы",
       "normalized_rubric": "*At the Aposticha, Stichera: Tone 4, Podoben: \"O all-praised martyrs\" (Всехва́льнїи мꙋ́ченицы):*[^417]",
-      "prescribed_model": "Martyrs of the Lord",
-      "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
+      "prescribed_model": "O all-lauded martyrs",
+      "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "Thou didst follow the footsteps of great Anthony, O venerable..."
     },
     {

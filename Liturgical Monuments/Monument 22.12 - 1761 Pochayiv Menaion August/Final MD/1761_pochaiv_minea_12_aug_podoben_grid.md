@@ -19,8 +19,8 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 11 | `p16 (p16)` | p16 (p16), p41 (p41), p56 (p56), p58 (p58), p111 (p111) (+6 more) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 10 | `p30 (p30)` | p30 (p30), p124 (p124), f. 72v (p148), f. 78r (p159), f. 84v (p172) (+5 more) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 4 | `p6 (p6)` | p6 (p6), p98 (p98), f. 103r (p209), p306 (p306) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 4 | `f. 85v (p174)` | f. 85v (p174), f. 104v (p212), f. 114v (p232), f. 123v (p246) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 3 | `p6 (p6)` | p6 (p6), p98 (p98), p306 (p306) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 2 | `p124 (p124)` | p124 (p124), f. 123v (p246) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 22 | `p47 (p47)` | p47 (p47), p59 (p59), p88 (p88), p97 (p97), p109 (p109) (+16 more) |
 | Tone 2 | `POD.T2.NEBO_ZVEZDAMI` | **Having adorned heaven with stars** | 9 | `p56 (p56)` | p56 (p56), f. 74v (p152), f. 81v (p166), f. 102r (p207), f. 107r (p217) (+3 more) |
@@ -55,7 +55,7 @@
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 11 | `p10 (p10)` | p10 (p10), p37 (p37), p79 (p79), p101 (p101), p103 (p103) (+6 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `p27 (p27)` | p27 (p27), p28 (p28), f. 112v (p228), f. 121v (p242), f. 127r (p257) (+3 more) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 4 | `p64 (p64)` | p64 (p64), p79 (p79), p104 (p104), p114 (p114) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 3 | `p35 (p35)` | p35 (p35), f. 103r (p209), p283 (p283) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 2 | `p35 (p35)` | p35 (p35), p283 (p283) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 1 | `f. 99r (p201)` | f. 99r (p201) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 1 | `p278 (p278)` | p278 (p278) |
 | Tone 8 | `POD.T8.SVIRELEI_PASTYRSKIKH` | **The shepherds' pipes** | 1 | `p295 (p295)` | p295 (p295) |
@@ -215,7 +215,7 @@
 | 147 | `f. 102r` (p207) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *Не́бо звѣзда́ми* | **Having adorned heaven with stars** | "Ye apostles, who have gathered here from the ends [of..." |
 | 148 | `f. 102r` (p207) | T2 | MONTH OF AUGUST — *Hymnographic Propers* | *До́ме Є҆ѵфра́ѳовъ* | **O House of Ephratha** | "The choir of disciples gathers to bury the Mother of..." |
 | 149 | `f. 102v` (p208) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Thy holy, all-immaculate, and honorable translation was not unto separation..." |
-| 150 | `f. 103r` (p209) | T8 | MONTH OF AUGUST — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **Martyrs of the Lord** | "Showing forth an image of manly courage, in the assembly..." |
+| 150 | `f. 103r` (p209) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **O all-lauded martyrs** | "Showing forth an image of manly courage, in the assembly..." |
 | 151 | `f. 103r` (p209) | T1 | MONTH OF AUGUST — *Hymnographic Propers* | *Небє́сныхъ чинѡ́въ* | **Joy of the heavenly ranks** | "At the immortal dormition of the Mother of God, the..." |
 | 152 | `f. 103v` (p210) | T3 | MONTH OF AUGUST — *Hymnographic Propers* | *Красотѣ̀ дв҃ства* | **Beholding the beauty of thy virginity** | "Unto the heavens thy noetic soul, and into paradise thy..." |
 | 153 | `f. 103v` (p210) | T4 | MONTH OF AUGUST — *Hymnographic Propers* | *Ско́рѡ предварѝ* | **Speedily anticipate** | "The earth indeed was blessed by thy burial, and the..." |

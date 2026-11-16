@@ -177,3 +177,113 @@ def test_stateful_same_backref_resolution_and_boundary_reset() -> None:
     part_by_tone.clear()
     part_active = None
     assert resolve_stateful_same_antecedent(1, office_by_tone, office_active, part_by_tone, part_active) is None
+
+
+def test_unseen_greek_and_cyrillic_hapaxes_mint_distinct_transliterated_ext_ids() -> None:
+    """Verifies unseen Greek/Cyrillic hapax rubrics mint distinct transliterated POD.T*.EXT_* IDs instead of .SAME or colliding buckets."""
+    pod_catalog, _ = load_primitives_data()
+
+    # 1. Parenthetical polytonic Greek unseen hapax (relevant to #41 1895_dmitrievsky_vol1)
+    mid_grk_paren, title_grk_paren, _ = match_podoben_model(
+        "*Tone 4, Prosomoion: (Ἀστραπαῖς τῶν θαυμάτων):*",
+        "Ἀστραπαῖς τῶν θαυμάτων",
+        4,
+        pod_catalog,
+    )
+    assert mid_grk_paren == "POD.T4.EXT_ASTRAPAIS_TON_THAUMATON"
+    assert title_grk_paren == "Ἀστραπαῖς τῶν θαυμάτων"
+
+    # 2. Quoted polytonic Greek unseen hapax
+    mid_grk_q, title_grk_q, _ = match_podoben_model(
+        '*Tone 4, Prosomoion: "Ἀστραπαῖς τῶν θαυμάτων":*',
+        "",
+        4,
+        pod_catalog,
+    )
+    assert mid_grk_q == "POD.T4.EXT_ASTRAPAIS_TON_THAUMATON"
+    assert title_grk_q == "Ἀστραπαῖς τῶν θαυμάτων"
+
+    # 3. Greek explicit 'Τὸ αὐτό' back-reference resolves cleanly to POD.T4.SAME
+    mid_grk_same, _, _ = match_podoben_model(
+        "*Tone 4, Prosomoion: (Τὸ αὐτό):*",
+        "Τὸ αὐτό",
+        4,
+        pod_catalog,
+    )
+    assert mid_grk_same == "POD.T4.SAME"
+
+    # 4. Parenthetical Cyrillic unseen hapax mints distinct transliterated slug rather than colliding POD.T4.EXT_SLAV
+    mid_cyr, title_cyr, _ = match_podoben_model(
+        "*Tone 4, Podoben: (Неведомая песнь второго типа):*",
+        "Неведомая песнь второго типа",
+        4,
+        pod_catalog,
+    )
+    assert mid_cyr == "POD.T4.EXT_NEVEDOMAYA_PESN_VTOROGO_TIPA"
+    assert title_cyr == "Неведомая песнь второго типа"
+
+
+def test_multiword_slavonic_hapax_not_hijacked_by_first_word_stem() -> None:
+    """Verifies multi-word unseen Slavonic hapaxes do not get hijacked by single-word abbreviated stem fallback."""
+    pod_catalog, _ = load_primitives_data()
+
+    # Unseen multi-word hapax sharing first 5 chars ('небес') with POD.T1.NEBESNYKH_CHINOV must mint EXT_
+    mid_hapax, _, _ = match_podoben_model(
+        '*Tone 1, Podoben: "O heavenly beauty of the choir" (Небе́сная красота̀ ли́ка):*',
+        "Небе́сная красота̀ ли́ка",
+        1,
+        pod_catalog,
+    )
+    assert mid_hapax == "POD.T1.EXT_O_HEAVENLY_BEAUTY_OF_THE"
+
+    # Genuine single-word scribal abbreviation without contradicting English still resolves to canonical model
+    mid_abbr, _, _ = match_podoben_model(
+        "*Tone 1, Podoben: (Всехва́льнїи):*",
+        "Всехва́льнїи",
+        1,
+        pod_catalog,
+    )
+    assert mid_abbr == "POD.T1.VSEKHVALNII_MUCHENITSY"
+
+
+def test_hymnographic_normalizer_resets_state_on_h1_and_h2() -> None:
+    """Verifies HymnographicNormalizer resets office antecedents on H2 and both office+part antecedents on H1."""
+    from scripts.hymnographic_gold_normalizer import HymnographicNormalizer
+
+    norm = HymnographicNormalizer()
+    norm.normalize_podoben_line(
+        '*Tone 1, Podoben: "O all-lauded Martyrs" (Всехва́льнїи мч҃ницы):*',
+        ["Всехва́льнїи мч҃ницы"],
+        1,
+        1,
+        1,
+    )
+    assert 1 in norm.office_last_by_tone
+    assert 1 in norm.part_last_by_tone
+
+    # H2 boundary resets office-level state while preserving part-level continuation
+    norm.reset_office_state(reset_part=False)
+    assert norm.office_last_by_tone == {}
+    assert norm.office_last_active is None
+    assert 1 in norm.part_last_by_tone
+
+    # H1 boundary resets both office-level and part-level state
+    norm.reset_office_state(reset_part=True)
+    assert norm.part_last_by_tone == {}
+    assert norm.part_last_active is None
+
+
+def test_accented_slavonic_podoben_and_same_model_clause_do_not_mint_ext_ben() -> None:
+    """Verifies accented 'подо́бенъ' is never split mid-word into '́бенъ' (EXT_BEN) and 'Same model:*' resolves to SAME."""
+    from scripts.universal_corpus_extractor import extract_podoben_slavonic_incipit
+
+    pod_catalog, _ = load_primitives_data()
+    assert extract_podoben_slavonic_incipit("*Now and ever, Theotokion. Same model:*", "И҆ ны́нѣ, Бг҃оро́диченъ, подо́бенъ.") is None
+    assert (
+        extract_podoben_slavonic_incipit("*Glory... Another Sessional Hymn, the same model:*", "Сла́ва, и҆́нъ сѣда́ленъ, подо́бенъ: то́йже.")
+        == "то́йже"
+    )
+    mid_same, _, _ = match_podoben_model("*Glory, the same. Now and ever, Theotokion. Same model:*", "", 1, pod_catalog)
+    assert mid_same == "POD.T1.SAME"
+
+

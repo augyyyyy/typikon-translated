@@ -11,10 +11,13 @@
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
     "thinking_tier": "bookend_flash_sprint_argon_audit",
-    "extracted_at_utc": "2026-11-15T22:31:16.339522+00:00"
+    "routing_mode": "bookend_hybrid",
+    "sub_batch_units": 10,
+    "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
+    "extracted_at_utc": "2026-10-27T08:48:10.622402+00:00"
   },
   "corpus_schema": "4.0.0",
-  "generated_at": "2026-11-15T22:45:44.731909+00:00",
+  "generated_at": "2026-11-16T00:18:25.752419+00:00",
   "source_provenance": {
     "workspace_dir": "Liturgical Monuments/Monument 10 - 1905 Lviv Nativity Theophany",
     "total_physical_pages": 296,
@@ -115082,7 +115085,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
-        "podoben_label_raw": "While Thy tomb, O Savior",
+        "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -115096,7 +115099,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T1.GROB_TVOI_SPASE",
+        "podoben_id": null,
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -115190,7 +115193,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
-        "podoben_label_raw": "While Thy tomb, O Savior",
+        "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -115204,7 +115207,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T1.GROB_TVOI_SPASE",
+        "podoben_id": null,
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -115400,7 +115403,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
-        "podoben_label_raw": "Seeing the beauty of thy virginity",
+        "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -115414,7 +115417,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T3.KRASOTE_DEVSTVA",
+        "podoben_id": null,
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -115506,7 +115509,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
-        "podoben_label_raw": "Seeing the beauty of thy virginity",
+        "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -115520,7 +115523,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T3.KRASOTE_DEVSTVA",
+        "podoben_id": null,
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -117897,7 +117900,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_21",
-        "podoben_label_raw": "Joseph was amazed",
+        "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -117911,7 +117914,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T4.UDIVISYA_IOSIF",
+        "podoben_id": null,
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,
@@ -118003,7 +118006,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_22",
-        "podoben_label_raw": "Joseph was amazed",
+        "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
       "coordinates": {
@@ -118017,7 +118020,7 @@
         "ode": null
       },
       "hymnographic_metadata": {
-        "podoben_id": "POD.T4.UDIVISYA_IOSIF",
+        "podoben_id": null,
         "podoben_slavonic_witness": null,
         "parent_heirmos_id": null,
         "preceding_stichos": null,

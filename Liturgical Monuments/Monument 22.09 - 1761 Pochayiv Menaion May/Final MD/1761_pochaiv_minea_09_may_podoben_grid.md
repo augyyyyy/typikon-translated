@@ -19,7 +19,7 @@
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 8 | `p17 (p17)` | p17 (p17), p36 (p36), p62 (p62), p88 (p88), p90 (p90) (+3 more) |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 7 | `p16 (p16)` | p16 (p16), p58 (p58), p144 (p144), p196 (p196), p226 (p226) (+1 more) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 2 | `p98 (p98)` | p98 (p98), p110 (p110) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 4 | `p38 (p38)` | p38 (p38), p98 (p98), p110 (p110), p206 (p206) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 6 | `p133 (p133)` | p133 (p133), p55 (p55), p141 (p141), p149 (p149), p190 (p190) (+1 more) |
 | Tone 2 | `POD.T2.ZHENY_USLYSHITE` | **Give ear, ye women** | 5 | `p33 (p33)` | p33 (p33), p70 (p70), p96 (p96), p118 (p118), p173 (p173) |
 | Tone 2 | `POD.T2.EGDA_OT_DREVA` | **When from the Tree** | 5 | `p33 (p33)` | p33 (p33), p34 (p34), p57 (p57), p167 (p167), p187 (p187) |
@@ -51,10 +51,10 @@
 | Tone 6 | `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | **Having risen on the third day** | 1 | `p186 (p186)` | p186 (p186) |
 | Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 13 | `p8 (p8)` | p8 (p8), p24 (p24), p62 (p62), p65 (p65), p99 (p99) (+7 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `p23 (p23)` | p23 (p23), p70 (p70), p139 (p139), p174 (p174), p180 (p180) (+3 more) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 4 | `p38 (p38)` | p38 (p38), p119 (p119), p206 (p206), p210 (p210) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 3 | `p1 (p1)` | p1 (p1) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 3 | `p44 (p44)` | p44 (p44), p184 (p184), p229 (p229) |
 | Tone 8 | `POD.T8.VOSKRES_IZ_MERTVYKH` | **Having risen from the dead** | 2 | `p2 (p2)` | p2 (p2), p40 (p40) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 2 | `p119 (p119)` | p119 (p119), p210 (p210) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 2 | `p178 (p178)` | p178 (p178), p219 (p219) |
 | Tone 8 | `POD.T8.NA_NEBO_TEKUSHCHEE` | **Running unto heaven** | 1 | `p84 (p84)` | p84 (p84) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 1 | `p103 (p103)` | p103 (p103) |
@@ -94,7 +94,7 @@
 | 26 | `p34` (p34) | T2 | May 4. Holy Venerable-Martyr Pelagia — *Hymnographic Propers* | *Є҆гда̀ ѿ дре́ва* | **When from the Tree** | "When by the divine nod thou wast catechized by divine..." |
 | 27 | `p36` (p36) | T3 | May 4. Holy Venerable-Martyr Pelagia — *Hymnographic Propers* | *Дв҃а дне́сь* | **Today the Virgin** | "Having despised temporal things, and become a partaker of heavenly..." |
 | 28 | `p36` (p36) | T1 | May 4. Holy Venerable-Martyr Pelagia — *Hymnographic Propers* | *Гро́бъ тво́й Сп҃се* | **While the soldiers were guarding Thy tomb** | "Having kindled thy soul with the love of Christ, thou..." |
-| 29 | `p38` (p38) | T8 | May 5. Holy and Glorious Martyr Irene — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **Martyrs of the Lord** | "Radiantly clothed in a purple robe from thine own blood,..." |
+| 29 | `p38` (p38) | T1 | May 5. Holy and Glorious Martyr Irene — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **O all-lauded martyrs** | "Radiantly clothed in a purple robe from thine own blood,..." |
 | 30 | `p39` (p39) | T4 | May 5. Holy and Glorious Martyr Irene — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ* | **Thou hast appeared today** | "Adorned with the beauties of virginity, O virgin Irene, by..." |
 | 31 | `p40` (p40) | T8 | May 5. Holy and Glorious Martyr Irene — *Hymnographic Propers* | *Воскре́слъ є҆сѝ* | **Having risen from the dead** | "Great peace accrued unto thee, O martyr, having been released..." |
 | 32 | `p42` (p42) | T4 | May 6. Holy and Righteous Job the Long-Suffering[^45] — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Righteous and guileless, true, blameless, and faithful, shunning every evil..." |
@@ -203,7 +203,7 @@
 | 135 | `p203` (p203) | T3 | May 25. The Third Finding of the Precious Head of the Holy Glorious Prophet, Forerunner, and Baptist John[^363] — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "The earth endured not to hide thy head for long,..." |
 | 136 | `p203` (p203) | T2 | May 25. The Third Finding of the Precious Head of the Holy Glorious Prophet, Forerunner, and Baptist John[^363] — *Hymnographic Propers* | *Оу҆ченикѡ́мъ зрѧ́щымъ* | **While the disciples looked on** | "At the finding of thy most honorable head, the Christ-loving..." |
 | 137 | `p203` (p203) | T5 | May 25. The Third Finding of the Precious Head of the Holy Glorious Prophet, Forerunner, and Baptist John[^363] — *Hymnographic Propers* | *Ра́дꙋйсѧ по́стникѡвъ* | **Rejoice, O container of ascetics** | "*Sticheron:*" |
-| 138 | `p206` (p206) | T8 | May 26. The Holy Apostle Carpus, One of the Seventy[^397] — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **Martyrs of the Lord** | "*Sticheron:*" |
+| 138 | `p206` (p206) | T1 | May 26. The Holy Apostle Carpus, One of the Seventy[^397] — *Hymnographic Propers* | *Всехва́льнїи мч҃ницы* | **O all-lauded martyrs** | "*Sticheron:*" |
 | 139 | `p207` (p207) | T3 | May 26. The Holy Apostle Carpus, One of the Seventy[^397] — *Hymnographic Propers* | *Бж҃е́ственныѧ вѣ́ры* | **Of the divine faith** | "Having received the divine radiance of the Comforter, O most..." |
 | 140 | `p209` (p209) | T4 | May 26. The Holy Apostle Carpus, One of the Seventy[^397] — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ* | **Thou hast appeared today** | "As a most radiant star the Church has ever acquired..." |
 | 141 | `p210` (p210) | T8 | May 27. The Holy Hieromartyr Therapon[^401] — *Hymnographic Propers* | *Мч҃ницы твоѝ Гд҃и* | **Martyrs of the Lord** | "*Sticheron:*" |

@@ -18,9 +18,9 @@
 | Tone | Registry ID | Prescribed Canonical Incipit | Invocations | First Attested Locus | Representative Loci |
 | :---: | :--- | :--- | :---: | :---: | :--- |
 | Tone 1 | `POD.T1.NEBESNYKH_CHINOV` | **Joy of the heavenly ranks** | 14 | `p3 (p3)` | p3 (p3), p64 (p64), p69 (p69), p71 (p71), p84 (p84) (+9 more) |
+| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 6 | `p33 (p33)` | p33 (p33), p70 (p70), p210 (p210), p306 (p306), p314 (p314) (+1 more) |
 | Tone 1 | `POD.T1.LIK_ANGELSKII` | **The angelic choir** | 6 | `p36 (p36)` | p36 (p36), p66 (p66), p108 (p108), p231 (p231), f. 147v (p296) |
 | Tone 1 | `POD.T1.GROB_TVOI_SPASE` | **While the soldiers were guarding Thy tomb** | 4 | `p13 (p13)` | p13 (p13), p231 (p231), p252 (p252), p284 (p284) |
-| Tone 1 | `POD.T1.VSEKHVALNII_MUCHENITSY` | **O all-lauded martyrs** | 4 | `p33 (p33)` | p33 (p33), p70 (p70), p210 (p210), p314 (p314) |
 | Tone 1 | `POD.T1.KAMENI_ZAPECHATLENU` | **When the stone had been sealed** | 3 | `p73 (p73)` | p73 (p73), p132 (p132), p172 (p172) |
 | Tone 2 | `POD.T2.DOM_EVFRATOV` | **O House of Ephratha** | 12 | `p81 (p81)` | p81 (p81), p84 (p84), p129 (p129), p131 (p131), p166 (p166) (+7 more) |
 | Tone 2 | `POD.T2.VYSHNIKH_ISHCHA` | **Seeking the highest** | 9 | `p114 (p114)` | p114 (p114), p134 (p134), p192 (p192), p241 (p241), p267 (p267) (+3 more) |
@@ -61,8 +61,8 @@
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 10 | `p55 (p55)` | p55 (p55), p75 (p75), p90 (p90), p120 (p120), p153 (p153) (+4 more) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 8 | `p26 (p26)` | p26 (p26), p54 (p54), p72 (p72), p118 (p118), f. 149v (p300) (+3 more) |
 | Tone 8 | `POD.T8.YAKO_NACHATKI_ESTESTVA` | **As first-fruits of nature** | 4 | `p49 (p49)` | p49 (p49), p252 (p252), p286 (p286), p301 (p301) |
-| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 3 | `p249 (p249)` | p249 (p249), p306 (p306), p341 (p341) |
 | Tone 8 | `POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI` | **O Lord, though Thou didst stand before the tribunal** | 2 | `p58 (p58)` | p58 (p58), f. 149r (p299) |
+| Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p249 (p249)` | p249 (p249) |
 | Tone 8 | `POD.T8.VOSKRES_IZ_MERTVYKH` | **Having risen from the dead** | 1 | `p262 (p262)` | p262 (p262) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 1 | `p350 (p350)` | p350 (p350) |
 | Tone 8 | `POD.T8.VOZBRANNOI_VOEVODE` | **To thee, the Champion Leader** | 1 | `p352 (p352)` | p352 (p352) |
@@ -277,7 +277,7 @@
 | 202 | `p301` (p301) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Я́кѡ нача́тки* | **As first-fruits of nature** | "Thou didst shine forth with the beauty of virginity, and..." |
 | 203 | `p301` (p301) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having transformed womanhood into manhood through virtues by the love..." |
 | 204 | `p303` (p303) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Вы́шнихъ и҆щѧ̀* | **Seeking the highest** | "Having wounded thy heart with the love of Christ, O..." |
-| 205 | `p306` (p306) | T8 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Всехва́льніи мꙋ́ченицы* | **Martyrs of the Lord** | "A sword has pierced my heart, * O Son," the..." |
+| 205 | `p306` (p306) | T1 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Всехва́льніи мꙋ́ченицы* | **O all-lauded martyrs** | "A sword has pierced my heart, * O Son," the..." |
 | 206 | `p306` (p306) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "Many pangs didst thou endure at the crucifixion of thy..." |
 | 207 | `p307` (p307) | T5 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Преподо́бне ѻ҆́тче* | **O venerable father** | "O venerable mother Euphrosyne, worthy of marvel, desiring the true..." |
 | 208 | `p308` (p308) | T2 | MONTH OF SEPTEMBER — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "O pure one, when thou didst see hanging upon the..." |
@@ -305,7 +305,7 @@
 | 230 | `p336` (p336) | T4 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Вознесы́йся на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "Having endured manifold wounds and received crowns from God: pray..." |
 | 231 | `p338` (p338) | T2 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Же́ны оу҆слы́шите* | **Give ear, ye women** | "O wonder, how did men of clay appear golden by..." |
 | 232 | `p339` (p339) | T4 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "*Sticheron 1:*" |
-| 233 | `p341` (p341) | T8 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **Martyrs of the Lord** | "O most praised Chariton, thou didst offer up Thy life..." |
+| 233 | `p341` (p341) | T1 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Всехва́льнїи мꙋ́ченицы* | **O all-lauded martyrs** | "O most praised Chariton, thou didst offer up Thy life..." |
 | 234 | `p341` (p341) | T4 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "Having disdained the enjoyment of earthly and corruptible things, thou..." |
 | 235 | `p342` (p342) | T8 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Emulating in fasting the manner of John the Baptist and..." |
 | 236 | `p342` (p342) | T4 | The Same Month, on the 27th Day. The Holy Martyr Callistratus, and His Companions — *Hymnographic Propers* | *Вознесы́йся* | **Thou Who wast lifted up upon the Cross** | "Having disdained the enjoyment of earthly and corruptible things, thou..." |
