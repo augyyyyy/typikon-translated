@@ -1,6 +1,6 @@
 ---
 name: monument_translation_orchestrator
-description: Orchestrates Phase 0/1/2 Bookend Hybrid Model Routing (Argon -> Flash -> Argon), multi-monument sequestered concurrency, 8 engine-codified house-style defaults, Statutory Mandates 1-13, Drive E vault extraction, and Re-Run vs. Patch decisions.
+description: Orchestrates Phase 0/1/2 Bookend Hybrid Model Routing (Carbon/Argon -> Hydrogen -> Carbon/Argon), multi-monument sequestered concurrency, 8 engine-codified house-style defaults, Statutory Mandates 1-13, Drive E vault extraction, and Re-Run vs. Patch decisions.
 ---
 
 # Monument Translation Orchestrator Skill Guidelines
@@ -8,17 +8,17 @@ description: Orchestrates Phase 0/1/2 Bookend Hybrid Model Routing (Argon -> Fla
 Use this skill whenever onboarding, planning, executing, auditing, pausing, resuming, or sealing a liturgical monument in `Liturgical Monuments/`.
 
 ## 1. 3-Phase Bookend Hybrid Model Routing (`Rule 14`)
-1. **Phase 0 (`PHASE_0_ARGON_PLANNING` on `Gemini 4 Argon (High)`)**:
+1. **Phase 0 (`PHASE_0_ARGON_PLANNING` on `Gemini 4 Carbon / Argon (High)`)**:
    - Run `py scripts/autonomous_orchestrator.py --preflight --monument <ID>` to generate `Audit_Reports/phase0_preflight_brief.json` and `recommended_publication_spec`.
    - **Hard Vision Cap (`<= 8` Leaves / `<= 2` Batches)**: Inspect at most Batch 1 (`Page_0001.jpg`–`Page_0005.jpg`) and Batch 2 (`Page_(N-2).jpg`–`Page_N.jpg`). Mid-codex visual searches (`p6`..`p(N-3)`) are prohibited. Normalize rotated scans via `--rotate-jpgs 90/180/270`.
    - **Gate 0 Fast-Fail (`--defer-monument`)**: If Batch 1 reveals a modern excerpt, secondary monograph, or truncated scan, stop immediately and run `--defer-monument --monument <ID> --reason "..."`.
-   - **Circuit-Breaker**: Cohort 1 dispatch is blocked until `implementation_plan.md` is approved, UI is switched `Argon` → `Gemini 3.8 Flash`, and `--unlock-flash-sprint` is executed.
-2. **Phase 1 (`PHASE_1_FLASH_SPRINT` on `Gemini 3.8 Flash`)**:
-   - Dispatch 10-leaf cohorts strictly via `invoke_subagent` (`ephemeral_translator`, `Model="flash"`, `EnableWriteTools=True`, `EnableSubagentTools=False`, `EnableMCPTools=False`). Never use two-chat copy-paste relay.
-   - Verify each cohort via `py scripts/autonomous_orchestrator.py --verify-cohort --monument <ID>` (4-part self-healing + max 1 `Flash` retry + 4-signal `argon_review_queue.json` quarantine).
-3. **Phase 2 (`PHASE_2_ARGON_DEEP_AUDIT` on `Gemini 4 Argon (High)`)**:
-   - At `remaining_pages == 0`, halt at `AWAITING_ARGON_POST_SPRINT_AUDIT` for UI switch `Flash` → `Argon (High)`.
-   - Run `--run-argon-audit`, then `--compile-publication`, and upon operator sign-off run `--approve-grand-pause` (syncs `../Typikon Coded/Data/Inbox/`, commits/pushes, emits next `/plan` prompt, and retires the chat session).
+   - **Circuit-Breaker**: Cohort 1 dispatch is blocked until `implementation_plan.md` is approved, UI is pinned per `_brain/EPOCH_PIN.json` (`Gemini 4 Hydrogen (High)`), and `--unlock-flash-sprint` is executed.
+2. **Phase 1 (`PHASE_1_FLASH_SPRINT` on `Gemini 4 Hydrogen (High)`)**:
+   - Dispatch 10-leaf cohorts strictly via `invoke_subagent` (`ephemeral_translator`, `Model="inherit"`, `EnableWriteTools=True`, `EnableSubagentTools=False`, `EnableMCPTools=False`; unpinned floating model aliases are banned by `SME-01`). Never use two-chat copy-paste relay.
+   - Verify each cohort via `py scripts/autonomous_orchestrator.py --verify-cohort --monument <ID>` (4-part self-healing + max 1 `Model="inherit"` retry + 4-signal `argon_review_queue.json` quarantine).
+3. **Phase 2 (`PHASE_2_ARGON_DEEP_AUDIT` on `Gemini 4 Carbon / Argon (High)`)**:
+   - At `remaining_pages == 0`, halt at `AWAITING_ARGON_POST_SPRINT_AUDIT` for UI switch to `Carbon / Argon (High)`.
+   - Run `--run-argon-audit`, then `--compile-publication`, and upon operator sign-off run `--approve-grand-pause` (syncs `../Typikon Coded/Data/Inbox/`, commits/pushes, emits next onboarding prompt, and retires the chat session).
 
 ## 2. Zero-Redundancy `/grill-me` & Sequestered Concurrency
 * Never re-ask the **8 Engine-Codified Liturgical Defaults** or **Statutory Mandates 1–13** during Phase 0 `/grill-me`; only ask questions if the 8 bookend leaves expose a genuine physical anomaly.

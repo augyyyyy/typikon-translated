@@ -59,16 +59,16 @@ Scaling autonomous execution across early-modern Kyivan, Lviv Stauropegion, and 
 ---
 
 ## Today’s Lab Bench (The Present Horizon)
-**Current Date:** November 08, 2026 · **Active Commit:** `1b85269`  
-**Working State:** 41+ Liturgical Monuments Sealed · Marker 3.0 Brain Control-Plane Overhaul Sealed · 68 / 68 Hermetic Unit Tests Green
+**Current Date:** November 20, 2026 · **Active Commit:** `a6f69b2`  
+**Working State:** 40 Sealed DR1 Monuments + Monument #41 (`1895_dmitrievsky_vol1`) Vaulted for DR2 · Marker 4.0 Ecosystem v8.0 Governance & SGC-09 Seal · Hermetic Unit Tests Green
 
-* **What Was Just Built:** Compressed `.agents/AGENTS.md` to `< 16 KB` (`0%` truncation across Rules 1–22), deployed 5 progressive-disclosure skills (`< 4 KB` per `SKILL.md`) with 10 modular `references/*.md` playbooks, relocated and sanitized `Audit_Reports/ARTIFACT_REGISTRY.md`, and hardened `.agents/scripts/governance_gate.py`.
-* **What Just Happened on the Bench:** All 68 hermetic pytest unit tests, `verify_ecosystem_integrity.py --spoke "Translation"`, and `search_anti_patterns.py` passed with `0` violations.
+* **What Was Just Built:** Hardened `.agents/hooks.json` (`SessionStart` + `15s` timeouts across `PreInvocation`, `PreToolUse`, and `Stop`), aligned `monument_translation_orchestrator/SKILL.md` (`< 4 KB`) to `SME-01` (`Gemini 4 Hydrogen (High)`, `Model="inherit"`), paired `governance_gate.py` with Vector 11D `SGC-06a` blind-worker trajectory quarantine, back-wired Rule 23 (`SGC-09` Step-1 discovery) into `.agents/AGENTS.md` (`< 15.5 KB`), and auto-wired `scripts/sync_spoke_status.py` (`Step M -> Step S`) across corpus extraction, Grand Pause, and `EPOCH_PIN` toggles.
+* **What Just Happened on the Bench:** All hermetic pytest unit tests, `verify_ecosystem_integrity.py --spoke "Translation"` (`0` Gate 1–6 violations, `0` Gate 5 advisories), `audit_inbox_handoffs.py`, and `search_anti_patterns.py` passed with `0` violations and `0` Monument `#41` vision cohorts dispatched.
 * **Tri-Node Ecosystem Telemetry:**
-  - *Typikon Coded (Hub Inbox)*: All 7 sealed monument folders (`2010_Lviv_Typikon` through `1910_Skaballanovich_Typikon`) verified and synchronized in `Data/Inbox/`.
-  - *Shared_Lexicon*: 0 forbidden vocabulary variants across completed corpora.
-  - *Hermetic Tests*: 68 / 68 unit tests passing (`py -m pytest tests/ -v`).
-* **Active Hypothesis:** Maintaining strict NTFS junction tiering against Drive E (`/Google Drive/Liturgical Library/2. Historical Liturgical Texts/Typikons_and_Ordines/`), 10-leaf cohort isolation, and a zero-truncation `< 16 KB` control plane enables unattended autonomous execution across historical monument series.
+  - *Typikon Coded (Hub Inbox)*: All 40 sealed DR1 monument corpora (`183,087` atomic units; `80,590` `PROPER_HYMN`) and `../Typikon Coded/Data/Inbox/spoke_status/translation.json` synchronized with `100%` `SGC-02` SHA-256 parity.
+  - *Shared_Lexicon*: `155` attested `POD.T1..8.*` models verified with `0` `EXT_*`/`SAME` orphans; Parent Coordinator Step-1 verification wired to `query_witness_cube.py`.
+  - *Hermetic Tests*: Full pytest suite passing (`py -m pytest tests/ -v`).
+* **Active Hypothesis:** Pairing `15s` runtime hook guards and zero-latency Vector 11D post-cohort trajectory checks with Parent-Coordinator-scoped `SGC-09` discovery preserves `100%` `SGC-06a` blind leaf extraction while guaranteeing deterministic cross-ecosystem verification.
 
 ---
 
@@ -88,7 +88,8 @@ Scaling autonomous execution across early-modern Kyivan, Lviv Stauropegion, and 
 | **Monument 6: 1910 Skaballanovich Tolkovy Typikon** | ✅ Sealed | Monument 5 | Complete codex & Parts 0–4 delivered to Hub (1,022 leaves, 2,834 footnotes) |
 | **Marker 2.0: SGC-02 / PE-HSG Anti-Potemkin Remediation** | ✅ Sealed | Monuments 0–6 | 6-Gate + SGC-02 3-Tier Bijection verified across all 3,809 leaves (Monuments 0–6) |
 | **Marker 3.0: Brain Control-Plane & Progressive-Disclosure Overhaul** | ✅ Sealed | Marker 2.0 | `.agents/AGENTS.md` `< 16 KB` (`0%` truncation), 5 skills `< 4 KB`, `Audit_Reports/ARTIFACT_REGISTRY.md` |
-| **Monument 7: 1895 Dmitrievsky Vol. 1 (Typika Part 1)** | ⏳ Queued Next | Marker 3.0 | 1,090 physical leaves (109 cohorts of 10 leaves) |
+| **Marker 4.0: Ecosystem v8.0 Runtime Hook & SGC-09 Governance Seal** | ✅ Sealed | Marker 3.0 | `hooks.json` (`SessionStart` + `15s` timeouts), Rule 23 (`SGC-09` / `SGC-06a`), Vector 11D, `sync_spoke_status.py` (`15` manifest items + `spoke_status/translation.json`) |
+| **Monument 7: 1895 Dmitrievsky Vol. 1 (Typika Part 1)** | ⏳ Queued Next | Marker 4.0 | 1,090 physical leaves (109 cohorts of 10 leaves; DR2 `Gemini 4 Hydrogen (High)`) |
 | **Monument 8: 1917 Dmitrievsky Vol. 3 (Typika Part 2)** | 🏔️ Horizon | Monument 7 | 789 physical leaves (Academic monument series) |
 | **Monument 9: 1720 Zamoysky Synod (Fedoriv)** | 🏔️ Horizon | Monument 8 | 75 physical leaves (Juridical conciliar decrees) |
 | **Monument 10: 2004 Galadza Sheptytsky Theology** | 🏔️ Horizon | Monument 9 | 537 physical leaves (Scholarly critical apparatus) |

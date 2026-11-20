@@ -3891,6 +3891,9 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         )
     ledger_md.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
     print(f"\n[Ledger] Wrote {ledger_md.relative_to(PROJECT_ROOT)} ({len(summaries)} monuments, {total_units_all:,} atomic units).")
+    if emit_event and REGISTRY_FILE.resolve() == (PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json").resolve():
+        from scripts.sync_spoke_status import sync_spoke_status
+        sync_spoke_status()
     return ledger
 
 
@@ -3906,6 +3909,9 @@ def main() -> None:
         batch_extract_all_completed(sync_hub=args.sync_hub, emit_event=args.emit_event)
     elif args.monument:
         extract_monument_atomic_corpus(args.monument, sync_hub=args.sync_hub, emit_event=args.emit_event)
+        if args.emit_event and REGISTRY_FILE.resolve() == (PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json").resolve():
+            from scripts.sync_spoke_status import sync_spoke_status
+            sync_spoke_status()
     else:
         parser.error("Provide --monument <ID> or --all-completed")
 

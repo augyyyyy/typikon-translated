@@ -10,6 +10,8 @@ header self-identification:
   3. Restricts ephemeral_translator file writes/edits strictly to
      Liturgical Monuments/ (Source Text/, Draft/, Audit_Reports/),
      scratch/, or .gemini/antigravity/brain/.
+  4. Blocks ephemeral_translator subagents from running SGC-09 external
+     discovery/concordance queries via run_command (SGC-06a blind worker law).
 """
 
 import json
@@ -30,6 +32,14 @@ NETWORK_CMD_RE = re.compile(
 REGEX_GAMING_CMD_RE = re.compile(
     r"(?:\.replace\(\s*['\"]от['\"]\s*,\s*['\"]ѿ['\"]\)|слава\s+ѿцю|test_replacements)",
     re.IGNORECASE,
+)
+
+SGC06A_EXTERNAL_DISCOVERY_TOKENS = (
+    "query_witness_cube.py",
+    "06_witness_coordinate_cube_index.json",
+    "musescore_master_inventory.json",
+    "ecosystem_step1_radar.json",
+    "byzantine_automela_concordance.json",
 )
 
 
@@ -187,6 +197,16 @@ def main() -> None:
                     "reason": (
                         "[SUBAGENT SANDBOX VIOLATION] "
                         "ephemeral_translator subagents are strictly forbidden from executing or modifying engine gate scripts or lock files."
+                    ),
+                }))
+                sys.exit(0)
+            if any(tok in cmd_low for tok in SGC06A_EXTERNAL_DISCOVERY_TOKENS):
+                print(json.dumps({
+                    "decision": "deny",
+                    "reason": (
+                        "[SUBAGENT SANDBOX VIOLATION — SGC-06A BLIND WORKER QUARANTINE] "
+                        "ephemeral_translator subagents are strictly forbidden from querying external "
+                        "Witness Cube, MuseScore inventory, ecosystem radar, or concordance files."
                     ),
                 }))
                 sys.exit(0)

@@ -37,6 +37,14 @@ REGEX_GAMING_CMD_RE = re.compile(
     re.IGNORECASE,
 )
 
+SGC06A_EXTERNAL_CONCORDANCE_TOKENS = (
+    "query_witness_cube.py",
+    "06_witness_coordinate_cube_index.json",
+    "musescore_master_inventory.json",
+    "ecosystem_step1_radar.json",
+    "byzantine_automela_concordance.json",
+)
+
 
 def get_brain_root() -> Path:
     env_brain = os.environ.get("ANTIGRAVITY_BRAIN_DIR")
@@ -330,9 +338,10 @@ def audit_cohort_subagent_trajectory(
             if step_status == "ERROR":
                 wasted_tool_calls += 1
 
-            # 1. Track image view provenance
+            # 1. Track image view provenance & Vector 11D SGC-06a external concordance read guard
             if t_name in ("read_file", "view_file"):
                 path_val = str(t_args.get("Path") or t_args.get("AbsolutePath") or "")
+                path_low = path_val.replace("\\", "/").lower()
                 m_pg = page_re.search(path_val)
                 if m_pg:
                     leaf_no = int(m_pg.group(1) or m_pg.group(2) or m_pg.group(3))
@@ -341,6 +350,17 @@ def audit_cohort_subagent_trajectory(
                         last_viewed_leaf = leaf_no
                         if leaf_no not in view_timestamps and step_ts:
                             view_timestamps[leaf_no] = step_ts
+                if any(tok in path_low for tok in SGC06A_EXTERNAL_CONCORDANCE_TOKENS):
+                    wasted_tool_calls += 1
+                    violations.append({
+                        "type": "sgc06a_external_concordance_read",
+                        "vector": "11D",
+                        "tool": t_name,
+                        "detail": f"Subagent read forbidden SGC-06a external discovery/concordance asset: {path_val}",
+                        "attributed_leaf": last_viewed_leaf,
+                    })
+                    if last_viewed_leaf is not None:
+                        contaminated_leaves.add(last_viewed_leaf)
 
             # 2. Vector 11A: External search_web calls
             elif t_name == "search_web":
@@ -398,6 +418,18 @@ def audit_cohort_subagent_trajectory(
                         "type": "orthographic_regex_gaming_command",
                         "tool": t_name,
                         "detail": f"Subagent executed bulk orthographic replacement command: {cmd_str[:100]}",
+                        "attributed_leaf": last_viewed_leaf,
+                    })
+                    if last_viewed_leaf is not None:
+                        contaminated_leaves.add(last_viewed_leaf)
+                cmd_low = cmd_str.lower()
+                if any(tok in cmd_low for tok in SGC06A_EXTERNAL_CONCORDANCE_TOKENS):
+                    wasted_tool_calls += 1
+                    violations.append({
+                        "type": "sgc06a_external_concordance_command",
+                        "vector": "11D",
+                        "tool": t_name,
+                        "detail": f"Subagent queried forbidden SGC-06a external discovery/concordance asset in run_command: {cmd_str}",
                         "attributed_leaf": last_viewed_leaf,
                     })
                     if last_viewed_leaf is not None:

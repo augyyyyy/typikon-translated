@@ -2425,7 +2425,7 @@ def approve_grand_pause(
     registry = atomic_update_registry(_mark_completed, registry_path=REGISTRY_FILE)
     sync_epoch_pre_invocation_pin()
 
-    # 4. Chronicle Bench Sync
+    # 4. Chronicle Bench Sync & Acyclic M -> S Spoke-Status Sync
     try:
         ChronicleManager.sync_bench(
             working_state=f"{short_title} Sealed & Pushed to Git",
@@ -2434,6 +2434,13 @@ def approve_grand_pause(
         )
     except Exception as e:
         print(f"  [Warning] Chronicle sync error: {e}", file=sys.stderr)
+
+    if REGISTRY_FILE.resolve() == (PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json").resolve():
+        try:
+            from scripts.sync_spoke_status import sync_spoke_status
+            sync_spoke_status()
+        except Exception as e:
+            print(f"  [Warning] Spoke-status sync error: {e}", file=sys.stderr)
 
     # 5. Scoped Git Stage, Commit, and Push under Cross-Process Lock
     git_result = {"committed": False, "pushed": False}
@@ -2445,6 +2452,8 @@ def approve_grand_pause(
                     str(ws.relative_to(PROJECT_ROOT)),
                     "Liturgical Monuments/codex_registry.json",
                     "Liturgical Monuments/ACTIVE_ORCHESTRATOR_STATE.json",
+                    "_brain/deliverables_manifest.json",
+                    "CHRONICLE.md",
                 ]
                 subprocess.run(["git", "add", "--"] + scoped_paths, cwd=PROJECT_ROOT, check=True)
                 status_res = subprocess.run(
