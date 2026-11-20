@@ -166,6 +166,13 @@ def test_progressive_disclosure_skills_and_total_agents_budget() -> None:
             assert f"references/{ref_name}" in skill_text, (
                 f"{skill_name}/SKILL.md must link to references/{ref_name}"
             )
+            if skill_name == "monument_translation_orchestrator" and ref_name == "bookend_routing_and_concurrency.md":
+                assert "Gemini 3.8 Flash" not in ref_text
+                assert 'Model="flash"' not in ref_text
+                assert "[/plan]" not in ref_text
+                assert "Gemini 4 Hydrogen (High)" in ref_text
+                assert 'Model="inherit"' in ref_text
+                assert "Vector 11D" in ref_text
 
     total_agents_bytes = sum(
         p.stat().st_size for p in AGENTS_DIR.rglob("*") if p.is_file() and p.name != "desktop.ini"
@@ -334,8 +341,12 @@ def test_governance_gate_line0_and_sgc06a_worker_command_block(tmp_path: Path) -
 
         for forbidden_cmd in (
             'py "../Shared_Lexicon/query_witness_cube.py" --incipit "Господи"',
+            'py -c "import sys; sys.path.insert(0, \'../Shared_Lexicon\'); import query_witness_cube"',
             'Get-Content -Encoding UTF8 "../reports/musescore_master_inventory.json"',
+            'Get-Content -Encoding UTF8 ../reports/*.json',
+            'Get-Content -Encoding UTF8 data/*concordance*',
             'Get-Content -Encoding UTF8 "../reports/ecosystem_step1_radar.json"',
+            'cmd /c mklink scratch\\leak.json ..\\reports\\musescore_master_inventory.json',
         ):
             proc_cmd = subprocess.run(
                 [sys.executable, str(GOVERNANCE_GATE)],
@@ -349,8 +360,33 @@ def test_governance_gate_line0_and_sgc06a_worker_command_block(tmp_path: Path) -
                 env=env,
             )
             out_cmd = json.loads(proc_cmd.stdout.strip())
-            assert out_cmd["decision"] == "deny"
+            assert out_cmd["decision"] == "deny", f"Expected deny for '{forbidden_cmd}', got {out_cmd}"
             assert "SGC-06A" in out_cmd.get("reason", "")
+
+    # Case 4b: SessionStart / EPHEMERAL_MESSAGE at step 0 shifting worker prompt to step 1 MUST still sandbox worker
+    shifted_cid = "subagent-step1-shifted-007"
+    shifted_log_dir = brain_root / shifted_cid / ".system_generated" / "logs"
+    shifted_log_dir.mkdir(parents=True)
+    shifted_steps = [
+        {"step_index": 0, "type": "EPHEMERAL_MESSAGE", "source": "SYSTEM_SDK", "content": "injected by a SessionStart hook"},
+        {"step_index": 1, "type": "SYSTEM_MESSAGE", "source": "SYSTEM", "content": "You are ephemeral_translator executing work_order_cohort_1.md"},
+    ]
+    (shifted_log_dir / "transcript_full.jsonl").write_text(
+        "\n".join(json.dumps(s) for s in shifted_steps) + "\n",
+        encoding="utf-8",
+    )
+    proc_shifted = subprocess.run(
+        [sys.executable, str(GOVERNANCE_GATE)],
+        input=json.dumps({
+            "conversationId": shifted_cid,
+            "toolCall": {"name": "search_web", "args": {"query": "octoechos"}},
+        }),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        env=env,
+    )
+    assert json.loads(proc_shifted.stdout.strip())["decision"] == "deny"
 
     # Case 5: Parent Coordinator session running query_witness_cube.py MUST be allowed
     proc_parent = subprocess.run(
@@ -461,6 +497,52 @@ def test_vector_11d_sgc06a_trajectory_quarantine(tmp_path: Path) -> None:
     assert clean_res["passed"] is True
     assert clean_res["status"] == "PASSED"
     assert clean_res["violations"] == []
+        # 2b. Legitimate internal primitives read (data/liturgical_primitives_registry.json) must also pass!
+
+    # 3. Obfuscated trajectory: SessionStart step-0 shift + U+2028 inside JSONL string + grep_search/list_dir on external paths
+    obf_log_dir = brain_root / "worker-obfuscated-03" / ".system_generated" / "logs"
+    obf_log_dir.mkdir(parents=True)
+    obf_steps = [
+        {
+            "step_index": 0,
+            "type": "EPHEMERAL_MESSAGE",
+            "source": "SYSTEM_SDK",
+            "content": "injected by a SessionStart hook",
+        },
+        {
+            "step_index": 1,
+            "type": "SYSTEM_MESSAGE",
+            "source": "SYSTEM",
+            "content": "You are ephemeral_translator for obf_mon_v8. Execute work_order_cohort_1.md.",
+        },
+        {
+            "step_index": 2,
+            "created_at": "2026-11-20T12:10:00Z",
+            "tool_calls": [
+                {"name": "read_file", "args": {"Path": "Source Text/images/Page_0001.jpg"}},
+                {"name": "read_file", "args": {"Path": "data/liturgical_primitives_registry.json"}},
+                {"name": "grep_search", "args": {"SearchPath": "../reports", "Query": "POD.T1"}},
+                {"name": "list_dir", "args": {"DirectoryPath": "../Shared_Lexicon/atomic_corpus"}},
+                {"name": "write_file", "args": {"Path": str(ws / "Draft/d.md"), "Content": "Slavonic\u2028line"}},
+            ],
+        },
+    ]
+    (obf_log_dir / "transcript_full.jsonl").write_text(
+        "\n".join(json.dumps(s, ensure_ascii=False) for s in obf_steps) + "\n",
+        encoding="utf-8",
+    )
+    obf_res = audit_cohort_subagent_trajectory(
+        monument_id="obf_mon_v8",
+        cohort_num=1,
+        expected_leaves=[1],
+        ws=ws,
+        brain_dir=brain_root,
+    )
+    assert obf_res["transcript_found"] is True
+    assert obf_res["passed"] is False
+    assert obf_res["status"] == "CONTAMINATED_TRAJECTORY_QUEUED_FOR_ARGON"
+    assert len(obf_res["violations"]) == 2
+    assert all(v.get("vector") == "11D" for v in obf_res["violations"])
 
 
 def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, tmp_path: Path) -> None:
@@ -724,3 +806,35 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
     assert res2["deliverables_indexed"] == 8
     assert (fake_proj / "_brain" / "deliverables_manifest.json").read_bytes() == first_manifest_bytes
     assert fake_st_out.read_bytes() == first_status_bytes
+
+    # 4. Verify monument status partition sum and monkeypatch-immune is_live_production_path isolation
+    from scripts import orchestrator_state as os_mod
+    from scripts.sync_spoke_status import is_live_production_path
+
+    assert is_live_production_path(PROJECT_ROOT / "_brain" / "EPOCH_PIN.json") is True
+    assert is_live_production_path(fake_proj / "_brain" / "EPOCH_PIN.json") is False
+    assert (
+        metrics["completed_monuments_count"]
+        + metrics["in_progress_monuments_count"]
+        + metrics["paused_monuments_count"]
+        + metrics["queued_monuments_count"]
+        + metrics["deferred_monuments_count"]
+        == metrics["registered_monuments_total"]
+    )
+
+    prod_manifest_mtime = manifest_path.stat().st_mtime_ns
+    orig_proj = os_mod.PROJECT_ROOT
+    orig_pin = os_mod.EPOCH_PIN_FILE
+    orig_state = os_mod.STATE_FILE
+    try:
+        os_mod.PROJECT_ROOT = fake_proj
+        os_mod.EPOCH_PIN_FILE = fake_proj / "_brain" / "EPOCH_PIN.json"
+        os_mod.STATE_FILE = fake_proj / "Liturgical Monuments" / "ACTIVE_ORCHESTRATOR_STATE.json"
+        assert os_mod.set_epoch_pre_invocation_pin(True) is True
+    finally:
+        os_mod.PROJECT_ROOT = orig_proj
+        os_mod.EPOCH_PIN_FILE = orig_pin
+        os_mod.STATE_FILE = orig_state
+    assert manifest_path.stat().st_mtime_ns == prod_manifest_mtime, (
+        "Monkeypatched tmp_path EPOCH_PIN toggle must never mutate production _brain/deliverables_manifest.json"
+    )

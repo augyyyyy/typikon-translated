@@ -40,12 +40,46 @@ elif sys.stderr:
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+_REAL_PROJECT_ROOT = PROJECT_ROOT.resolve()
+_AUTO_SYNC_SUSPENDED_DEPTH = 0
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
+from contextlib import contextmanager
 from concurrency_lock import atomic_write_json
+
+
+def is_live_production_path(target_path: Path) -> bool:
+    """
+    Returns True iff `target_path` resolves inside the real Translation workspace root
+    (immune to unit-test monkeypatches of caller-module PROJECT_ROOT to tmp_path).
+    """
+    try:
+        resolved = target_path.resolve()
+        return resolved == _REAL_PROJECT_ROOT or _REAL_PROJECT_ROOT in resolved.parents
+    except OSError:
+        return False
+
+
+@contextmanager
+def suspend_auto_spoke_status_sync():
+    """Temporarily suspends intermediate auto-sync calls during multi-monument batch loops."""
+    global _AUTO_SYNC_SUSPENDED_DEPTH
+    _AUTO_SYNC_SUSPENDED_DEPTH += 1
+    try:
+        yield
+    finally:
+        _AUTO_SYNC_SUSPENDED_DEPTH = max(0, _AUTO_SYNC_SUSPENDED_DEPTH - 1)
+
+
+def auto_sync_if_live_production(target_path: Path) -> bool:
+    """Runs sync_spoke_status() iff `target_path` is inside the real production workspace and auto-sync is not suspended."""
+    if _AUTO_SYNC_SUSPENDED_DEPTH > 0 or not is_live_production_path(target_path):
+        return False
+    sync_spoke_status(project_root=_REAL_PROJECT_ROOT)
+    return True
 
 DEFAULT_SPOKE_STATUS_PATH = (
     PROJECT_ROOT / "../Typikon Coded/Data/Inbox/spoke_status/translation.json"
@@ -228,9 +262,18 @@ def build_deliverables_manifest(root: Path = PROJECT_ROOT) -> Tuple[Dict[str, An
     manifest_path = root / "_brain" / "deliverables_manifest.json"
     existing = _load_json_dict(manifest_path)
     now_iso = datetime.now(timezone.utc).isoformat()
+    candidate_no_ts: Dict[str, Any] = {
+        "schema_version": "4.3.0",
+        "spoke": "Translation",
+        "total_deliverables_indexed": len(deliverables),
+        "audit_reports_md_indexed": audit_md_count,
+        "reports_md_indexed": reports_md_count,
+        "deliverables": deliverables,
+    }
+    existing_no_ts = {k: v for k, v in existing.items() if k != "generated_at_utc"}
     gen_ts = (
         str(existing["generated_at_utc"])
-        if existing.get("deliverables") == deliverables and existing.get("generated_at_utc")
+        if existing_no_ts == candidate_no_ts and existing.get("generated_at_utc")
         else now_iso
     )
 
@@ -254,7 +297,7 @@ def sync_spoke_status(
     Executes Step M (_brain/deliverables_manifest.json) -> Step S (spoke_status/translation.json)
     atomically and returns a summary dictionary.
     """
-    root = (project_root or PROJECT_ROOT).resolve()
+    root = (project_root or _REAL_PROJECT_ROOT).resolve()
     projects_base = root.parent
     manifest_path = root / "_brain" / "deliverables_manifest.json"
     status_out_path = (
@@ -262,25 +305,41 @@ def sync_spoke_status(
         if spoke_status_path is not None
         else (
             DEFAULT_SPOKE_STATUS_PATH
-            if root == PROJECT_ROOT.resolve()
+            if root == _REAL_PROJECT_ROOT
             else (projects_base / "Typikon Coded/Data/Inbox/spoke_status/translation.json").resolve()
         )
     )
 
     # Step M: Write _brain/deliverables_manifest.json FIRST
     manifest_payload, audit_md_count, reports_md_count = build_deliverables_manifest(root)
-    lock_m = "deliverables_manifest" if root == PROJECT_ROOT.resolve() else None
+    lock_m = "deliverables_manifest" if root == _REAL_PROJECT_ROOT else None
     atomic_write_json(manifest_path, manifest_payload, lock_name=lock_m)
 
     # Hydrate live metrics from primary spoke registries and ledgers
     reg_obj = _load_json_dict(root / "Liturgical Monuments" / "codex_registry.json")
     monuments = reg_obj.get("monuments") if isinstance(reg_obj.get("monuments"), dict) else {}
-    completed_count = sum(1 for m in monuments.values() if isinstance(m, dict) and m.get("status") == "completed")
+    completed_count = sum(
+        1 for m in monuments.values() if isinstance(m, dict) and m.get("status") in ("completed", "sealed")
+    )
+    in_progress_ids = [
+        str(mid)
+        for mid, m in monuments.items()
+        if isinstance(m, dict) and m.get("status") in ("in_progress", "ready")
+    ]
     paused_ids = [
         str(mid) for mid, m in monuments.items() if isinstance(m, dict) and m.get("status") == "paused"
     ]
-    queued_count = sum(1 for m in monuments.values() if isinstance(m, dict) and m.get("status") == "queued")
-    deferred_count = sum(1 for m in monuments.values() if isinstance(m, dict) and m.get("status") == "deferred")
+    queued_ids = [
+        str(mid) for mid, m in monuments.items() if isinstance(m, dict) and m.get("status") == "queued"
+    ]
+    deferred_count = sum(
+        1 for m in monuments.values() if isinstance(m, dict) and m.get("status") in ("deferred", "failed")
+    )
+    next_dr2_id = (
+        paused_ids[0]
+        if paused_ids
+        else (in_progress_ids[0] if in_progress_ids else (queued_ids[0] if queued_ids else ""))
+    )
 
     ledger_obj = _load_json_dict(root / "Audit_Reports" / "ATOMIC_CORPUS_LEDGER.json")
     unit_classes = (
@@ -321,10 +380,11 @@ def sync_spoke_status(
     metrics: Dict[str, Any] = {
         "registered_monuments_total": len(monuments),
         "completed_monuments_count": completed_count,
+        "in_progress_monuments_count": len(in_progress_ids),
         "paused_monuments_count": len(paused_ids),
-        "queued_monuments_count": queued_count,
+        "queued_monuments_count": len(queued_ids),
         "deferred_monuments_count": deferred_count,
-        "next_vaulted_dr2_monument_id": paused_ids[0] if paused_ids else "",
+        "next_vaulted_dr2_monument_id": next_dr2_id,
         "v8_governance_pass_vision_cohorts_dispatched": 0,
         "propers_bearing_monuments_count": propers_monuments_count,
         "total_atomic_units_extracted": total_atomic_units,
@@ -365,13 +425,20 @@ def sync_spoke_status(
 
     existing_status = _load_json_dict(status_out_path)
     now_iso = datetime.now(timezone.utc).isoformat()
+    candidate_status_no_ts: Dict[str, Any] = {
+        "schema_version": "1.0.0",
+        "spoke": "Translation",
+        "spoke_slug": "translation",
+        "governance_standard": "v8.0_SGC09_STEP1_RESOLVER",
+        "verification_status": f"SGC02_STAGE1A_{completed_count}_MONUMENTS_VERIFIED_100_PERCENT",
+        "downstream_shared_lexicon_sync_status": "SYNCHRONIZED",
+        "metrics": metrics,
+        "artifacts": artifacts,
+    }
+    existing_status_no_ts = {k: v for k, v in existing_status.items() if k != "updated_at"}
     status_ts = (
         str(existing_status["updated_at"])
-        if (
-            existing_status.get("metrics") == metrics
-            and existing_status.get("artifacts") == artifacts
-            and existing_status.get("updated_at")
-        )
+        if existing_status_no_ts == candidate_status_no_ts and existing_status.get("updated_at")
         else now_iso
     )
 
@@ -389,7 +456,7 @@ def sync_spoke_status(
 
     # Step S: Write ../Typikon Coded/Data/Inbox/spoke_status/translation.json SECOND
     if status_out_path.parent.exists() or spoke_status_path is not None:
-        lock_s = "spoke_status_translation" if root == PROJECT_ROOT.resolve() else None
+        lock_s = "spoke_status_translation" if root == _REAL_PROJECT_ROOT else None
         atomic_write_json(status_out_path, status_payload, lock_name=lock_s)
 
     return {

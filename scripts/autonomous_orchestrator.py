@@ -406,9 +406,9 @@ def run_preflight(monument_id: Optional[str] = None) -> Dict[str, Any]:
         "next_required_human_handshake": (
             "1. Inspect at most 8 bookend leaves (Batch 1: p1..p5; Batch 2: rear 3 leaves) and read Audit_Reports/phase0_preflight_brief.json (which embeds the full codex_registry.json entry under 'registry_entry').\n"
             f"1b. If bookend scans are rotated/inverted (90°, 180°, or 270°), normalize all leaves upright in place via 'py scripts/autonomous_orchestrator.py --rotate-jpgs <90|180|270> --monument {resolved_id}'.\n"
-            "2. Author implementation_plan.md and complete /grill-me on Gemini 4 Argon (High).\n"
-            "3. Wait for user approval and manual Main Window UI dropdown switch from Argon -> Gemini 3.8 Flash.\n"
-            f"4. Run 'py scripts/autonomous_orchestrator.py --unlock-flash-sprint --monument {resolved_id}' to begin Cohort 1 on Flash."
+            "2. Author implementation_plan.md and complete /grill-me on Gemini 4 Carbon / Argon (High).\n"
+            "3. Wait for user approval and verify Main Window UI is pinned per _brain/EPOCH_PIN.json (Gemini 4 Hydrogen (High), Model='inherit').\n"
+            f"4. Run 'py scripts/autonomous_orchestrator.py --unlock-flash-sprint --monument {resolved_id}' to begin Cohort 1."
         ),
     }
     print("=" * 70)
@@ -423,7 +423,7 @@ def run_preflight(monument_id: Optional[str] = None) -> Dict[str, Any]:
     print(f"  Pre-Flight Brief      : {summary['preflight_brief_path']} (embeds full 'registry_entry' — do not query codex_registry.json)")
     print(f"  Routing Phase         : {state.get('routing_phase')}")
     print(f"  Circuit Breaker Lock  : {state.get('small_pause_gate_status')}")
-    print(f"  Next Step             : Read the bookend images listed above + {summary['preflight_brief_path']}, author implementation_plan.md, switch UI to Flash, then run --unlock-flash-sprint --monument {resolved_id}.")
+    print(f"  Next Step             : Read the bookend images listed above + {summary['preflight_brief_path']}, author implementation_plan.md, pin UI per _brain/EPOCH_PIN.json (Gemini 4 Hydrogen (High)), then run --unlock-flash-sprint --monument {resolved_id}.")
     print("=" * 70)
     return summary
 
@@ -2322,6 +2322,11 @@ def harvest_telemetry(apply_calibration: bool = False) -> Dict[str, Any]:
             print(f"  [Calibration] Updated empirical_telemetry_calibration in {scaffolds_path.relative_to(PROJECT_ROOT)}")
 
     print(f"  [Telemetry] Wrote {ledger_json_path.relative_to(PROJECT_ROOT)} ({len(monument_summaries)} monuments, {total_audited_leaves} leaves).")
+    try:
+        from scripts.sync_spoke_status import auto_sync_if_live_production
+        auto_sync_if_live_production(ledger_json_path)
+    except Exception as exc:
+        print(f"  [Warning] Auto spoke-status sync after telemetry harvest skipped: {exc}", file=sys.stderr)
     return ledger
 
 
@@ -2435,12 +2440,11 @@ def approve_grand_pause(
     except Exception as e:
         print(f"  [Warning] Chronicle sync error: {e}", file=sys.stderr)
 
-    if REGISTRY_FILE.resolve() == (PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json").resolve():
-        try:
-            from scripts.sync_spoke_status import sync_spoke_status
-            sync_spoke_status()
-        except Exception as e:
-            print(f"  [Warning] Spoke-status sync error: {e}", file=sys.stderr)
+    try:
+        from scripts.sync_spoke_status import auto_sync_if_live_production
+        auto_sync_if_live_production(REGISTRY_FILE)
+    except Exception as e:
+        print(f"  [Warning] Spoke-status sync error: {e}", file=sys.stderr)
 
     # 5. Scoped Git Stage, Commit, and Push under Cross-Process Lock
     git_result = {"committed": False, "pushed": False}
@@ -2848,8 +2852,8 @@ def main():
 
         if phase == "PHASE_0_ARGON_PLANNING" or status == "PHASE_0_ARGON_PLANNING_LOCKED":
             msg = (
-                "Status is PHASE_0_ARGON_PLANNING_LOCKED. Complete /plan and /grill-me on Argon, "
-                f"switch Main Window UI dropdown to Gemini 3.8 Flash, then run '--unlock-flash-sprint --monument {resolved_id}'."
+                "Status is PHASE_0_ARGON_PLANNING_LOCKED. Complete Phase 0 planning and /grill-me on Gemini 4 Carbon / Argon (High), "
+                f"pin Main Window UI per _brain/EPOCH_PIN.json (Gemini 4 Hydrogen (High), Model='inherit'), then run '--unlock-flash-sprint --monument {resolved_id}'."
             )
             print(msg)
             if args.json:

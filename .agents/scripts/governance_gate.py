@@ -35,12 +35,47 @@ REGEX_GAMING_CMD_RE = re.compile(
 )
 
 SGC06A_EXTERNAL_DISCOVERY_TOKENS = (
-    "query_witness_cube.py",
-    "06_witness_coordinate_cube_index.json",
-    "musescore_master_inventory.json",
-    "ecosystem_step1_radar.json",
-    "byzantine_automela_concordance.json",
+    "query_witness_cube",
+    "06_witness_coordinate_cube",
+    "witness_coordinate_cube",
+    "musescore_master_inventory",
+    "musescore4/scores",
+    "ecosystem_step1_radar",
+    ".radar_state_cache",
+    "byzantine_automela_concordance",
+    "shared_lexicon/atomic_corpus",
+    "chant indexer",
+    "kyivan musicology",
+    "spoke_status/",
 )
+
+SGC06A_EXTERNAL_DISCOVERY_RE = re.compile(
+    r"(?:^|[\s\"'/])\.\./(?:\.\./)?reports(?:[/\*]|$|\s|[\"'])"
+    r"|projects/reports(?:/|$|\s|[\"'])"
+    r"|(?:^|[\s\"'/])data/[^\s\"']*concordance"
+    r"|\b(?:mklink|os\.symlink)\b"
+    r"|new-item\b[^\n;|]*symboliclink"
+    r"|\.symlink_to\s*\(",
+    re.IGNORECASE,
+)
+
+
+def _matches_sgc06a_external_discovery(raw_cmd: str) -> bool:
+    norm = raw_cmd.replace("\\", "/").lower()
+    if any(tok in norm for tok in SGC06A_EXTERNAL_DISCOVERY_TOKENS):
+        return True
+    return bool(SGC06A_EXTERNAL_DISCOVERY_RE.search(norm))
+
+
+def _is_hook_or_ephemeral_step(step_obj: Dict[str, Any]) -> bool:
+    stype = str(step_obj.get("type") or "").upper()
+    if stype == "EPHEMERAL_MESSAGE":
+        return True
+    scontent = str(step_obj.get("content") or "").lower()
+    return (
+        "injected by a sessionstart hook" in scontent
+        or "injected by a preinvocation hook" in scontent
+    )
 
 
 def get_brain_root() -> Path:
@@ -74,42 +109,86 @@ def _strip_boost_envelopes(text: str) -> str:
     return BOOST_ENVELOPE_RE.sub("", text)
 
 
-def is_ephemeral_translator_subagent(conv_id: str, last_user_input: str = "") -> bool:
+def _check_transcript_file_for_worker(tpath: Path) -> bool:
+    try:
+        with tpath.open("rb") as tf:
+            head_raw = tf.read(32768).decode("utf-8", errors="ignore")
+    except OSError:
+        return False
+
+    raw_lines = [ln.rstrip("\r").strip() for ln in head_raw.split("\n") if ln.rstrip("\r").strip()]
+    if not raw_lines:
+        return False
+
+    expected_step_idx = 0
+    for line_idx, raw_ln in enumerate(raw_lines):
+        if line_idx > 2:
+            break
+        try:
+            step_obj = json.loads(raw_ln)
+        except ValueError:
+            if line_idx == 0:
+                hdr_low = _strip_boost_envelopes(raw_ln).lower()
+                return '"source":"user_explicit"' not in hdr_low.replace(" ", "") and any(
+                    sig in hdr_low for sig in WORKER_DISPATCH_SIGNATURES
+                )
+            return False
+
+        if not isinstance(step_obj, dict):
+            return False
+
+        s_idx = step_obj.get("step_index")
+        if s_idx is not None and s_idx != expected_step_idx:
+            return False
+
+        if line_idx < 2 and _is_hook_or_ephemeral_step(step_obj):
+            expected_step_idx += 1
+            continue
+
+        src_up = str(step_obj.get("source") or "").upper()
+        typ_up = str(step_obj.get("type") or "").upper()
+        if src_up in ("USER_EXPLICIT", "TOOL") or typ_up in ("TOOL_RESULT", "TOOL_CALL"):
+            return False
+
+        content_str = str(step_obj.get("content") or "")
+        if "<prior_attempt>" in content_str or "<original_task>" in content_str:
+            content_str = _strip_boost_envelopes(content_str)
+        hdr_low = content_str.lower()
+        return '"source":"user_explicit"' not in hdr_low.replace(" ", "") and any(
+            sig in hdr_low for sig in WORKER_DISPATCH_SIGNATURES
+        )
+    return False
+
+
+def is_ephemeral_translator_subagent(
+    conv_id: str,
+    last_user_input: str = "",
+    transcript_path: str = "",
+) -> bool:
     if not conv_id or conv_id.startswith("test-parent-"):
         return False
     lui_clean = _strip_boost_envelopes(last_user_input or "").lower()
     if any(sig in lui_clean for sig in WORKER_DISPATCH_SIGNATURES):
         return True
-    try:
-        log_dir = get_brain_root() / conv_id.strip() / ".system_generated" / "logs"
-        for tname in ("transcript_full.jsonl", "transcript.jsonl"):
-            tpath = log_dir / tname
-            if tpath.exists():
-                with open(tpath, "r", encoding="utf-8", errors="ignore") as tf:
-                    line0 = tf.readline().strip()
-                if not line0:
-                    continue
-                try:
-                    step0 = json.loads(line0)
-                    if isinstance(step0, dict):
-                        if step0.get("step_index", 0) != 0:
-                            continue
-                        if str(step0.get("source") or "").upper() == "USER_EXPLICIT":
-                            continue
-                        content_str = str(step0.get("content") or "")
-                        if "<prior_attempt>" in content_str or "<original_task>" in content_str:
-                            content_str = _strip_boost_envelopes(content_str)
-                        hdr_low = content_str.lower()
-                    else:
-                        hdr_low = _strip_boost_envelopes(line0).lower()
-                except ValueError:
-                    hdr_low = _strip_boost_envelopes(line0).lower()
-                if '"source":"user_explicit"' not in hdr_low.replace(" ", "") and any(
-                    sig in hdr_low for sig in WORKER_DISPATCH_SIGNATURES
-                ):
-                    return True
-    except OSError:
-        return False
+
+    candidate_tpaths = []
+    if transcript_path:
+        tp = Path(transcript_path)
+        full_tp = tp.with_name("transcript_full.jsonl")
+        if full_tp.is_file():
+            candidate_tpaths.append(full_tp)
+        if tp.is_file() and tp not in candidate_tpaths:
+            candidate_tpaths.append(tp)
+
+    log_dir = get_brain_root() / conv_id.strip() / ".system_generated" / "logs"
+    for tname in ("transcript_full.jsonl", "transcript.jsonl"):
+        tpath = log_dir / tname
+        if tpath.is_file() and tpath not in candidate_tpaths:
+            candidate_tpaths.append(tpath)
+
+    for cpath in candidate_tpaths:
+        if _check_transcript_file_for_worker(cpath):
+            return True
     return False
 
 
@@ -122,13 +201,14 @@ def main() -> None:
 
     conv_id = str(input_data.get("conversationId") or "")
     last_user_input = str(input_data.get("lastUserInput") or "")
+    transcript_path = str(input_data.get("transcriptPath") or "")
     tool_call = input_data.get("toolCall") or {}
     tool_name = str(tool_call.get("name") or "")
     args = tool_call.get("args") or {}
     if not isinstance(args, dict):
         args = {}
 
-    if is_ephemeral_translator_subagent(conv_id, last_user_input):
+    if is_ephemeral_translator_subagent(conv_id, last_user_input, transcript_path):
         if tool_name == "search_web":
             print(json.dumps({
                 "decision": "deny",
@@ -200,7 +280,7 @@ def main() -> None:
                     ),
                 }))
                 sys.exit(0)
-            if any(tok in cmd_low for tok in SGC06A_EXTERNAL_DISCOVERY_TOKENS):
+            if _matches_sgc06a_external_discovery(cmd_str):
                 print(json.dumps({
                     "decision": "deny",
                     "reason": (

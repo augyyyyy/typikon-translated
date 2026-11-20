@@ -205,4 +205,10 @@ def atomic_update_registry(
         tmp_path = target_path.parent / f".{target_path.name}.{pid}.{tid}.tmp"
         tmp_path.write_bytes(dumped.encode("utf-8"))
         _replace_with_ntfs_retry(tmp_path, target_path)
-        return registry
+
+    try:
+        from sync_spoke_status import auto_sync_if_live_production
+        auto_sync_if_live_production(target_path)
+    except Exception as exc:
+        print(f"  [Warning] Auto spoke-status sync after registry update skipped: {exc}", file=sys.stderr)
+    return registry

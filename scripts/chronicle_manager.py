@@ -215,6 +215,12 @@ class ChronicleManager:
 
             atomic_write_text(cls.CHRONICLE_PATH, content, lock_name=None)
 
+        try:
+            from sync_spoke_status import auto_sync_if_live_production
+            auto_sync_if_live_production(cls.CHRONICLE_PATH)
+        except Exception as exc:
+            print(f"[Warning] Auto spoke-status sync after CHRONICLE update skipped: {exc}", file=sys.stderr)
+
         return True
 
 

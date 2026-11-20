@@ -863,10 +863,15 @@ def run_gate(
         ws=ws,
     )
     master_report["gates"]["subagent_trajectory"] = traj_data
-    traj_quarantine_leaves: List[int] = traj_data.get("contaminated_leaves", [])
+    traj_quarantine_leaves: List[int] = list(traj_data.get("contaminated_leaves", []))
     traj_quarantine_reasons: List[str] = [
         f"vector11_{v.get('type', 'sandbox_violation')}" for v in traj_data.get("violations", [])
     ]
+    if not traj_data.get("passed", True) and not traj_quarantine_leaves:
+        if cohort_leaves:
+            traj_quarantine_leaves = [cohort_leaves[0]]
+        else:
+            all_passed = False
     if not traj_data.get("transcript_found"):
         print("  PASSED (Transcript telemetry skipped: no matching subagent session in local brain directory)")
     elif traj_data.get("passed", True):

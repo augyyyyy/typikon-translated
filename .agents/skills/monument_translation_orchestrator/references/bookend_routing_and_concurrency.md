@@ -1,6 +1,6 @@
 # 3-Phase Bookend Hybrid Model Routing & Sequestered Concurrency Playbook
 
-## 1. Phase 0: Bookend Planning (`PHASE_0_ARGON_PLANNING` — `Gemini 4 Argon (High)`)
+## 1. Phase 0: Bookend Planning (`PHASE_0_ARGON_PLANNING` — `Gemini 4 Carbon / Argon (High)`)
 
 ### 1.1 Preflight & Vision Budget Contract
 1. Initialize or inspect the target monument:
@@ -11,10 +11,10 @@
    - `max_vision_leaves = 8` and `max_vision_batches = 2`
    - Genre-scaffolded `recommended_publication_spec` from `data/templates/publication_spec_scaffolds.json`
    - Physical scan orientation diagnostics
-3. **Hard Phase 0 Argon Vision Budget Cap (`<= 8` Leaves / `<= 2` Batches)**:
+3. **Hard Phase 0 Vision Budget Cap (`<= 8` Leaves / `<= 2` Batches)**:
    - **Batch 1 (Front Bookend — Max 5 Leaves)**: `Page_0001.jpg` through `Page_0005.jpg` (cover, title page, frontispieces, preface/TOC opening, first text leaf).
    - **Batch 2 (Rear Bookend — Max 3 Leaves)**: `Page_(N-2).jpg` through `Page_N.jpg` (closing colophon, rear index/table, final folio).
-   - **Absolute Ban on Mid-Codex Visual Binary Searches**: Inspecting internal leaves `p6` through `p(N-3)` during Phase 0 to hunt for internal section/Tone boundaries is strictly prohibited. Phase 1 `Flash` workers emit canonical H1 headings (`# TONE N`, `# PART ...`) when encountered on the physical page, and Phase 2 (`--compile-publication`) binds `start_landmark` regexes against actual translated headings on disk.
+   - **Absolute Ban on Mid-Codex Visual Binary Searches**: Inspecting internal leaves `p6` through `p(N-3)` during Phase 0 to hunt for internal section/Tone boundaries is strictly prohibited. Phase 1 `ephemeral_translator` workers emit canonical H1 headings (`# TONE N`, `# PART ...`) when encountered on the physical page, and Phase 2 (`--compile-publication`) binds `start_landmark` regexes against actual translated headings on disk.
 4. **Scan Orientation Normalization (`--rotate-jpgs`)**:
    - If Batch 1 reveals rotated physical scans (`90°`, `180°`, or `270°`), normalize the entire JPG vault upfront before unlocking Phase 1:
      ```powershell
@@ -33,52 +33,53 @@
 
 ### 1.3 Phase 0 → Phase 1 Circuit-Breaker (`--unlock-flash-sprint`)
 - `prepare_cohort()` and `--step` are programmatically blocked from emitting a Cohort 1 subagent manifest while `small_pause_gate_status == "PHASE_0_ARGON_PLANNING_LOCKED"`.
-- After the human operator approves `implementation_plan.md` and switches the Main Window UI dropdown from `Argon` → `Gemini 3.8 Flash`, unlock the sprint:
+- After the human operator approves `implementation_plan.md` and pins the Main Window UI dropdown per `_brain/EPOCH_PIN.json` (`Gemini 4 Hydrogen (High)`), unlock the sprint:
   ```powershell
   py scripts/autonomous_orchestrator.py --unlock-flash-sprint --monument <ID>
   ```
 
 ---
 
-## 2. Phase 1: Unattended Flash Sprint (`PHASE_1_FLASH_SPRINT` — `Gemini 3.8 Flash`)
+## 2. Phase 1: Epoch-Pinned Sprint (`PHASE_1_FLASH_SPRINT` — `Gemini 4 Hydrogen (High)`)
 
 ### 2.1 Lean Custom Worker Subagent (`ephemeral_translator`)
-- Define via `define_subagent` (`EnableWriteTools=True`, `EnableSubagentTools=False`, `EnableMCPTools=False`) and invoke with `Model="flash"` strictly locked across 100% of Phase 1 cohorts and retries (zero silent mid-sprint `"pro"` overrides).
-- Runtime tool calls are enforced by `.agents/scripts/governance_gate.py` (`PreToolUse` hook):
+- Define via `define_subagent` (`EnableWriteTools=True`, `EnableSubagentTools=False`, `EnableMCPTools=False`) and invoke with `Model="inherit"` strictly pinned per `_brain/EPOCH_PIN.json` across 100% of Phase 1 cohorts and retries (unpinned floating aliases are prohibited by `SME-01`).
+- Runtime tool calls and post-cohort trajectories are enforced by `.agents/scripts/governance_gate.py` (`PreToolUse` hook, `timeout: 15`) and `scripts/audit_transcript_trajectory.py` (Vector 11):
   1. Blocks `search_web` (`Rule 1` & `Rule 16`).
   2. Blocks `.py` generator script creation (`SGC-01A`) and restricts file writes strictly to `Source Text/`, `Draft/`, `Audit_Reports/`, `scratch/`, or `.gemini/antigravity/brain/`.
   3. Blocks network queries, orthographic regex gaming (`от` → `ѿ`), and execution of engine gate scripts via `run_command`.
+  4. Enforces `SGC-06a` blind-worker quarantine: blocks shell queries to external Witness Cube, MuseScore inventory, ecosystem radar, or concordance files in `governance_gate.py` and flags any worker read/search/command touching external discovery or concordance assets in post-cohort **Vector 11D** (`< 5 ms`, zero 300 DPI JPEG `PreToolUse` latency).
 
 ### 2.2 Automated `argon_review_queue.json` Collector (4 Signals)
 `scripts/run_small_pause_gate.py` scans every `=== LEAF pN ===` block and queues a leaf into `Audit_Reports/argon_review_queue.json` on 4 signals:
 1. **Epigraphic uncertainty / lacuna markers**: `[?]`, `[illegible]`, `[lacuna]`, `[damaged]`, `[corrupt]`.
 2. **Borderline `SGC-02` draft-to-source length ratios**: `< 0.50` or `> 2.20` on non-sparse leaves (or genre-specific `sgc02_min_ratio` / `sgc02_max_ratio` in `publication_spec_scaffolds.json`).
 3. **High-complexity tables or apparatus**: `>= 5` Markdown table rows or `>= 5` footnotes on a single leaf (`>= 8` / `>= 10` for 2-up spreads per genre policy).
-4. **Quarantined leaves**: `status="QUARANTINED_FOR_ARGON"` after retry exhaustion.
+4. **Quarantined leaves**: `status="QUARANTINED_FOR_ARGON"` after retry exhaustion or Vector 11 trajectory contamination.
 
-### 2.3 Two-Tier Unattended Flash Resilience & 4-Part Self-Healing
+### 2.3 Two-Tier Unattended Sprint Resilience & 4-Part Self-Healing
 When `--verify-cohort --monument <ID>` runs:
 1. **Tier 1 (`attempt_deterministic_self_healing()`)**:
    - Normalizes `=== LEAF pN ===` banners.
    - Migrates accidentally inlined `[^N]:` footnote definitions from body prose into the cohort footnotes file and re-indexes monotonic sequences.
    - Applies 1-to-1 forbidden vocabulary, `-eth` verb, and Father Paul Doxology replacements.
    - Applies deterministic Holy Trinity Deity pronoun capitalization.
-2. **Tier 2 (Single Targeted `Flash` Retry + Quarantine Continuation)**:
-   - If a gate failure remains after Tier 1, the orchestrator allows **1 targeted `Flash` subagent retry**.
+2. **Tier 2 (Single Targeted `Model="inherit"` Retry + Quarantine Continuation)**:
+   - If a gate failure remains after Tier 1, the orchestrator allows **1 targeted `Model="inherit"` subagent retry**.
    - If a content, linter, ratio, or footnote anomaly still persists after 1 retry, as long as all expected physical `=== LEAF pN ===` boundaries exist on disk, the offending leaf(s) are quarantined into `argon_review_queue.json` (`status="QUARANTINED_FOR_ARGON"`) and Phase 1 continues auto-chaining non-stop.
    - Hard-stops (`BLOCKED`) occur only if physical files or `=== LEAF pN ===` boundaries are missing.
 
 ---
 
-## 3. Phase 2: Argon Deep Audit & Grand Pause Sealing (`Gemini 4 Argon (High)`)
+## 3. Phase 2: Carbon / Argon Deep Audit & Grand Pause Sealing (`Gemini 4 Carbon / Argon (High)`)
 
 1. **Transition to Phase 2**:
-   - When `remaining_pages == 0`, the orchestrator halts at `AWAITING_ARGON_POST_SPRINT_AUDIT` so the operator can switch the Main Window UI dropdown from `Flash` → `Gemini 4 Argon (High)`.
+   - When `remaining_pages == 0`, the orchestrator halts at `AWAITING_ARGON_POST_SPRINT_AUDIT` (`enforce_pre_invocation_pin=false`) so the operator can switch the Main Window UI dropdown to `Gemini 4 Carbon / Argon (High)`.
 2. **Deep Audit Execution (`--run-argon-audit`)**:
    ```powershell
    py scripts/autonomous_orchestrator.py --run-argon-audit --monument <ID>
    ```
-   - Resolves `argon_review_queue.json` directly in parent `Argon` if `<= 5` leaves, or via batched `Model="inherit"` `Argon` subagents of `<= 8` leaves if `> 5` leaves, then re-verifies touched cohorts.
+   - Resolves `argon_review_queue.json` directly in parent `Carbon / Argon` if `<= 5` leaves, or via batched `Model="inherit"` `Carbon / Argon` subagents of `<= 8` leaves if `> 5` leaves, then re-verifies touched cohorts.
 3. **Canonical Publication Compilation (`--compile-publication`)**:
    ```powershell
    py scripts/autonomous_orchestrator.py --compile-publication --monument <ID>
@@ -89,9 +90,9 @@ When `--verify-cohort --monument <ID>` runs:
    py scripts/autonomous_orchestrator.py --approve-grand-pause --monument <ID>
    ```
    - Re-verifies `unresolved_quarantines == 0`, publication edition integrity, and leaf conservation.
-   - Copies sealed deliverables to `../Typikon Coded/Data/Inbox/` and updates `handoff_note.md`.
+   - Copies sealed deliverables to `../Typikon Coded/Data/Inbox/`, updates `handoff_note.md`, and synchronizes `_brain/deliverables_manifest.json` + `spoke_status/translation.json` (`Step M -> Step S`).
    - Stages and commits scoped monument paths (`feat(<monument>): seal canonical publication edition (leaves 1..N)`) and pushes to `origin master`.
-   - Emits the next monument's Rule 19 copy-pasteable `[/plan](slashCommand;plan)` startup prompt and **retires the current chat session**.
+   - Emits the next monument's Rule 19 / `GLOBAL_SYSTEM_RULES.md` §10 copy-pasteable onboarding prompt (zero slash commands inside copy block) and **retires the current chat session**.
 
 ---
 

@@ -99,9 +99,8 @@ def set_epoch_pre_invocation_pin(enabled: bool) -> bool:
             return True
         pin["enforce_pre_invocation_pin"] = bool(enabled)
         atomic_write_json(pin_path, pin, lock_name="epoch_pin")
-        if pin_path.resolve() == (PROJECT_ROOT / "_brain" / "EPOCH_PIN.json").resolve():
-            from scripts.sync_spoke_status import sync_spoke_status
-            sync_spoke_status()
+        from scripts.sync_spoke_status import auto_sync_if_live_production
+        auto_sync_if_live_production(pin_path)
         return True
     except (OSError, json.JSONDecodeError):
         return False

@@ -3740,64 +3740,67 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
     }
     total_units_all = 0
 
-    for mon_id, mon_info in monuments.items():
-        status = mon_info.get("status", "")
-        if status != "completed":
-            continue
-        ws_dir = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{mon_id}")
-        if not ws_dir.exists():
-            continue
-        has_cohorts = (ws_dir / "Cohorts").exists() and bool(list((ws_dir / "Cohorts").glob("*cohort*.md")))
-        has_final = (ws_dir / "Final").exists() and bool(list((ws_dir / "Final").glob("*.txt")))
-        if not (has_cohorts or has_final):
-            continue
+    from scripts.sync_spoke_status import auto_sync_if_live_production, suspend_auto_spoke_status_sync
 
-        payload = extract_monument_atomic_corpus(mon_id, sync_hub=sync_hub, emit_event=emit_event)
-        c_class = payload["summary"]["counts_by_unit_class"]
-        c_shard = payload["summary"]["counts_by_target_shard"]
-        u_total = payload["source_provenance"]["total_atomic_units"]
-        total_units_all += u_total
+    with suspend_auto_spoke_status_sync():
+        for mon_id, mon_info in monuments.items():
+            status = mon_info.get("status", "")
+            if status != "completed":
+                continue
+            ws_dir = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{mon_id}")
+            if not ws_dir.exists():
+                continue
+            has_cohorts = (ws_dir / "Cohorts").exists() and bool(list((ws_dir / "Cohorts").glob("*cohort*.md")))
+            has_final = (ws_dir / "Final").exists() and bool(list((ws_dir / "Final").glob("*.txt")))
+            if not (has_cohorts or has_final):
+                continue
 
-        for k, v in c_class.items():
-            global_by_class[k] = global_by_class.get(k, 0) + v
-        for k, v in c_shard.items():
-            global_by_shard[k] = global_by_shard.get(k, 0) + v
+            payload = extract_monument_atomic_corpus(mon_id, sync_hub=sync_hub, emit_event=emit_event)
+            c_class = payload["summary"]["counts_by_unit_class"]
+            c_shard = payload["summary"]["counts_by_target_shard"]
+            u_total = payload["source_provenance"]["total_atomic_units"]
+            total_units_all += u_total
 
-        propers_cnt = int(c_class.get("PROPER_HYMN", 0))
-        euch_cnt = (
-            int(c_class.get("SACERDOTAL_PRAYER", 0))
-            + int(c_class.get("LITANY_OR_DIALOGUE", 0))
-            + int(c_class.get("FIXED_ORDINARY_OR_LECTION", 0))
-        )
-        ws_rel = mon_info.get("workspace_dir", f"Liturgical Monuments/{mon_id}")
-        stratum_meta = resolve_monument_recension_stratum(mon_id, mon_info)
-        summaries.append({
-            "monument_id": mon_id,
-            "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
-            "historical_stratum": stratum_meta["historical_stratum"],
-            "stratum_witness_id": stratum_meta["stratum_witness_id"],
-            "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
-            "chronology_year": stratum_meta["chronology_year"],
-            "monument_type": payload["monument_type"],
-            "status": status,
-            "has_propers_corpus": bool(propers_cnt > 0),
-            "leaves_covered": payload["source_provenance"]["leaves_covered_count"],
-            "cross_leaf_stitched": payload["source_provenance"]["cross_leaf_stitched_units"],
-            "total_units": u_total,
-            "PROPER_HYMN": propers_cnt,
-            "SACERDOTAL_PRAYER": c_class.get("SACERDOTAL_PRAYER", 0),
-            "LITANY_OR_DIALOGUE": c_class.get("LITANY_OR_DIALOGUE", 0),
-            "FIXED_ORDINARY_OR_LECTION": c_class.get("FIXED_ORDINARY_OR_LECTION", 0),
-            "RUBRIC_OR_STATUTE": c_class.get("RUBRIC_OR_STATUTE", 0),
-            "euchological_units_count": euch_cnt,
-            "event_file": f"Typikon Coded/Data/Inbox/pipeline_events/translation_{mon_id}.ready.json",
-            "atomic_corpus_path": f"Translation/{ws_rel}/Final MD/{mon_id}_atomic_corpus.json",
-            "propers_corpus_path": (
-                f"Translation/{ws_rel}/Final MD/{mon_id}_propers_corpus.json"
-                if propers_cnt > 0
-                else None
-            ),
-        })
+            for k, v in c_class.items():
+                global_by_class[k] = global_by_class.get(k, 0) + v
+            for k, v in c_shard.items():
+                global_by_shard[k] = global_by_shard.get(k, 0) + v
+
+            propers_cnt = int(c_class.get("PROPER_HYMN", 0))
+            euch_cnt = (
+                int(c_class.get("SACERDOTAL_PRAYER", 0))
+                + int(c_class.get("LITANY_OR_DIALOGUE", 0))
+                + int(c_class.get("FIXED_ORDINARY_OR_LECTION", 0))
+            )
+            ws_rel = mon_info.get("workspace_dir", f"Liturgical Monuments/{mon_id}")
+            stratum_meta = resolve_monument_recension_stratum(mon_id, mon_info)
+            summaries.append({
+                "monument_id": mon_id,
+                "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
+                "historical_stratum": stratum_meta["historical_stratum"],
+                "stratum_witness_id": stratum_meta["stratum_witness_id"],
+                "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+                "chronology_year": stratum_meta["chronology_year"],
+                "monument_type": payload["monument_type"],
+                "status": status,
+                "has_propers_corpus": bool(propers_cnt > 0),
+                "leaves_covered": payload["source_provenance"]["leaves_covered_count"],
+                "cross_leaf_stitched": payload["source_provenance"]["cross_leaf_stitched_units"],
+                "total_units": u_total,
+                "PROPER_HYMN": propers_cnt,
+                "SACERDOTAL_PRAYER": c_class.get("SACERDOTAL_PRAYER", 0),
+                "LITANY_OR_DIALOGUE": c_class.get("LITANY_OR_DIALOGUE", 0),
+                "FIXED_ORDINARY_OR_LECTION": c_class.get("FIXED_ORDINARY_OR_LECTION", 0),
+                "RUBRIC_OR_STATUTE": c_class.get("RUBRIC_OR_STATUTE", 0),
+                "euchological_units_count": euch_cnt,
+                "event_file": f"Typikon Coded/Data/Inbox/pipeline_events/translation_{mon_id}.ready.json",
+                "atomic_corpus_path": f"Translation/{ws_rel}/Final MD/{mon_id}_atomic_corpus.json",
+                "propers_corpus_path": (
+                    f"Translation/{ws_rel}/Final MD/{mon_id}_propers_corpus.json"
+                    if propers_cnt > 0
+                    else None
+                ),
+            })
 
     now_iso = datetime.now(timezone.utc).isoformat()
     propers_monument_ids = [s["monument_id"] for s in summaries if s["has_propers_corpus"]]
@@ -3891,9 +3894,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         )
     ledger_md.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
     print(f"\n[Ledger] Wrote {ledger_md.relative_to(PROJECT_ROOT)} ({len(summaries)} monuments, {total_units_all:,} atomic units).")
-    if emit_event and REGISTRY_FILE.resolve() == (PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json").resolve():
-        from scripts.sync_spoke_status import sync_spoke_status
-        sync_spoke_status()
+    auto_sync_if_live_production(ledger_json)
     return ledger
 
 
@@ -3909,9 +3910,9 @@ def main() -> None:
         batch_extract_all_completed(sync_hub=args.sync_hub, emit_event=args.emit_event)
     elif args.monument:
         extract_monument_atomic_corpus(args.monument, sync_hub=args.sync_hub, emit_event=args.emit_event)
-        if args.emit_event and REGISTRY_FILE.resolve() == (PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json").resolve():
-            from scripts.sync_spoke_status import sync_spoke_status
-            sync_spoke_status()
+        if args.emit_event:
+            from scripts.sync_spoke_status import auto_sync_if_live_production
+            auto_sync_if_live_production(REGISTRY_FILE)
     else:
         parser.error("Provide --monument <ID> or --all-completed")
 

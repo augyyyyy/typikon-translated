@@ -1,7 +1,7 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-11-20T14:03:13.010010+00:00",
+  "generated_at_utc": "2026-11-20T14:25:00.719589+00:00",
   "total_deliverables_indexed": 15,
   "audit_reports_md_indexed": 7,
   "reports_md_indexed": 0,
@@ -45,8 +45,8 @@
       "deliverable_id": "LAB_CHRONICLE",
       "path": "CHRONICLE.md",
       "description": "Byzantine-Ruthenian Typikon Translation Lab Chronicle & Ledger of Intent (Markers 1.0-4.0)",
-      "sha256": "254e52c5515a199e5c685230310df89063e90d914d207e50e8e57f642f0593e3",
-      "size_bytes": 13107
+      "sha256": "aa9236ce65dce2f830cd220cc750fc209d750568ac83378ad97ccf5f30d338f0",
+      "size_bytes": 13238
     },
     {
       "deliverable_id": "ATOMIC_CORPUS_LEDGER_JSON",
@@ -108,8 +108,8 @@
       "deliverable_id": "SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE",
       "path": "Audit_Reports/SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE.md",
       "description": "Archival Session Handoff Dossier: Ecosystem v8.0 Hook Hardening, SessionStart, & SGC-09 Back-Wiring (Prompt 8.9)",
-      "sha256": "dbffa44235548125ed35d9230f43744ec887d15123fa569da86e7b968bc0140c",
-      "size_bytes": 4864
+      "sha256": "08a93919fe167e1cff31f24b4886dc18aa83f986642f9d21d9adcdf960f7dca9",
+      "size_bytes": 5592
     }
   ]
 }

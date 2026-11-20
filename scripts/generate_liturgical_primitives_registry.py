@@ -560,6 +560,11 @@ def build_primitives_registry() -> Dict[str, Any]:
 
     OUT_REGISTRY_FILE.parent.mkdir(parents=True, exist_ok=True)
     OUT_REGISTRY_FILE.write_text(json.dumps(registry, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    try:
+        from scripts.sync_spoke_status import auto_sync_if_live_production
+        auto_sync_if_live_production(OUT_REGISTRY_FILE)
+    except Exception as exc:
+        print(f"  [Warning] Auto spoke-status sync after primitives registry write skipped: {exc}")
     print(
         f"Emitted {OUT_REGISTRY_FILE.relative_to(PROJECT_ROOT)}: "
         f"{len(attested_podobens)} 100% Attested Podoben models (Tones 1-8), "

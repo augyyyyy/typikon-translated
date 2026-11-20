@@ -38,12 +38,74 @@ REGEX_GAMING_CMD_RE = re.compile(
 )
 
 SGC06A_EXTERNAL_CONCORDANCE_TOKENS = (
-    "query_witness_cube.py",
-    "06_witness_coordinate_cube_index.json",
-    "musescore_master_inventory.json",
-    "ecosystem_step1_radar.json",
-    "byzantine_automela_concordance.json",
+    "query_witness_cube",
+    "06_witness_coordinate_cube",
+    "witness_coordinate_cube",
+    "musescore_master_inventory",
+    "musescore4/scores",
+    "ecosystem_step1_radar",
+    ".radar_state_cache",
+    "byzantine_automela_concordance",
+    "shared_lexicon/atomic_corpus",
+    "chant indexer",
+    "kyivan musicology",
+    "spoke_status/",
 )
+
+SGC06A_EXTERNAL_CONCORDANCE_RE = re.compile(
+    r"(?:^|[\s\"'/])\.\./(?:\.\./)?reports(?:[/\*]|$|\s|[\"'])"
+    r"|projects/reports(?:/|$|\s|[\"'])"
+    r"|(?:^|[\s\"'/])data/[^\s\"']*concordance"
+    r"|\b(?:mklink|os\.symlink)\b"
+    r"|new-item\b[^\n;|]*symboliclink"
+    r"|\.symlink_to\s*\(",
+    re.IGNORECASE,
+)
+
+IMAGE_EXTS = (".jpg", ".jpeg", ".png", ".tif", ".tiff")
+
+
+def _split_jsonl_strict(raw: str) -> List[str]:
+    """Splits JSONL strictly on '\\n' (never str.splitlines(), which splits mid-JSON on U+2028/U+2029)."""
+    return [ln.rstrip("\r") for ln in raw.split("\n") if ln.rstrip("\r").strip()]
+
+
+def _is_hook_or_ephemeral_step(step_obj: Dict[str, Any]) -> bool:
+    stype = str(step_obj.get("type") or "").upper()
+    if stype == "EPHEMERAL_MESSAGE":
+        return True
+    scontent = str(step_obj.get("content") or "").lower()
+    return (
+        "injected by a sessionstart hook" in scontent
+        or "injected by a preinvocation hook" in scontent
+    )
+
+
+def _matches_sgc06a_external_concordance(raw_val: str) -> bool:
+    norm = raw_val.replace("\\", "/").lower()
+    if any(tok in norm for tok in SGC06A_EXTERNAL_CONCORDANCE_TOKENS):
+        return True
+    return bool(SGC06A_EXTERNAL_CONCORDANCE_RE.search(norm))
+
+
+def _is_sgc06a_external_path(raw_path: str, ws: Path) -> bool:
+    if not raw_path:
+        return False
+    if _matches_sgc06a_external_concordance(raw_path):
+        return True
+    low = raw_path.lower()
+    if low.endswith(IMAGE_EXTS):
+        return False
+    for base in (ws, PROJECT_ROOT):
+        try:
+            cand = Path(raw_path) if Path(raw_path).is_absolute() else (base / raw_path)
+            if cand.is_symlink() or cand.exists():
+                resolved_str = cand.resolve().as_posix()
+                if _matches_sgc06a_external_concordance(resolved_str):
+                    return True
+        except OSError:
+            continue
+    return False
 
 
 def get_brain_root() -> Path:
@@ -168,8 +230,8 @@ def discover_cohort_subagent_transcript(
     mon_low = monument_id.lower()
     for mtime, t_path in candidates:
         try:
-            with open(t_path, "r", encoding="utf-8", errors="ignore") as tf:
-                head_low = "".join(tf.readline() for _ in range(3)).lower()
+            with t_path.open("rb") as tf:
+                head_low = tf.read(32768).decode("utf-8", errors="ignore").lower()
         except OSError:
             continue
         if mon_low in head_low:
@@ -180,51 +242,68 @@ def discover_cohort_subagent_transcript(
     fallback_match: Optional[Path] = None
     for _mtime, t_path in monument_candidates:
         try:
-            text_low = t_path.read_text(encoding="utf-8", errors="ignore").lower()
+            raw_text = t_path.read_bytes().decode("utf-8", errors="ignore")
         except OSError:
             continue
 
+        text_low = raw_text.lower()
         if mon_low not in text_low:
             continue
 
-        # Check if this is a worker subagent session (exclude USER_EXPLICIT parent chats and adversarial review / compacted envelopes)
-        first_line = text_low.splitlines()[0] if text_low else ""
-        step0_content = first_line
-        try:
-            step0_obj = json.loads(first_line)
-            if isinstance(step0_obj, dict):
-                if str(step0_obj.get("source") or "").lower() == "user_explicit":
-                    continue
-                step0_content = str(step0_obj.get("content") or "").lower()
-        except json.JSONDecodeError:
-            pass
+        # Check if this is a worker subagent session (skip SessionStart/EPHEMERAL_MESSAGE step 0, exclude USER_EXPLICIT & review envelopes)
+        strict_lines = _split_jsonl_strict(raw_text)
+        prompt_line = ""
+        step0_content = ""
+        skip_candidate = False
+        for ln_idx, raw_ln in enumerate(strict_lines[:3]):
+            ln_low = raw_ln.lower()
+            try:
+                step_obj = json.loads(raw_ln)
+                if isinstance(step_obj, dict):
+                    if ln_idx < 2 and _is_hook_or_ephemeral_step(step_obj):
+                        continue
+                    if str(step_obj.get("source") or "").lower() in ("user_explicit", "tool"):
+                        skip_candidate = True
+                        break
+                    prompt_line = ln_low
+                    step0_content = str(step_obj.get("content") or "").lower()
+                    break
+            except json.JSONDecodeError:
+                pass
+            prompt_line = ln_low
+            step0_content = ln_low
+            break
+
+        if skip_candidate or not prompt_line:
+            continue
+
         if (
-            '"user_explicit"' in first_line
+            '"user_explicit"' in prompt_line
             or "<original_task>" in step0_content
             or "<prior_attempt>" in step0_content
             or "<context_summary>" in step0_content
-            or "\\u003coriginal_task" in first_line
-            or "\\u003cprior_attempt" in first_line
-            or "\\u003ccontext_summary" in first_line
+            or "\\u003coriginal_task" in prompt_line
+            or "\\u003cprior_attempt" in prompt_line
+            or "\\u003ccontext_summary" in prompt_line
         ):
             continue
 
-        # Primary match: initial subagent prompt (first_line) explicitly targets this monument and cohort
-        if monument_id.lower() in first_line and (
-            target_wo_alt_token in first_line
-            or target_wo_token in first_line
-            or target_draft_token in first_line
-            or target_source_token in first_line
-            or target_cohort_phrase in first_line
+        # Primary match: initial subagent prompt explicitly targets this monument and cohort
+        if monument_id.lower() in prompt_line and (
+            target_wo_alt_token in prompt_line
+            or target_wo_token in prompt_line
+            or target_draft_token in prompt_line
+            or target_source_token in prompt_line
+            or target_cohort_phrase in prompt_line
         ):
             return t_path
 
         # Guard against matching a subagent from another monument or another cohort
-        if monument_id.lower() not in first_line:
+        if monument_id.lower() not in prompt_line:
             continue
 
         # Guard against matching a subsequent cohort's subagent that merely read this cohort for context
-        other_cohort_in_prompt = re.search(r"cohort[_\s]+(\d+)", first_line)
+        other_cohort_in_prompt = re.search(r"cohort[_\s]+(\d+)", prompt_line)
         if other_cohort_in_prompt and int(other_cohort_in_prompt.group(1)) != cohort_num:
             continue
 
@@ -290,7 +369,7 @@ def audit_cohort_subagent_trajectory(
     read_t_path = full_t_path if full_t_path.exists() else t_path
 
     try:
-        lines = read_t_path.read_text(encoding="utf-8", errors="ignore").splitlines()
+        lines = _split_jsonl_strict(read_t_path.read_bytes().decode("utf-8", errors="ignore"))
     except OSError as exc:
         return {
             "status": f"READ_ERROR: {exc}",
@@ -338,10 +417,9 @@ def audit_cohort_subagent_trajectory(
             if step_status == "ERROR":
                 wasted_tool_calls += 1
 
-            # 1. Track image view provenance & Vector 11D SGC-06a external concordance read guard
-            if t_name in ("read_file", "view_file"):
-                path_val = str(t_args.get("Path") or t_args.get("AbsolutePath") or "")
-                path_low = path_val.replace("\\", "/").lower()
+            # 1. Track image view provenance & Vector 11D SGC-06a external concordance read/search guard
+            if t_name in ("read_file", "view_file", "view_file_outline", "view_code_item"):
+                path_val = str(t_args.get("Path") or t_args.get("AbsolutePath") or t_args.get("File") or "")
                 m_pg = page_re.search(path_val)
                 if m_pg:
                     leaf_no = int(m_pg.group(1) or m_pg.group(2) or m_pg.group(3))
@@ -350,13 +428,33 @@ def audit_cohort_subagent_trajectory(
                         last_viewed_leaf = leaf_no
                         if leaf_no not in view_timestamps and step_ts:
                             view_timestamps[leaf_no] = step_ts
-                if any(tok in path_low for tok in SGC06A_EXTERNAL_CONCORDANCE_TOKENS):
+                if _is_sgc06a_external_path(path_val, ws):
                     wasted_tool_calls += 1
                     violations.append({
                         "type": "sgc06a_external_concordance_read",
                         "vector": "11D",
                         "tool": t_name,
                         "detail": f"Subagent read forbidden SGC-06a external discovery/concordance asset: {path_val}",
+                        "attributed_leaf": last_viewed_leaf,
+                    })
+                    if last_viewed_leaf is not None:
+                        contaminated_leaves.add(last_viewed_leaf)
+
+            elif t_name in ("grep_search", "find_by_name", "list_dir"):
+                search_target = str(
+                    t_args.get("SearchPath")
+                    or t_args.get("SearchDirectory")
+                    or t_args.get("DirectoryPath")
+                    or t_args.get("Path")
+                    or ""
+                )
+                if _is_sgc06a_external_path(search_target, ws):
+                    wasted_tool_calls += 1
+                    violations.append({
+                        "type": "sgc06a_external_concordance_read",
+                        "vector": "11D",
+                        "tool": t_name,
+                        "detail": f"Subagent searched/listed forbidden SGC-06a external discovery/concordance path: {search_target}",
                         "attributed_leaf": last_viewed_leaf,
                     })
                     if last_viewed_leaf is not None:
@@ -422,8 +520,7 @@ def audit_cohort_subagent_trajectory(
                     })
                     if last_viewed_leaf is not None:
                         contaminated_leaves.add(last_viewed_leaf)
-                cmd_low = cmd_str.lower()
-                if any(tok in cmd_low for tok in SGC06A_EXTERNAL_CONCORDANCE_TOKENS):
+                if _matches_sgc06a_external_concordance(cmd_str):
                     wasted_tool_calls += 1
                     violations.append({
                         "type": "sgc06a_external_concordance_command",
