@@ -1,6 +1,6 @@
 # 1761 Pochaiv Menaion — Vol. 10: June (Pochaiv Lavra, 1761) <a id="1761-pochaiv-menaion-vol-10-june-pochaiv-lavra-1761"></a>
 
-*[Typographical decorative border]*
+<sup class="folio-badge">[p. 1]</sup> *[Typographical decorative border]*
 
 **BOOK OF THE MENAION**  
 **MONTH OF JUNE**
@@ -16,7 +16,7 @@ ISSUED IN PRINT.
 In the year from the creation of the world according to the Greek chronographers: 7269;
 And from the Nativity of Christ: 1761.[^4]
 
-*(Vacat — Fol. 1v: Unnumbered blank verso) [Woodcut Headpiece: The Holy Martyr Justin the Philosopher]*
+<sup class="folio-badge">[p. 2]</sup> *(Vacat — Fol. 1v: Unnumbered blank verso) [Woodcut Headpiece: The Holy Martyr Justin the Philosopher]*
 
 ---
 
@@ -25,6 +25,8 @@ And from the Nativity of Christ: 1761.[^4]
 * **[1761 Pochaiv Menaion — Vol. 10: June (Pochaiv Lavra, 1761)](#1761-pochaiv-menaion-vol-10-june-pochaiv-lavra-1761)**
 * **[MONTH OF JUNE](1761_pochaiv_minea_10_jun_part1_month-of-june.md#month-of-june)**
 * **[CONCLUDING APPENDICES AND COLOPHON](1761_pochaiv_minea_10_jun_part2_concluding-appendices-and-colophon.md#concluding-appendices-and-colophon)**
+  * [Facsimile Plates](1761_pochaiv_minea_10_jun_part2_concluding-appendices-and-colophon.md#facsimile-plates)
+  * [Editorial Concordance and Codicological Apparatus](1761_pochaiv_minea_10_jun_part2_concluding-appendices-and-colophon.md#editorial-concordance-and-codicological-apparatus)
 
 ---
 

@@ -40,7 +40,7 @@
 | Tone 4 | `POD.T4.YAKO_DOBLYA` | **As one valiant among martyrs** | 12 | `p8 (p8)` | p8 (p8), p44 (p44), p51 (p51), p57 (p57), p62 (p62) (+7 more) |
 | Tone 4 | `POD.T4.YAVILSYA_ESI_DNESS` | **Thou hast appeared today** | 8 | `p12 (p12)` | p12 (p12), p22 (p22), p69 (p69), p108 (p108), p117 (p117) (+3 more) |
 | Tone 4 | `POD.T4.SKORO_PREDVARI` | **Speedily anticipate** | 8 | `p32 (p32)` | p32 (p32), p77 (p77), p91 (p91), p121 (p121), p132 (p132) (+3 more) |
-| Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 5 | `p64 (p64)` | p64 (p64), p147 (p147), p148 (p148), p208 (p208), p232 (p232) |
+| Tone 4 | `POD.T4.VOZNESYISYA_NA_KREST` | **Thou Who wast lifted up upon the Cross** | 5 | `p64 (p64)` | p64 (p64), p146 (p146), p148 (p148), p208 (p208), p232 (p232) |
 | Tone 4 | `POD.T4.ZVANNYI_SVYSHE` | **Being called from on high** | 3 | `p166 (p166)` | p166 (p166), p226 (p226), p238 (p238) |
 | Tone 4 | `POD.T4.UDIVISYA_IOSIF` | **Joseph was amazed** | 2 | `p172 (p172)` | p172 (p172), p176 (p176) |
 | Tone 4 | `POD.T4.O_DIVNAGO_CHUDESE` | **O marvelous wonder** | 1 | `p194 (p194)` | p194 (p194) |
@@ -53,7 +53,7 @@
 | Tone 6 | `POD.T6.ZASTUPNITSE_KHRISTIAN` | **Protection of Christians** | 1 | `p186 (p186)` | p186 (p186) |
 | Tone 7 | `POD.T7.RADUISYA` | **Rejoice** | 1 | `p45 (p45)` | p45 (p45) |
 | Tone 8 | `POD.T8.O_PRESLAVNAGO_CHUDESE` | **O most marvelous wonder** | 18 | `p9 (p9)` | p9 (p9), p29 (p29), p45 (p45), p73 (p73), p74 (p74) (+10 more) |
-| Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 17 | `p10 (p10)` | p10 (p10), p20 (p20), p46 (p46), p64 (p64), p67 (p67) (+11 more) |
+| Tone 8 | `POD.T8.PREMUDROSTI_NASTAVNICHE` | **Guiding unto wisdom** | 17 | `p10 (p10)` | p10 (p10), p20 (p20), p46 (p46), p64 (p64), p66 (p66) (+11 more) |
 | Tone 8 | `POD.T8.CHTO_VAS_NARECHEM` | **What shall we call you, O holy ones** | 5 | `p119 (p119)` | p119 (p119), p120 (p120), p130 (p130), p155 (p155) |
 | Tone 8 | `POD.T8.POVELENNOE_TAINSTVENNO` | **That which was commanded mystically** | 3 | `p173 (p173)` | p173 (p173), p176 (p176), p186 (p186) |
 | Tone 8 | `POD.T8.MUCHENITSY_GOSPODNI` | **Martyrs of the Lord** | 1 | `p24 (p24)` | p24 (p24) |
@@ -113,7 +113,7 @@
 | 45 | `p64` (p64) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Вознесы́йсѧ на крⷭ҇тъ* | **Thou Who wast lifted up upon the Cross** | "With radiant beams, as stars ye enlighten the ends of..." |
 | 46 | `p64` (p64) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having drawn [men] up by the net of the word..." |
 | 47 | `p66` (p66) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *Въ дне́сь* | **Today** | "Thou wast the all-true servant of the Lord, * and..." |
-| 48 | `p67` (p67) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "Having drawn [men] up by the net of the word..." |
+| 48 | `p66` (p66) | T8 | MONTH OF JUNE — *Hymnographic Propers* | *Премꙋ́дрости* | **Guiding unto wisdom** | "<sup class="folio-badge">[p. 67]</sup> Having drawn [men] up by the net..." |
 | 49 | `p69` (p69) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Ꙗ҆ви́лсѧ є҆сѝ* | **Thou hast appeared today** | "Thou wast shown forth as a great sun unto the..." |
 | 50 | `p72` (p72) | T3 | MONTH OF JUNE — *Hymnographic Propers* | *Посѣти́лъ ны̀* | **He hath visited us** | "Come, ye people, let us hymn the Apostles of Christ,..." |
 | 51 | `p72` (p72) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Jesus our God, * the Sun of Righteousness, * placed..." |
@@ -186,7 +186,7 @@
 | 118 | `p145` (p145) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Rejoice, sun-like ray, throne of the unsetting Sun, who didst..." |
 | 119 | `p145` (p145) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Bowed down by demonic assaults and cast into the pit..." |
 | 120 | `p145` (p145) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Да́лъ є҆сѝ зна́менїе* | **Thou hast given a sign** | "Beholding Christ, the Lover of mankind, crucified, and His ribs..." |
-| 121 | `p147` (p147) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "A fair altar didst thou make thy heart, sacredly offering..." |
+| 121 | `p146` (p146) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "<sup class="folio-badge">[p. 147]</sup> A fair altar didst thou make thy..." |
 | 122 | `p148` (p148) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Вознесы́йсѧ* | **Thou Who wast lifted up upon the Cross** | "Thou wast a sacred initiate of the Holy Trinity, a..." |
 | 123 | `p150` (p150) | T4 | MONTH OF JUNE — *Hymnographic Propers* | *Ꙗ҆́кѡ до́блѧ* | **As one valiant among martyrs** | "Perceiving thee, O blessed martyr Julian, as a light-bearing sun..." |
 | 124 | `p151` (p151) | T2 | MONTH OF JUNE — *Hymnographic Propers* | *Е҆гда̀ ѿ дре́ва* | **When from the Tree** | "When the unblemished Ewe-lamb of old, the all-pure Lady, beheld..." |

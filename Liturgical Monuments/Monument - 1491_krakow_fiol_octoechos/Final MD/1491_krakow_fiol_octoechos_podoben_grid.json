@@ -147,9 +147,9 @@
         "tone": 6,
         "prescribed_model": "Fulfilling the dispensation for our sake",
         "total_invocations": 1,
-        "first_locus": "p145 (p145)",
+        "first_locus": "p145LA (p145)",
         "attested_loci": [
-          "p145 (p145)"
+          "p145LA (p145)"
         ]
       },
       {
@@ -190,9 +190,9 @@
         "tone": 3,
         "prescribed_model": "Today the Virgin",
         "total_invocations": 1,
-        "first_locus": "p236 (p236)",
+        "first_locus": "p235 (p235)",
         "attested_loci": [
-          "p236 (p236)"
+          "p235 (p235)"
         ]
       },
       {
@@ -223,9 +223,9 @@
         "tone": 3,
         "prescribed_model": "An invincible weapon",
         "total_invocations": 1,
-        "first_locus": "p256 (p256)",
+        "first_locus": "p255 (p255)",
         "attested_loci": [
-          "p256 (p256)"
+          "p255 (p255)"
         ]
       },
       {
@@ -233,9 +233,9 @@
         "tone": 3,
         "prescribed_model": "Standing by the Cross",
         "total_invocations": 1,
-        "first_locus": "p256 (p256)",
+        "first_locus": "p255 (p255)",
         "attested_loci": [
-          "p256 (p256)"
+          "p255 (p255)"
         ]
       },
       {
@@ -264,9 +264,9 @@
         "tone": 2,
         "prescribed_model": "With what crowns of praise",
         "total_invocations": 1,
-        "first_locus": "p290 (p290)",
+        "first_locus": "p289 (p289)",
         "attested_loci": [
-          "p290 (p290)"
+          "p289 (p289)"
         ]
       },
       {
@@ -274,9 +274,9 @@
         "tone": 8,
         "prescribed_model": "Martyrs of the Lord",
         "total_invocations": 1,
-        "first_locus": "p291 (p291)",
+        "first_locus": "p290 (p290)",
         "attested_loci": [
-          "p291 (p291)"
+          "p290 (p290)"
         ]
       },
       {
@@ -299,9 +299,9 @@
       "leaf": "p32",
       "office": "SUNDAY EVENING VESPERS (TONE 1)",
       "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "прехвалнїи ц̃ї",
-      "verbatim_slavonic_witness": "прехвалнїи ц̃ї",
-      "normalized_rubric": "*Podoben: \"O all-lauded martyrs\" (прехвалнїи ц̃ї):* [^33]",
+      "verbatim_1630_slavonic": "Прехвалнїи м̃ц̃и",
+      "verbatim_slavonic_witness": "Прехвалнїи м̃ц̃и",
+      "normalized_rubric": "*Podoben: \"O all-lauded martyrs\" (Прехвалнїи м̃ц̃и):* [^33]",
       "prescribed_model": "O all-lauded martyrs",
       "model_id": "POD.T1.VSEKHVALNII_MUCHENITSY",
       "governed_hymn_opening": "*Sticheron 1:* O all-good Father, Thou didst send Thine own..."
@@ -313,9 +313,9 @@
       "leaf": "p38",
       "office": "SUNDAY MIDNIGHT OFFICE (TONE 2)",
       "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "Въ вышнихъ ища :~",
-      "verbatim_slavonic_witness": "Въ вышнихъ ища :~",
-      "normalized_rubric": "*Podoben: \"Seeking the highest\" (Въ вышнихъ ища :~):* [^41]",
+      "verbatim_1630_slavonic": "Въ вышнихъ ища",
+      "verbatim_slavonic_witness": "Въ вышнихъ ища",
+      "normalized_rubric": "*Podoben: \"Seeking the highest\" (Въ вышнихъ ища):* [^41]",
       "prescribed_model": "Seeking the highest",
       "model_id": "POD.T2.VYSHNIKH_ISHCHA",
       "governed_hymn_opening": "O Most Holy Trinity, have mercy on those whom Thou..."
@@ -371,7 +371,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Всяко естество",
       "verbatim_slavonic_witness": "Всяко естество",
-      "normalized_rubric": "*Another Canon, Ode 1, to the Most Holy Birthgiver of God. Heirmos: The same, Podoben: \"Every nature bends the knee\" (Всяко естество):*",
+      "normalized_rubric": "*Podoben: \"Every nature bends the knee\" (Всяко естество):*",
       "prescribed_model": "Every nature bends the knee",
       "model_id": "POD.T3.VSYAKO_ESTESTVO",
       "governed_hymn_opening": "Every nature bends the knee, O immaculate Lady, unto Him..."
@@ -413,7 +413,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Удивися Иосиф",
       "verbatim_slavonic_witness": "Удивися Иосиф",
-      "normalized_rubric": "*Repeat. Glory... Both now... Theotokion, Podoben: \"Joseph marveled\" (Удивися Иосиф):*",
+      "normalized_rubric": "*Podoben: \"Joseph was amazed\" (Удивися Иосиф):*",
       "prescribed_model": "Joseph was amazed",
       "model_id": "POD.T4.UDIVISYA_IOSIF",
       "governed_hymn_opening": "Joseph marveled, seeing that which was beyond nature; he considered..."
@@ -427,7 +427,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Даждь нам",
       "verbatim_slavonic_witness": "Даждь нам",
-      "normalized_rubric": "*On Sunday evening, Stichera of Repentance, Tone 4. Podoben: \"Give us...\" (Даждь нам):*",
+      "normalized_rubric": "*Podoben: \"Grant me clouds of tears\" (Даждь нам):*",
       "prescribed_model": "Grant me clouds of tears",
       "model_id": "POD.T4.DAZHD_MI_SLEZNY",
       "governed_hymn_opening": "*Troparion:* I have sinned, O Lover of mankind, according to..."
@@ -441,7 +441,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Ꙗко добля въ мученицѣхъ",
       "verbatim_slavonic_witness": "Ꙗко добля въ мученицѣхъ",
-      "normalized_rubric": "*Tone 4, Podoben: \"As noble among the martyrs\" (Ꙗко добля въ мученицѣхъ):*",
+      "normalized_rubric": "*Podoben: \"As one valiant among martyrs\" (Ꙗко добля въ мученицѣхъ):*",
       "prescribed_model": "As one valiant among martyrs",
       "model_id": "POD.T4.YAKO_DOBLYA",
       "governed_hymn_opening": "*Troparion:* Receptive habitations of divine brightness and all-radiant vessels hast..."
@@ -458,7 +458,7 @@
       "normalized_rubric": "*Podoben: \"The Word co-unoriginate\" (Собезначальное):*",
       "prescribed_model": "The Word co-unoriginate",
       "model_id": "POD.T5.SLOVO_SOBEZNACHALNOE",
-      "governed_hymn_opening": "*Theotokion:* O Virgin Theotokos, thou hast given birth unto One..."
+      "governed_hymn_opening": "Let us fall down in faith, crying from the heart:..."
     },
     {
       "index": 13,
@@ -498,15 +498,15 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Ангельскыя силы",
       "verbatim_slavonic_witness": "Ангельскыя силы",
-      "normalized_rubric": "*Podoben: \"The Angelic Powers\" (Ангельскыя силы):* [^155]",
+      "normalized_rubric": "*Podoben: \"The Angelic Powers\" (Ангельскыя силы):*",
       "prescribed_model": "The Angelic Powers",
       "model_id": "POD.T6.ANGELSKIYA_SILY",
-      "governed_hymn_opening": "*Glory... Both now... Theotokion:* O pure Virgin, look down from..."
+      "governed_hymn_opening": "As God look down from heaven and behold our lowliness,..."
     },
     {
       "index": 16,
       "tone": 6,
-      "locus": "p145",
+      "locus": "p145LA",
       "leaf": "p145",
       "office": "SUNDAY MIDNIGHT OFFICE (TONE 6)",
       "section": "Hymnographic Propers",
@@ -515,7 +515,7 @@
       "normalized_rubric": "*Podoben: \"Fulfilling the dispensation for our sake\" (Иже о нас съвръшив):*",
       "prescribed_model": "Fulfilling the dispensation for our sake",
       "model_id": "POD.T6.EZHE_O_NAS",
-      "governed_hymn_opening": "*Glory... Both now... Theotokion:* O Virgin, look upon us, O..."
+      "governed_hymn_opening": "O Father, with the Son [and] with the Holy Spirit:..."
     },
     {
       "index": 17,
@@ -555,7 +555,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Оуже не възбранни",
       "verbatim_slavonic_witness": "Оуже не възбранни",
-      "normalized_rubric": "*On Sunday Evening, Stichera at \"Lord, I have cried\", Penitential, Tone 7, Podoben: \"No longer am I hindered\" (Оуже не възбранни):*[^208]",
+      "normalized_rubric": "*Podoben: \"No longer are we forbidden\" (Оуже не възбранни):* [^208]",
       "prescribed_model": "No longer are we forbidden",
       "model_id": "POD.T7.NE_KTOMU_VOZBRANENI",
       "governed_hymn_opening": "*Sticheron 1:* Me who sin all the day long and..."
@@ -584,7 +584,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Господи аще на судищи",
       "verbatim_slavonic_witness": "Господи аще на судищи",
-      "normalized_rubric": "*On Sunday Evening, Stichera to our Lord, of Repentance, Tone 8, Podoben: \"Lord, even though at the judgment seat\" (Господи аще на судищи):*[^250]",
+      "normalized_rubric": "*Podoben: \"O Lord, though Thou didst stand before the tribunal\" (Господи аще на судищи):* [^250]",
       "prescribed_model": "O Lord, though Thou didst stand before the tribunal",
       "model_id": "POD.T8.GOSPODI_ASHCHE_I_NA_SUDISHCHI",
       "governed_hymn_opening": "*Sticheron 1:* O good Shepherd, Who didst lay down Thy..."
@@ -636,8 +636,8 @@
     {
       "index": 25,
       "tone": 3,
-      "locus": "p236",
-      "leaf": "p236",
+      "locus": "p235",
+      "leaf": "p235",
       "office": "MONDAY EVENING VESPERS (FOR TUESDAY)",
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Дѣва днесь",
@@ -645,7 +645,7 @@
       "normalized_rubric": "*Podoben: \"Today the Virgin\" (Дѣва днесь):*",
       "prescribed_model": "Today the Virgin",
       "model_id": "POD.T3.DEVA_DNESS",
-      "governed_hymn_opening": "the prophets proclaimed, upon Him in the Jordan he laid..."
+      "governed_hymn_opening": "Today the barren woman gives birth to the Forerunner of..."
     },
     {
       "index": 26,
@@ -659,7 +659,7 @@
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Женъ оуслыши):*",
       "prescribed_model": "Give ear, ye women",
       "model_id": "POD.T2.ZHENY_USLYSHITE",
-      "governed_hymn_opening": "*Theotokion:* All the prophets proclaimed thee, O Virgin: one called..."
+      "governed_hymn_opening": "O most glorious prophet and Forerunner of grace, who didst..."
     },
     {
       "index": 27,
@@ -678,30 +678,30 @@
     {
       "index": 28,
       "tone": 3,
-      "locus": "p256",
-      "leaf": "p256",
+      "locus": "p255",
+      "leaf": "p255",
       "office": "WEDNESDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS",
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Оружіе непобѣдимое",
       "verbatim_slavonic_witness": "Оружіе непобѣдимое",
-      "normalized_rubric": "*Exaposteilarion of the Cross, Tone 3. Podoben: \"An Invincible Weapon\" (Оружіе непобѣдимое):* An invincible weapon and confirmation of the faith, the divine Cross we hymn, and we venerate it in faith: the great refuge of Christians and boast, the glory of the Orthodox, and the salvation of the faithful![^293]",
+      "normalized_rubric": "*Podoben: \"An invincible weapon\" (Оружіе непобѣдимое):*",
       "prescribed_model": "An invincible weapon",
       "model_id": "POD.T3.ORUZHIE_NEPOBEDIMOE",
-      "governed_hymn_opening": "*Aposticha Stichera of the Cross, Tone 3:*"
+      "governed_hymn_opening": "An invincible weapon and confirmation of the faith, the divine..."
     },
     {
       "index": 29,
       "tone": 3,
-      "locus": "p256",
-      "leaf": "p256",
+      "locus": "p255",
+      "leaf": "p255",
       "office": "WEDNESDAY MATINS: THE PRECIOUS CROSS AND THE THEOTOKOS",
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Предстоящи у креста",
       "verbatim_slavonic_witness": "Предстоящи у креста",
-      "normalized_rubric": "*Staurotheotokion, Tone 3. Podoben: \"Standing by the Cross\" (Предстоящи у креста):* Standing by the Cross, O all-pure one, and seeing thy Son upon the Tree, [p256LA] she wailed, crying out: Woe is me, my sweet Sun! How hath Thy comeliness set, full of sweet fragrance, which adorned human nature?",
+      "normalized_rubric": "*Podoben: \"Standing by the Cross\" (Предстоящи у креста):*",
       "prescribed_model": "Standing by the Cross",
       "model_id": "POD.T3.PREDSTOYASHCHI_U_KRESTA",
-      "governed_hymn_opening": "*Aposticha Stichera of the Cross, Tone 3:*"
+      "governed_hymn_opening": "Standing by the Cross, O all-pure one, and seeing thy..."
     },
     {
       "index": 30,
@@ -740,7 +740,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Жены услышите",
       "verbatim_slavonic_witness": "Жены услышите",
-      "normalized_rubric": "*Exaposteilarion, Tone 2, Podoben: \"Women, give ear\" (Жены услышите):*",
+      "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены услышите):*",
       "prescribed_model": "Give ear, ye women",
       "model_id": "POD.T2.ZHENY_USLYSHITE",
       "governed_hymn_opening": "Peter and Paul, Andrew and James, Bartholomew and Matthew, James..."
@@ -752,9 +752,9 @@
       "leaf": "p273",
       "office": "THURSDAY EVENING VESPERS (FOR FRIDAY)",
       "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "Все оупованіе·",
-      "verbatim_slavonic_witness": "Все оупованіе·",
-      "normalized_rubric": "*Podoben: \"Having laid aside all earthly hope\" (Все оупованіе·):*",
+      "verbatim_1630_slavonic": "Все упование",
+      "verbatim_slavonic_witness": "Все упование",
+      "normalized_rubric": "*Podoben: \"Having laid aside all earthly hope\" (Все упование):*",
       "prescribed_model": "Having laid aside all earthly hope",
       "model_id": "POD.T6.VSE_OTLOZHSHE",
       "governed_hymn_opening": "*Tone 6.*"
@@ -762,16 +762,16 @@
     {
       "index": 34,
       "tone": 6,
-      "locus": "p274",
-      "leaf": "p274",
+      "locus": "p273",
+      "leaf": "p273",
       "office": "THURSDAY EVENING VESPERS (FOR FRIDAY)",
       "section": "Hymnographic Propers",
-      "verbatim_1630_slavonic": "Все оупованіе·",
-      "verbatim_slavonic_witness": "Все оупованіе·",
-      "normalized_rubric": "*Podoben: \"Having laid aside all earthly hope\" (Все оупованіе·):* [^311]",
+      "verbatim_1630_slavonic": "Все упование",
+      "verbatim_slavonic_witness": "Все упование",
+      "normalized_rubric": "*Podoben: \"Having laid aside all earthly hope\" (Все упование):*",
       "prescribed_model": "Having laid aside all earthly hope",
       "model_id": "POD.T6.VSE_OTLOZHSHE",
-      "governed_hymn_opening": "...whereby corruption was abolished and brought to naught, and the..."
+      "governed_hymn_opening": "Rejoice, O life-bearing Cross, invincible victory of piety, gate of..."
     },
     {
       "index": 35,
@@ -800,7 +800,7 @@
       "normalized_rubric": "*Podoben: \"Thou Who wast lifted up upon the Cross\" (Вознесыйся на Крестъ):*",
       "prescribed_model": "Thou Who wast lifted up upon the Cross",
       "model_id": "POD.T4.VOZNESYISYA_NA_KREST",
-      "governed_hymn_opening": "*Ode 7. Heirmos:*"
+      "governed_hymn_opening": "Thou Who wast lifted up upon the Cross of Thine..."
     },
     {
       "index": 37,
@@ -814,7 +814,7 @@
       "normalized_rubric": "*Podoben: \"Give ear, ye women\" (Жены услышите):*",
       "prescribed_model": "Give ear, ye women",
       "model_id": "POD.T2.ZHENY_USLYSHITE",
-      "governed_hymn_opening": "*Stavrotheotokion:* Beholding Thee nailed upon the Cross, the All-pure One,..."
+      "governed_hymn_opening": "Rejoice, O most holy Cross, unconquerable wall of the world,..."
     },
     {
       "index": 38,
@@ -842,35 +842,35 @@
       "normalized_rubric": "*Podoben: \"O most marvelous wonder\" (О преславное чудо):*",
       "prescribed_model": "O most marvelous wonder",
       "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
-      "governed_hymn_opening": "*Sticheron 2:* Despise me not, wretched one, lying in passions..."
+      "governed_hymn_opening": "Shining with spiritual rays, ye choirs, proclaim the noetic Sun..."
     },
     {
       "index": 40,
       "tone": 2,
-      "locus": "p290",
-      "leaf": "p290",
+      "locus": "p289",
+      "leaf": "p289",
       "office": "FRIDAY EVENING VESPERS (FOR SATURDAY)",
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Кыими похвальными вѣнцы",
       "verbatim_slavonic_witness": "Кыими похвальными вѣнцы",
-      "normalized_rubric": "*Sticheron 3, Podoben: \"With what crowns of praise\" (Кыими похвальными вѣнцы):* With what crowns of praise[^327] [p290LA] can we weave garlands for you, O all-lauded Prophets, with the honorable Hierarchs and Venerable Fathers, whom the glory of the Comforter from on high hath ineffably crowned! Therefore pour forth your all-pure prayers, asking remission of countless evils!",
+      "normalized_rubric": "*Podoben: \"With what crowns of praise\" (Кыими похвальными вѣнцы):*",
       "prescribed_model": "With what crowns of praise",
       "model_id": "POD.T2.KIIMI_POKHVALNYMI",
-      "governed_hymn_opening": "*Other Stichera to the Monastics and Hierarchs, of the same..."
+      "governed_hymn_opening": "With what crowns of praise[^327] [p290LA] can we weave garlands..."
     },
     {
       "index": 41,
       "tone": 8,
-      "locus": "p291",
-      "leaf": "p291",
+      "locus": "p290",
+      "leaf": "p290",
       "office": "FRIDAY EVENING VESPERS (FOR SATURDAY)",
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Мученицы Господни",
       "verbatim_slavonic_witness": "Мученицы Господни",
-      "normalized_rubric": "*Podoben: \"Martyrs of the Lord\" (Мученицы Господни):* [^328]",
+      "normalized_rubric": "*Podoben: \"Martyrs of the Lord\" (Мученицы Господни):*",
       "prescribed_model": "Martyrs of the Lord",
       "model_id": "POD.T8.MUCHENITSY_GOSPODNI",
-      "governed_hymn_opening": "...and every infirmity ye heal; and now pray that our..."
+      "governed_hymn_opening": "Martyrs of the Lord, every place ye sanctify[^328] [p291LA] and..."
     },
     {
       "index": 42,
@@ -881,10 +881,10 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Повеленное тайно",
       "verbatim_slavonic_witness": "Повеленное тайно",
-      "normalized_rubric": "*Tone 8, Podoben: \"Having secretly received the command\" (Повеленное тайно):* Having received the secret command into his mind, in the chamber of Joseph the Bodiless one swiftly came, saying unto her that knew not wedlock: He that bowed the heavens by His descent is held entirely and without change within thee! Beholding Him in thy womb having received the form of a servant, I cry unto thee in awe: Rejoice, unwedded Bride!",
+      "normalized_rubric": "*Podoben: \"That which was commanded mystically\" (Повеленное тайно):*",
       "prescribed_model": "That which was commanded mystically",
       "model_id": "POD.T8.POVELENNOE_TAINSTVENNO",
-      "governed_hymn_opening": "*On Saturday, Canon to the Prophets, Apostles, Martyrs, and Venerable..."
+      "governed_hymn_opening": "Having received the secret command into his mind, in the..."
     },
     {
       "index": 43,

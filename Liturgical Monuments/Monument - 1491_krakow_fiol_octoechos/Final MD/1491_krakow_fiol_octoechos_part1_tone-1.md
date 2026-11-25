@@ -512,7 +512,7 @@ The Lord said unto His disciples: Every one who shall confess Me before men, him
 
 *On Sunday evening, Penitential Stichera at "Lord, I have cried". Work of Lord Joseph, Tone 1.*
 
-*Podoben: "O all-lauded martyrs" (прехвалнїи ц̃ї):* [^33]
+*Podoben: "O all-lauded martyrs" (Прехвалнїи м̃ц̃и):* [^33]
 
 *Sticheron 1:* O all-good Father, Thou didst send Thine own Son, the all-good God, to take upon His shoulder the fallen son, to restore the strayed sheep, and to lead him back whence he fell into Thine angelic fold, O unerring Son!
 

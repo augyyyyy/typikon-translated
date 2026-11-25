@@ -398,7 +398,9 @@ The Lord said unto His disciples: "All things are delivered unto Me of My Father
 
 ## SUNDAY EVENING VESPERS (TONE 7)
 
-*On Sunday Evening, Stichera at "Lord, I have cried", Penitential, Tone 7, Podoben: "No longer am I hindered" (Оуже не възбранни):*[^208]
+*On Sunday Evening, Stichera at "Lord, I have cried", Penitential, Tone 7.*
+
+*Podoben: "No longer are we forbidden" (Оуже не възбранни):* [^208]
 
 *Sticheron 1:* Me who sin all the day long and grieve Thee, the Good Master, Who art merciful by nature: receive me returning as the prodigal, and make me as one of Thy hired servants, O Heavenly Father!
 

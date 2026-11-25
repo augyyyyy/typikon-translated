@@ -1,8 +1,8 @@
 # Typikon of the Ruthenian-Catholic Church (1899) <a id="typikon-of-the-ruthenian-catholic-church-1899"></a>
 
-*(Front Cover: Hardcover dark cloth binding with blind-stamped decorative corner flourishes and a central gold-embossed Byzantine floriated cross.)*
+<sup class="folio-badge">[p. 1]</sup> *(Front Cover: Hardcover dark cloth binding with blind-stamped decorative corner flourishes and a central gold-embossed Byzantine floriated cross.)*
 
-*(Icon: Mother of God of Perpetual Help / Мати Божа Неустанної Помочі)*
+<sup class="folio-badge">[p. 2]</sup> *(Icon: Mother of God of Perpetual Help / Мати Божа Неустанної Помочі)*
 
 (**М̃Р Ѳ̃Ү**) — Mother of God  
 (**О̂ Р М̃**) — The Archangel Michael  
@@ -21,7 +21,7 @@ Spiritual Director of the Ruthenian Seminary of Lviv.
 Published at the Expense of the Author.  
 1899.  
 
-## Approbation and Imprimatur
+<sup class="folio-badge">[p. 4]</sup> ## Approbation and Imprimatur
 
 **No. 1195/Ord.**
 
@@ -38,7 +38,7 @@ Lviv, December 6, 1898.
 
 Typography of the Monks of the Order of Saint Basil the Great in Zhovkva.
 
-## Dedication
+<sup class="folio-badge">[p. 5]</sup> ## Dedication
 
 To the glory  
 of the All-Holy, Consubstantial, and Life-Creating  
@@ -48,7 +48,7 @@ of our Immaculate Sovereign Lady,
 the Mother of God and Ever-Virgin  
 **M A R Y.**  
 
-*[Library Stamp: LVIV THEOLOGICAL ACADEMY / LIBRARY / 1009679]*
+<sup class="folio-badge">[p. 6]</sup> *[Library Stamp: LVIV THEOLOGICAL ACADEMY / LIBRARY / 1009679]*
 
 **Notice** <a id="notice"></a>
 

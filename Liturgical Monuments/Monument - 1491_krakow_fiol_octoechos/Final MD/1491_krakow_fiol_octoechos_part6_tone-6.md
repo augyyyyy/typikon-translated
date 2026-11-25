@@ -64,7 +64,9 @@
 
 *Sessional Hymn, Tone 6.*
 
-*Podoben: "The Angelic Powers" (Ангельскыя силы):* [^155]
+*Podoben: "The Angelic Powers" (Ангельскыя силы):*
+
+As God look down from heaven and behold our lowliness, as Thou art compassionate, and have mercy, O Lover of mankind, most good One, and as from rain grant us hope to receive forgiveness of our evil transgressions;[^155] therefore be Thou our Savior [and be with us], and none shall be against us!
 
 *Glory... Both now... Theotokion:* O pure Virgin, look down from heaven and behold the grievous wounds of our passions, and have compassion, O most pure one, and heal [our] hidden infirmity, distilling thy mercy upon thy servants: if thou art with us, none shall be against us!
 
@@ -101,6 +103,8 @@
 *Sessional Hymn, Tone 6.*
 
 *Podoben: "Fulfilling the dispensation for our sake" (Иже о нас съвръшив):*
+
+O Father, with the Son [and] with the Holy Spirit: look upon us who cry unto Thee with faith, glorifying Thy dominion, O greatly Merciful, with fiery tongues; knowing no other nature beside Thee, have mercy upon those who glorify Thee: if Thou art with us, none shall be against us!
 
 *Glory... Both now... Theotokion:* O Virgin, look upon us, O all-hymned Mother of God; enlighten with light our darkened hearts, preserve thy flock, O most pure one; for as much as thou wilt, thou art able, as being the Mother of thy Creator, for those who call upon thee and love thee: if thou art with us, none shall be against us!
 

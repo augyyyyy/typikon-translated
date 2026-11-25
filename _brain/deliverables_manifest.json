@@ -1,17 +1,17 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-11-20T14:25:00.719589+00:00",
-  "total_deliverables_indexed": 15,
-  "audit_reports_md_indexed": 7,
+  "generated_at_utc": "2026-11-24T19:00:37.438054+00:00",
+  "total_deliverables_indexed": 16,
+  "audit_reports_md_indexed": 8,
   "reports_md_indexed": 0,
   "deliverables": [
     {
       "deliverable_id": "CODEX_REGISTRY",
       "path": "Liturgical Monuments/codex_registry.json",
-      "description": "Master 132-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
-      "sha256": "be893f57f121b7e2bd68d8b465719dd8f0cec28966e79a9e90cf8a99f70e76a2",
-      "size_bytes": 325091
+      "description": "Master 136-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
+      "sha256": "41c27c32370709221b5645bd26e1e55fd6db4df03c5b7c30f7f6ca1195ed6a49",
+      "size_bytes": 400804
     },
     {
       "deliverable_id": "LITURGICAL_PRIMITIVES_REGISTRY",
@@ -38,8 +38,8 @@
       "deliverable_id": "SPOKE_AGENTS_CONSTITUTION",
       "path": ".agents/AGENTS.md",
       "description": "Translation Spoke Master Rules & Operational Standards (Rules 1-23, SGC-01..09, SME-01..05)",
-      "sha256": "747ee1508afbbb54d3aa5325812e270a44701324ab4fa256fc538367a596ca39",
-      "size_bytes": 15374
+      "sha256": "713d11b5e679c36f0e1e6b16cecae3e1cb13b871cb868b5ca58ee47dffcf87fb",
+      "size_bytes": 15489
     },
     {
       "deliverable_id": "LAB_CHRONICLE",
@@ -52,8 +52,8 @@
       "deliverable_id": "ATOMIC_CORPUS_LEDGER_JSON",
       "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.json",
       "description": "Machine-Readable Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger",
-      "sha256": "5aa80d78d4e89eafea6f1d4bc7caf0a00fc6839efc3a17464d4a802810e454ba",
-      "size_bytes": 49461
+      "sha256": "9cc8ef3d79344ac29d2ca87ffe88992be628f6440c8c7923dcc83e31dbe95111",
+      "size_bytes": 59944
     },
     {
       "deliverable_id": "CROSS_MONUMENT_TELEMETRY_LEDGER_JSON",
@@ -80,8 +80,8 @@
       "deliverable_id": "ATOMIC_CORPUS_LEDGER",
       "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.md",
       "description": "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger (0 EXT_*/SAME Orphans)",
-      "sha256": "87aa34da6776069a3dde2576f6ca3392bf8802ff74044adcd1eb2123a8f1470a",
-      "size_bytes": 5512
+      "sha256": "827d62b3cb85e5fa78924124a37c631d0b6784dae2fd7d61ac325ccb43502b45",
+      "size_bytes": 6419
     },
     {
       "deliverable_id": "CROSS_MONUMENT_TELEMETRY_LEDGER",
@@ -89,6 +89,13 @@
       "description": "3-Phase Bookend Hybrid Routing & Quality Gate Telemetry Ledger",
       "sha256": "e05fa7eb7d19817784957415d40fc2a1813031f25c31fd522f886951640feb1e",
       "size_bytes": 5522
+    },
+    {
+      "deliverable_id": "REPORT_PRIMARY_WITNESS_DOWNLOAD_QUEUE",
+      "path": "Audit_Reports/PRIMARY_WITNESS_DOWNLOAD_QUEUE.md",
+      "description": "Primary Witness Acquisition & Download Queue (Gate 0 Deferrals & Missing Sources)",
+      "sha256": "158904a39f5e4cf08a35df5e01a2c31c97f376cecc1ca4cea72060f3e978d168",
+      "size_bytes": 1472
     },
     {
       "deliverable_id": "SESSION_HANDOFF_1761_POCHAIV_MENAION_CYCLE",

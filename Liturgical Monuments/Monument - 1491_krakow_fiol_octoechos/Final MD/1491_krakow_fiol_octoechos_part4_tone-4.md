@@ -156,7 +156,9 @@ Incomprehensible God and unapproachable, one God by nature: O Father, Son, and H
 
 *Sessional Hymn:* By Thy voluntary counsel Thou didst endure crucifixion, and mortal men laid Thee in a new tomb, Who by Thy word didst establish the ends of the earth; therefore the alien enemy was bound, and death was cruelly spoiled, and all those in Hades cried aloud: Christ the Life-Giver is risen, abiding unto the ages!
 
-*Repeat. Glory... Both now... Theotokion, Podoben: "Joseph marveled" (Удивися Иосиф):*
+*Repeat. Glory... Both now... Theotokion.*
+
+*Podoben: "Joseph was amazed" (Удивися Иосиф):*
 
 Joseph marveled, seeing that which was beyond nature; he considered in his mind the rain upon the fleece in thy seedless conception, O Mother of God, the bush burning with fire, Aaron's rod that budded; and bearing witness, thy betrothed and guardian cried aloud unto the priests: A Virgin brings forth, and after childbearing remains again a Virgin!
 
@@ -446,7 +448,9 @@ The Lord said: Whosoever will come after Me, let him deny himself, and take up h
 
 ## SUNDAY EVENING VESPERS (TONE 4)
 
-*On Sunday evening, Stichera of Repentance, Tone 4. Podoben: "Give us..." (Даждь нам):*
+*On Sunday evening, Stichera of Repentance, Tone 4.*
+
+*Podoben: "Grant me clouds of tears" (Даждь нам):*
 
 *Troparion:* I have sinned, O Lover of mankind, according to nature as man; grant me forgiveness, as Thou art beyond man and above nature: for having fallen beneath the laws of nature in mind, Thou didst accept to become man for our sake; possessing supreme love for mankind, have mercy on him that turns unto Thee!
 
@@ -454,7 +458,9 @@ The Lord said: Whosoever will come after Me, let him deny himself, and take up h
 
 *Troparion:* Grant me compunction, and estrangement from evil, and perfect amendment, who am now sunk in bodily passions and far removed from Thee, O God, King of all, having no hope: save me, the prodigal and lost one, for the sake of Thy mercy, for Thou art Almighty God, and the Savior of our souls!
 
-*Tone 4, Podoben: "As noble among the martyrs" (Ꙗко добля въ мученицѣхъ):*
+*Tone 4.*
+
+*Podoben: "As one valiant among martyrs" (Ꙗко добля въ мученицѣхъ):*
 
 *Troparion:* Receptive habitations of divine brightness and all-radiant vessels hast Thou made the angelic hosts and divine compositions, beholders and dwellers of Thy glory, O Immortal One, having established them in strength to accomplish Thy word and fulfilling Thine all-powerful and all-good desire.
 

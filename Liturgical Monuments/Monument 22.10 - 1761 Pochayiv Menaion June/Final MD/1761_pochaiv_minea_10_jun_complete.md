@@ -1,6 +1,6 @@
 # 1761 Pochaiv Menaion — Vol. 10: June (Pochaiv Lavra, 1761) <a id="1761-pochaiv-menaion-vol-10-june-pochaiv-lavra-1761"></a>
 
-*[Typographical decorative border]*
+<sup class="folio-badge">[p. 1]</sup> *[Typographical decorative border]*
 
 **BOOK OF THE MENAION**  
 **MONTH OF JUNE**
@@ -16,7 +16,7 @@ ISSUED IN PRINT.
 In the year from the creation of the world according to the Greek chronographers: 7269;
 And from the Nativity of Christ: 1761.[^4]
 
-*(Vacat — Fol. 1v: Unnumbered blank verso) [Woodcut Headpiece: The Holy Martyr Justin the Philosopher]*
+<sup class="folio-badge">[p. 2]</sup> *(Vacat — Fol. 1v: Unnumbered blank verso) [Woodcut Headpiece: The Holy Martyr Justin the Philosopher]*
 
 ---
 
@@ -25,6 +25,8 @@ And from the Nativity of Christ: 1761.[^4]
 * **[1761 Pochaiv Menaion — Vol. 10: June (Pochaiv Lavra, 1761)](#1761-pochaiv-menaion-vol-10-june-pochaiv-lavra-1761)**
 * **[MONTH OF JUNE](#month-of-june)**
 * **[CONCLUDING APPENDICES AND COLOPHON](#concluding-appendices-and-colophon)**
+  * [Facsimile Plates](#facsimile-plates)
+  * [Editorial Concordance and Codicological Apparatus](#editorial-concordance-and-codicological-apparatus)
 
 ---
 
@@ -48,7 +50,7 @@ John the valiant sufferer, Valerian, and Chariton, and Charita with them, and di
 
 Rejoice, star radiant as the sun; rejoice, all-immaculate cause of all good things! Rejoice, thou who didst contain the uncontainable God, who didst sprout forth the ear of immortality; rejoice, divine palanquin and all-radiant portal!
 
-All-radiant portal! Rejoice, slaying of the ancestral curse, O Maiden, who art the mediatress of good things!
+<sup class="folio-badge">[p. 4]</sup> All-radiant portal! Rejoice, slaying of the ancestral curse, O Maiden, who art the mediatress of good things!
 
 O Joy of all that sorrow, and protectress of the wronged, and nourisher of the poor, consolation of travelers, and staff of the blind, visitation of the sick, shelter and patroness of them that labor, and helper of orphans, Mother of God the Most High: thou art all-pure; hasten, we pray thee, that thy servants may be saved.
 
@@ -103,7 +105,7 @@ Beholding Thee hanging willingly upon the Cross between thieves, O Christ, Thy M
 
 At the suffering of Justin, and Chariton, and Charita, and Peon, the angelic ranks were amazed.
 
-Their bodies being shattered by wounds mediated divine blessedness for their souls.
+<sup class="folio-badge">[p. 6]</sup> Their bodies being shattered by wounds mediated divine blessedness for their souls.
 
 Like spiritual coals ye burned up deceit with divine fire, and were revealed, O martyrs, as luminaries of the world.
 
@@ -295,7 +297,7 @@ We know thee as a living church of the living God, having within, like a golden 
 *Troparion:*
 Thou didst cast down the blasphemous babblings of the heretics, assuring [all] to honor the icon of Christ, O Nikephoros, as they cry aloud: Blessed art Thou in the temple of Thy glory, O Lord!
 
-*Troparion:*
+<sup class="folio-badge">[p. 13]</sup> *Troparion:*
 Having the wealth of wisdom and a divine life, thou didst pass beyond all sense spiritually; now dost thou converse with Christ: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Theotokion:*
@@ -325,7 +327,7 @@ Thou hast found a blessed end, having passed beyond mirrors unto the manifestati
 *Troparion:*
 As we have seen the divine [memory] of the God-bearing Nikephoros shine forth, come, ye Christ-bearing people, with fervor let us hymn him as a victor, and with gladness let us celebrate his feast!
 
-Having held fast every virtue, at the conclusion of thy struggles thou didst appear adorned with the crown of confession, O hieromartyr; embellished with it, thou now standest before thy Master.
+<sup class="folio-badge">[p. 14]</sup> Having held fast every virtue, at the conclusion of thy struggles thou didst appear adorned with the crown of confession, O hieromartyr; embellished with it, thou now standest before thy Master.
 
 *Theotokion:*
 As the root and fountain and cause of incorruption do all we faithful know thee, O Virgin, and with praises do we honor thee; for thou hast gushed forth hypostatic immortality unto us.
@@ -348,7 +350,7 @@ The all-consecrated children, obeying thee as a father, suffered steadfastly wit
 
 Thy reliquary ever goushes forth waters of healing unto them that hasten to it, O much-suffering martyr, and washes away passions and drowns demonic ranks by the operation of the Holy Spirit. Therefore pray thou that peace and great mercy be granted unto our souls!
 
-*Stichera of the Theotokos, Tone and Podoben the same (Гла́съ и҆ подо́бенъ то́йже):*
+<sup class="folio-badge">[p. 15]</sup> *Stichera of the Theotokos, Tone and Podoben the same (Гла́съ и҆ подо́бенъ то́йже):*
 
 Rejoice, marvelous hearing, O pure one! Rejoice, sacred tree of Paradise planted by God! Rejoice, destruction of deceitful demons! Rejoice, two-edged weapon that didst cut off the enemy's head by thy marvelous childbearing, O all-holy and all-immaculate one: call back us who have become estranged!
 
@@ -375,7 +377,7 @@ With all thy mind and soul thou didst cleave entirely unto the love of Christ, a
 *Troparion:*
 Desiring the tormentor's beheading rather than all earthly glory, O divinely blessed one, thou hast inherited incorruptible heavenly glory.
 
-*Theotokion:*
+<sup class="folio-badge">[p. 16]</sup> *Theotokion:*
 The ladder which Jacob saw, O Theotokos, art thou; for through thee the Word was united unto them that are upon the earth, and drew up human nature unto the height.
 
 *Ode 3. Heirmos:*
@@ -494,7 +496,7 @@ Thee as a wall and protection, and a convenient haven, O all-immaculate one, hav
 
 Wholly consecrated, a God-bearer wast thou revealed, a divine anointing:
 
-clothed with the Holy Spirit and radiantly entering the higher things into the Holy of Holies,[^25] illumined by the primordial splendors, partaking of the grace of the holy mysteries, as a true and exceedingly glorious hierarch, praying with boldness for our souls.
+<sup class="folio-badge">[p. 19]</sup> clothed with the Holy Spirit and radiantly entering the higher things into the Holy of Holies,[^25] illumined by the primordial splendors, partaking of the grace of the holy mysteries, as a true and exceedingly glorious hierarch, praying with boldness for our souls.
 
 *Sticheron:*
 Thy life shone forth with the splendors of virtues: thou didst enlighten the faithful and didst disperse the darkness of deceit; for thou didst appear as a true, light-beaming sun, O most blessed hierarch Metrophanes! And now hast thou taken up thy dwelling where the unwaning Light shines, having become a son of the day by the grace of the Holy Spirit. Therefore, celebrating honorably thy divine and light-bearing memory, O ever-memorable one, in love we honor thee.
@@ -513,7 +515,7 @@ A rule of faith and image of meekness, a teacher of abstinence hath the truth of
 
 *Canon, whose acrostic is: "I sing the glory of great Metrophanes." Tone 6.*[^27]
 
-*Ode 1. Heirmos:*
+<sup class="folio-badge">[p. 20]</sup> *Ode 1. Heirmos:*
 *Traversing the deep dryshod with his feet as on dry land, Israel, beholding the pursuer Pharaoh drowned, cried aloud: Let us sing a song of victory unto God!*
 
 *Troparion:*
@@ -636,7 +638,7 @@ Having thy life befitting thy countenance, and having speech befitting thy life:
 *Theotokion:*
 Having been delivered from the first curse by thy childbearing, O all-blessed Maiden, full of the grace of God, we send up unto thee the voice of Gabriel: Rejoice, cause of the salvation of all!
 
-*Ode 9. Heirmos:*
+<sup class="folio-badge">[p. 24]</sup> *Ode 9. Heirmos:*
 *It is not possible for men to see God, upon Whom the ranks of Angels dare not gaze; but through thee, O all-pure one, the incarnate Word appeared unto men: Whom magnifying, together with the heavenly hosts we call thee blessed.*
 
 *Troparion:*
@@ -857,7 +859,7 @@ O God of our fathers, Who dealest ever with us according to Thy meekness: take n
 *Ode 1. Heirmos:*
 *Come, ye peoples, let us sing a song unto Christ God, Who divided the sea and guided the people whom He brought out of the bondage of Egypt, for He hath been glorified.*
 
-*Troparion:*
+<sup class="folio-badge">[p. 31]</sup> *Troparion:*
 The Church, keeping festival, sings unto God today on thy memory, O God-inspired Bessarion, and in faith glorifies thy great ascetic struggles, O father!
 
 *Troparion:*
@@ -929,7 +931,7 @@ O all-immaculate Virgin, who didst bear the transcendent God: with the bodiless 
 
 *Stavrotheotokion:*
 
-O all-immaculate Virgin Mother of Christ God, a sword passed through thy most holy soul[^58] when thou didst behold thy Son and God voluntarily crucified; ceaselessly pray unto Him, O blessed one, to grant us forgiveness of transgressions!
+<sup class="folio-badge">[p. 33]</sup> O all-immaculate Virgin Mother of Christ God, a sword passed through thy most holy soul[^58] when thou didst behold thy Son and God voluntarily crucified; ceaselessly pray unto Him, O blessed one, to grant us forgiveness of transgressions!
 
 *Ode 4 [Canon of Saint Bessarion]. Heirmos:*
 *I sing unto Thee, for I have heard report of Thee, O Lord, and was afraid; for Thou comest unto me, seeking me who have gone astray; therefore I glorify Thy great condescension toward me, O Much-merciful One![^59]*
@@ -1069,7 +1071,7 @@ As the dawn thou hast shone forth unto us, enlightening our thoughts ever with r
 *Theotokion:*
 Thou didst bear a Son, O pure one, co-unoriginate with the unoriginate Father, and thou alone didst renew our nature which had grown old through grievous transgressions; therefore in unison we sing of thee, O Birthgiver of God!
 
-*Ode 8 [Canon of Saint Hilarion]. Heirmos:*
+<sup class="folio-badge">[p. 37]</sup> *Ode 8 [Canon of Saint Hilarion]. Heirmos:*
 *Sevenfold did the Chaldean tyrant frantically kindle the furnace for the pious; but seeing them saved by a greater power, he cried aloud unto the Creator and Deliverer: Ye children, bless; ye priests, hymn; ye people, highly exalt Him unto all ages!*
 
 *Troparion:*
@@ -1117,7 +1119,7 @@ Thou didst show thyself a rule of abstinence, O father, and didst appear as an i
 *Theotokion:*
 We have thee as a weapon in tribulations and trials, a haven and a wall in afflictions, a noetic shield in battles, and a great place of propitiation in grievous transgressions and assaults; therefore as is meet we honor thee as the Birthgiver of God, and we magnify thy birthgiving!
 
-*[Decorative Headpiece]*
+<sup class="folio-badge">[p. 39]</sup> *[Decorative Headpiece]*
 
 *IN THE SAME MONTH, ON THE 7TH DAY:*
 *The Holy Hieromartyr Theodotus, Bishop of Ancyra:*[^79]
@@ -1179,7 +1181,7 @@ Crushing the body with many wounds, the persecutor was entirely unable to weaken
 *Theotokion:*
 Beholding from afar the depth of thy mystery, the divinely sounding prophetic choir with multiform voices proclaims thee as the pure Mother of God, O all-immaculate one!
 
-pure Bride of God!
+<sup class="folio-badge">[p. 41]</sup> pure Bride of God!
 
 *Sessional Hymn, Tone 4, Podoben: "Thy tomb, O Savior" (Гро́бъ тво́й):*
 A star of exceeding brightness, illuminating creation with gifts of wonders and with sacred sufferings, O blessed Theodotus, truly wast thou; therefore celebrating today thy light-bearing memory, in gladness of heart we magnify Christ!
@@ -1319,7 +1321,7 @@ In true enlistment, O passion-bearer, thou wast an excellent general of the Heav
 
 *At Matins, both Canons of Christ from the Octoechos, and of the Saint on 6:*
 
-*Canon of the Saint, whose Acrostic is:*
+<sup class="folio-badge">[p. 46]</sup> *Canon of the Saint, whose Acrostic is:*
 *I sing of thee, namesake of divine gifts, with divine praises. The composition of Theophanes.*[^105]
 *Tone 4. Ode 1. Heirmos:*
 *Traversing the deep of the Red Sea with unwetted feet, ancient Israel of old, by the cross-shaped hands of Moses, conquered the power of Amalek in the wilderness![^106]*
@@ -1414,7 +1416,7 @@ The most radiant beauty of athletes, come, all ye faithful, let us crown Theodor
 *Ode 7. Heirmos:*
 *In the Persian furnace the children of Abraham, burned rather with love of piety than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^117]*
 
-From the furnace of thy struggles, O glorious martyr, thou didst burn up the matter of wickedness, and wast a luminary of piety, singing: Blessed art Thou in the temple of Thy glory, O Lord!
+<sup class="folio-badge">[p. 49]</sup> From the furnace of thy struggles, O glorious martyr, thou didst burn up the matter of wickedness, and wast a luminary of piety, singing: Blessed art Thou in the temple of Thy glory, O Lord!
 
 *Troparion:*
 As a general, as one prudent and sober in deed, thou didst overcome the foolish and wicked king,[^118] and showed him to be powerless, having strengthened thyself with spiritual might!
@@ -1482,7 +1484,7 @@ Having engaged in the combat of suffering, thou didst act manfully against decei
 *Communion Verse:*
 *In everlasting remembrance shall the righteous man be.[^128]*
 
-[Decorative Headpiece]
+<sup class="folio-badge">[p. 51]</sup> [Decorative Headpiece]
 
 *IN THE SAME MONTH, ON THE 9TH DAY:*
 *Our Father among the Saints Cyril, Archbishop of Alexandria:*[^129]
@@ -1543,7 +1545,7 @@ Thou didst shake off the darkness of passions from thy soul, O Cyril, casting do
 *Troparion:*
 As a successful combatant, O father, thou didst firmly turn away from all carnal voluptuousness, as vain and baneful!
 
-*Theotokion:*
+<sup class="folio-badge">[p. 53]</sup> *Theotokion:*
 Thee who alone among women art blessed, as the divine dwelling place, in all comeliness let all of us glorify with joy!
 
 *Sessional Hymn, Tone 3, Podoben: "Beholding the beauty of thy virginity" (Красотѣ̀ дѣ́вства):*
@@ -1606,7 +1608,7 @@ An abyss of teachings of theology hast thou manifestly poured forth unto us from
 *Ikos:*
 Fairly at morning the sun appears exceedingly sacred and light-bearing: darkness is driven away, and the moon withdraws, for night cannot endure; it brightens the day, illumines the air, shows us a fair sky, embellishing the earth, causing flowers to spring up; the sea gleams, and together it adorns the whole world: but brighter than all of this is Cyril, whose wise doctrines save the world under heaven; for he enlightens the souls of the faithful, and ever piously conquers heresies; for he is a guide unto all countries, manifesting divine things!
 
-*Ode 7. Heirmos:*
+<sup class="folio-badge">[p. 55]</sup> *Ode 7. Heirmos:*
 *In the Persian furnace the children of Abraham, burned rather with love of piety than by flame, cried aloud: Blessed art Thou in the temple of Thy glory, O Lord![^152]*
 
 *Troparion:*
@@ -1636,7 +1638,7 @@ Unto the ineffable union of the Word Who was incarnate for our sake, the all-cra
 *Theotokion:*
 Incomprehensible in nature unto sight, the Son and Word of God took up abode in thee, O pure one; and having clothed Himself in our essence, as Merciful He appeared approachable in the flesh, O all-immaculate one, and took up abode with us who cry: Bless the Lord, all ye works of the Lord!
 
-*Ode 9. Heirmos:*
+<sup class="folio-badge">[p. 56]</sup> *Ode 9. Heirmos:*
 *Eve indeed, by the sickness of disobedience, brought in the curse; but thou, O Virgin Mother of God, by the blossoming of thy fruit-bearing, didst bud forth blessing unto the world; therefore all of us magnify thee![^159]*
 
 *Troparion:*
@@ -1665,7 +1667,7 @@ O heir of God, partaker of Christ, minister of the Lord, Cyril our father: accor
 *Tone 6, Podoben: "Having risen on the third day" (Трїдне́венъ):*
 Standing by the Wood of old at the time of crucifixion, the Virgin with the virgin disciple weeping cried aloud: Woe is me! How sufferest Thou, O Christ, Son of all impassibility?
 
-*At the Liturgy, the Beatitudes of the Feast, or of the Octoechos; and of the Saint, Ode 3.*
+<sup class="folio-badge">[p. 57]</sup> *At the Liturgy, the Beatitudes of the Feast, or of the Octoechos; and of the Saint, Ode 3.*
 *Prokeimenon, Tone 1:*
 *My mouth shall speak wisdom, and the meditation of my heart shall be of understanding.[^165]*
 *Verse: Hear this, all ye nations; give ear, all ye that inhabit the world.[^166]*
@@ -1722,7 +1724,7 @@ By purity of mind and brightness of soul, adorned with thy blood-dyeings, thou w
 *Theotokion:*
 O animate, divine, and most radiant house, good Mother of God, joy of the world: cast me not far away from thee, but show mercy, and deliver me from all temptations, that I may dance within thy protection!
 
-*Theotokion:*
+<sup class="folio-badge">[p. 59]</sup> *Theotokion:*
 ...thy protection.
 
 *Ode 3. Heirmos:*
@@ -1800,7 +1802,7 @@ With angelic voices thy Son is hymned, O Bride of God, the Creator of all, Who i
 *Troparion:*
 As is meet, the God-working grace crowned Thee before Thy struggles as a rich treasure of virtues, and enlightening Thee with gifts of wonders, perfected Thee radiant in the world!
 
-*Troparion:*
+<sup class="folio-badge">[p. 61]</sup> *Troparion:*
 Beholding the weapons of threat and the torturer of fire-bearing flame, having armed thy mind and soul with faith, and with a fearless understanding, thou didst proclaim Christ, thy Maker and Creator and Lord!
 
 *Theotokion:*
@@ -1858,7 +1860,7 @@ Thou didst receive, O Apostle, * unconquerable authority and power over demons *
 
 Assimilating thyself unto the first Goodness * and the natural and super-divine life, * thou wast a good man, * excellent according to essence, * and named by likeness a son of consolation;[^194] * by the goodness of thy manners * and the purity of mind, * thou wast shown forth as a genuine disciple of Christ!
 
-A well-attuned instrument * by spiritual working wast thou, O Barnabas; * thou wast entrusted with the calling of the Gentiles,[^195] * guiding them unto the knowledge of Christ * by words and deeds; * and thou didst enlighten all * to confess the true * hypostatic Godhead,[^196] * the Savior of our souls!
+<sup class="folio-badge">[p. 63]</sup> A well-attuned instrument * by spiritual working wast thou, O Barnabas; * thou wast entrusted with the calling of the Gentiles,[^195] * guiding them unto the knowledge of Christ * by words and deeds; * and thou didst enlighten all * to confess the true * hypostatic Godhead,[^196] * the Savior of our souls!
 
 *Glory... Tone 6, by Byzantios:*[^197]
 O all-praised Barnabas, * radiant vessel of the Holy Spirit, * as a son of consolation, * who before Paul wast the head of the Seventy disciples,[^198] * and with Paul again didst proclaim the Gospel unto the ends: * therefore having also fulfilled the word of grace by deeds, * thou didst offer thyself as a pure whole-burnt offering * unto thy Teacher, Christ; * pray ever, O glorious Apostle, * we pray thee, that our souls may be saved in peace!
@@ -1954,7 +1956,7 @@ Thy bright life, O most wise one, of the first Goodness and natural Essence show
 The divine choir of maidens divinely hymns thee as the fair one among women, O Mother of God, Sovereign Lady, embellished with the beauties of the Godhead; for beyond word didst thou give birth unto the Word, the Well-Doer!
 *Katavasia according to the Typikon.*
 
-*Ode 3. Heirmos:*
+<sup class="folio-badge">[p. 66]</sup> *Ode 3. Heirmos:*
 *The desert blossomed like a lily, O Lord, the barren Church of the Gentiles, by Thy coming, wherein my heart is established![^216]*
 
 *Troparion:*
@@ -1990,7 +1992,7 @@ The Son of God, co-eternal with the Spirit, having in His good pleasure taken fl
 
 *Sessional Hymn, Tone 8, Podoben: "Of Wisdom" (Премꙋ́дрости):*
 
-Having drawn [men] up by the net of the word * out of the depth of ignorance in a manner befitting God, * thou didst bring the nations through faith; * and being as a fountain of spiritual waters, * thou didst water the whole universe with grace; * therefore, having been saved through thee, O God-proclaimer, * with one voice we call thee blessed, as the close friend of Christ, * O Bartholomew, crying aloud unto thee: * Entreat Christ God * to grant remission of transgressions * unto them that celebrate thy holy memory with love!
+<sup class="folio-badge">[p. 67]</sup> Having drawn [men] up by the net of the word * out of the depth of ignorance in a manner befitting God, * thou didst bring the nations through faith; * and being as a fountain of spiritual waters, * thou didst water the whole universe with grace; * therefore, having been saved through thee, O God-proclaimer, * with one voice we call thee blessed, as the close friend of Christ, * O Bartholomew, crying aloud unto thee: * Entreat Christ God * to grant remission of transgressions * unto them that celebrate thy holy memory with love!
 
 *Glory, of Barnabas, Tone and Podoben the same [Tone 8] (Гла́съ и҆ подо́бенъ то́йже):*
 By words wast thou shown forth, * declaring the heavenly glory of God,[^222] * by the brightness of wonders * and the rays of power, * driving away the night of ignorance by grace, * and flashing forth the rays of the knowledge of God unto the ends of the earth. * Therefore today we the faithful glorify thy light-bearing and holy memory, * and cry aloud unto thee: O all-praised Barnabas, * entreat Christ God * to grant remission of sins * unto them that celebrate thy holy memory with love!
@@ -2015,7 +2017,7 @@ Healing Eve's ancient transgression, the Super-Divine One took up abode in thee,
 
 *Another Canon, Heirmos the same:*
 
-*Troparion:*
+<sup class="folio-badge">[p. 68]</sup> *Troparion:*
 Following the commandments of the Master, O all-praised Apostle Barnabas, thou didst distribute all thy possessions unto the poor,[^226] and wast a loud-voiced preacher of Christ!
 
 *Troparion:*
@@ -2095,7 +2097,7 @@ As a heaven declaring the glory of God wast thou seen by the Holy Spirit,[^237] 
 *Ode 7. Heirmos:*
 *The God-opposing decree of the lawless tyrant raised a high flame; but Christ spread spiritual dew over the pious youths, He Who is blessed and supremely praised![^238]*
 
-*Troparion:*
+<sup class="folio-badge">[p. 70]</sup> *Troparion:*
 The great mystery of the divine Incarnation, O Bartholomew, thou didst manifest unto the world: which is uncontainable and incomprehensible unto all, but containable unto the faithful alone, ineffable and believed!
 
 *Troparion:*
@@ -2129,7 +2131,7 @@ The great and small, the abundant and humble Gospel of the Savior thou didst tea
 *Troparion:*
 Like a river going forth from Zion,[^245] thou dost water the churchly assemblies, O exceedingly wealthy one, and hast poured forth a torrent of divine delight, most manifestly crying: Bless the Lord, all ye works of the Lord!
 
-*Troparion:*
+<sup class="folio-badge">[p. 71]</sup> *Troparion:*
 Manifestly with the brightest and greatest of divine gifts, as an Apostle thou wast divinely adorned; the dignity of all good renown surpasses that which is among men, O blessed one, beholding it by grace!
 
 *Theotokion:*
@@ -2192,7 +2194,7 @@ Jesus our God, * the Sun of Righteousness, * placed thee in all the fulness of t
 
 A pure vessel * wast thou shown to be, * illumined with the splendors of virtues, * and having received in thy heart, O Barnabas, * radiance from Him * and an illumination brighter than the sun, * brightly sending it forth unto the ends, * and enlightening them that sit in the darkness of folly,[^251] * O God-receiver!
 
-Like clouds, O blessed ones, * ye drop heavenly rain unto all the ends, * and water the souls of the faithful * with divine grace, * having drowned the tares of grievous ungodliness, * and made human souls * fruitful: * therefore in praises do we honor you, * Apostles of the Lord!
+<sup class="folio-badge">[p. 73]</sup> Like clouds, O blessed ones, * ye drop heavenly rain unto all the ends, * and water the souls of the faithful * with divine grace, * having drowned the tares of grievous ungodliness, * and made human souls * fruitful: * therefore in praises do we honor you, * Apostles of the Lord!
 
 *Glory... Tone 5, by Byzantios:*
 The Wisdom of God, the co-eternal Word of the Father, even as He foretold in the Gospels: Ye are the abundant vines, O all-praised Apostles,[^252] bearing the ripe and fair cluster in your branches; which the faithful eating, we sweeten our taste unto gladness: O God-receiving Bartholomew, and Barnabas, son of consolation, diligently pray ye for our souls!
@@ -2216,7 +2218,7 @@ O God-wise Father Onuphrius, * thou didst separate thyself * from worldly tumult
 
 O God-wise Father Onuphrius, * the night-time frost and the daytime heat * through hope of future things, * O acceptable one, didst thou endure; * having mortified thy members upon earth,[^258] * thou didst attain heavenly life;
 
-...joyfully didst thou enter into the bridal chamber, to behold the immeasurable beauty of thy Creator!
+<sup class="folio-badge">[p. 74]</sup> ...joyfully didst thou enter into the bridal chamber, to behold the immeasurable beauty of thy Creator!
 
 O God-wise Father Onuphrius, * glorious Paphnutius found thee * hiding in the desert like a treasure,[^259] * and clearly related unto them in the world * the accomplishments of thy labors, * enriching the faithful with narratives * of thy God-pleasing life, O all-praised one: * make us also imitators thereof * by thy prayers, O glorious one!
 
@@ -2239,7 +2241,7 @@ The sun grew dark, * beholding Thee nailed unto the Cross, O Giver of Light, * a
 *Glory... Tone 6:*
 Having preserved that which is according to the image unharmed,[^264] ascetically establishing your mind against destructive passions, ye attained as far as possible unto that which is according to the likeness:
 
-...for having valiantly compelled nature, ye strove to subjugate the worse unto the better, and to enslave the flesh unto the spirit: therefore ye were shown forth as the summit of monastics, desert citizens, instructors of them that run well,[^265] the sure rule of virtues. And now in the heavens, the mirrors being dissolved,[^266] ye purely behold the Holy Trinity, praying together for them that honor you with faith and love!
+<sup class="folio-badge">[p. 75]</sup> ...for having valiantly compelled nature, ye strove to subjugate the worse unto the better, and to enslave the flesh unto the spirit: therefore ye were shown forth as the summit of monastics, desert citizens, instructors of them that run well,[^265] the sure rule of virtues. And now in the heavens, the mirrors being dissolved,[^266] ye purely behold the Holy Trinity, praying together for them that honor you with faith and love!
 
 *Both now... of the Feast, or Theotokion; or Stavrotheotokion:*
 *Podoben: "On the third day" (Трїдне́венъ):*
@@ -2272,7 +2274,7 @@ Thou didst give birth unto Him Who was begotten of the Father before thee, yet t
 *Troparion:*
 As a second Peter the Church sets thee forth for us today, enlightening our thoughts by thy divine memory, O exceedingly wealthy Father!
 
-*Troparion:*
+<sup class="folio-badge">[p. 76]</sup> *Troparion:*
 Having cleansed the noetic eyes from the mire of passions, O venerable one, thou didst behold the immeasurable beauty of Christ the King Who glorified thee!
 
 *Troparion:*
@@ -2379,7 +2381,7 @@ Shine forth upon me the dawn of thy mercy, O Sovereign Lady, as I sit in the dar
 *Another Canon, Heirmos:*
 *O Giver of light and Creator of the ages, O Lord, guide us in the light of Thy commandments; for besides Thee we know no other God![^286]*
 
-*Troparion:*
+<sup class="folio-badge">[p. 79]</sup> *Troparion:*
 Ascending the mountains of honorable commandments, like Moses, O venerable one, thou didst manifestly see God,[^287] as far as thou wast able to contain, and being enlightened in all spiritual senses, thou wast greatly glorified!
 
 *Troparion:*
@@ -2451,7 +2453,7 @@ With a steadfast mind taking the Cross upon thy shoulder,[^300] thou didst follo
 *Troparion:*
 That which was hidden for many years as a treasure, the divine Word reveals secretly, O venerable Peter, for the manifest sweetness of all who in secret have acquired sinful defilements, having thee as a manifest intercessor clearly repenting!
 
-*Troparion:*
+<sup class="folio-badge">[p. 81]</sup> *Troparion:*
 Sweet-fragranced unto Christ by the vow of virtues wast Thou shown to be a censer, sweet myrrh being poured forth from thy precious relics, pouring it forth unto the wonder of all that behold it: for in the flesh Thou didst live an angelic life!
 
 *Theotokion:*
@@ -2586,7 +2588,7 @@ O God-wise Father Onuphrius, * lead me who now dwell in the desert of passions *
 *Glory... Tone 6:*
 Venerable Father, into all the earth went forth the sound of thy accomplishments: therefore in the heavens thou didst find the reward of thy labors; thou didst destroy the legions of demons and attained unto the angelic ranks, whose life thou didst blamelessly emulate;
 
-...having boldness before the Lord, ask peace for our souls!
+<sup class="folio-badge">[p. 86]</sup> ...having boldness before the Lord, ask peace for our souls!
 
 *Both now... Theotokion:*
 *Who will not call thee blessed?*
@@ -2601,7 +2603,7 @@ The souls of the righteous are in the hand of God, and no torment shall touch th
 *A Reading from the Wisdom of Solomon [Wisdom 4:7–15]:*
 Though the righteous happen to die early, he shall be in rest;[^336]
 
-...for honorable age is not that which stands in length of time, nor that is measured by number of years. But wisdom is the gray hair unto men, and an unspotted life is old age. He pleased God, and was beloved of Him; so that living among sinners he was translated; he was taken away, lest wickedness should alter his understanding, or deceit beguile his soul. For the bewitching of naughtiness obscures things that are honest, and the wandering of concupiscence undermines the simple mind. He, being made perfect in a short time, fulfilled a long time: for his soul pleased the Lord: therefore hastened He to take him away from among the wicked. This the people saw, and understood it not, neither laid they up this in their minds: that His grace and mercy are with His venerable ones, and that He hath respect unto His elect!
+<sup class="folio-badge">[p. 87]</sup> ...for honorable age is not that which stands in length of time, nor that is measured by number of years. But wisdom is the gray hair unto men, and an unspotted life is old age. He pleased God, and was beloved of Him; so that living among sinners he was translated; he was taken away, lest wickedness should alter his understanding, or deceit beguile his soul. For the bewitching of naughtiness obscures things that are honest, and the wandering of concupiscence undermines the simple mind. He, being made perfect in a short time, fulfilled a long time: for his soul pleased the Lord: therefore hastened He to take him away from among the wicked. This the people saw, and understood it not, neither laid they up this in their minds: that His grace and mercy are with His venerable ones, and that He hath respect unto His elect!
 
 *At the Litiya, Stichera, Tone 4:*
 Having left house and palace, thou didst settle in the desert shelterlessness, O all-blessed one, lovingly rejoicing in hills and valleys; in clefts and caves thou didst abide glad-heartedly, and invincible didst thou traverse impassable places; enduring frost and heat, thou wast not dismayed, but ever didst thou hasten to find the One Creator!
@@ -2652,7 +2654,7 @@ Emulating ancient Abraham, O Father, thou didst remove thyself from carnal kinsm
 *Glory... Both now... Theotokion:*
 Without seed thou alone didst give birth unto God, a wonder beyond the mind, O Virgin Mother: therefore, bowing down, we glorify thee as Mother of God; for thou didst give birth unto the King of Glory:
 
-...Whom entreat to give peace unto the world, and to save our souls!
+<sup class="folio-badge">[p. 90]</sup> ...Whom entreat to give peace unto the world, and to save our souls!
 
 *The Songs of Ascents [Anabathmoi], the 1st Antiphon of Tone 4.*
 *Prokeimenon, Tone 4: Precious in the sight of the Lord is the death of His venerable ones.[^346] Verse: What shall I render unto the Lord for all that He has rendered unto me?[^347]*
@@ -2686,7 +2688,7 @@ Emulating the angelic sight, thou didst reach the wilderness; and having withere
 *Troparion:*
 Appearing as a planted tree by the streams of the waters of abstinence,[^353] in good season, O Father, thou didst truly provide the good fruit of virtues by deed, O Onuphrius!
 
-*Troparion:*
+<sup class="folio-badge">[p. 91]</sup> *Troparion:*
 A most radiant star, having shone forth unto the universe from the wilderness, thou didst enlighten the assemblies of the faithful with the rays of pious ascetical struggles, O our Father, venerable Onuphrius!
 
 *Theotokion:*
@@ -2723,7 +2725,7 @@ Having found thee in the wilderness as a co-dweller with angels, a great equal-t
 *Troparion:*
 The Lord, Whom thou didst desire from thy soul, shone forth upon thee as the never-waning light of passionlessness, O Onuphrius:
 
-...and by the narratives of thine immaculate life thou didst completely enlighten the world, O wise one!
+<sup class="folio-badge">[p. 92]</sup> ...and by the narratives of thine immaculate life thou didst completely enlighten the world, O wise one!
 
 *Troparion:*
 As thou didst well proclaim, O blessed Onuphrius, that it is good to cleave unto our God,[^357] thou didst place the hope of thy soul in Him, and didst ever have His praise in thy mouth!
@@ -2814,7 +2816,7 @@ Having disdained transient and earthly things, O God-wise one, Thou didst love h
 
 *Tone 2:*
 
-Thou soughtest, O God-bearer, to behold the beauty of the Lord, and desiredst to converse alone with the Alone; therefore fleeing, thou didst leave the world, and didst abide in the wilderness and mountains; and having put on Christ,[^371] thou tookest no care for clothing, having fashioned for thyself a robe of incorruption, with which thou didst ascend into the heavenly bridal chamber, ever rejoicing, O venerable Onuphrius!
+<sup class="folio-badge">[p. 95]</sup> Thou soughtest, O God-bearer, to behold the beauty of the Lord, and desiredst to converse alone with the Alone; therefore fleeing, thou didst leave the world, and didst abide in the wilderness and mountains; and having put on Christ,[^371] thou tookest no care for clothing, having fashioned for thyself a robe of incorruption, with which thou didst ascend into the heavenly bridal chamber, ever rejoicing, O venerable Onuphrius!
 
 *Glory... Tone 6:*
 Today the great luminary, the foundation of hermits, the rule of all venerable monastics, the earthly angel and heavenly man, the great Onuphrius, passes most gloriously from earthly unto heavenly things, escorted by angelic ranks; therefore we also, assembled at his memory, hymn Christ with psalms and spiritual hymns, Who has thus worthily glorified him; and we pray: by his prayers may He save our souls, as He is the Lover of mankind!
@@ -2958,7 +2960,7 @@ The slumber of despondency and the sleep of sin have overtaken me, O Maiden; by 
 *Another Heirmos [Canon of St. Triphyllius]:*
 *I heard, O Lord, the report of Thy dispensation, and I glorified Thee, O only Lover of mankind![^387]*
 
-*Troparion:*
+<sup class="folio-badge">[p. 100]</sup> *Troparion:*
 Thou wast shown forth as a truly all-pure vessel, O all-blessed hierarch, and the Divine Spirit dwelt within thee!
 
 *Troparion:*
@@ -3003,7 +3005,7 @@ We faithful have known the Son, born of thee without seed, to be incarnate from 
 *Ode 6. Heirmos:*
 *Thou Who alone didst settle Jonah in the sea-monster, O Lord: me who am bound with the nets of the enemy, save as Thou didst him from corruption![^390]*
 
-*Troparion:*
+<sup class="folio-badge">[p. 101]</sup> *Troparion:*
 Thou didst desire to follow Christ's glorious sufferings, O virgin, and didst courageously endure the lacerations and the tearing apart of thy holy body.
 
 *Troparion:*
@@ -3076,7 +3078,7 @@ Thy holy body, lying in the tomb, O most glorious Aquilina, heals manifold disea
 *Theotokion:*
 Beyond speech thou didst give birth unto the incorruptible Word, Who delivered us from all corruption; therefore do all we glorify thee, O Virgin!
 
-*Another Heirmos [Canon of St. Triphyllius]:*
+<sup class="folio-badge">[p. 103]</sup> *Another Heirmos [Canon of St. Triphyllius]:*
 *Unto God Who descended into the fiery furnace unto the Hebrew children, and changed the flame into dew, sing, ye works, as unto the Lord, and exalt Him above all unto all ages![^396]*
 
 *Troparion:*
@@ -3115,7 +3117,7 @@ We cry unto thee the voice of the angels, O all-pure one: Rejoice, salvation of 
 *Troparion:*
 Having lifted up the noetic eye unto the heights, thou didst come to know the Trinitarian dawn, and having forsaken earthly things, O wise one, thou didst divinely and richly endow all with divine enlightenment; therefore do we worthily magnify thee in hymns!
 
-*Troparion:*
+<sup class="folio-badge">[p. 104]</sup> *Troparion:*
 Thou wast shown forth as a noetic luminary unto Leukosia, O all-blessed one, traversing the surrounding regions, O wise one, and divinely adorning them with sacred knowledge of Christ as with animate rays, and immediately delivering them from the deceit of the world.
 
 *Troparion:*
@@ -3137,7 +3139,7 @@ Of old, prayer bestowed the child of the Shunammite's faith,[^400] whom when he 
 
 *Other Stichera of St. Methodius, Tone 8:*
 
-*Tone 8, Podoben: The same [O most marvelous wonder] (Подо́бенъ то́йже):*
+<sup class="folio-badge">[p. 105]</sup> *Tone 8, Podoben: The same [O most marvelous wonder] (Подо́бенъ то́йже):*
 O God-wise Father Methodius: like a lion by the roaring of thy most wise teachings, thou didst terrify the crafty earthen fox;[^402] and unable to endure thy rebuke, the impious one cut them with the robbery of the sword; yet thou didst not abandon the perishing flock of Christ, having become a champion for the Orthodox people.
 
 The confirmation of Orthodoxy, the shepherd of the Church, the adornment of monastics, a river flooded with the waters of the Spirit, a chalice pouring forth a most sweet drink, a luminary enlightening the ends of the world, sharpened on both sides by grace and cutting down the hosts of the impious—this art thou, O Methodius!
@@ -3158,7 +3160,7 @@ Beholding Thee nailed unto the wood of the Cross, O Jesus, she that knew not wed
 *And we sing the Sticheron, Tone 4:*
 Joyfully today the Church of God is robed and rejoices, crying: My beauty has been made clearer than that of every city, for lo! the glorious Methodius, the great treasure of hierarchs, has made his journey unto the heavens! Come then, ye feast-lovers, assembly of the Orthodox, forming a choir together around the divine shrine, receiving streams of healings from it, to entreat Christ God to deliver the universe from every heresy!
 
-*Glory... Tone 6:*
+<sup class="folio-badge">[p. 106]</sup> *Glory... Tone 6:*
 O prophet, preacher of Christ, who wast never parted from the throne of majesty, and dost ever stand by each that is sick, serving in the highest, thou blessest the universe; being glorified everywhere, ask purification for our souls!
 
 *Both now... Forefeast or Theotokion.*
@@ -3232,7 +3234,7 @@ Thy tongue was a rain-bearing cloud, O Methodius; for watering the hearts of the
 *Troparion:*
 Setting upright the word of faith, thou didst endure the trial of stripes, and wast condemned to sit in a dark prison, O Father; therefore hast thou passed over unto the never-waning Light, rejoicing!
 
-*Troparion:*
+<sup class="folio-badge">[p. 108]</sup> *Troparion:*
 Thou didst sing the sufferings of the martyrs, and didst partake of their inalienable joy, O Father, having suffered doubly with unceasing afflictions and wounds, O Methodius!
 
 *Theotokion:*
@@ -3265,7 +3267,7 @@ Beholding thy Son lifted up upon the wood, O all-pure one, torn in maternal comp
 *Troparion:*
 As of old Thou didst heal the waters, so now heal my barren mind, O Benefactor, by Elisha's prayers!
 
-*Troparion:*
+<sup class="folio-badge">[p. 109]</sup> *Troparion:*
 Thou wast divinely enriched with the revelation of the things on high, and by wild beasts thou didst take away the wickedness of the children.
 
 *Troparion:*
@@ -3313,7 +3315,7 @@ Cease not to pray unto Him Whom thou gavest birth, O Mother of God, to save our 
 *Troparion:*
 Illumined with the thrice-radiant Light, O glorious one, thou didst piously drive away the gloomy and dark mist of heresy, and wast a star, flashing with rays upon the faithful.
 
-*Troparion:*
+<sup class="folio-badge">[p. 110]</sup> *Troparion:*
 Sharpened by the Spirit, thy tongue was shown forth as the reed of a swiftly writing scribe,[^415] O Methodius, truly inscribing upon the tablets of the heart the divine law of grace.
 
 *Troparion:*
@@ -3352,7 +3354,7 @@ First indeed the elder upon the seat praised the Lord upon the hierarchal throne
 *Theotokion:*
 As the only Mother of our God, O Lady Mother of God, all creation knows thee; for thou alone didst ineffably contain God in thy womb, unconsumed by the divine fire.
 
-*Kontakion, Tone 2:*
+<sup class="folio-badge">[p. 111]</sup> *Kontakion, Tone 2:*
 *Tone 2, Podoben: "Seeking the highest" (Вы́шнихъ и҆щѧ̀):*
 Thou didst appear as a prophet of God, having received a double portion of grace, truly worthy of thee, O blessed Elisha; for thou wast a companion of Elijah, with him unceasingly praying unto Christ God for us all.
 
@@ -3425,7 +3427,7 @@ Thou art the One Only-begotten on high, and the same One below: without a mother
 *Ode 9. Heirmos:*
 *Thee Who beyond mind and word art the Mother of God, Who in time ineffably gavest birth unto the Timeless One: we the faithful with one accord magnify!*
 
-*Troparion:*
+<sup class="folio-badge">[p. 113]</sup> *Troparion:*
 Drawing up the iron with a cutting stick, the prophet taught that the clay nature of men is lifted up by the Cross.[^430]
 
 *Troparion:*
@@ -3517,7 +3519,7 @@ Thou wast shown forth as an undefiled and pure resting-place of God, having rece
 *Theotokion:*
 Thou didst prophetically raise up the fallen tabernacle of Adam,[^443] O All-pure one, having borne the Savior and God in thy womb.
 
-*Ode 3. Heirmos:*
+<sup class="folio-badge">[p. 116]</sup> *Ode 3. Heirmos:*
 *The Church of Christ has been established in faith; for unceasingly singing she cries out in hymns: Holy art Thou, O Lord, and my spirit hymns Thee!*
 
 *Troparion:*
@@ -3556,7 +3558,7 @@ Having received the mirror of the Holy Spirit, O Amos, gleaming with light, thou
 
 *Theotokion:*
 
-*Theotokion:*
+<sup class="folio-badge">[p. 117]</sup> *Theotokion:*
 The Word dwelt in thee, O pure one, reforming my nature, which had fallen of old through transgression.
 
 *Ode 5. Heirmos:*
@@ -3629,7 +3631,7 @@ Ineffable is the prophetic blessed glory: for the Holy Spirit dwelt in them, sho
 *Theotokion:*
 Thou didst take away my garment of deadness and corruption, O Virgin, having given birth unto the saving garment of the incarnate God for men; therefore do we all ever magnify thee.
 
-*The Same Month, on the 16th Day:*
+<sup class="folio-badge">[p. 119]</sup> *The Same Month, on the 16th Day:*
 *The Holy Wonderworker Tikhon of Amathus:*
 
 *Stichera, Tone 8. Podoben: "What shall we call you" (Что̀ вы̀ нарече́мъ):*
@@ -3699,7 +3701,7 @@ A sword pierced thy most holy soul, O all-immaculate Mother of Christ God, when 
 *Ode 4. Heirmos:*
 *Thou art my strength, O Lord, Thou art also my power, Thou art my God, Thou art my rejoicing, Who didst not leave the bosom of the Father, and visited our poverty; therefore with the Prophet Habakkuk I cry unto Thee: Glory to Thy power, O Lover of mankind![^462]*
 
-*Troparion:*
+<sup class="folio-badge">[p. 122]</sup> *Troparion:*
 Having received the strength of the Spirit, O father, thou wast shown forth unconquerable and untamable; thou dost strengthen [the faithful] as a military commander strengthens soldiers, summoning them unto the onslaught; therefore, having established thy victory without blood, thou didst receive the crown of martyrdom.
 
 *Troparion:*
@@ -3729,7 +3731,7 @@ Fashioned like the heavens wast thou shown forth, O Mother, brighter than the su
 *Ode 6. Heirmos:*
 *Cleanse me, O Savior, for many are mine iniquities, and bring me up from the depth of evils, I pray Thee; for unto Thee have I cried, and do Thou hear me, O God of my salvation![^465]*
 
-*Troparion:*
+<sup class="folio-badge">[p. 123]</sup> *Troparion:*
 Driving away the demonic snare from thy flock, O marvelous one, and banishing the idol-deceit of polytheism, thou wast shown forth as terrible unto adversaries, O God-proclaiming, all-wise Tikhon.
 
 *Troparion:*
@@ -3793,7 +3795,7 @@ Grant me victory over passions by thy prayers, I pray, and account me worthy, O 
 *Theotokion:*
 Save me, O Mother of God, who didst give birth unto the Salvation of the world, by thy prayers delivering me from the manifold temptations and tangled trials that come upon me; for upon thee have I, thy faithful servant, placed the hope of my salvation.
 
-*The Same Month, on the 17th Day:*
+<sup class="folio-badge">[p. 125]</sup> *The Same Month, on the 17th Day:*
 *Commemoration of the Holy Martyrs Manuel, Sabel, and Ismael:*
 
 *Stichera, Tone 4. Tone 4, Podoben: "As one valiant among martyrs" (Ꙗ҆́кѡ до́блѧ):*
@@ -3813,7 +3815,7 @@ What is this sight seen, which is beheld by mine eyes, O Master? Thou Who uphold
 *Troparion, Tone 4:*
 Thy martyrs, O Lord, in their sufferings received incorruptible crowns from Thee, our God; for possessing Thy strength, they cast down the tyrants and shattered the powerless insolence of demons: by their supplications, save our souls!
 
-*At Matins, both Canons of the Octoechos, and of the Saints to 4. Tone 8.*
+<sup class="folio-badge">[p. 126]</sup> *At Matins, both Canons of the Octoechos, and of the Saints to 4. Tone 8.*
 *Ode 1. Heirmos:*
 *Unto Him Who shook the tyranny of Pharaoh in the sea, and guided Israel through dry land, let us sing unto Christ, for He has been glorified unto the ages![^471]*
 
@@ -3893,7 +3895,7 @@ The holy martyrs escaped noetic defilements, being saved without tempest, guided
 *Troparion:*
 The earth opening wide covered your blood, O holy ones, and suddenly your relics were hidden in the earthly treasuries.
 
-*Troparion:*
+<sup class="folio-badge">[p. 128]</sup> *Troparion:*
 Give peace unto the world, O God, and as Thou art compassionate, save Thy flock unharmed, by the prayers of Thy glorious passion-bearers.
 
 *Theotokion:*
@@ -3965,7 +3967,7 @@ As possessing tender mercy and great compassion, look down, O all-hymned Virgin 
 *Gospel according to Luke, pericope 66 [Luke 12:32-40].*
 *Communion Hymn: Rejoice in the Lord, O ye righteous: praise is meet for the upright [Ps. 32:1 LXX].*
 
-*The Same Month, on the 18th Day:*
+<sup class="folio-badge">[p. 130]</sup> *The Same Month, on the 18th Day:*
 *Commemoration of the Holy Martyr Leontius:*
 
 *Stichera, Tone 4. Tone 4, Podoben: "What shall we call you" (Что̀ вы̀ нарече́мъ):*
@@ -4349,7 +4351,7 @@ Come, let us hymn the beauty of Jacob, most pure Mary, singing in unison: All ye
 *Troparion:*
 Having been illumined, O glorious one, with the radiance of the light-pourings of the Spirit, thou sendest forth upon all supernatural flashings of miracles, as a disciple of Emmanuel: Whom magnifying, we call thee blessed, O beholder of God!
 
-*Troparion:*
+<sup class="folio-badge">[p. 143]</sup> *Troparion:*
 Standing with the angelic ranks, O divinely seeing eyewitnesses and beholders of the Only-begotten, Who for our sake became poor in the flesh: fervently pray ye ever unto Him to save our souls![^527]
 
 *Theotokion:*
@@ -4460,7 +4462,7 @@ With divine Gabriel, O blessed Virgin, we ever cry "Rejoice!" unto thee: for tho
 *Sessional Hymn, Tone 4:*
 *Tone 4, Podoben: "Thou Who wast lifted up" (Вознесы́йсѧ):*
 
-A fair altar didst thou make thy heart, sacredly offering unbloody sacrifices unto God; and having suffered manfully and having been sacrificed, thou wast offered as a victim, O Methodius, unto Him Who was sacrificed for our sake: Whom do thou fervently beseech ever to save all who hymn thee with love![^550]
+<sup class="folio-badge">[p. 147]</sup> A fair altar didst thou make thy heart, sacredly offering unbloody sacrifices unto God; and having suffered manfully and having been sacrificed, thou wast offered as a victim, O Methodius, unto Him Who was sacrificed for our sake: Whom do thou fervently beseech ever to save all who hymn thee with love![^550]
 
 *Glory... Both now... Theotokion:*
 The multitude of my unclean thoughts and the surges of improper imaginations, who can declare, O all-immaculate one? And the assaults of my bodiless foes and their malice, who can tell? But by thy supplication, O good one, grant me deliverance from them all!
@@ -4526,7 +4528,7 @@ Thou wast a sacred initiate of the Holy Trinity, a preacher of the divine comman
 *Troparion:*
 Consecrated, O divinely wise one, and shining with the blood of martyrs of the truth, with them thou singest unceasingly: Blessed art Thou, O Lord God of our fathers!
 
-*Troparion:*
+<sup class="folio-badge">[p. 149]</sup> *Troparion:*
 Established in faith, thou didst extinguish the idolatrous flame by the streams of thy holy blood, O martyr, crying aloud thus: Blessed art Thou, O Lord God of our fathers![^562]
 
 *Troparion:*
@@ -4655,7 +4657,7 @@ Not bodily strength, O most wealthy one, but unconquerable longing for Christ's 
 
 *Theotokion:*
 
-...Grant cleansing unto our negligences, as Thou art without sin, and pacify Thy world, O God, through the prayers of her that bare Thee![^585]
+<sup class="folio-badge">[p. 153]</sup> ...Grant cleansing unto our negligences, as Thou art without sin, and pacify Thy world, O God, through the prayers of her that bare Thee![^585]
 
 *Ode 5. Heirmos:*
 *Rising early, we cry unto Thee, O Lord, save us: for Thou art our God, and beside Thee we know no other![^586]*
@@ -4697,7 +4699,7 @@ In the path of the Lord didst thou walk from infancy, O thrice-blessed one, and 
 *Ode 7. Heirmos:*
 *The Hebrew children in the furnace boldly trampled down the flame, and changed the fire into dew, crying: Blessed art Thou, O Lord God, unto the ages![^590]*
 
-Sweet-smelling myrrh drops forth from thy praiseworthy and glorious memory, O soldier of Christ, unto them that unceasingly sing: Blessed art Thou, O Lord God, unto the ages![^591]
+<sup class="folio-badge">[p. 154]</sup> Sweet-smelling myrrh drops forth from thy praiseworthy and glorious memory, O soldier of Christ, unto them that unceasingly sing: Blessed art Thou, O Lord God, unto the ages![^591]
 
 *Troparion:*
 Ineffable glory crowns them that are gathered unto thy praise, O soldier of Christ, who unceasingly sing: Blessed art Thou, O Lord God, unto the ages!
@@ -4862,7 +4864,7 @@ By the sprinkling of thy precious blood, the Church dyed a purple robe for herse
 *Troparion:*
 Like a rose, like a sweet-smelling lily, like the paradise of God wast thou shown forth, having in the midst the Tree of Life, the Creator of all and Lord, O Eusebius: now thou fillest us with divine sweet fragrance!
 
-...of the Holy Spirit.[^621]
+<sup class="folio-badge">[p. 159]</sup> ...of the Holy Spirit.[^621]
 
 *Theotokion:*
 Perceiving the immeasurable depth of thy mystery, the God-proclaiming prophets clearly foreannounced this, O Maiden, by riddles and divine prophecies; for above speech didst thou in the flesh give birth unto the Word of the Father, O pure one!
@@ -4901,7 +4903,7 @@ All them that were weighed down with the drunkenness of deceit, the heretics, th
 *Theotokion:*
 As higher than the heavenly powers, thou didst bear the most high Word, Who lifted up from the earth the fallen nature of mankind, O all-hymned one!
 
-*Ode 9. Heirmos:*
+<sup class="folio-badge">[p. 160]</sup> *Ode 9. Heirmos:*
 *Truly we confess thee to be the Mother of God, who are saved through thee, O pure Virgin, magnifying thee with the bodiless choirs![^627]*
 
 *Troparion:*
@@ -4935,7 +4937,7 @@ Bassa and Paula bore thee upon their shoulders by the command of Him Who upholds
 
 *Other Stichera of the Birthgiver of God, in the Same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже):*
 
-*When thou singest Alleluia, speak these stichera first:[^632]*
+<sup class="folio-badge">[p. 161]</sup> *When thou singest Alleluia, speak these stichera first:[^632]*
 
 *Sticheron:*
 Rejoice, sun-like ray, throne of the unsetting Sun, who didst dawn forth the inscrutable Sun; rejoice, illuminate the mind with divine splendors, O lightning flash that hast enlightened the ends of the earth, true radiance of gold, all-good and all-immaculate one, who hast shone forth the unwaning light upon the faithful!
@@ -5036,7 +5038,7 @@ Having a radiant mind filled with prophecy, thou, O glorious Bassa, wast account
 
 *Theotokion:*
 
-...O Mother of God, heal the affliction of my soul, who didst bear the most good Word Who blesses all!
+<sup class="folio-badge">[p. 164]</sup> ...O Mother of God, heal the affliction of my soul, who didst bear the most good Word Who blesses all!
 
 *Ode 6. Heirmos:*
 *I will sacrifice unto Thee with the voice of praise, O Lord, the Church cries aloud unto Thee, having been cleansed from the blood of demons by the blood that flowed for mercy's sake from Thy side.[^640]*
@@ -5128,7 +5130,7 @@ Thou who wast born according to the divine promise: when the most marvelous and 
 
 *Glory, Tone 1. Idiomelon:*
 
-Sweet fragrance is fitting for John; the beauty of songs is fitting for the Baptist; for he proclaimed the beginning of our salvation, leaping in the womb, and crying aloud in the wilderness: Repent!—the warrior of the King, the forerunner of grace, heralding the Lamb and entreating the Savior for our souls![^651]
+<sup class="folio-badge">[p. 167]</sup> Sweet fragrance is fitting for John; the beauty of songs is fitting for the Baptist; for he proclaimed the beginning of our salvation, leaping in the womb, and crying aloud in the wilderness: Repent!—the warrior of the King, the forerunner of grace, heralding the Lamb and entreating the Savior for our souls![^651]
 
 *Other Theotokion: Receive into thy hands:*
 
@@ -5192,7 +5194,7 @@ In those days, there was a certain man of the tribe of Dan, whose name was Manoa
 *The Reading from the Prophecy of Isaiah (40:1–3, 9; 41:17–18; 45:8; 48:20–21; 54:1):[^667]*
 Thus says the Lord: Comfort ye, comfort ye My people, says God; speak ye, O priests, to the heart of Jerusalem, entreat her, for her humility is multiplied; for her sin is loosed, for she has received from the Lord's hand double for her sins. The voice of one crying in the wilderness: Prepare ye the way of the Lord, make straight the paths for our God! Get thee up into the high mountain, O thou that bringest good tidings to Zion; lift up thy voice with strength, O thou that bringest good tidings to Jerusalem! Lift it up, be not afraid: I the Lord God, I will hear the poor of Israel, and will not forsake them. But I will open rivers in high places, and fountains in the midst of the valleys; I will make the wilderness a pool of water, and the dry land springs of water. Let the heaven rejoice from above, and let the clouds shower righteousness; let the earth shine forth, and let mercy blossom, and let righteousness spring up together! With the voice of joy declare ye, let it be heard! Utter it even to the ends of the earth; say ye: The Lord has redeemed His servant Jacob! And if they thirst in the desert, He will bring forth water for them out of the rock. Rejoice, thou barren that barest not; break forth and cry, thou that didst not travail with child: for more are the children of the desolate than of her that has a husband![^668]
 
-*At the Litiya, stichera, Idiomela, Tone 1:*
+<sup class="folio-badge">[p. 171]</sup> *At the Litiya, stichera, Idiomela, Tone 1:*
 Let the mountains drop down sweetness, and let the hills leap like lambs; for he who is to dwell with us has been born of Elizabeth: the forerunner of the Lord, who in his birth loosed the speechlessness of his father; therefore do we also cry unto him: O baptizer of Christ, pray that our souls may be saved![^669]
 
 *Sticheron:*
@@ -5257,7 +5259,7 @@ We ever give thanks unto thee, O Birthgiver of God, and magnify thee, O pure one
 *After Psalm 50, the sticheron, Tone 2: He who was sanctified from his mother's womb: (Written at the Aposticha).*
 *Two canons: the first by John the Monk, Tone 4:*
 
-*Ode 1. Heirmos:*
+<sup class="folio-badge">[p. 174]</sup> *Ode 1. Heirmos:*
 *He Who was born of the Virgin: drown Thou, I pray Thee, the tripartite nature of my soul in the deep of impassibility, having drowned the mighty captains; that in the mortification of the body, as upon a timbrel, I may sing a song of victory unto Thee![^683]*
 
 *Troparion:*
@@ -5537,7 +5539,7 @@ The joy-bearing nativity of the forerunner today looses the sorrow of his father
 
 *Theotokion, the same Podoben (Подо́бенъ то́йже):*
 
-The prophets proclaimed, the apostles taught, and the martyrs in God-wise manner clearly confessed Thy Son, O Birthgiver of God, the God of all, O all-pure one; with them do we magnify thee, having been delivered through thee from the ancient condemnation![^716]
+<sup class="folio-badge">[p. 182]</sup> The prophets proclaimed, the apostles taught, and the martyrs in God-wise manner clearly confessed Thy Son, O Birthgiver of God, the God of all, O all-pure one; with them do we magnify thee, having been delivered through thee from the ancient condemnation![^716]
 
 *On the Praises, stichera on 4:*
 *Tone 8, Podoben: "O most marvelous wonder" (Ѽ пресла́внагѡ чудесѐ):*
@@ -5560,7 +5562,7 @@ The star of stars, the forerunner, from a barren womb is born on earth today, Jo
 
 *At the Liturgy, the Beatitudes of the forerunner from the First Canon, Ode 3 on 4; and from the Second Canon, Ode 6 on 4. After the Entrance, the Troparion of the temple of Christ, and of the Birthgiver of God, if there be one, then the Troparion of the forerunner. After this, the Kontakion of the temple of Christ. Glory, of the forerunner; Both now, of the temple of the Birthgiver of God. If there be no temple of the Birthgiver of God: Both now, the Kontakion of the temple of Christ. If there be no temple of Christ, we say the Troparion first of the forerunner; Glory, his Kontakion; Both now:*
 
-...*O Protection of Christians unashamed.[^722]* The Prokeimenon, Epistle, and Gospel we read only for the forerunner; likewise the Communion Verse.
+<sup class="folio-badge">[p. 183]</sup> ...*O Protection of Christians unashamed.[^722]* The Prokeimenon, Epistle, and Gospel we read only for the forerunner; likewise the Communion Verse.
 
 *Prokeimenon, Tone 7:*
 The righteous man shall be glad in the Lord, and shall hope in Him.[^723]
@@ -5619,7 +5621,7 @@ Thy lamb Febronia, O Jesus, cries aloud with a great voice: Thee, O my Bridegroo
 
 *At Matins, one canon from the Octoechos; and of the forerunner on 4, and of the saint on 4.*
 
-*Canon of the forerunner, by John the Monk, Tone 8.[^737]*
+<sup class="folio-badge">[p. 185]</sup> *Canon of the forerunner, by John the Monk, Tone 8.[^737]*
 *Ode 1, Tone 8. Heirmos:*
 *Having traversed the water as dry land, and having escaped from the wickedness of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God![^738]*
 
@@ -5740,7 +5742,7 @@ A rain-bearing cloud, sprinkling the rain of understanding, stretched out as a r
 *Troparion:*
 With incorruptible gifts, and divine benefactions, and bounties do thou enrich me, who am impoverished and naked of every virtue; and clothe me with thy saving protection as with a divine garment!
 
-...garment![^760]
+<sup class="folio-badge">[p. 189]</sup> ...garment![^760]
 
 *Troparion:*
 Having sprouted foul thoughts and corrupting imaginations, O blessed one, my soul is overcome with the thorns of passions; burning up this matter with the fire of thy prayers, do thou cleanse it, and plant the fear of God in it entirely!
@@ -5775,7 +5777,7 @@ O great protector of Christians, fervent comforter of sinners, orator of the hea
 
 *Theotokion:*
 
-Thou art the ladder equal to heaven, O Sovereign Lady, stretched out from earth unto heaven; thou art truly the impassable door, yea rather the all-golden jar, and the bridge leading up to heaven and opening the ascents of life![^767]
+<sup class="folio-badge">[p. 190]</sup> Thou art the ladder equal to heaven, O Sovereign Lady, stretched out from earth unto heaven; thou art truly the impassable door, yea rather the all-golden jar, and the bridge leading up to heaven and opening the ascents of life![^767]
 
 *Other Canon. Ode 6. The same Heirmos:*
 *Troparion:*
@@ -5862,7 +5864,7 @@ O initiate of the heavenly bridal chamber, true friend of the Bridegroom Christ,
 
 *Theotokion:*
 
-...O all-pure Virgin Mother of God, animate tongs of the immaterially burning Coal,[^789] and flame-bearing throne of Him Who is borne by the Cherubim: burn up the matter of my soul with the immaterial fire, and deliver me from the unquenchable fire![^790]
+<sup class="folio-badge">[p. 193]</sup> ...O all-pure Virgin Mother of God, animate tongs of the immaterially burning Coal,[^789] and flame-bearing throne of Him Who is borne by the Cherubim: burn up the matter of my soul with the immaterial fire, and deliver me from the unquenchable fire![^790]
 
 *Other Canon. Ode 9. The same Heirmos:*
 O divine dove of the Master, gilded with childish radiance, having enlightened thy body by fasting, gilded on thy wings with gold-like flashes of thy confession and of thy divine blood: enlighten them that hymn thee!
@@ -5947,7 +5949,7 @@ Submitting unto the laws of the Master, O venerable one, thou didst take thy cro
 
 *Theotokion:*
 
-Thou didst appear adorned with the beauty of virtues, and didst bear the fair Christ, O Virgin, Who adorned men with the fair beauties of the Godhead, O Ever-virgin.
+<sup class="folio-badge">[p. 196]</sup> Thou didst appear adorned with the beauty of virtues, and didst bear the fair Christ, O Virgin, Who adorned men with the fair beauties of the Godhead, O Ever-virgin.
 
 *Ode 3. Heirmos:*
 *Thou Who didst establish the earth upon nothing by Thy command, and didst suspend it gravitationally unsupported: upon the immovable rock of Thy commandments establish Thy Church, O Christ, Who alone art good and the Lover of mankind![^814]*
@@ -5972,7 +5974,7 @@ Having fallen into many-entangled temptations, buffeted by the tempest of visibl
 
 *Stavrotheotokion:*
 
-Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried aloud weeping, and bitterly lamenting, cried: The world indeed rejoices, receiving redemption through Thee; but my womb burns, beholding Thy crucifixion which Thou endurest out of tender mercy of compassion, O longsuffering Lord, Abyss of mercy and unemptying Fountain! Have compassion and grant remission of transgressions unto them that with faith hymn Thy divine passions![^818]
+<sup class="folio-badge">[p. 197]</sup> Beholding the Lamb and Shepherd and Deliverer upon the Cross, the Ewe-lamb cried aloud weeping, and bitterly lamenting, cried: The world indeed rejoices, receiving redemption through Thee; but my womb burns, beholding Thy crucifixion which Thou endurest out of tender mercy of compassion, O longsuffering Lord, Abyss of mercy and unemptying Fountain! Have compassion and grant remission of transgressions unto them that with faith hymn Thy divine passions![^818]
 
 *Ode 4. Heirmos:*
 *Perceiving Thy divine emptying beforehand, O Christ, Habakkuk cried trembling unto Thee: For the salvation of Thy people, to save Thine anointed, art Thou come![^819]*
@@ -6007,7 +6009,7 @@ A most fair cluster of the divine vineyard wast thou shown forth, O venerable Da
 *Theotokion:*
 Direct my life and intellectual movements, O Mother of God, unto the divine will of Him Who ineffably came unto us from thee!
 
-*Ode 6. Heirmos:*
+<sup class="folio-badge">[p. 198]</sup> *Ode 6. Heirmos:*
 *Calm the sea of passions raging with a soul-corrupting tempest, O Master Christ, and lead me up from corruption, as Thou art tenderhearted![^828]*
 
 *Troparion:*
@@ -6045,7 +6047,7 @@ By thy childbearing was the human curse loosed, O only all-blessed one; therefor
 
 *Ode 8. Heirmos:*
 
-*Unto Thee the Fashioner of all, the youths in the furnace having woven a worldwide choir sang: All ye works, hymn the Lord, and supremely exalt Him unto all ages![^838]*
+<sup class="folio-badge">[p. 199]</sup> *Unto Thee the Fashioner of all, the youths in the furnace having woven a worldwide choir sang: All ye works, hymn the Lord, and supremely exalt Him unto all ages![^838]*
 
 *Troparion:*
 An intellectual morning hast thou appeared unto them that are in the darkness of life, O blessed one, illuminating the light of understanding unto all that honor thee with love and supremely exalt Christ unto all ages![^839]
@@ -6083,7 +6085,7 @@ From worldly gladness as from defilement didst thou turn aside, and having withe
 
 *Theotokion:*
 
-Truly do we confess thee to be the Birthgiver of God, O Sovereign Lady, who through thee have been saved; for ineffably didst thou bear the Lord Who destroyed death by the Cross, and drew unto Himself the assemblies of the venerable; with whom we praise thee, O Virgin![^848]
+<sup class="folio-badge">[p. 200]</sup> Truly do we confess thee to be the Birthgiver of God, O Sovereign Lady, who through thee have been saved; for ineffably didst thou bear the Lord Who destroyed death by the Cross, and drew unto Himself the assemblies of the venerable; with whom we praise thee, O Virgin![^848]
 
 *At the Aposticha, from the Octoechos.*
 *Glory, Tone 6:*
@@ -6102,7 +6104,7 @@ O all-lauded father Sampson, with the burning heats of self-control thou didst w
 *Sticheron:*
 O God-wise father Sampson, thou wast numbered among the fasters, adorned with impassibility, and didst take up thine abode in the habitations of the venerable, where is the unsetting light, and where is the Tree of life; and now pray that peace and great mercy be granted unto our souls![^853]
 
-*Sticheron:*
+<sup class="folio-badge">[p. 201]</sup> *Sticheron:*
 O God-inspired Sampson, thou wast a luminary, enlightening the world under the sun with the rays of miracles, driving away the darkness of soul-corrupting diseases, dispelling demonic gloom; and now pray that peace and great mercy be granted unto our souls.[^854]
 
 *Glory, both now, Theotokion, in the same Tone and Podoben (Гла́съ и҆ подо́бенъ то́йже):*
@@ -6171,7 +6173,7 @@ Thee, O all-immaculate Mistress, radiant palace of the Word, do we hymn and call
 
 *Ode 5. Heirmos:*
 
-*Ode 5. Heirmos:*
+<sup class="folio-badge">[p. 203]</sup> *Ode 5. Heirmos:*
 *O Lord, Giver of light and Creator of the ages, guide us in the light of Thy commandments, for we know no other God beside Thee.[^860]*
 
 *Troparion:*
@@ -6207,7 +6209,7 @@ As unto an excellent physician and acceptable intercessor, running unto thy divi
 *Ikos:*
 Let us praise the venerable Sampson, who accomplished an aged, gentle, meek, and blameless life, who splendidly received the firm and ineffable grace of miracles—the nourisher of the hungry, the helper of those in need, and a great defender, who erected for the sick a divine temple of healings.
 
-*Ode 7. Heirmos:*
+<sup class="folio-badge">[p. 204]</sup> *Ode 7. Heirmos:*
 *When the golden image was served on the plain of Dura, Thy three youths took no heed of the godless command; but cast into the midst of the fire, being bedewed, they sang: Blessed art Thou, O God of our fathers![^863]*
 
 *Troparion:*
@@ -6268,7 +6270,7 @@ Precious in the sight of the Lord is the death of His venerable ones.[^868]
 *Communion Verse:*
 In everlasting remembrance shall the righteous be: he shall not be afraid of evil tidings.[^871]
 
-*JUNE 28:*
+<sup class="folio-badge">[p. 206]</sup> *JUNE 28:*
 *The Same Month, on the 28th Day:*
 *Translation of the Relics of the Holy Wonderworkers and Unmercenaries Cyrus and John.[^872]*
 
@@ -6462,7 +6464,7 @@ Thou hast given praise unto Thy Church, O Lord: Thine honorable Apostles, wherei
 
 Thou hast given confirmation unto Thy Church, O Lord: the steadfastness of Peter, the intellect of Paul, and radiant wisdom, their true theology dispelling Hellenic delusion;[^901]
 
-therefore, mystically guided by them both, we hymn Thee, O all-powerful Jesus, Savior of our souls.
+<sup class="folio-badge">[p. 212]</sup> therefore, mystically guided by them both, we hymn Thee, O all-powerful Jesus, Savior of our souls.
 
 Thou hast given a pattern of conversion unto those who sin, in both of Thine Apostles: the one having denied Thee, indeed, in Thy Passion, and repented; the other having opposed Thy proclamation, and believed; and both being the foremost of the assembly of Thy friends, O all-powerful Jesus, Savior of our souls.
 
@@ -6492,7 +6494,7 @@ O Peter, preeminent disciple, and Paul, fulfillment of the Apostles, first heral
 *By John the Monk:*
 Christ having chosen thee first, O Peter, as the foundation of the faith, the Master of all foretold unto thee, crowning thee with God:
 
-foretold: "Blessed art thou, Simon bar Jonah, for flesh and blood has not revealed it, but My Father Who is in heaven has made thee My sacred herald. Pray unto Him, O divinely blessed Apostle, that He grant us great mercy."
+<sup class="folio-badge">[p. 213]</sup> foretold: "Blessed art thou, Simon bar Jonah, for flesh and blood has not revealed it, but My Father Who is in heaven has made thee My sacred herald. Pray unto Him, O divinely blessed Apostle, that He grant us great mercy."
 
 *Now and ever, Theotokion:*
 Deliver us from misfortunes...
@@ -6525,7 +6527,7 @@ He Who for thy sake...
 
 *Entrance. Prokeimenon of the day.*
 
-*Reading from the Catholic Epistle of Peter:*[^904]
+<sup class="folio-badge">[p. 214]</sup> *Reading from the Catholic Epistle of Peter:*[^904]
 Brethren: Blessed be the God and Father of our Lord Jesus Christ, Who according to His great mercy has begotten us again unto a living hope, by the resurrection of Jesus Christ from the dead, unto an inheritance incorruptible, and undefiled, and that fades not away, reserved in heaven for you, who are kept by the power of God through faith unto salvation ready to be revealed in the last time. Wherein rejoice, though now for a little while, if need be, ye are in heaviness through manifold trials: that the trial of your faith, being much more precious than of gold that perishes, though it be tried with fire, might be found unto praise and honor and glory at the appearing of Jesus Christ; Whom having not seen, ye love; in Whom, though now ye see Him not, yet believing, ye rejoice with joy unspeakable and full of glory, receiving the end of your faith: the salvation of souls.
 
 *Reading from the Catholic Epistle of Peter [Chapter 1]:*
@@ -6534,7 +6536,7 @@ Beloved: Having girded up the loins of your mind, be sober, and hope to the end 
 *Reading from the Catholic Epistle of Peter [Chapter 2]:*
 Beloved: I beseech you as strangers and pilgrims, abstain from fleshly lusts, which war against the soul; having your conversation honest among the Gentiles, that, whereas they speak against you as evildoers, they may by your good works, which they shall behold, glorify God in the day of visitation. Submit yourselves therefore to every ordinance of man for the Lord's sake: whether it be to the king, as supreme, or unto governors, as unto them that are sent by him for the punishment of evildoers, and for the praise of them that do well. For so is the will of God, that with well doing ye may put to silence the ignorance of foolish men: as free, and not using your liberty for a cloke of maliciousness, but as the servants of God. Honor all men. Love the brotherhood.
 
-Fear God. Honor the king. Servants, be subject to your masters with all fear, not only to the good and gentle, but also to the froward. For this is thankworthy before God, if a man for conscience toward God endure grief, suffering wrongfully. For what glory is it, if, when ye be buffeted for your faults, ye take it patiently? But if, when ye do well and suffer for it, ye take it patiently, this is acceptable with God. For even hereunto were ye called, because Christ also suffered for us, leaving us an example, that ye should follow His steps: Who did no sin, neither was guile found in His mouth; Who, when He was reviled, reviled not again; when He suffered, He threatened not; but committed Himself to Him that judges righteously; Who His own Self bore our sins in His own body on the tree, that we, being dead to sins, should live unto righteousness.
+<sup class="folio-badge">[p. 215]</sup> Fear God. Honor the king. Servants, be subject to your masters with all fear, not only to the good and gentle, but also to the froward. For this is thankworthy before God, if a man for conscience toward God endure grief, suffering wrongfully. For what glory is it, if, when ye be buffeted for your faults, ye take it patiently? But if, when ye do well and suffer for it, ye take it patiently, this is acceptable with God. For even hereunto were ye called, because Christ also suffered for us, leaving us an example, that ye should follow His steps: Who did no sin, neither was guile found in His mouth; Who, when He was reviled, reviled not again; when He suffered, He threatened not; but committed Himself to Him that judges righteously; Who His own Self bore our sins in His own body on the tree, that we, being dead to sins, should live unto righteousness.
 
 *At the Litiya, Stichera, Tone 2.*
 *Idiomela.*
@@ -6846,7 +6848,7 @@ Thou hast surpassed the ordinances of nature, having conceived the Creator and L
 *Troparia:*
 We venerate thy chains, which thou didst bear for Christ as an evildoer; and we kiss the wounds, O Paul, which thou bearest upon thy glorious and victorious body.
 
-Now thou hast departed, O Apostle, unto Him Who was unceasingly desired by thee; dwelling with Him as a minister, by unceasing entreaties draw thy servants unto thyself.
+<sup class="folio-badge">[p. 226]</sup> Now thou hast departed, O Apostle, unto Him Who was unceasingly desired by thee; dwelling with Him as a minister, by unceasing entreaties draw thy servants unto thyself.
 
 Now no longer in dark riddles nor in a mirror is Christ seen by Thee, but rather face to face is He beheld,[^925] revealing the knowledge of the Godhead perfectly unto Thee.
 
@@ -6866,7 +6868,7 @@ When Christ, the Word of God Who appeared from the Father, asked: * "Whom do ye 
 
 Being called from on high and not of men, * when earthly darkness obscured the bodily eyes, * exposing the worldliness of impiety, * then the heavenly light shone upon * the spiritual eyes, * revealing the beauty of piety. * Therefore thou didst come to know Him Who brings forth light * out of darkness, Christ our God.
 
-Whom entreat * to save and enlighten our souls!
+<sup class="folio-badge">[p. 227]</sup> Whom entreat * to save and enlighten our souls!
 
 Being a preacher of Christ, * bearing the boast of the Cross: * thou didst truly discern above all the divine love that seeks after many, * which binds those that see unto the Desired One. * Therefore wast thou also called the prisoner of Christ, * having chosen the discomfort of temptations * as the sweetest of all food, * and wast deemed worthy of the dissolution of an honorable end, * living unto thy Master; * Whom entreat to save and enlighten our souls!
 
@@ -6889,7 +6891,7 @@ O Mother of God, thou art the true Vine...
 *At the trapeza, great consolation for the brethren. If this feast of the holy Apostles falls on a Wednesday or a Friday, we eat fish and drink wine.*
 *It should be known that if the feast of the holy Apostles falls on a Sunday, all the resurrectional hymns take precedence.*
 
-*JUNE 30:*
+<sup class="folio-badge">[p. 228]</sup> *JUNE 30:*
 
 *The Synaxis of the Holy, Glorious, and All-Praised Twelve Apostles.*[^930]
 
@@ -6956,7 +6958,7 @@ Grant unto me, O Lord, drops of gifts of Thy Holy Spirit, an appointed word, tha
 
 Thou didst readily leave behind temporal things, O all-praised Peter, and didst follow in Christ's footsteps; and having left behind ignorance, O Paul, thou didst follow Him Who called thee.
 
-Having received the divine Grace of the All-Holy Spirit that descended upon you, O Apostles, Peter and Paul, ye passed through all the earth, teaching the ends [thereof].
+<sup class="folio-badge">[p. 231]</sup> Having received the divine Grace of the All-Holy Spirit that descended upon you, O Apostles, Peter and Paul, ye passed through all the earth, teaching the ends [thereof].
 
 *Theotokion:*
 Rhetoricians of many words, and musical eloquent tongues, cannot praise or hymn thee, O pure one; for more than human are the divine mysteries accomplished in thee alone.
@@ -7015,7 +7017,7 @@ Let us praise Peter, the great and radiant luminary, and the all-wise Paul, who 
 *Both now... Theotokion:*
 As a Virgin and alone among women, who without seed hast borne God in the flesh, all we generations of men call thee blessed; for the fire of the Godhead took up its abode in thee, and as an Infant with milk thou feedest the Creator and Lord. Therefore, we of angelic and human race worthily glorify thy most holy childbearing, and with one accord cry aloud unto thee: Entreat Christ God to grant remission of sins unto those who with faith bow down before thy most holy childbearing!
 
-*Ode 4. Heirmos:*
+<sup class="folio-badge">[p. 233]</sup> *Ode 4. Heirmos:*
 Perceiving the unsearchable divine counsel of the Incarnation from the Virgin of Thee, the Most High, the Prophet Habakkuk cried aloud: Glory to Thy power, O Lord!
 
 *Troparia:*
@@ -7046,7 +7048,7 @@ The animate heaven, adorned with diverse radiance, the most pure Maiden, is now 
 *Ode 5. Heirmos:*
 All things were amazed at thy divine glory; for thou, O Virgin who knewest not wedlock, didst hold in thy womb the God Who is over all, and didst give birth to the timeless Son, granting peace unto all who praise thee.
 
-As being firm, Christ named thee a rock, O Peter, and upon thee [He founded] the Church, against which the gates of Hades shall not prevail; and thee, O Paul, He called a chosen vessel, to carry His Name before the Gentiles.
+<sup class="folio-badge">[p. 234]</sup> As being firm, Christ named thee a rock, O Peter, and upon thee [He founded] the Church, against which the gates of Hades shall not prevail; and thee, O Paul, He called a chosen vessel, to carry His Name before the Gentiles.
 
 Peter denied the Master thrice, and by the threefold calling to love was restored; while Paul, who formerly was a blasphemer, grievously tormenting the faithful, afterwards preached Him Whom he formerly persecuted.[^946]
 
@@ -7110,7 +7112,7 @@ Peter, indeed, instructed those serving the Law, even as it was commanded him; a
 
 As an eminent shepherd of Christ, Peter received the flock;
 
-and Paul became a divine teacher of the Church, crying: Blessed art Thou, O God of our fathers!
+<sup class="folio-badge">[p. 236]</sup> and Paul became a divine teacher of the Church, crying: Blessed art Thou, O God of our fathers!
 
 *Theotokion:*
 O all-immaculate Mary, eminent in thy standing, who didst bear God in the flesh, O Virgin pure and unwedded: entreat Him to deliver us from every assault and sin.
@@ -7191,7 +7193,7 @@ In thee we boast, O Birthgiver of God, and thee have we as intercession before G
 *At the Praises, Stichera on 4, Tone 4, Podoben: "Called from on high" (Зва́нный свы́ше):*
 O chief foundation of the Apostles, having left all things, thou didst follow the Teacher, crying aloud unto Him: With Thee will I die, that I may also live the blessed life. And thou wast the first bishop of Rome, the glory and boast of the greatest of cities, and the confirmation of the Church, O Peter; and the gates of Hades shall in truth not prevail against her, even as Christ foretold.[^957] Entreat Him to save and enlighten our souls!
 
-Separated from thy mother's womb, thou didst escape every weight of worldly boastfulness; having winged thyself with the longing of divine love in truth unto divine height, O Paul, where having ascended into the all-radiant darkness of the divine Light, like one incorporeal, thou wast enriched with the teachings of unutterable words; and thou wast sent unto those in darkness, preaching Christ our God as Light.[^958] Entreat Him to save and enlighten our souls!
+<sup class="folio-badge">[p. 239]</sup> Separated from thy mother's womb, thou didst escape every weight of worldly boastfulness; having winged thyself with the longing of divine love in truth unto divine height, O Paul, where having ascended into the all-radiant darkness of the divine Light, like one incorporeal, thou wast enriched with the teachings of unutterable words; and thou wast sent unto those in darkness, preaching Christ our God as Light.[^958] Entreat Him to save and enlighten our souls!
 
 Thou Who art Light before all ages, when Thou wast well pleased to come unto me, man, for the sake of ineffable love of mankind, and to be made flesh out of goodness: then as secondary lights of Thy brightness, and flashing lightning, Thou didst show forth Thine Apostles and disciples, O Savior; who being sent forth, illuminated all creation with Thy divine light, entreating Thee to save and enlighten our souls!
 
@@ -7206,7 +7208,7 @@ Ye passed through creation, having enlightened it, O disciples of the Savior; ha
 
 *At the Liturgy. The Beatitudes from the Canon of the Twelve Apostles of Christ, Ode 3, and Ode 6. Prokeimenon, Tone 8: Their sound is gone out into all the earth, and their words unto the ends of the universe [Ps. 18:4]. Verse: The heavens declare the glory of God [Ps. 18:1]. Epistle to the Corinthians, pericope 131 [1 Cor. 4:9–16].[^960] Alleluia, Tone 1: The heavens shall confess Thy wonders, O Lord [Ps. 88:5]. Gospel of Mark, pericope 21 [Mark 3:13–19].[^961] Communion Hymn: Their sound is gone out into all the earth... [Ps. 18:4].*
 
-*(Vacat — Fol. 119v: Unnumbered blank verso)*
+<sup class="folio-badge">[p. 240]</sup> *(Vacat — Fol. 119v: Unnumbered blank verso)*
 
 ---
 
@@ -7235,7 +7237,7 @@ Without seed from the Holy Spirit, but by the Father's will, thou didst conceive
 *Tone 4. Theotokion [Dogmatikon]:*[^969]
 David the Prophet, the forefather of God, melodiously proclaimed beforehand concerning thee unto Him Who has done great things for thee:
 
-"The Queen stood at Thy right hand."[^970] For God, Who was pleased to become man of thee without a father, revealed thee as the Mother and mediatress of life, that He might renew His own image corrupted by passions; and having found the sheep gone astray upon the mountains, taking it upon His shoulder, He might bring it unto the Father, and according to His own will, unite it with the heavenly powers, and save the world, O Birthgiver of God, Christ Who has great and rich mercy!
+<sup class="folio-badge">[p. 242]</sup> "The Queen stood at Thy right hand."[^970] For God, Who was pleased to become man of thee without a father, revealed thee as the Mother and mediatress of life, that He might renew His own image corrupted by passions; and having found the sheep gone astray upon the mountains, taking it upon His shoulder, He might bring it unto the Father, and according to His own will, unite it with the heavenly powers, and save the world, O Birthgiver of God, Christ Who has great and rich mercy!
 
 *At the Aposticha, Theotokion:*[^971]
 Look down upon the supplications of thy servants, O all-immaculate one, quenching the fierce uprisings against us, releasing us from every affliction! For thee alone do we have as a firm and sure confirmation, and we have acquired thy patronage, that we who call upon thee may not be put to shame, O Sovereign Lady! Hasten unto the entreaty of those who faithfully cry aloud unto thee: Rejoice, O Sovereign Lady, help of all, joy and protection, and salvation of our souls!
@@ -7278,7 +7280,7 @@ O Virgin celebrated in hymn, the mystery within thee Moses beheld with prophetic
 *On Tuesday morning, Theotokion:*[^984]
 I have surpassed the harlot and the prodigal, and the thief in sins, and the publican and the Ninevites! Woe is me, what will become of me? How shall I, wretched one, escape torment? O pure one, I fall down before thee: have compassion upon me by thy mercy, even as thy Son saved them!
 
-is.[^984]
+<sup class="folio-badge">[p. 244]</sup> is.[^984]
 
 *On Wednesday evening, Theotokion:*[^985]
 Rejoice, joy of the righteous, gladness of the Apostles and martyrs, and protection of us thy servants, O Virgin!
@@ -7316,7 +7318,7 @@ Save thy servants from perils, O Virgin Birthgiver of God; for after God we all 
 *On Saturday morning, Theotokion:*[^996]
 Come, calling out with unceasing hymns, let us all glorify the Mother of the Light, for she gave birth unto our salvation; and let us offer her: Rejoice! as the only one who gave birth unto God, the most exalted of all, Who exists before the ages! Rejoice, thou who didst raise up fallen Eve again! Rejoice, O all-pure, unwedded Virgin!
 
-*Tone 3. On Sunday evening, Theotokion:*[^997]
+<sup class="folio-badge">[p. 245]</sup> *Tone 3. On Sunday evening, Theotokion:*[^997]
 O Birthgiver of God, intercessor of all who pray unto thee: in thee do we take courage, and in thee do we boast, and in thee is all our hope; entreat Him Who was born of thee on behalf of thine unworthy servants!
 
 *On Monday morning, Theotokion:*[^998]
@@ -7391,7 +7393,7 @@ O wretched soul of mine, what answer wilt thou have to give the Judge at that ho
 *Tone 6. On Sunday evening, Theotokion:*[^1018]
 With the Archangel let us the faithful hymn the heavenly bridal chamber, and the truly sealed gate: Rejoice, for whose sake Christ, the Savior of all, the Giver of life and God, sprang up for us! Cast down the tormentors, our godless enemies, by thy hand, O all-pure Sovereign Lady!
 
-hope of Christians!
+<sup class="folio-badge">[p. 247]</sup> hope of Christians!
 
 *On Monday morning, Theotokion:*[^1019]
 Thou didst receive the archangelic word, and wast shown forth as the cherubic throne, and in thine arms didst carry the hope of our souls, O Birthgiver of God!
@@ -7470,7 +7472,7 @@ When Gabriel announced unto thee: Rejoice! O Virgin, with the voice the Master o
 *Tone 2. Theotokion:*[^1044]
 All beyond understanding, all most glorious are thy mysteries, O Birthgiver of God! In purity sealed and virginity preserved, thou wast known as a true Mother, having given birth unto the true God: Him do thou entreat, that our souls may be saved!
 
-*Tone 3. Theotokion:*[^1045]
+<sup class="folio-badge">[p. 249]</sup> *Tone 3. Theotokion:*[^1045]
 Thee, who didst mediate the salvation of our race, do we hymn, O Virgin Birthgiver of God: for having assumed the Passion upon the Cross in the flesh taken from thee, Thy Son and our God delivered us from corruption, as He loves mankind!
 
 *Tone 4. Theotokion:*[^1046]
@@ -7496,7 +7498,7 @@ Wonder of wonders, O full of grace: creation rejoicing beholds [it] in thee! For
 *At the end of Matins:*[^1053]
 O all-pure Birthgiver of God, blessed in the heavens and glorified upon earth: Rejoice, unwedded Bride!
 
-*On Monday evening, and on Tuesday at "God is the Lord":*[^1054]
+<sup class="folio-badge">[p. 250]</sup> *On Monday evening, and on Tuesday at "God is the Lord":*[^1054]
 O thou who without burning didst conceive the divine Fire, and seedlessly didst give birth unto the Fountain of life, the Lord: O Birthgiver of God full of grace, save those who magnify thee!
 
 *At the end of Matins:*[^1055]
@@ -7797,6 +7799,60 @@ Menaion[^1116]
 Pochaiv, 1761
 May [crossed out] 2
 Sgd 157/2 (inv. 261) *(Binding — Head edge: Red tinted trimmed book edges and headband)*
+
+---
+
+## Facsimile Plates
+
+![Opening Facsimile Leaf / Title Page (Leaf p1)](media/plates/plate_01_p0001.jpg)
+*Opening Facsimile Leaf / Title Page (Leaf p1) (p. 1)*
+
+![Opening Title / Frontispiece Plate (Leaf p3)](media/plates/plate_02_p0003.jpg)
+*Opening Title / Frontispiece Plate (Leaf p3) (p. 3)*
+
+---
+
+## Editorial Concordance and Codicological Apparatus
+
+*(Segregated Stage 2-Beta comparative apparatus per SGC-06b; body translation above remains strictly grounded in physical leaf ink per SGC-06a.)*
+
+**Witness Classification and Compass Metadata**
+
+| Field | Value |
+| :--- | :--- |
+| **Monument ID** | `1761_pochaiv_minea_10_jun` |
+| **Source Language / Geometry** | `cu` / `1-up` (269 physical leaves) |
+| **Compass Traditions** | `KYIVAN_CORE, WEST` |
+| **Epistemic Role & Foil Status** | `PRIMARY_LITURGICAL_WITNESS` (Comparative Foil: `False`) |
+| **Native Stratum Rank & Recension** | `Rank 2` (`galician_synodal_critical`) |
+
+**Source-Ink Recension Affinity Diagnostic**
+
+- **Primary Source-Ink Recension:** `ruthenian_kyivan` (202 source-ink diagnostic markers across 27 source files)
+
+| Recension Stratum | Source-Ink Hits | Affinity |
+| :--- | :---: | :---: |
+| `ruthenian_kyivan` | 201 | 99.50% |
+| `post_zamosc_galician` | 1 | 0.50% |
+| `muscovite_synodal` | 0 | 0.00% |
+| `neo_sabbaitic_greek` | 0 | 0.00% |
+
+**Comparative Melodic Concordance (Byzantine Greek Automela)**
+
+| Primitive ID | Tone | Slavonic Witness | Greek Automelon | Attestations |
+| :--- | :---: | :--- | :--- | :---: |
+| `POD.T8.O_PRESLAVNAGO_CHUDESE` | - | - | - | 18 |
+| `POD.T8.PREMUDROSTI_NASTAVNICHE` | - | - | - | 17 |
+| `POD.T4.DALS_ESI_ZNAMENIE` | - | - | - | 17 |
+| `POD.T4.YAKO_DOBLYA` | - | - | - | 12 |
+| `POD.T1.GROB_TVOI_SPASE` | - | - | - | 10 |
+| `POD.T2.EGDA_OT_DREVA` | - | - | - | 9 |
+| `POD.T4.YAVILSYA_ESI_DNESS` | - | - | - | 8 |
+| `POD.T2.VYSHNIKH_ISHCHA` | - | - | - | 8 |
+| `POD.T4.SKORO_PREDVARI` | - | - | - | 8 |
+| `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | - | - | - | 8 |
+| `POD.T2.ZHENY_USLYSHITE` | - | - | - | 7 |
+| `POD.T3.DEVA_DNESS` | - | - | - | 7 |
 
 ---
 

@@ -64,7 +64,7 @@ When Thou didst descend unto death, O Life Immortal, then didst Thou slay Hades 
 
 *Sessional Hymn, Tone 2.*
 
-*Podoben: "Seeking the highest" (Въ вышнихъ ища :~):* [^41]
+*Podoben: "Seeking the highest" (Въ вышнихъ ища):* [^41]
 
 O Most Holy Trinity, have mercy on those whom Thou hast fashioned; deliver them from fire and all condemnation; for Thou canst do all things, being compassionate, and there is none so merciful. Therefore we fall down before Thee, crying: Forgive those who have sinned, O Lover of mankind!
 

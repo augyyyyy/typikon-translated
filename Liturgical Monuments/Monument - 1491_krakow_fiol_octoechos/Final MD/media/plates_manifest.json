@@ -1,0 +1,35 @@
+{
+  "monument_id": "1491_krakow_fiol_octoechos",
+  "plates": [
+    {
+      "plate_index": 1,
+      "leaf_num": 1,
+      "folio_label": "p. 1",
+      "filename": "plate_01_p0001.jpg",
+      "rel_markdown_path": "media/plates/plate_01_p0001.jpg",
+      "caption": "Opening Facsimile Leaf / Title Page (Leaf p1)",
+      "sha256": "2511b7a5958ffab1d03bf3f16e02a9a63b8c8aae1fb0bccfab802debbc76abd8",
+      "bytes": 9454743
+    },
+    {
+      "plate_index": 2,
+      "leaf_num": 3,
+      "folio_label": "p. 3",
+      "filename": "plate_02_p0003.jpg",
+      "rel_markdown_path": "media/plates/plate_02_p0003.jpg",
+      "caption": "Opening Title / Frontispiece Plate (Leaf p3)",
+      "sha256": "d61b7f433481fc389dfeef5c54e53b9b0c752874cf44808ddab0ffcee6384925",
+      "bytes": 103774
+    },
+    {
+      "plate_index": 3,
+      "leaf_num": 345,
+      "folio_label": "p. 345",
+      "filename": "plate_03_p0345.jpg",
+      "rel_markdown_path": "media/plates/plate_03_p0345.jpg",
+      "caption": "This archival collation certificate verifies the complete bibliographical leaf count of the 1491 Krakow Octoec (Leaf p345)",
+      "sha256": "3b3a3ca02543d8633335edd3f182434752fd9d5ff93c6fde10a00e28ae6ad45e",
+      "bytes": 51858
+    }
+  ]
+}

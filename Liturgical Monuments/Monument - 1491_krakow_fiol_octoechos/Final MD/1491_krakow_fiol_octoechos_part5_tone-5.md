@@ -66,6 +66,8 @@
 
 *Podoben: "The Word co-unoriginate" (Собезначальное):*
 
+Let us fall down in faith, crying from the heart: Have mercy on us, Thine unworthy servants, O most good Trinity: Father, Son, and Holy Spirit! Have compassion, O Merciful One, upon Thine own flock which Thou hast acquired, that it may unceasingly glorify Thy goodness!
+
 *Theotokion:* O Virgin Theotokos, thou hast given birth unto One of the Trinity, O most beautiful Paradise, salvation of the earthly: protect with thy covering those who piously sing of thee; for thou didst bear Him of Whom the Prophets spoke, for thou didst carry Him Who upholds all things!
 
 *Ode 4. Heirmos: Thy divine... (Божественное Твое...):*
@@ -126,7 +128,7 @@
 
 *Theotokion:* The gold-gleaming lampstand foreshadowed thee, who didst receive the ineffable, unapproachable Light; with light thou enlightenest the earthly, Whom we highly exalt unto the ages.
 
-*Ode 9. Heirmos: Rejoice, O Isaiah! For a Virgin has conceived...*
+*Ode 9. Heirmos: Rejoice, O Isaiah! For a Virgin hath conceived...*
 
 *Troparion:* Earthly hymns cannot fittingly hymn Thee, O unoriginate Trinity; but as Thou art good and the Lover of mankind, since we dare by faith, O God-originating and co-enthroned Unity, we offer glory and praise unto Thy dominion!
 

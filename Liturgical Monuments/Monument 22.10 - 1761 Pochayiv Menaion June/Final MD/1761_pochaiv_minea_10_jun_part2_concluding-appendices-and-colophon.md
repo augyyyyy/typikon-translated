@@ -23,7 +23,7 @@ Without seed from the Holy Spirit, but by the Father's will, thou didst conceive
 *Tone 4. Theotokion [Dogmatikon]:*[^969]
 David the Prophet, the forefather of God, melodiously proclaimed beforehand concerning thee unto Him Who has done great things for thee:
 
-"The Queen stood at Thy right hand."[^970] For God, Who was pleased to become man of thee without a father, revealed thee as the Mother and mediatress of life, that He might renew His own image corrupted by passions; and having found the sheep gone astray upon the mountains, taking it upon His shoulder, He might bring it unto the Father, and according to His own will, unite it with the heavenly powers, and save the world, O Birthgiver of God, Christ Who has great and rich mercy!
+<sup class="folio-badge">[p. 242]</sup> "The Queen stood at Thy right hand."[^970] For God, Who was pleased to become man of thee without a father, revealed thee as the Mother and mediatress of life, that He might renew His own image corrupted by passions; and having found the sheep gone astray upon the mountains, taking it upon His shoulder, He might bring it unto the Father, and according to His own will, unite it with the heavenly powers, and save the world, O Birthgiver of God, Christ Who has great and rich mercy!
 
 *At the Aposticha, Theotokion:*[^971]
 Look down upon the supplications of thy servants, O all-immaculate one, quenching the fierce uprisings against us, releasing us from every affliction! For thee alone do we have as a firm and sure confirmation, and we have acquired thy patronage, that we who call upon thee may not be put to shame, O Sovereign Lady! Hasten unto the entreaty of those who faithfully cry aloud unto thee: Rejoice, O Sovereign Lady, help of all, joy and protection, and salvation of our souls!
@@ -66,7 +66,7 @@ O Virgin celebrated in hymn, the mystery within thee Moses beheld with prophetic
 *On Tuesday morning, Theotokion:*[^984]
 I have surpassed the harlot and the prodigal, and the thief in sins, and the publican and the Ninevites! Woe is me, what will become of me? How shall I, wretched one, escape torment? O pure one, I fall down before thee: have compassion upon me by thy mercy, even as thy Son saved them!
 
-is.[^984]
+<sup class="folio-badge">[p. 244]</sup> is.[^984]
 
 *On Wednesday evening, Theotokion:*[^985]
 Rejoice, joy of the righteous, gladness of the Apostles and martyrs, and protection of us thy servants, O Virgin!
@@ -104,7 +104,7 @@ Save thy servants from perils, O Virgin Birthgiver of God; for after God we all 
 *On Saturday morning, Theotokion:*[^996]
 Come, calling out with unceasing hymns, let us all glorify the Mother of the Light, for she gave birth unto our salvation; and let us offer her: Rejoice! as the only one who gave birth unto God, the most exalted of all, Who exists before the ages! Rejoice, thou who didst raise up fallen Eve again! Rejoice, O all-pure, unwedded Virgin!
 
-*Tone 3. On Sunday evening, Theotokion:*[^997]
+<sup class="folio-badge">[p. 245]</sup> *Tone 3. On Sunday evening, Theotokion:*[^997]
 O Birthgiver of God, intercessor of all who pray unto thee: in thee do we take courage, and in thee do we boast, and in thee is all our hope; entreat Him Who was born of thee on behalf of thine unworthy servants!
 
 *On Monday morning, Theotokion:*[^998]
@@ -179,7 +179,7 @@ O wretched soul of mine, what answer wilt thou have to give the Judge at that ho
 *Tone 6. On Sunday evening, Theotokion:*[^1018]
 With the Archangel let us the faithful hymn the heavenly bridal chamber, and the truly sealed gate: Rejoice, for whose sake Christ, the Savior of all, the Giver of life and God, sprang up for us! Cast down the tormentors, our godless enemies, by thy hand, O all-pure Sovereign Lady!
 
-hope of Christians!
+<sup class="folio-badge">[p. 247]</sup> hope of Christians!
 
 *On Monday morning, Theotokion:*[^1019]
 Thou didst receive the archangelic word, and wast shown forth as the cherubic throne, and in thine arms didst carry the hope of our souls, O Birthgiver of God!
@@ -258,7 +258,7 @@ When Gabriel announced unto thee: Rejoice! O Virgin, with the voice the Master o
 *Tone 2. Theotokion:*[^1044]
 All beyond understanding, all most glorious are thy mysteries, O Birthgiver of God! In purity sealed and virginity preserved, thou wast known as a true Mother, having given birth unto the true God: Him do thou entreat, that our souls may be saved!
 
-*Tone 3. Theotokion:*[^1045]
+<sup class="folio-badge">[p. 249]</sup> *Tone 3. Theotokion:*[^1045]
 Thee, who didst mediate the salvation of our race, do we hymn, O Virgin Birthgiver of God: for having assumed the Passion upon the Cross in the flesh taken from thee, Thy Son and our God delivered us from corruption, as He loves mankind!
 
 *Tone 4. Theotokion:*[^1046]
@@ -284,7 +284,7 @@ Wonder of wonders, O full of grace: creation rejoicing beholds [it] in thee! For
 *At the end of Matins:*[^1053]
 O all-pure Birthgiver of God, blessed in the heavens and glorified upon earth: Rejoice, unwedded Bride!
 
-*On Monday evening, and on Tuesday at "God is the Lord":*[^1054]
+<sup class="folio-badge">[p. 250]</sup> *On Monday evening, and on Tuesday at "God is the Lord":*[^1054]
 O thou who without burning didst conceive the divine Fire, and seedlessly didst give birth unto the Fountain of life, the Lord: O Birthgiver of God full of grace, save those who magnify thee!
 
 *At the end of Matins:*[^1055]
@@ -585,6 +585,60 @@ Menaion[^1116]
 Pochaiv, 1761
 May [crossed out] 2
 Sgd 157/2 (inv. 261) *(Binding — Head edge: Red tinted trimmed book edges and headband)*
+
+---
+
+## Facsimile Plates
+
+![Opening Facsimile Leaf / Title Page (Leaf p1)](media/plates/plate_01_p0001.jpg)
+*Opening Facsimile Leaf / Title Page (Leaf p1) (p. 1)*
+
+![Opening Title / Frontispiece Plate (Leaf p3)](media/plates/plate_02_p0003.jpg)
+*Opening Title / Frontispiece Plate (Leaf p3) (p. 3)*
+
+---
+
+## Editorial Concordance and Codicological Apparatus
+
+*(Segregated Stage 2-Beta comparative apparatus per SGC-06b; body translation above remains strictly grounded in physical leaf ink per SGC-06a.)*
+
+**Witness Classification and Compass Metadata**
+
+| Field | Value |
+| :--- | :--- |
+| **Monument ID** | `1761_pochaiv_minea_10_jun` |
+| **Source Language / Geometry** | `cu` / `1-up` (269 physical leaves) |
+| **Compass Traditions** | `KYIVAN_CORE, WEST` |
+| **Epistemic Role & Foil Status** | `PRIMARY_LITURGICAL_WITNESS` (Comparative Foil: `False`) |
+| **Native Stratum Rank & Recension** | `Rank 2` (`galician_synodal_critical`) |
+
+**Source-Ink Recension Affinity Diagnostic**
+
+- **Primary Source-Ink Recension:** `ruthenian_kyivan` (202 source-ink diagnostic markers across 27 source files)
+
+| Recension Stratum | Source-Ink Hits | Affinity |
+| :--- | :---: | :---: |
+| `ruthenian_kyivan` | 201 | 99.50% |
+| `post_zamosc_galician` | 1 | 0.50% |
+| `muscovite_synodal` | 0 | 0.00% |
+| `neo_sabbaitic_greek` | 0 | 0.00% |
+
+**Comparative Melodic Concordance (Byzantine Greek Automela)**
+
+| Primitive ID | Tone | Slavonic Witness | Greek Automelon | Attestations |
+| :--- | :---: | :--- | :--- | :---: |
+| `POD.T8.O_PRESLAVNAGO_CHUDESE` | - | - | - | 18 |
+| `POD.T8.PREMUDROSTI_NASTAVNICHE` | - | - | - | 17 |
+| `POD.T4.DALS_ESI_ZNAMENIE` | - | - | - | 17 |
+| `POD.T4.YAKO_DOBLYA` | - | - | - | 12 |
+| `POD.T1.GROB_TVOI_SPASE` | - | - | - | 10 |
+| `POD.T2.EGDA_OT_DREVA` | - | - | - | 9 |
+| `POD.T4.YAVILSYA_ESI_DNESS` | - | - | - | 8 |
+| `POD.T2.VYSHNIKH_ISHCHA` | - | - | - | 8 |
+| `POD.T4.SKORO_PREDVARI` | - | - | - | 8 |
+| `POD.T6.TRIDNEVEN_VOSKRESL_ESI` | - | - | - | 8 |
+| `POD.T2.ZHENY_USLYSHITE` | - | - | - | 7 |
+| `POD.T3.DEVA_DNESS` | - | - | - | 7 |
 
 ---
 

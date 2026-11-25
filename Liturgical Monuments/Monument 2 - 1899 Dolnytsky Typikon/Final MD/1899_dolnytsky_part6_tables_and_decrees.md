@@ -112,7 +112,7 @@ Vespers with the Liturgy . . . . . . . . . 48
 1. Jan.: Circumcision of the Lord and Basil the Great . . . . . . 213  
 1. On Weekdays . . . . . . 213  
 
-2. On Sunday . . . . . . 216  
+<sup class="folio-badge">[p. 585]</sup> 2. On Sunday . . . . . . 216  
 2. Jan.: Forefeast of Theophany . . . . . . 218  
    Saturday and Sunday before Theophany [the Illumination] . . . . . . 218  
    Eve of Theophany . . . . . . . 219  
@@ -153,7 +153,7 @@ Vespers with the Liturgy . . . . . . . . . 48
 2. On Meatfare Saturday . . . . . . 250  
 3. On Cheesefare Monday, Tuesday, and Thursday . . . . . 250  
 
-4. On Cheesefare Wednesday and Friday . . . . . . 250  
+<sup class="folio-badge">[p. 586]</sup> 4. On Cheesefare Wednesday and Friday . . . . . . 250  
 5. On Cheesefare Saturday . . . . . . 250  
    Apodosis of the Meeting . . . . . . 252  
 1. On the Sunday of the Publican, Prodigal Son, and Cheesefare . . . . . 254  
@@ -193,7 +193,7 @@ Vespers with the Liturgy . . . . . . . . . 48
 4. On Wednesday and Friday of the Veneration of the Cross . . . . . 278  
 5. On Thursday of the Veneration of the Cross . . . . . . 279  
 
-6. On the 4th and 5th Sundays of the Fast . . . . . . 280  
+<sup class="folio-badge">[p. 587]</sup> 6. On the 4th and 5th Sundays of the Fast . . . . . . 280  
 7. On Tuesday of the 5th Week of the Fast . . . . . 281  
 8. On Thursday of the Great Canon . . . . . . 281  
 9. On Akathist Saturday . . . . . . 281  
@@ -233,7 +233,7 @@ Vespers with the Liturgy . . . . . . . . . 48
 5. On Mid-Pentecost Wednesday . . . . . . 323  
 6. On one of the Weekdays from Thomas Sunday unto Ascension . . . . 324  
 
-25. April: St. Apostle and Evangelist Mark . . . . . 327  
+<sup class="folio-badge">[p. 588]</sup> 25. April: St. Apostle and Evangelist Mark . . . . . 327  
 30. April: St. Apostle James, Brother of St. John the Theologian . . . 327  
 
 **May** <a id="may"></a>
@@ -389,3 +389,41 @@ Table of Contents . . . . . . 583
 **The End, and glory be to God.**
 
 **Bless, O Great Mother of God, this labor for the benefit of the holy Churches of God. Amen.**
+
+---
+
+## Facsimile Plates
+
+![Opening Facsimile Leaf / Title Page (Leaf p1)](media/plates/plate_01_p0001.jpg)
+*Opening Facsimile Leaf / Title Page (Leaf p1) (p. 1)*
+
+---
+
+## Editorial Concordance and Codicological Apparatus
+
+*(Segregated Stage 2-Beta comparative apparatus per SGC-06b; body translation above remains strictly grounded in physical leaf ink per SGC-06a.)*
+
+**Witness Classification and Compass Metadata**
+
+| Field | Value |
+| :--- | :--- |
+| **Monument ID** | `1899_dolnytsky_typikon` |
+| **Source Language / Geometry** | `cu` / `1-up` (591 physical leaves) |
+| **Compass Traditions** | `KYIVAN_CORE, WEST` |
+| **Epistemic Role & Foil Status** | `PRIMARY_LITURGICAL_WITNESS` (Comparative Foil: `False`) |
+| **Native Stratum Rank & Recension** | `Rank 2` (`galician_synodal_critical`) |
+
+**Source-Ink Recension Affinity Diagnostic**
+
+- **Primary Source-Ink Recension:** `post_zamosc_galician` (220 source-ink diagnostic markers across 30 source files)
+
+| Recension Stratum | Source-Ink Hits | Affinity |
+| :--- | :---: | :---: |
+| `post_zamosc_galician` | 133 | 60.45% |
+| `ruthenian_kyivan` | 71 | 32.27% |
+| `neo_sabbaitic_greek` | 9 | 4.09% |
+| `muscovite_synodal` | 7 | 3.18% |
+
+**Archival Repositories Cited in Critical Apparatus**
+
+- `BAV / Grottaferrata` — Vatican City, Biblioteca Apostolica Vaticana (BAV) / Abbey of Santa Maria di Grottaferrata

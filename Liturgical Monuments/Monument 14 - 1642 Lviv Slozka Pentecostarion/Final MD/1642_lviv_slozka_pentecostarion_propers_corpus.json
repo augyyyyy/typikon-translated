@@ -1,11 +1,19 @@
 {
   "monument_id": "1642_lviv_slozka_pentecostarion",
   "monument_type": "pentecostarion",
+  "source_language": "cu",
   "canonical_recension_witness_id": "kyivan_ruthenian_critical",
   "canonical_recension_title": "Kyivan-Galician Ruthenian Critical Recension",
   "historical_stratum": "PRE_NIKONIAN_KYIVAN_STAUROPEGION",
   "stratum_witness_id": "kyivan_prenikonian_critical",
   "stratum_primacy_rank": 1,
+  "compass_traditions": [
+    "KYIVAN_CORE",
+    "WEST"
+  ],
+  "recension_family": "kyivan_prenikonian_critical",
+  "epistemic_role": "PRIMARY_LITURGICAL_WITNESS",
+  "is_comparative_segregated_foil": false,
   "google_model_epoch": {
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
@@ -15,7 +23,7 @@
     "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-10-29T11:02:03.854152+00:00"
   },
-  "corpus_schema": "4.0.0",
+  "corpus_schema": "5.0.0",
   "corpus_type": "PENTECOSTARION_PROPERS_BILINGUAL_COMPLETE",
   "source_provenance": {
     "source_dir": "Liturgical Monuments/Monument 14 - 1642 Lviv Slozka Pentecostarion/Source Text",

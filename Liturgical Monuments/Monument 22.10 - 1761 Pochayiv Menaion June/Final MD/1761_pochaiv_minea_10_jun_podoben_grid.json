@@ -100,7 +100,7 @@
           "p20 (p20)",
           "p46 (p46)",
           "p64 (p64)",
-          "p67 (p67)",
+          "p66 (p66)",
           "p88 (p88)",
           "p89 (p89)",
           "p99 (p99)",
@@ -375,7 +375,7 @@
         "first_locus": "p64 (p64)",
         "attested_loci": [
           "p64 (p64)",
-          "p147 (p147)",
+          "p146 (p146)",
           "p148 (p148)",
           "p208 (p208)",
           "p232 (p232)"
@@ -1241,8 +1241,8 @@
     {
       "index": 48,
       "tone": 8,
-      "locus": "p67",
-      "leaf": "p67",
+      "locus": "p66",
+      "leaf": "p66",
       "office": "MONTH OF JUNE",
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Премꙋ́дрости",
@@ -1250,7 +1250,7 @@
       "normalized_rubric": "*Sessional Hymn, Tone 8, Podoben: \"Of Wisdom\" (Премꙋ́дрости):*",
       "prescribed_model": "Guiding unto wisdom",
       "model_id": "POD.T8.PREMUDROSTI_NASTAVNICHE",
-      "governed_hymn_opening": "Having drawn [men] up by the net of the word..."
+      "governed_hymn_opening": "<sup class=\"folio-badge\">[p. 67]</sup> Having drawn [men] up by the net..."
     },
     {
       "index": 49,
@@ -1695,7 +1695,7 @@
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Подо́бенъ то́йже",
       "verbatim_slavonic_witness": "Подо́бенъ то́йже",
-      "normalized_rubric": "*Tone 8, Podoben: The same [O most marvelous wonder] (Подо́бенъ то́йже):*",
+      "normalized_rubric": "<sup class=\"folio-badge\">[p. 105]</sup> *Tone 8, Podoben: The same [O most marvelous wonder] (Подо́бенъ то́йже):*",
       "prescribed_model": "O most marvelous wonder",
       "model_id": "POD.T8.O_PRESLAVNAGO_CHUDESE",
       "governed_hymn_opening": "O God-wise Father Methodius: like a lion by the roaring...",
@@ -2267,8 +2267,8 @@
     {
       "index": 121,
       "tone": 4,
-      "locus": "p147",
-      "leaf": "p147",
+      "locus": "p146",
+      "leaf": "p146",
       "office": "MONTH OF JUNE",
       "section": "Hymnographic Propers",
       "verbatim_1630_slavonic": "Вознесы́йсѧ",
@@ -2276,7 +2276,7 @@
       "normalized_rubric": "*Tone 4, Podoben: \"Thou Who wast lifted up\" (Вознесы́йсѧ):*",
       "prescribed_model": "Thou Who wast lifted up upon the Cross",
       "model_id": "POD.T4.VOZNESYISYA_NA_KREST",
-      "governed_hymn_opening": "A fair altar didst thou make thy heart, sacredly offering..."
+      "governed_hymn_opening": "<sup class=\"folio-badge\">[p. 147]</sup> A fair altar didst thou make thy..."
     },
     {
       "index": 122,

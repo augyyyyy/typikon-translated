@@ -1,11 +1,19 @@
 {
   "monument_id": "1630_lviv_octoechos",
   "monument_type": "octoechos",
+  "source_language": "cu",
   "canonical_recension_witness_id": "kyivan_ruthenian_critical",
   "canonical_recension_title": "Kyivan-Galician Ruthenian Critical Recension",
   "historical_stratum": "PRE_NIKONIAN_KYIVAN_STAUROPEGION",
   "stratum_witness_id": "kyivan_prenikonian_critical",
   "stratum_primacy_rank": 1,
+  "compass_traditions": [
+    "KYIVAN_CORE",
+    "WEST"
+  ],
+  "recension_family": "kyivan_prenikonian_critical",
+  "epistemic_role": "PRIMARY_LITURGICAL_WITNESS",
+  "is_comparative_segregated_foil": false,
   "google_model_epoch": {
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
@@ -15,7 +23,7 @@
     "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-02T13:28:31.813844+00:00"
   },
-  "corpus_schema": "4.0.0",
+  "corpus_schema": "5.0.0",
   "corpus_type": "OCTOECHOS_PROPERS_BILINGUAL_COMPLETE",
   "source_provenance": {
     "source_dir": "Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text",
@@ -115711,8 +115719,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U024",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U024",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U025",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U025",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -115722,7 +115730,7 @@
       "attestation_mode": "ATTESTED_FULL",
       "alignment_method": "NW_DIRECT",
       "verbatim_book_heading": "TONE 3 :: AT MATINS",
-      "verbatim_section_rubric": "*Canon CANON OF THE RESURRECTION*",
+      "verbatim_section_rubric": "*CANON OF THE RESURRECTION*",
       "internal_coordinates": {
         "cycle_code": "OCTOECHOS_8_TONE",
         "feast_or_tone_slug": "tone_3",
@@ -115786,8 +115794,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U025",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U025",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U026",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U026",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -115797,7 +115805,7 @@
       "attestation_mode": "ATTESTED_FULL",
       "alignment_method": "NW_DIRECT",
       "verbatim_book_heading": "TONE 3 :: AT MATINS",
-      "verbatim_section_rubric": "*Canon CANON OF THE RESURRECTION*",
+      "verbatim_section_rubric": "*CANON OF THE RESURRECTION*",
       "internal_coordinates": {
         "cycle_code": "OCTOECHOS_8_TONE",
         "feast_or_tone_slug": "tone_3",
@@ -115861,8 +115869,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U026",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U026",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U027",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U027",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -115872,7 +115880,7 @@
       "attestation_mode": "ATTESTED_FULL",
       "alignment_method": "NW_DIRECT",
       "verbatim_book_heading": "TONE 3 :: AT MATINS",
-      "verbatim_section_rubric": "*Canon CANON OF THE RESURRECTION*",
+      "verbatim_section_rubric": "*CANON OF THE RESURRECTION*",
       "internal_coordinates": {
         "cycle_code": "OCTOECHOS_8_TONE",
         "feast_or_tone_slug": "tone_3",
@@ -115936,8 +115944,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U027",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U027",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U028",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U028",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -115947,7 +115955,7 @@
       "attestation_mode": "ATTESTED_FULL",
       "alignment_method": "NW_DIRECT",
       "verbatim_book_heading": "TONE 3 :: AT MATINS",
-      "verbatim_section_rubric": "*Canon CANON OF THE RESURRECTION*",
+      "verbatim_section_rubric": "*CANON OF THE RESURRECTION*",
       "internal_coordinates": {
         "cycle_code": "OCTOECHOS_8_TONE",
         "feast_or_tone_slug": "tone_3",
@@ -116011,8 +116019,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U031",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U031",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U032",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U032",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116086,8 +116094,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U032",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U032",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U033",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U033",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116161,8 +116169,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U035",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U035",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U036",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U036",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116236,8 +116244,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U036",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U036",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U037",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U037",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116311,8 +116319,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U037",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U037",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U038",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U038",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116386,8 +116394,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U038",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U038",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U039",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U039",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116461,8 +116469,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U039",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U039",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U040",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U040",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116536,8 +116544,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U040",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U040",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U041",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U041",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -116611,8 +116619,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U043",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U043",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U044",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C008.P0072.U044",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344088,8 +344096,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U007",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U007",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U006",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U006",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344134,9 +344142,9 @@
       "stamford_slug_suffix": "_3",
       "local_slot_suffix": "_3",
       "slavonic_diplomatic": "Во́лею долготерпѣли́ве оу҆мира́- еши: и҆збавлѧ́ѧ всѣ́хъ ѿ сме́рт[и]",
-      "english_cohort_translation": "*to the Cross. Tone 7:* [5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
+      "english_cohort_translation": "Aposticha Stichera *to the Cross. Tone 7:* [5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
       "slavonic_text": "Во́лею долготерпѣли́ве оу҆мира́- еши: и҆збавлѧ́ѧ всѣ́хъ ѿ сме́рт[и]",
-      "english_text": "*to the Cross. Tone 7:* [5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
+      "english_text": "Aposticha Stichera *to the Cross. Tone 7:* [5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort22_source.txt",
         "source_sha256": "c3b469319c129a0e78e98586fc25be5b7b5060f574fa848c29375407094ec1cf",
@@ -344149,22 +344157,22 @@
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort22.md",
         "source_sha256": "0d16681444b64391b7d6939ae45c885971ee89df7767559027e137ac6d0fce70",
         "source_format": "TEXT_LINES",
-        "start_line": 140,
+        "start_line": 139,
         "end_line": 141,
-        "verbatim_source": "to the Cross. Tone 7:\n[5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
+        "verbatim_source": "Aposticha Stichera\nto the Cross. Tone 7:\n[5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
       },
       "provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort22.md",
         "source_sha256": "0d16681444b64391b7d6939ae45c885971ee89df7767559027e137ac6d0fce70",
         "source_format": "TEXT_LINES",
-        "start_line": 140,
+        "start_line": 139,
         "end_line": 141,
-        "verbatim_source": "to the Cross. Tone 7:\n[5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
+        "verbatim_source": "Aposticha Stichera\nto the Cross. Tone 7:\n[5] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U014",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U014",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U013",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U013",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344238,8 +344246,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U019",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U019",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U018",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U018",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344313,8 +344321,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U026",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U026",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U025",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U025",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344388,8 +344396,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U031",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U031",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U030",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U030",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344463,8 +344471,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U033",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U033",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U032",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U032",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344538,8 +344546,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U042",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U042",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U041",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U041",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -344613,8 +344621,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U043",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U043",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U042",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0213.U042",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -346413,8 +346421,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U018",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U018",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U017",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U017",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -346458,38 +346466,38 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_4",
       "local_slot_suffix": "_c2_stavrotheotokion",
-      "slavonic_diplomatic": "вѣ́чныѧ мя тмы̀ и҆збави, Бл҃чце:",
-      "english_cohort_translation": "*to the Cross. Tone 7:* [7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!",
-      "slavonic_text": "вѣ́чныѧ мя тмы̀ и҆збави, Бл҃чце:",
-      "english_text": "*to the Cross. Tone 7:* [7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!",
+      "slavonic_diplomatic": "и҆ просвѣти́ Дв҃о дꙋ́шꙋ мою̀, страстьми жите́йскими всю̀ помраче́ннꙋю, да любо́вїю пѣсносло́влю тѧ̀.",
+      "english_cohort_translation": "Aposticha Stichera *to the Cross. Tone 7:* [7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!",
+      "slavonic_text": "и҆ просвѣти́ Дв҃о дꙋ́шꙋ мою̀, страстьми жите́йскими всю̀ помраче́ннꙋю, да любо́вїю пѣсносло́влю тѧ̀.",
+      "english_text": "Aposticha Stichera *to the Cross. Tone 7:* [7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort22_source.txt",
         "source_sha256": "c3b469319c129a0e78e98586fc25be5b7b5060f574fa848c29375407094ec1cf",
         "source_format": "TEXT_LINES",
-        "start_line": 989,
-        "end_line": 989,
-        "verbatim_source": "вѣ́чныѧ мя тмы̀ и҆збави, Бл҃чце:"
+        "start_line": 990,
+        "end_line": 993,
+        "verbatim_source": "и҆ просвѣти́ Дв҃о дꙋ́шꙋ мою̀,\nстрастьми жите́йскими всю̀\nпомраче́ннꙋю, да любо́вїю\nпѣсносло́влю тѧ̀."
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort22.md",
         "source_sha256": "0d16681444b64391b7d6939ae45c885971ee89df7767559027e137ac6d0fce70",
         "source_format": "TEXT_LINES",
-        "start_line": 354,
+        "start_line": 353,
         "end_line": 355,
-        "verbatim_source": "to the Cross. Tone 7:\n[7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!"
+        "verbatim_source": "Aposticha Stichera\nto the Cross. Tone 7:\n[7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!"
       },
       "provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort22.md",
         "source_sha256": "0d16681444b64391b7d6939ae45c885971ee89df7767559027e137ac6d0fce70",
         "source_format": "TEXT_LINES",
-        "start_line": 354,
+        "start_line": 353,
         "end_line": 355,
-        "verbatim_source": "to the Cross. Tone 7:\n[7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!"
+        "verbatim_source": "Aposticha Stichera\nto the Cross. Tone 7:\n[7] Having redeemed the world by Thy Cross, O Lover of mankind: O Lord, glory to Thee!"
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U037",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U037",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U036",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0216.U036",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -349263,8 +349271,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U030",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U030",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U029",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U029",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -349309,9 +349317,9 @@
       "stamford_slug_suffix": "_3",
       "local_slot_suffix": "_3",
       "slavonic_diplomatic": "Тебе́ бо є҆ди́нꙋ и҆́мамы вѣ́рныи прибѣ́жище, стѣ́нꙋ и҆ застꙋ- пле́нїе: тѣ́мже и҆ притѣка́ем къ покро́вꙋ твоемꙋ̀.",
-      "english_cohort_translation": "*to the Cross. Tone 7:* [1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
+      "english_cohort_translation": "Aposticha Stichera *to the Cross. Tone 7:* [1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
       "slavonic_text": "Тебе́ бо є҆ди́нꙋ и҆́мамы вѣ́рныи прибѣ́жище, стѣ́нꙋ и҆ застꙋ- пле́нїе: тѣ́мже и҆ притѣка́ем къ покро́вꙋ твоемꙋ̀.",
-      "english_text": "*to the Cross. Tone 7:* [1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
+      "english_text": "Aposticha Stichera *to the Cross. Tone 7:* [1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort22_source.txt",
         "source_sha256": "c3b469319c129a0e78e98586fc25be5b7b5060f574fa848c29375407094ec1cf",
@@ -349324,22 +349332,22 @@
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort22.md",
         "source_sha256": "0d16681444b64391b7d6939ae45c885971ee89df7767559027e137ac6d0fce70",
         "source_format": "TEXT_LINES",
-        "start_line": 632,
+        "start_line": 631,
         "end_line": 633,
-        "verbatim_source": "to the Cross. Tone 7:\n[1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
+        "verbatim_source": "Aposticha Stichera\nto the Cross. Tone 7:\n[1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
       },
       "provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort22.md",
         "source_sha256": "0d16681444b64391b7d6939ae45c885971ee89df7767559027e137ac6d0fce70",
         "source_format": "TEXT_LINES",
-        "start_line": 632,
+        "start_line": 631,
         "end_line": 633,
-        "verbatim_source": "to the Cross. Tone 7:\n[1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
+        "verbatim_source": "Aposticha Stichera\nto the Cross. Tone 7:\n[1] No longer are we forbidden from the Tree of Life, having the hope of Thy Cross: O Lord, glory to Thee!"
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U036",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U036",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U035",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U035",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -349413,8 +349421,8 @@
       }
     },
     {
-      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U041",
-      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U041",
+      "physical_unit_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U040",
+      "corpus_id": "OCT.1630_LVIV_OCTOECHOS.C022.P0220.U040",
       "monument_id": "1630_lviv_octoechos",
       "monument_type": "octoechos",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -359576,17 +359584,17 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_3",
       "local_slot_suffix": "_c1_theotokion",
-      "slavonic_diplomatic": "И҆мѣ́я по́мыслъ ѹ҆злы́хъ невоз̾- ница́ющъ: нечу́вствїю несмѣ́- сленныи, ѡ҆мраче́нїе моѐ разрѣ- ши́, ІС҃е, и҆ спаси́ мя.",
+      "slavonic_diplomatic": "Оу҆мертвѝ Чи́стая пло́ти моеѧ̀ двиза́нїа: ѹ҆мертви́вшїа ро́же- ствомъ си, ѻ҆трокови́це, жи- водꙋ́щій грѣ́хъ Пра́ѡц҃а.",
       "english_cohort_translation": "*Theotokion:* [8] Sacredly do the divine hosts of the Bodiless glorify thee, all-immaculate Mother of God; for thou didst bear their Creator!",
-      "slavonic_text": "И҆мѣ́я по́мыслъ ѹ҆злы́хъ невоз̾- ница́ющъ: нечу́вствїю несмѣ́- сленныи, ѡ҆мраче́нїе моѐ разрѣ- ши́, ІС҃е, и҆ спаси́ мя.",
+      "slavonic_text": "Оу҆мертвѝ Чи́стая пло́ти моеѧ̀ двиза́нїа: ѹ҆мертви́вшїа ро́же- ствомъ си, ѻ҆трокови́це, жи- водꙋ́щій грѣ́хъ Пра́ѡц҃а.",
       "english_text": "*Theotokion:* [8] Sacredly do the divine hosts of the Bodiless glorify thee, all-immaculate Mother of God; for thou didst bear their Creator!",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
         "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
         "source_format": "TEXT_LINES",
-        "start_line": 987,
-        "end_line": 990,
-        "verbatim_source": "И҆мѣ́я по́мыслъ ѹ҆злы́хъ невоз̾-\nница́ющъ: нечу́вствїю несмѣ́-\nсленныи, ѡ҆мраче́нїе моѐ разрѣ-\nши́, ІС҃е, и҆ спаси́ мя."
+        "start_line": 1000,
+        "end_line": 1003,
+        "verbatim_source": "Оу҆мертвѝ Чи́стая пло́ти моеѧ̀\nдвиза́нїа: ѹ҆мертви́вшїа ро́же-\nствомъ си, ѻ҆трокови́це, жи-\nводꙋ́щій грѣ́хъ Пра́ѡц҃а."
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
@@ -359651,17 +359659,17 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_c1_irmos",
-      "slavonic_diplomatic": "Положѝ вѣ́къ Бж҃твенныи Мч҃е- нницы свѣтода́те, ꙗ҆́сн ка́менїа гла́вшаѧ Кгоразꙋ́мїемъ: и҆ пре́- лести тмꙋ̀ разрѣша́юща.",
+      "slavonic_diplomatic": "И҆́нъ, І҆рмо́съ то́йже. О҆́крꙋгъ Крⷭта̀ предстоѧ́ще А҆рхи- страти́зи: и҆ ѿтꙋ́дꙋ нетлѣ́нющими заря́ми просвѣща́еми: ста́до ва́ше соблюди́те.",
       "english_cohort_translation": "*Ode 5. Heirmos:* Enlightening us by Thy commandment, O Lord, and by Thy high arm grant Thy peace unto us, O Thou Who alone art the Lover of mankind!",
-      "slavonic_text": "Положѝ вѣ́къ Бж҃твенныи Мч҃е- нницы свѣтода́те, ꙗ҆́сн ка́менїа гла́вшаѧ Кгоразꙋ́мїемъ: и҆ пре́- лести тмꙋ̀ разрѣша́юща.",
+      "slavonic_text": "И҆́нъ, І҆рмо́съ то́йже. О҆́крꙋгъ Крⷭта̀ предстоѧ́ще А҆рхи- страти́зи: и҆ ѿтꙋ́дꙋ нетлѣ́нющими заря́ми просвѣща́еми: ста́до ва́ше соблюди́те.",
       "english_text": "*Ode 5. Heirmos:* Enlightening us by Thy commandment, O Lord, and by Thy high arm grant Thy peace unto us, O Thou Who alone art the Lover of mankind!",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
         "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
         "source_format": "TEXT_LINES",
-        "start_line": 991,
-        "end_line": 994,
-        "verbatim_source": "Положѝ вѣ́къ Бж҃твенныи Мч҃е-\nнницы свѣтода́те, ꙗ҆́сн ка́менїа\nгла́вшаѧ Кгоразꙋ́мїемъ: и҆ пре́-\nлести тмꙋ̀ разрѣша́юща."
+        "start_line": 1004,
+        "end_line": 1008,
+        "verbatim_source": "И҆́нъ, І҆рмо́съ то́йже.\nО҆́крꙋгъ Крⷭта̀ предстоѧ́ще А҆рхи-\nстрати́зи: и҆ ѿтꙋ́дꙋ нетлѣ́нющими\nзаря́ми просвѣща́еми: ста́до\nва́ше соблюди́те."
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
@@ -359690,7 +359698,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "UNALIGNED",
       "verbatim_book_heading": "TONE 8 :: ON THURSDAY AT MATINS",
       "verbatim_section_rubric": "*After the Third Kathisma, Sessional Hymns, Tone 3:*",
       "internal_coordinates": {
@@ -359726,18 +359734,11 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_2",
       "local_slot_suffix": "_c1_theotokion",
-      "slavonic_diplomatic": "Мѵ́ро та́йное и҆мену́емъ тя̀ все- чи́стая: ꙗ҆́кѡ ро́ждьшꙋю Бг҃а пло́тїю: и҆́же бл҃гоꙋха́нїа поча́- ющаго дарова́нїа.",
+      "slavonic_diplomatic": "",
       "english_cohort_translation": "*Theotokion:* [13] Slay, O pure one, the motions of my flesh: who by thy childbearing didst slay the living sin of our forefather, O Maiden!",
-      "slavonic_text": "Мѵ́ро та́йное и҆мену́емъ тя̀ все- чи́стая: ꙗ҆́кѡ ро́ждьшꙋю Бг҃а пло́тїю: и҆́же бл҃гоꙋха́нїа поча́- ющаго дарова́нїа.",
+      "slavonic_text": "",
       "english_text": "*Theotokion:* [13] Slay, O pure one, the motions of my flesh: who by thy childbearing didst slay the living sin of our forefather, O Maiden!",
-      "slavonic_provenance": {
-        "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
-        "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
-        "source_format": "TEXT_LINES",
-        "start_line": 1013,
-        "end_line": 1016,
-        "verbatim_source": "Мѵ́ро та́йное и҆мену́емъ тя̀ все-\nчи́стая: ꙗ҆́кѡ ро́ждьшꙋю Бг҃а\nпло́тїю: и҆́же бл҃гоꙋха́нїа поча́-\nющаго дарова́нїа."
-      },
+      "slavonic_provenance": null,
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
         "source_sha256": "e5e8adc50fb1d96a25cea2416e55fadff9d4dbeb65ee21aef02550071e1866c0",
@@ -360028,17 +360029,17 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_3",
       "local_slot_suffix": "_c1_theotokion",
-      "slavonic_diplomatic": "Воздꙋха́нїе мѝ пода́ждь, Хѐ:",
+      "slavonic_diplomatic": "Оу҆мертви́стеся мі́рови, и҆ ме́ртвꙋ живоно́снаго Ха̀ бы́вша, ника́ко же ѡ҆верго́стеся до́блественныи страстоте́рпци: но вопія́сте по- ю́ще: ѡ҆ц҃ъ на́ши Бж҃е, бл҃гвнъ є҆сѝ.",
       "english_cohort_translation": "*Theotokion:* [23] Entreat ye that we may obtain blessed citizenship...",
-      "slavonic_text": "Воздꙋха́нїе мѝ пода́ждь, Хѐ:",
+      "slavonic_text": "Оу҆мертви́стеся мі́рови, и҆ ме́ртвꙋ живоно́снаго Ха̀ бы́вша, ника́ко же ѡ҆верго́стеся до́блественныи страстоте́рпци: но вопія́сте по- ю́ще: ѡ҆ц҃ъ на́ши Бж҃е, бл҃гвнъ є҆сѝ.",
       "english_text": "*Theotokion:* [23] Entreat ye that we may obtain blessed citizenship...",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
         "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
         "source_format": "TEXT_LINES",
-        "start_line": 1077,
-        "end_line": 1077,
-        "verbatim_source": "Воздꙋха́нїе мѝ пода́ждь, Хѐ:"
+        "start_line": 1089,
+        "end_line": 1093,
+        "verbatim_source": "Оу҆мертви́стеся мі́рови, и҆ ме́ртвꙋ\nживоно́снаго Ха̀ бы́вша, ника́ко\nже ѡ҆верго́стеся до́блественныи\nстрастоте́рпци: но вопія́сте по-\nю́ще: ѡ҆ц҃ъ на́ши Бж҃е, бл҃гвнъ є҆сѝ."
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
@@ -360103,17 +360104,17 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_c1_irmos",
-      "slavonic_diplomatic": "И҆́же въ разбо́йники дꙋшегꙋ́би- тельныя, Сп҃се, въпа́дшаго: и҆ ѹ҆язвле́ннаго лю́тѣ, ѹ҆врачꙋ́й є҆ле́омъ и҆ско́ннаго покая́нїа:",
+      "slavonic_diplomatic": "И҆́нъ, І҆рмо́съ: то́йже. Многоразли́чною бл҃гть, А҆рхистра- ти́зи Бж҃твенныи, ва́м дарова̀ є҆́сть, и҆́же всѣ́хъ бл҃года́тель.",
       "english_cohort_translation": "*Ode 7. Heirmos:* The Children from Judea that arrived in Babylon of old: established by faith, trampled the flame of the furnace, singing: O God of our fathers, blessed art Thou!",
-      "slavonic_text": "И҆́же въ разбо́йники дꙋшегꙋ́би- тельныя, Сп҃се, въпа́дшаго: и҆ ѹ҆язвле́ннаго лю́тѣ, ѹ҆врачꙋ́й є҆ле́омъ и҆ско́ннаго покая́нїа:",
+      "slavonic_text": "И҆́нъ, І҆рмо́съ: то́йже. Многоразли́чною бл҃гть, А҆рхистра- ти́зи Бж҃твенныи, ва́м дарова̀ є҆́сть, и҆́же всѣ́хъ бл҃года́тель.",
       "english_text": "*Ode 7. Heirmos:* The Children from Judea that arrived in Babylon of old: established by faith, trampled the flame of the furnace, singing: O God of our fathers, blessed art Thou!",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
         "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
         "source_format": "TEXT_LINES",
-        "start_line": 1083,
-        "end_line": 1086,
-        "verbatim_source": "И҆́же въ разбо́йники дꙋшегꙋ́би-\nтельныя, Сп҃се, въпа́дшаго: и҆\nѹ҆язвле́ннаго лю́тѣ, ѹ҆врачꙋ́й\nє҆ле́омъ и҆ско́ннаго покая́нїа:"
+        "start_line": 1108,
+        "end_line": 1111,
+        "verbatim_source": "И҆́нъ, І҆рмо́съ: то́йже.\nМногоразли́чною бл҃гть, А҆рхистра-\nти́зи Бж҃твенныи, ва́м дарова̀\nє҆́сть, и҆́же всѣ́хъ бл҃года́тель."
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
@@ -360142,7 +360143,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "UNALIGNED",
       "verbatim_book_heading": "TONE 8 :: ON THURSDAY AT MATINS",
       "verbatim_section_rubric": "*After the Third Kathisma, Sessional Hymns, Tone 3:*",
       "internal_coordinates": {
@@ -360178,18 +360179,11 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_2",
       "local_slot_suffix": "_c1_glory",
-      "slavonic_diplomatic": "Є҆ди́но є҆стество̀ Трⷪца, въ тріе́хъ начерта́нїихъ непосѣка́юще мꙋ́дрїи: многоко́жнꙋю пре́лесть Гдⷭни страстоте́рпцы разорꙋши́- сте, пою́ще: ѡ҆ц҃ъ на́шихъ Бж҃е, бл҃гвнъ є҆сѝ.",
+      "slavonic_diplomatic": "",
       "english_cohort_translation": "*Triadicon:* [6] Cutting not asunder the one nature of the Trinity in three Characters, O wise passion-bearers of the Lord: ye destroyed manifold deceit, singing: O God of our fathers, blessed art Thou!",
-      "slavonic_text": "Є҆ди́но є҆стество̀ Трⷪца, въ тріе́хъ начерта́нїихъ непосѣка́юще мꙋ́дрїи: многоко́жнꙋю пре́лесть Гдⷭни страстоте́рпцы разорꙋши́- сте, пою́ще: ѡ҆ц҃ъ на́шихъ Бж҃е, бл҃гвнъ є҆сѝ.",
+      "slavonic_text": "",
       "english_text": "*Triadicon:* [6] Cutting not asunder the one nature of the Trinity in three Characters, O wise passion-bearers of the Lord: ye destroyed manifold deceit, singing: O God of our fathers, blessed art Thou!",
-      "slavonic_provenance": {
-        "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
-        "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
-        "source_format": "TEXT_LINES",
-        "start_line": 1095,
-        "end_line": 1100,
-        "verbatim_source": "Є҆ди́но є҆стество̀ Трⷪца, въ тріе́хъ\nначерта́нїихъ непосѣка́юще\nмꙋ́дрїи: многоко́жнꙋю пре́лесть\nГдⷭни страстоте́рпцы разорꙋши́-\nсте, пою́ще: ѡ҆ц҃ъ на́шихъ Бж҃е,\nбл҃гвнъ є҆сѝ."
-      },
+      "slavonic_provenance": null,
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
         "source_sha256": "e5e8adc50fb1d96a25cea2416e55fadff9d4dbeb65ee21aef02550071e1866c0",
@@ -360217,7 +360211,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "UNALIGNED",
       "verbatim_book_heading": "TONE 8 :: ON THURSDAY AT MATINS",
       "verbatim_section_rubric": "*After the Third Kathisma, Sessional Hymns, Tone 3:*",
       "internal_coordinates": {
@@ -360253,18 +360247,11 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_3",
       "local_slot_suffix": "_c1_theotokion",
-      "slavonic_diplomatic": "И҆́же Бж҃їе Бг҃ъ сло́во, въ ѹ҆тро́бꙋ... твою̀ всели́ся Дв҃о Мт҃и чⷭтая, тебѣ̀ предста́телницꙋ насъ надѣ́- ялъ, и҆ вопію́щимъ показа́етъ тя̀:",
+      "slavonic_diplomatic": "",
       "english_cohort_translation": "*Theotokion:* [7] God the Word of God dwelt in thy womb, O Virgin pure Mother, and showed thee forth as our intercessor and hope as we cry: O God of our fathers, blessed art Thou!",
-      "slavonic_text": "И҆́же Бж҃їе Бг҃ъ сло́во, въ ѹ҆тро́бꙋ... твою̀ всели́ся Дв҃о Мт҃и чⷭтая, тебѣ̀ предста́телницꙋ насъ надѣ́- ялъ, и҆ вопію́щимъ показа́етъ тя̀:",
+      "slavonic_text": "",
       "english_text": "*Theotokion:* [7] God the Word of God dwelt in thy womb, O Virgin pure Mother, and showed thee forth as our intercessor and hope as we cry: O God of our fathers, blessed art Thou!",
-      "slavonic_provenance": {
-        "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
-        "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
-        "source_format": "TEXT_LINES",
-        "start_line": 1101,
-        "end_line": 1106,
-        "verbatim_source": "И҆́же Бж҃їе Бг҃ъ сло́во, въ ѹ҆тро́бꙋ...\n\n##### Column B\nтвою̀ всели́ся Дв҃о Мт҃и чⷭтая,\nтебѣ̀ предста́телницꙋ насъ надѣ́-\nялъ, и҆ вопію́щимъ показа́етъ тя̀:"
-      },
+      "slavonic_provenance": null,
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
         "source_sha256": "e5e8adc50fb1d96a25cea2416e55fadff9d4dbeb65ee21aef02550071e1866c0",
@@ -360292,7 +360279,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "UNALIGNED",
       "verbatim_book_heading": "TONE 8 :: ON THURSDAY AT MATINS",
       "verbatim_section_rubric": "*After the Third Kathisma, Sessional Hymns, Tone 3:*",
       "internal_coordinates": {
@@ -360328,18 +360315,11 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_4",
       "local_slot_suffix": "_c1_theotokion",
-      "slavonic_diplomatic": "Си́лою всеви́дца ѹ҆крѣпля́еми, вся̀ концы̀ землѝ ннѣ̀ ше́ствꙋ- ете, и҆ всѣ́хъ спаса́ете, и҆́же вѣ́рою пою́щихъ: ѡ҆ц҃ъ на́шихъ Бж҃е, бл҃гвнъ є҆сѝ.",
+      "slavonic_diplomatic": "",
       "english_cohort_translation": "*Theotokion:* [3] Having thee now as a saving harbor, O Virgin Theotokos: we flee from worldly perils and turmoils, crying aloud unto thy Son: O God of our fathers, blessed art Thou!",
-      "slavonic_text": "Си́лою всеви́дца ѹ҆крѣпля́еми, вся̀ концы̀ землѝ ннѣ̀ ше́ствꙋ- ете, и҆ всѣ́хъ спаса́ете, и҆́же вѣ́рою пою́щихъ: ѡ҆ц҃ъ на́шихъ Бж҃е, бл҃гвнъ є҆сѝ.",
+      "slavonic_text": "",
       "english_text": "*Theotokion:* [3] Having thee now as a saving harbor, O Virgin Theotokos: we flee from worldly perils and turmoils, crying aloud unto thy Son: O God of our fathers, blessed art Thou!",
-      "slavonic_provenance": {
-        "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
-        "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
-        "source_format": "TEXT_LINES",
-        "start_line": 1115,
-        "end_line": 1119,
-        "verbatim_source": "Си́лою всеви́дца ѹ҆крѣпля́еми,\nвся̀ концы̀ землѝ ннѣ̀ ше́ствꙋ-\nете, и҆ всѣ́хъ спаса́ете, и҆́же\nвѣ́рою пою́щихъ: ѡ҆ц҃ъ на́шихъ\nБж҃е, бл҃гвнъ є҆сѝ."
-      },
+      "slavonic_provenance": null,
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",
         "source_sha256": "e5e8adc50fb1d96a25cea2416e55fadff9d4dbeb65ee21aef02550071e1866c0",
@@ -360367,7 +360347,7 @@
       "stratum_witness_id": "kyivan_prenikonian_critical",
       "stratum_primacy_rank": 1,
       "attestation_mode": "ATTESTED_FULL",
-      "alignment_method": "NW_DIRECT",
+      "alignment_method": "SUB_SLICED_1_TO_K",
       "verbatim_book_heading": "TONE 8 :: ON THURSDAY AT MATINS",
       "verbatim_section_rubric": "*After the Third Kathisma, Sessional Hymns, Tone 3:*",
       "internal_coordinates": {
@@ -360403,17 +360383,19 @@
       "doxology_tag": null,
       "stamford_slug_suffix": "_1",
       "local_slot_suffix": "_c1_irmos",
-      "slavonic_diplomatic": "Спаси́тельное приста́нище, Бц҃е Дв҃о, тя̀ ннѣ̀ и҆́мꙋще: жите́й- скїа бѣды̀ и҆збѣга́емъ и҆ мяте- же́й, Сн҃у твоему̀ зовꙋ́ще:",
+      "slavonic_diplomatic": "Проявле́ннаго на горѣ̀ сщ҃еннѣй, и҆ въ кꙋпинѣ̀ ѻ҆гненнѣй, Дѣви́- ческою Мѡѵсе́ови та́йнꙋ ꙗ҆вль- шаго:",
       "english_cohort_translation": "*Ode 8. Heirmos:* Him Who was manifested on the holy mountain, and in the fiery bush revealed the mystery of the Virgin unto Moses: sing praise unto the Lord, and supreme Him unto all ages!",
-      "slavonic_text": "Спаси́тельное приста́нище, Бц҃е Дв҃о, тя̀ ннѣ̀ и҆́мꙋще: жите́й- скїа бѣды̀ и҆збѣга́емъ и҆ мяте- же́й, Сн҃у твоему̀ зовꙋ́ще:",
+      "slavonic_text": "Проявле́ннаго на горѣ̀ сщ҃еннѣй, и҆ въ кꙋпинѣ̀ ѻ҆гненнѣй, Дѣви́- ческою Мѡѵсе́ови та́йнꙋ ꙗ҆вль- шаго:",
       "english_text": "*Ode 8. Heirmos:* Him Who was manifested on the holy mountain, and in the fiery bush revealed the mystery of the Virgin unto Moses: sing praise unto the Lord, and supreme Him unto all ages!",
       "slavonic_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Source Text/1630_lviv_octoechos_cohort24_source.txt",
         "source_sha256": "bf9adef64cedcd438b0e3a16bd296e829e9c0eaca759d1978c2ce60d493b9616",
         "source_format": "TEXT_LINES",
-        "start_line": 1120,
-        "end_line": 1123,
-        "verbatim_source": "Спаси́тельное приста́нище, Бц҃е\nДв҃о, тя̀ ннѣ̀ и҆́мꙋще: жите́й-\nскїа бѣды̀ и҆збѣга́емъ и҆ мяте-\nже́й, Сн҃у твоему̀ зовꙋ́ще:"
+        "start_line": 1126,
+        "end_line": 1130,
+        "verbatim_source": "Проявле́ннаго на горѣ̀ сщ҃еннѣй,\nи҆ въ кꙋпинѣ̀ ѻ҆гненнѣй, Дѣви́-\nческою Мѡѵсе́ови та́йнꙋ ꙗ҆вль-\nшаго: Гдⷭа по́йте, и҆ превозно́-\nсите є҆го̀ во вѣ́ки.",
+        "slice_index": 1,
+        "slice_total": 2
       },
       "cohort_provenance": {
         "source_file": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Cohorts/1630_lviv_octoechos_cohort24.md",

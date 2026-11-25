@@ -1,0 +1,25 @@
+{
+  "monument_id": "1761_pochaiv_minea_10_jun",
+  "plates": [
+    {
+      "plate_index": 1,
+      "leaf_num": 1,
+      "folio_label": "p. 1",
+      "filename": "plate_01_p0001.jpg",
+      "rel_markdown_path": "media/plates/plate_01_p0001.jpg",
+      "caption": "Opening Facsimile Leaf / Title Page (Leaf p1)",
+      "sha256": "de0d7f0e575498f7c0b72252dfedda200bc1ac46a4d4ad83b1e63d394c43fd02",
+      "bytes": 534810
+    },
+    {
+      "plate_index": 2,
+      "leaf_num": 3,
+      "folio_label": "p. 3",
+      "filename": "plate_02_p0003.jpg",
+      "rel_markdown_path": "media/plates/plate_02_p0003.jpg",
+      "caption": "Opening Title / Frontispiece Plate (Leaf p3)",
+      "sha256": "9f34fb1290cee230616847f981a68773b5b13652c3aaeff6163723cc5a9b1744",
+      "bytes": 512181
+    }
+  ]
+}

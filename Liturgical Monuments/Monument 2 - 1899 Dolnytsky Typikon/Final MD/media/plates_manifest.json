@@ -1,0 +1,15 @@
+{
+  "monument_id": "1899_dolnytsky_typikon",
+  "plates": [
+    {
+      "plate_index": 1,
+      "leaf_num": 1,
+      "folio_label": "p. 1",
+      "filename": "plate_01_p0001.jpg",
+      "rel_markdown_path": "media/plates/plate_01_p0001.jpg",
+      "caption": "Opening Facsimile Leaf / Title Page (Leaf p1)",
+      "sha256": "5f98931bc35d7db43f9a98be415a2b7316a3afa9234fa07c689b9ed1d5fd229f",
+      "bytes": 499520
+    }
+  ]
+}

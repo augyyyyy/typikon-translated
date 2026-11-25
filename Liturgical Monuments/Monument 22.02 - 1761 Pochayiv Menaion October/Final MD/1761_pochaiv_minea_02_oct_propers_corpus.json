@@ -1,11 +1,19 @@
 {
   "monument_id": "1761_pochaiv_minea_02_oct",
   "monument_type": "anthologion",
+  "source_language": "cu",
   "canonical_recension_witness_id": "kyivan_ruthenian_critical",
   "canonical_recension_title": "Kyivan-Galician Ruthenian Critical Recension",
   "historical_stratum": "POST_ZAMOSC_POCHAIV_GALICIAN",
   "stratum_witness_id": "galician_synodal_critical",
   "stratum_primacy_rank": 2,
+  "compass_traditions": [
+    "KYIVAN_CORE",
+    "WEST"
+  ],
+  "recension_family": "galician_synodal_critical",
+  "epistemic_role": "PRIMARY_LITURGICAL_WITNESS",
+  "is_comparative_segregated_foil": false,
   "google_model_epoch": {
     "epoch_stratum": "DR1_PRE_HYDROGEN_BOOKEND",
     "model_id": "gemini-3.8-flash+gemini-4-argon-high",
@@ -15,7 +23,7 @@
     "calibration_bench_id": "PRE_SME04_DR1_SEALED_BASELINE",
     "extracted_at_utc": "2026-11-03T12:13:05.611371+00:00"
   },
-  "corpus_schema": "4.0.0",
+  "corpus_schema": "5.0.0",
   "corpus_type": "ANTHOLOGION_PROPERS_BILINGUAL_COMPLETE",
   "source_provenance": {
     "source_dir": "Liturgical Monuments/Monument 22.02 - 1761 Pochayiv Menaion October/Source Text",

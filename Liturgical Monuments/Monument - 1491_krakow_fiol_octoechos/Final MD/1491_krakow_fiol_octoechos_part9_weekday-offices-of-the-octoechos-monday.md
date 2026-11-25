@@ -1,6 +1,8 @@
 # WEEKDAY OFFICES OF THE OCTOECHOS (MONDAY THROUGH SATURDAY)
 
-*On Sunday Evening, Stichera to our Lord, of Repentance, Tone 8, Podoben: "Lord, even though at the judgment seat" (Господи аще на судищи):*[^250]
+*On Sunday Evening, Stichera to our Lord, of Repentance, Tone 8.*
+
+*Podoben: "O Lord, though Thou didst stand before the tribunal" (Господи аще на судищи):* [^250]
 
 *Sticheron 1:* O good Shepherd, Who didst lay down Thy life for the sheep, Who alone art good, knowing the hidden things and deeds wrought by me: shepherd me wisely away from the wandering one, and snatch me from the wolf, O Lamb of God, and have mercy on me!
 
@@ -376,7 +378,7 @@
 
 *Podoben: "Today the Virgin" (Дѣва днесь):*
 
-[p236LA] the prophets proclaimed, upon Him in the Jordan he laid his hand, and was shown forth as the prophet of God the Word, herald and Forerunner together![^274]
+Today the barren woman gives birth to the Forerunner of Christ, and he is the fulfillment of all prophecy; for Whom [p236LA] the prophets proclaimed, upon Him in the Jordan he laid his hand, and was shown forth as the prophet of God the Word, herald and Forerunner together![^274]
 
 *Ode 7. Heirmos:* The godless decree of the lawless tyrant raised a towering flame; but Christ spread spiritual dew over the pious children, He Who is blessed and supremely praised!
 
@@ -437,6 +439,8 @@
 *Tuesday Matins Exapostilarion to the Holy Forerunner.*
 
 *Podoben: "Give ear, ye women" (Женъ оуслыши):*
+
+O most glorious prophet and Forerunner of grace, who didst preach repentance of salvation unto all, and didst point out the Lamb Who takes away the transgressions of the world, O blessed one: pray Him now to have mercy upon the world!
 
 *Theotokion:* All the prophets proclaimed thee, O Virgin: one called thee a mountain, another an ark, and a lampstand, a ladder and a bridge, a jar bearing the manna, and a rod that budded; and we worthily honor thee as the Mother of God!
 
@@ -696,9 +700,17 @@
 
 *Katavasia (Ode 9): Ineffably, O Virgin, a shadowed paradise... More honorable than the Cherubim...*
 
-*Exaposteilarion of the Cross, Tone 3. Podoben: "An Invincible Weapon" (Оружіе непобѣдимое):* An invincible weapon and confirmation of the faith, the divine Cross we hymn, and we venerate it in faith: the great refuge of Christians and boast, the glory of the Orthodox, and the salvation of the faithful![^293]
+*Exaposteilarion of the Cross, Tone 3.*
 
-*Staurotheotokion, Tone 3. Podoben: "Standing by the Cross" (Предстоящи у креста):* Standing by the Cross, O all-pure one, and seeing thy Son upon the Tree, [p256LA] she wailed, crying out: Woe is me, my sweet Sun! How hath Thy comeliness set, full of sweet fragrance, which adorned human nature?
+*Podoben: "An invincible weapon" (Оружіе непобѣдимое):*
+
+An invincible weapon and confirmation of the faith, the divine Cross we hymn, and we venerate it in faith: the great refuge of Christians and boast, the glory of the Orthodox, and the salvation of the faithful![^293]
+
+*Staurotheotokion, Tone 3.*
+
+*Podoben: "Standing by the Cross" (Предстоящи у креста):*
+
+Standing by the Cross, O all-pure one, and seeing thy Son upon the Tree, [p256LA] she wailed, crying out: Woe is me, my sweet Sun! How hath Thy comeliness set, full of sweet fragrance, which adorned human nature?
 
 *Aposticha Stichera of the Cross, Tone 3:*
 
@@ -972,7 +984,9 @@ Thy childbirth was revealed as incorrupt: God came forth from thy womb, appearin
 
 *Katavasia:* It is truly meet... More honorable than the Cherubim...
 
-*Exaposteilarion, Tone 2, Podoben: "Women, give ear" (Жены услышите):*
+*Exaposteilarion, Tone 2.*
+
+*Podoben: "Give ear, ye women" (Жены услышите):*
 
 Peter and Paul, Andrew and James, Bartholomew and Matthew, James and Philip, and Thomas, and Simon, Luke, John, and Mark, all the Apostles of the Lord, let us praise in faith!
 
@@ -1020,13 +1034,13 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *On Thursday evening, suppliant Stichera: 3 to the Cross, and 3 to the Theotokos, Tone 6.*
 
-*Podoben: "Having laid aside all earthly hope" (Все оупованіе·):*
+*Podoben: "Having laid aside all earthly hope" (Все упование):*
 
 *Tone 6.*
 
-*Podoben: "Having laid aside all earthly hope" (Все оупованіе·):* [^311]
+*Podoben: "Having laid aside all earthly hope" (Все упование):*
 
-[p274LA] ...whereby corruption was abolished and brought to naught, and the power of death was swallowed up, and we were raised from earth unto heaven; invincible weapon, adversary of demons, glory of Martyrs, truly fair confirmation of the Monastics, haven of salvation, granting great mercy unto the world!
+Rejoice, O life-bearing Cross, invincible victory of piety, gate of Paradise, confirmation of the faithful, rampart of the Church,[^311] [p274LA] whereby corruption was abolished and brought to naught, and the power of death was swallowed up, and we were raised from earth unto heaven; invincible weapon, adversary of demons, glory of Martyrs, truly fair confirmation of the Monastics, haven of salvation, granting great mercy unto the world!
 
 *Sticheron 2 (Cross):* Rejoice, O Cross of the Lord, whereby the curse of mankind was loosed, sign of joy unto them that exist, driving away foes by thine elevation, O all-honored helper unto us, might of kings, helper of the righteous, beauty of priests, delivering from severe misfortunes; rod wherewith we are shepherded, weapon of defense in fear, about which the Angels stand: divine glory of the Cross, granting great mercy unto the world!
 
@@ -1196,6 +1210,8 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Podoben: "Thou Who wast lifted up upon the Cross" (Вознесыйся на Крестъ):*
 
+Thou Who wast lifted up upon the Cross of Thine own will, grant Thy compassions unto Thy new community that is named after Thee, O Christ God; make glad our faithful rulers by Thy power, granting them victories over their adversaries, having Thine alliance, a weapon of peace, an invincible trophy!
+
 *Ode 7. Heirmos:*
 
 *Heirmos:* An ineffable wonder: He that delivered the holy children from the flame in the furnace, is laid breathless in a new tomb, for the salvation of us who sing: Blessed art Thou, O God our Deliverer!
@@ -1262,6 +1278,8 @@ At that time: Jesus called unto Him His disciples, and gave them power against u
 
 *Podoben: "Give ear, ye women" (Жены услышите):*
 
+Rejoice, O most holy Cross, unconquerable wall of the world, refuge of the afflicted, and guardian of sacred men, defense of soldiers, conquering barbarians, crown of the Apostles, and salvation of the faithful!
+
 *Stavrotheotokion:* Beholding Thee nailed upon the Cross, the All-pure One, weeping and lamenting, cried aloud: How hast Thou set, O Sun of glory, O primordial Light? How art Thou nailed upon the Cross, and pierced in the side with a spear, O my Savior and Son, for the sake of the salvation of mankind!
 
 *At the Aposticha, Stichera of the Cross, Tone 6:*
@@ -1312,9 +1330,15 @@ The Lord said: No man hath ascended up to heaven, but He that came down from hea
 
 *Podoben: "O most marvelous wonder" (О преславное чудо):*
 
+Shining with spiritual rays, ye choirs, proclaim the noetic Sun rising from the overshadowed mountain, from the all-pure Virgin; and now receiving the fulfillment thereof with joy, through your all-pure prayers beseech Him to deliver all from condemnation and cruel torment on the fearful Day, by your supplications!
+
 *Sticheron 2:* Despise me not, wretched one, lying in passions and perishing in temptations; but do ye all arise: O Prophets, pray for us; entreat Him, O Hierarchs and Monastics; and ye Martyrs and Passion-bearers of Christ, together with the Queen and the Forerunner, diligently entreat Christ to deliver us from condemnation on the day of judgment!
 
-*Sticheron 3, Podoben: "With what crowns of praise" (Кыими похвальными вѣнцы):* With what crowns of praise[^327] [p290LA] can we weave garlands for you, O all-lauded Prophets, with the honorable Hierarchs and Venerable Fathers, whom the glory of the Comforter from on high hath ineffably crowned! Therefore pour forth your all-pure prayers, asking remission of countless evils!
+*Sticheron 3.*
+
+*Podoben: "With what crowns of praise" (Кыими похвальными вѣнцы):*
+
+With what crowns of praise[^327] [p290LA] can we weave garlands for you, O all-lauded Prophets, with the honorable Hierarchs and Venerable Fathers, whom the glory of the Comforter from on high hath ineffably crowned! Therefore pour forth your all-pure prayers, asking remission of countless evils!
 
 *Other Stichera to the Monastics and Hierarchs, of the same Tone:*
 
@@ -1328,9 +1352,9 @@ The Lord said: No man hath ascended up to heaven, but He that came down from hea
 
 *Tone 8.*
 
-*Podoben: "Martyrs of the Lord" (Мученицы Господни):* [^328]
+*Podoben: "Martyrs of the Lord" (Мученицы Господни):*
 
-[p291LA] ...and every infirmity ye heal; and now pray that our souls may be delivered from the snare of the enemy, by your prayers!
+Martyrs of the Lord, every place ye sanctify[^328] [p291LA] and every infirmity ye heal; and now pray that our souls may be delivered from the snare of the enemy, by your prayers!
 
 *Sticheron:* Martyrs of the Lord, pray unto our God, and ask for our souls a multitude of compassions and cleansing from our many stumbling-blocks, we pray!
 
@@ -1358,7 +1382,11 @@ The Lord said: No man hath ascended up to heaven, but He that came down from hea
 
 *Kontakion of the Martyrs, Tone 8:* As the first-fruits of nature unto the Planter of creation, the universe offers unto Thee, O Lord, the invincible martyrs: by their prayers preserve Thy Church in peace, and Thine inheritance, for the sake of the Theotokos, O Many-merciful One!
 
-*Tone 8, Podoben: "Having secretly received the command" (Повеленное тайно):* Having received the secret command into his mind, in the chamber of Joseph the Bodiless one swiftly came, saying unto her that knew not wedlock: He that bowed the heavens by His descent is held entirely and without change within thee! Beholding Him in thy womb having received the form of a servant, I cry unto thee in awe: Rejoice, unwedded Bride!
+*Tone 8.*
+
+*Podoben: "That which was commanded mystically" (Повеленное тайно):*
+
+Having received the secret command into his mind, in the chamber of Joseph the Bodiless one swiftly came, saying unto her that knew not wedlock: He that bowed the heavens by His descent is held entirely and without change within thee! Beholding Him in thy womb having received the form of a servant, I cry unto thee in awe: Rejoice, unwedded Bride!
 
 *On Saturday, Canon to the Prophets, Apostles, Martyrs, and Venerable Ones, Tone 8. Ode 1. Heirmos:* Having passed through the water as upon dry land, and having escaped from the Egyptian malice, the Israelite cried: Let us sing unto our Redeemer and God!
 

@@ -210,7 +210,9 @@ All nations glorify thee as the true Birthgiver of God, who didst bear without s
 
 Let us faithful piously hymn and honor the pure Virgin who after childbirth remained incorrupt, having borne without man, entreating thee, the Birthgiver of God, who praise thee with faith.
 
-*Another Canon, Ode 1, to the Most Holy Birthgiver of God. Heirmos: The same, Podoben: "Every nature bends the knee" (Всяко естество):*
+*Another Canon, Ode 1, to the Most Holy Birthgiver of God. Heirmos: The same.*
+
+*Podoben: "Every nature bends the knee" (Всяко естество):*
 
 Every nature bends the knee, O immaculate Lady, unto Him Who was incarnate of thee, together with earthly beings, both noetically and super-cosmically: for He is glorified!
 

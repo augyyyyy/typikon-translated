@@ -17,7 +17,7 @@ Before the beginning of Vespers, the Priest vested in all the priestly vestments
 Before the Dismissal of Vespers, all having bended their knees, the Deacon, having taken the Sacred Gospel Book from the middle of the Holy Table, and having set it on the right side thereof, takes down the Holy Mysteries from atop the Tabernacle, and sets Them upon the folded Iliton; and the Priest having censed Them thrice with a bow of the head, and having returned the Censer, and having taken upon himself the humeral veil, approaches the Holy Mysteries, and having bowed profoundly, takes Them with both hands, with the Deacon assisting, and having turned by his right toward the people, and having intoned the beginning of some devout hymn, goes forth by the Royal Doors into the church; and having entered beneath the Canopy, advances unto the doors of the church, the Deacons preceding him with Censers, and unceasingly censing the Holy Mysteries from the sides; then the other Priests in Phelonia, and others only in Epitrakhelia, with lighted candles in hand, in two wings; likewise also the Church Brotherhood, then four Maidens carrying icons, and Banner-bearers, and the Cross-bearer. With bells chiming, the Procession issuing from the church circles around the same, beginning from its northern side, and returning from the southern. When the Holy Mysteries have reached the middle of the northern side, the Procession halts, and the chanting being interrupted, and all having bended their knees, the Priest blesses the entire people present with the Holy Mysteries four times, that is, first straight ahead of himself, then to his right, then to his back, then to his left side, saying at each turning in a gentle voice: **"O God, save Thy people, and bless Thine inheritance"** (*Спасѝ, Бо́же, лю́ди твоя̀, и҆ благословѝ достоя́нїе твоѐ*). In like manner it takes place also on the eastern side, and on the southern, and on the western.[^668] And after the blessing at the western side of the church, [the Priest] enters into the church: first the Priest carrying the Holy Mysteries, with the other Sacred Ministers, then the rest of the Procession and the people. Then the Priest having set the Holy Mysteries upon the Holy Table, upon the folded Iliton, and having laid aside the humeral veil, and having bended his knees, and having censed the Holy Mysteries thrice, all having bended their knees, sings with the other Sacred Ministers the Verses of the Penitential Litiya: **"Holy God"** (*Святы́й Бо́же*), all the people repeating each Verse. After the conclusion of the Litiya, the Priest having censed the Holy Mysteries thrice, and having taken upon himself the humeral veil, approaches the Holy Table, and having bowed profoundly, takes the Holy Mysteries, and having turned by his right toward the people, sings with devotion the Verse of the Ambrosian Hymn (*Te Deum*): **"Save Thy people, O Lord"** (*Спасѝ лю́ди твоя̀, Го́споди*), twice, the people repeating the same; then a third time: **"Save Thy people, O Lord, and bless Thine inheritance"** (*Спасѝ лю́ди твоя̀, Го́споди, и҆ благословѝ достоя́нїе твоѐ*); after: **"and bless"**, he blesses the people crosswise and slowly, completing a semicircle from the right to the left side; and, while the Choir sings the rest of the Ambrosian Hymn, having set the Holy Mysteries upon the Holy Table, and having descended before the steps, and having laid aside the humeral veil, and having censed Them thrice, he kneels himself and all the rest, until the Deacon encloses the Holy Mysteries into the Tabernacle; then takes place the Great Dismissal according to custom.
 On one of the days after the Feast, the Priest, celebrating the Liturgy, consumes after his communion also the Lamb preserved in the Pyx, taking It from the small vessel in which It is kept. These things he does if he has an Ostensorium; for if the Holy Mysteries are exposed only with the Pyx, none of these things takes place.
 
-**Chapter II**
+<sup class="folio-badge">[p. 518]</sup> **Chapter II**
 ## Temple Typika
 **Entering into the Fabric of Our Divine Services**
 
@@ -32,7 +32,7 @@ Such Typika are either general or proper. The general apply to many cases, the p
 5. On the morrow of the Feast, according to the local custom, the Liturgy is sung for the Departed of the Parish, with a Parastas, at which it is not fitting to take anything of the Feast, but all things only for the Repose.
 6. The Feast of the Patron Saint of a Temple is commonly transferred among us to the following Sunday; but in Cathedral Churches it is celebrated on its own day.
 
-**§ 2. Proper Temple Typika[^673]**
+<sup class="folio-badge">[p. 521]</sup> **§ 2. Proper Temple Typika[^673]**
 
 **Outside the Triodion**
 
@@ -51,7 +51,7 @@ Such Typika are either general or proper. The general apply to many cases, the p
 1. From the beginning, that is, from **"Come, let us worship"** (*Прїидѣ́те поклони́мсѧ*), even to the Litiya, all things as also outside the Temple [Feast], here on page 142.
 2. At the Litiya: Stichera of the Temple, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*), Theotokion according to the Tone of the Doxastikon (*Naslávnyk*), from the Aposticha of Resurrectional Great Vespers.
 
-3. At the Aposticha: Stichera of the Temple, and **"Glory"** (*Сла́ва*) to him, **"Both now"** (*И҆ ны́нѣ*) of the Indiction.
+<sup class="folio-badge">[p. 522]</sup> 3. At the Aposticha: Stichera of the Temple, and **"Glory"** (*Сла́ва*) to him, **"Both now"** (*И҆ ны́нѣ*) of the Indiction.
 4. At the Blessing of Loaves: Troparion of the Temple twice, and **"O Theotokos and Virgin"** (*Богоро́дице Дѣ́во*) once.
 
 **At Great Matins**
@@ -67,7 +67,7 @@ After the 3rd Ode: Kontakion of the Indiction, and Sessional Hymn of the Temple,
 
 All things as also outside the Temple [Feast], here on page 125.
 
-**September 1: Temple of the Venerable Simeon the Stylite on Sunday**
+<sup class="folio-badge">[p. 523]</sup> **September 1: Temple of the Venerable Simeon the Stylite on Sunday**
 
 **At Little Vespers**
 
@@ -87,7 +87,7 @@ All things as also outside the Temple [Feast], here on page 125.
 1. At **"God is the Lord"** (*Бо́гъ Госпо́дь*): Resurrectional Troparion twice, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of the Indiction.
 2. After the 1st and 2nd Psalter Sections (*Stikhoslóviye*), Resurrectional Sessional Hymns of the Octoechos.
 
-3. After the Polyeleos, Sessional Hymns of the Temple, once each, then **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Indiction.[^677]
+<sup class="folio-badge">[p. 524]</sup> 3. After the Polyeleos, Sessional Hymns of the Temple, once each, then **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Indiction.[^677]
 4. Prokimenon, Gospel, and Sticheron of the Temple.
 5. Three Canons: Resurrectional with Heirmos for 4, and of the Indiction for 4, and of the Temple for 6. — Katavasia ordinary.
 After the 3rd Ode: Kontakion and Ikos of the Temple, and Kontakion of the Indiction, and Sessional Hymn of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Indiction. After the 6th [Ode]: Resurrectional Kontakion and Ikos,[^678] after the 9th [Ode]: Resurrectional Exaposteilarion, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of the Indiction.
@@ -99,7 +99,7 @@ After the 3rd Ode: Kontakion and Ikos of the Temple, and Kontakion of the Indict
 
 All things as also outside the Temple [Feast], here on page 127.
 
-**January 1: Temple of Saint Basil the Great on the Sunday before the Theophany**
+<sup class="folio-badge">[p. 525]</sup> **January 1: Temple of Saint Basil the Great on the Sunday before the Theophany**
 
 "If it occur on the 1st day of January that the Temple is of Saint Basil of Caesarea, or of any Saint on the Sunday before the Theophany, we sing the Service of the Temple as for the Temple of Simeon the Stylite on Sunday,"[^680] substituting for the Service of the Indiction the Service of the Circumcision.
 
@@ -123,7 +123,7 @@ We sing the Service of the Temple on Saturday, and for the Departed on the prece
 All things according to the general Typikon of a Temple Saint, here on page 516; Only:
 1. At the Aposticha of Little Vespers, and at the Praises, **"Both now"** (*И҆ ны́нѣ*) will be the Idiomelon of the day in the Triodion.
 
-2. On Wednesday and Friday at the end of Vespers, and Matins, and each Hour we make 3 great prostrations; and at the 6th Hour there will be the Troparion of the Prophecy (*Paroimia*), and the Prophecy; but the Liturgy of Saint John Chrysostom.[^684]
+<sup class="folio-badge">[p. 527]</sup> 2. On Wednesday and Friday at the end of Vespers, and Matins, and each Hour we make 3 great prostrations; and at the 6th Hour there will be the Troparion of the Prophecy (*Paroimia*), and the Prophecy; but the Liturgy of Saint John Chrysostom.[^684]
 
 **4. Temple of a Saint on Cheesefare Saturday**
 
@@ -136,7 +136,7 @@ All things according to the Typikon of the Meeting of the Lord, here on page 247
 
 The entire Service of the Temple is sung on Cheesefare Sunday according to the Typikon here on page 249.[^686]
 
-**6. Temple of a Saint on Tuesday, Wednesday, Thursday, Friday, and Saturday of the 1st Week of the Fast**
+<sup class="folio-badge">[p. 528]</sup> **6. Temple of a Saint on Tuesday, Wednesday, Thursday, Friday, and Saturday of the 1st Week of the Fast**
 
 The Service of the Temple is sung on the Saturday of the 1st Week of the Fast together with the Service of Theodore, according to the Typikon of that same Saturday, as in the following number 7.
 
@@ -157,7 +157,7 @@ At the Blessing of Loaves, Troparion of the Temple twice, and **"O Theotokos and
 
 All things according to the Typikon of the Finding of the Head, here on page 264; only after the 1st and 2nd Psalter Sections (*Stikhoslóviye*) we sing the Sessional Hymn to the Temple. Two Canons: of the Temple for 8, and of Theodore for 6.[^687] At the Praises, **"Glory"** (*Сла́ва*) of the Temple.
 
-**8. Temple of a Saint on the 1st and 3rd Sundays of the Fast**
+<sup class="folio-badge">[p. 529]</sup> **8. Temple of a Saint on the 1st and 3rd Sundays of the Fast**
 
 **At Little Vespers**
 
@@ -178,7 +178,7 @@ All things according to the Typikon of the Finding of the Head, here on page 265
 After the 3rd Ode, Kontakion of the Triodion, then Sessional Hymn of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Triodion; after the 6th [Ode], Kontakion and Ikos of the Temple.
 3. At the Praises, 9 Stichera: Resurrectional 3, and of the Triodion 2, and of the Temple 3, with the Doxastikon and with two refrains to him, and Idiomelon Sticheron of the Triodion with the refrain **"Arise, O Lord"** (*Воскреснѝ Го́споди*), **"Glory"** (*Сла́ва*), the same, **"Both now"** (*И҆ ны́нѣ*): **"All-blessed art Thou"** (*Преблагослове́нна є҆сѝ*).[^688]
 
-**9. Temple of a Saint on One of the Fasting Days of the 2nd and Subsequent Weeks of the Fast, that is, until Lazarus Saturday**
+<sup class="folio-badge">[p. 530]</sup> **9. Temple of a Saint on One of the Fasting Days of the 2nd and Subsequent Weeks of the Fast, that is, until Lazarus Saturday**
 
 "We sing on those days the Service of the Temple, as also for other great Saints occurring in the Great Fast; and where there is no Triodion Ode (*Tripísn*) at Matins, we sing the Canon of the Theotokos with the Heirmos for 6, and to the Temple for 8. Katavasia of the Theotokos; and where we sing the Triodion Ode, we sing the Canon to the Temple for 6, and in the Triodion according to its order" (for 8), "and at the end the Heirmos in the Triodion."[^689]
 
@@ -195,7 +195,7 @@ All things according to the general Typikon of a Saint with a Vigil, outside the
 
 1. From the beginning, that is, from **"Come, let us worship"** (*Прїидѣ́те поклони́мсѧ*), until the Litiya, all things according to the Typikon of the Finding, here on page 266.
 
-2. At the Litiya, and at the Aposticha, Stichera of the Temple.
+<sup class="folio-badge">[p. 531]</sup> 2. At the Litiya, and at the Aposticha, Stichera of the Temple.
 3. At the Blessing of Loaves, Troparion of the Temple twice, and **"O Theotokos and Virgin"** (*Богоро́дице Дѣ́во*) once.
 The rest of the Service according to the chapters of the Finding.
 
@@ -219,7 +219,7 @@ According to the Typikon, both on the Eve and on the very day of the Feast there
 
 At Vespers, and at Great Compline we sing all things according to the Lenten Typikon, written above on Tuesday, Wednesday, Thursday, and Friday, only at **"Lord, I have cried"** (*Го́споди воззва́хъ*) there will be the 1st Theotokion (Dogmatikon) of the departing Tone.
 
-At Matins, at the Hours, and at the Liturgy the entire Service is of the Temple alone, according to the general Typikon of a Saint with a Vigil.[^691]
+<sup class="folio-badge">[p. 532]</sup> At Matins, at the Hours, and at the Liturgy the entire Service is of the Temple alone, according to the general Typikon of a Saint with a Vigil.[^691]
 
 **11. Temple of a Saint on the 2nd, 4th, and 5th Sundays of the Fast**
 
@@ -255,7 +255,7 @@ All things according to the Typikon of Akathist Saturday, only:
 
 1. At **"God is the Lord"** (*Бо́гъ Госпо́дь*), Troparion of the Akathist twice, **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of the Akathist.
 
-2. After the 2nd third of the Akathist Kontakions and Ikoses we sing all the Sessional Hymns of the Temple, and all other things of the Temple even to the Canon.
+<sup class="folio-badge">[p. 534]</sup> 2. After the 2nd third of the Akathist Kontakions and Ikoses we sing all the Sessional Hymns of the Temple, and all other things of the Temple even to the Canon.
 3. Two Canons, for 14: of the Akathist for 8, and of the Temple for 6.
 At the 3rd Ode, after the 3rd third of the Kontakions and Ikoses: Kontakion and Ikos of the Temple, and Sessional Hymn to him, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), Sessional Hymn of the Akathist; at the 6th [Ode], after the fourth third of the Kontakions and Ikoses, Kontakion and Ikos of the Akathist; after the 9th [Ode], Exaposteilarion of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of the Akathist.
 4. At the Praises, 6 Stichera: of the Akathist 3, and of the Temple 3; **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of the Akathist.
@@ -279,7 +279,7 @@ The entire Service of the Akathist, then of the Temple.
 
 1. After the 1st Trisagion, Troparion of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of Lazarus.
 
-After the 2nd Trisagion, Kontakion of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of Lazarus.
+<sup class="folio-badge">[p. 535]</sup> After the 2nd Trisagion, Kontakion of the Temple, **"Glory... Both now..."** (*Сла́ва, и҆ ны́нѣ*), of Lazarus.
 2. At the Litiya, the Stichera of Lazarus written at the Praises, the first 4, then of the Temple; **"Glory"** (*Сла́ва*) of the Temple, **"Both now"** (*И҆ ны́нѣ*) of Lazarus.
 3. Aposticha of the Temple, only **"Both now"** (*И҆ ны́нѣ*) of Lazarus.
 4. At the Blessing of Loaves, Troparion of the Temple twice, and of Lazarus once.
@@ -297,7 +297,7 @@ After the 3rd Ode, Kontakion and Ikos of the Temple, and Sessional Hymn of the T
 
 All things first to Lazarus, then to the Temple.
 
-**17. Temple of a Saint on Palm Sunday**
+<sup class="folio-badge">[p. 536]</sup> **17. Temple of a Saint on Palm Sunday**
 
 All things according to the Typikon of the Theologian on May 8, when it occurs on the Ascension, here on page 333. Only:
 At Little Vespers, the Aposticha will be of Palm Sunday (*Váiy*).
@@ -311,7 +311,7 @@ If it occur on Holy and Great Monday, Tuesday, Wednesday, and Thursday, it is tr
 
 "We sing on those days the Service of the Temple, as for George."[^693]
 
-**20. Temple of a Saint from the 4th Sunday after Pascha to the Saturday of Pentecost**
+<sup class="folio-badge">[p. 537]</sup> **20. Temple of a Saint from the 4th Sunday after Pascha to the Saturday of Pentecost**
 
 All things according to the Typikon of the Theologian on page 331.
 
@@ -347,7 +347,7 @@ All things according to the Typikon of the Theologian, when it occurs on Ascensi
 
 All things according to the general Typikon of a Saint with a Vigil occurring in an Afterfeast, here on page 116.
 
-**29. Temple of a Saint on the Sunday of All Saints**
+<sup class="folio-badge">[p. 539]</sup> **29. Temple of a Saint on the Sunday of All Saints**
 
 All things according to the Typikon of the Fathers of the 7th Sunday after Pascha, here on page 495, only here to the Doxastikon (*Naslávnyk*) of the Temple we sing **"Both now"** (*И҆ ны́нѣ*), 1st Theotokion (Dogmatikon) according to the Tone of the Doxastikon,[^695] and this not only at **"Lord, I have cried"** (*Го́споди воззва́хъ*), as for the Theologian, but also at the Troparion, instead of the Ascension.
 
@@ -384,7 +384,7 @@ We follow the Typikon of the Theologian with Mid-Pentecost, here on page 331; on
 
 In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿве́рзꙋ оу҆ста̀ моя̀*). However: on the Sunday of the Prodigal Son, Meatfare, and Cheesefare, and on the 1st and 3rd Sundays of the Fast, and on Lazarus Saturday, and on Palm Sunday, and in Passion Week, the Katavasia is from the Triodion Canon of the day. Only in the interval of the Katavasia of the Meeting of the Lord, that is, from January 15 to February 4, will the Katavasia be of the Feast, with the exception of Meatfare Sunday, on which the Slavonic Typika appoint the Katavasia of the Triodion (understood, apart from the very day of the Feast).[^697]
 
-**II. Of Movable Feasts (Continued)**
+<sup class="folio-badge">[p. 541]</sup> **II. Of Movable Feasts (Continued)**
 
 **2. From Pascha to All Saints**
 
@@ -479,7 +479,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **18.** **(** Venerable Eumenius.
 
-**19.** **(** Holy Martyrs Trophimus, Sabbatius, and Dorymedon.
+<sup class="folio-badge">[p. 544]</sup> **19.** **(** Holy Martyrs Trophimus, Sabbatius, and Dorymedon.
 
 **20.** **(:** Great-martyr Eustathius and those with him.
 
@@ -517,7 +517,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **6.** **+** Holy Apostle Thomas.[^707]
 
-**7.** **(:** Holy Martyrs Sergius and Bacchus. Stichera at the Praises.
+<sup class="folio-badge">[p. 545]</sup> **7.** **(:** Holy Martyrs Sergius and Bacchus. Stichera at the Praises.
 
 **8.** **(** Venerable Pelagia. — Beginning of the Sunday of the Holy Fathers.
 
@@ -560,7 +560,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **27.** **(:** Holy Martyr Nestor.
 
-**28.** **(** Holy Martyrs Terentius and Neonilla, and Venerable Stephen; (and Martyress Paraskeva.[^710] By order of the Metropolitan, with **(:**).
+<sup class="folio-badge">[p. 546]</sup> **28.** **(** Holy Martyrs Terentius and Neonilla, and Venerable Stephen; (and Martyress Paraskeva.[^710] By order of the Metropolitan, with **(:**).
 
 **29.** **(** Venerable-martyress Anastasia; and **(·** Venerable Abramius.
 
@@ -592,7 +592,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **11.** **(:** Holy Martyrs Menas, Victor, and Vincent; and Holy Martyress Stephanis; and Venerable Theodore the Studite.
 
-**12.** **⊕** Holy Hieromartyr Josaphat (on Sunday); (and **(:** Saint John the Merciful, and Venerable Nilus).[^713]
+<sup class="folio-badge">[p. 547]</sup> **12.** **⊕** Holy Hieromartyr Josaphat (on Sunday); (and **(:** Saint John the Merciful, and Venerable Nilus).[^713]
 
 **13.** **+** Our Father among the Saints John Chrysostom.
 
@@ -631,7 +631,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **30.** **+** Holy Apostle Andrew the First-Called.
 
-**December** <a id="december"></a>
+<sup class="folio-badge">[p. 548]</sup> **December** <a id="december"></a>
 
 **1.** **(** Prophet Nahum.[^718]
 
@@ -677,7 +677,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **21.** **(** Holy Martyress Juliana.
 
-**22.** **(:** Great-martyress Anastasia.
+<sup class="folio-badge">[p. 549]</sup> **22.** **(:** Great-martyress Anastasia.
 
 **23.** **(:** Ten Holy Martyrs of Crete.
 
@@ -715,7 +715,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **7.** **(:** Synaxis of the Honorable Glorious Prophet, Forerunner, and Baptist John.
 
-   Saturday and Sunday after Theophany (Illumination).
+   <sup class="folio-badge">[p. 550]</sup> Saturday and Sunday after Theophany (Illumination).
 
 **8.** **(** Venerable George the Chozebite; Venerable Domnica.
 
@@ -766,7 +766,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **31.** **(:** Holy Unmercenaries and Wonderworkers Cyrus and John.
 
-**February**
+<sup class="folio-badge">[p. 551]</sup> **February**
 
 **1.** **(:** Forefeast of the Meeting; and **(·** Martyr Tryphon.
 
@@ -827,7 +827,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **29.** **(** Venerable John Cassian.
 
-**March** <a id="march"></a>
+<sup class="folio-badge">[p. 552]</sup> **March** <a id="march"></a>
 
 **1.** **(** Venerable-martyress Eudocia.
 
@@ -891,7 +891,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **31.** **(** Venerable Hypatius.
 
-**April** <a id="april"></a>
+<sup class="folio-badge">[p. 553]</sup> **April** <a id="april"></a>
 
 **1.** **(:** Venerable Mary of Egypt.
 
@@ -943,7 +943,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **25.** **+** Holy Apostle and Evangelist Mark.
 
-**26.** **(** Hieromartyr Basil of Amasea.
+<sup class="folio-badge">[p. 554]</sup> **26.** **(** Hieromartyr Basil of Amasea.
 
 **27.** **(:** Hieromartyr Symeon, Kinsman of the Lord.
 
@@ -977,7 +977,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **11.** **(:** Hieromartyr Mocius.
 
-**12.** **(:** Saints Epiphanius and Germanus.
+<sup class="folio-badge">[p. 555]</sup> **12.** **(:** Saints Epiphanius and Germanus.
 
 **13.** **(:** Holy Martyress Glyceria.
 
@@ -1023,7 +1023,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **2.** **(:** Saint Nicephorus, Archbishop of Constantinople.
 
-**3.** **(** Holy Martyr Lucillian and those with him.
+<sup class="folio-badge">[p. 556]</sup> **3.** **(** Holy Martyr Lucillian and those with him.
 
 **4.** **(:** Saint Metrophanes, Archbishop of Constantinople.
 
@@ -1075,7 +1075,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **28.** **(:** Translation of the Relics of the Holy Unmercenaries Cyrus and John.
 
-**29.** **⊕** Holy Glorious and All-praised Preeminent Apostles Peter and Paul.
+<sup class="folio-badge">[p. 557]</sup> **29.** **⊕** Holy Glorious and All-praised Preeminent Apostles Peter and Paul.
 
 **30.** **(:** Synaxis of the Twelve Holy Apostles, together with the Service of the Preeminent Apostles.
 
@@ -1103,7 +1103,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **11.** **(:** Holy Martyress Euphemia.
 
-**12.** **(** Holy Martyrs Proclus and Hilary; and **(·** Venerable Michael of Maleon.
+<sup class="folio-badge">[p. 558]</sup> **12.** **(** Holy Martyrs Proclus and Hilary; and **(·** Venerable Michael of Maleon.
 
 **13.** **(:** Synaxis of the Holy Archangel Gabriel; and **(·** Venerable Stephen the Sabaite. Beginning of the Holy Fathers.
 
@@ -1142,7 +1142,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **30.** **(:** Holy Apostles Silas, Silvanus, Crescens, Epaenetus, and Andronicus.
 
-**31.** **(:** Forefeast of the Procession of the Precious Cross; and **(·** Righteous Eudocimus.
+<sup class="folio-badge">[p. 559]</sup> **31.** **(:** Forefeast of the Procession of the Precious Cross; and **(·** Righteous Eudocimus.
 
 **August** <a id="august"></a>
 
@@ -1194,7 +1194,7 @@ In general, the Katavasia is of the Theotokos: **"I shall open my mouth"** (*Ѿ�
 
 **24.** **(:** Hieromartyr Eutyches.
 
-**25.** **(:** Return of the Relics of the Holy Apostles Bartholomew and Titus.
+<sup class="folio-badge">[p. 560]</sup> **25.** **(:** Return of the Relics of the Holy Apostles Bartholomew and Titus.
 
 **26.** **(:** Holy Martyrs Adrian and Natalia.
 
@@ -1255,7 +1255,7 @@ In the six days from Monday until the Saturday of the Prodigal Son, the Triodion
 **1.** In the five days from Monday until Friday of the 1st Week of the Fast, the Service is Fasting. — With Monday begins the Great Forty Days.  
 **2.** 1st Saturday of the Fast: Great Martyr Theodore the Recruit (Tyro).
 
-**1st Sunday of the Fast**
+<sup class="folio-badge">[p. 562]</sup> **1st Sunday of the Fast**
 **Orthodoxy: Against the Iconoclasts**
 **1.** In the five days from Monday until Friday of the 2nd Week of the Fast, the Service is Fasting.  
 **2.** From Monday and downward, we sing at Compline the Canons of the Saints of the Menaion that will occur from Lazarus Saturday until Thomas Sunday, both inclusive.  
@@ -1276,7 +1276,7 @@ In the six days from Monday until the Saturday of the Prodigal Son, the Triodion
 At discretion, also the Service to Saint John of the Ladder (Climacus).  
 **1.** On Monday, Tuesday, Wednesday, and Friday of the 5th Week of the Fast, the Service is Fasting.
 
-**2.** On Thursday of the 5th Week of the Fast: Penitential Service of the Great Canon, with prostrations.  
+<sup class="folio-badge">[p. 563]</sup> **2.** On Thursday of the 5th Week of the Fast: Penitential Service of the Great Canon, with prostrations.  
 **3.** 5th Saturday of the Fast: Of the Akathist.
 
 **5th Sunday of the Fast**
@@ -1300,7 +1300,7 @@ Feast of one day, with a Vigil.
 Feast of thirty-nine days.  
 **1.** From Monday until Bright Saturday inclusive, we sing the entire Service to Pascha.
 
-**2.** On Monday and Tuesday we abstain from labor and are present at divine services; and during the entire week we are permitted meat (fast-free).
+<sup class="folio-badge">[p. 564]</sup> **2.** On Monday and Tuesday we abstain from labor and are present at divine services; and during the entire week we are permitted meat (fast-free).
 
 **⊕⊕ 2nd Sunday after Pascha: Antipascha: Of Thomas**
 Feast of seven days, with a Vigil.  
@@ -1321,7 +1321,7 @@ Feast of four days.
 **2.** **(:** Wednesday: Apodosis of Mid-Pentecost.  
 **3.** Thursday, Friday, and Saturday: Within the Feast of the Samaritan Woman.
 
-**6th Sunday after Pascha: Of the Blind Man**
+<sup class="folio-badge">[p. 565]</sup> **6th Sunday after Pascha: Of the Blind Man**
 Feast of four days.  
 **1.** Monday, Tuesday, and Wednesday: Within the Feast of the Blind Man; and on Wednesday also the ⊕ Apodosis of Pascha, and the Forefeast of the Ascension.  
 **2.** **⊕⊕** Thursday: ASCENSION. Feast of nine days, with a Vigil.
@@ -1343,7 +1343,7 @@ Here is the end of the ancient Triodion.
 **2.** On Monday, Tuesday, and Wednesday, the Triodion has nothing.  
 **3.** **⊕⊕** Thursday: OF THE EUCHARIST (Corpus Christi). Feast of eight days. The Vigil is transferred to Sunday.
 
-**2nd Sunday after Pentecost: Vigil of the Eucharist**
+<sup class="folio-badge">[p. 566]</sup> **2nd Sunday after Pentecost: Vigil of the Eucharist**
 **1.** With this Sunday begins the cycle of the Tones.  
 **2.** **(:** On Thursday: Apodosis of the Feast of the Eucharist.  
 **3.** **+** On Friday: Compassion of the Most Holy Theotokos. Feast of one day, with a Polyeleos; and with this is the end of the new Triodion.
@@ -1359,7 +1359,7 @@ Here is the end of the ancient Triodion.
 | On Thursday | ” | To the Apostles, and to St. Nicholas |
 | On Saturday | ” | To All Saints, and for the Deceased |
 
-**Tablet I** <a id="tablet-i"></a>
+<sup class="folio-badge">[p. 567]</sup> **Tablet I** <a id="tablet-i"></a>
 **Dominical Letters and Boundary Keys**
 For the last 40 years of the Indiction, that is, of the Cycle of 532 years, the 14th from the creation of the world.
 
@@ -1382,7 +1382,7 @@ For the last 40 years of the Indiction, that is, of the Cycle of 532 years, the 
 | 1915 | 3 (G) | 1 (A) | 1931 | 2 (V) | 9 (Z) |  | |  |
 | *1916* | *5 (E)* | *20 (T)* | *1932* | *4 (D)* | *28 (Shch)* |  | |  |
 
-**Tablet II**
+<sup class="folio-badge">[p. 568]</sup> **Tablet II**
 **Dominical Letters and Boundary Keys**
 For all 532 years of the 15th Indiction from the creation of the world (Years 1941 to 2000).
 
@@ -1409,7 +1409,7 @@ For all 532 years of the 15th Indiction from the creation of the world (Years 19
 | 1959 | 2 (V) | 30 (Yery) | 1979 | 6 (S) | 19 (S) | 1999 | 3 (G) | 8 (S) |
 | *1960* | *4 (D)* | *14 (M)* | *1980* | *1 (A)* | *3 (V)* | *2000* | *5 (E)* | *27 (Sh)* |
 
-**Tablet II (Continued: Years 2001 to 2084)**
+<sup class="folio-badge">[p. 569]</sup> **Tablet II (Continued: Years 2001 to 2084)**
 
 | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1442,7 +1442,7 @@ For all 532 years of the 15th Indiction from the creation of the world (Years 19
 | 2027 | 3 (G) | 29 (Yer) | 2055 | 3 (G) | 15 (N) | 2083 | 3 (G) | 8 (S) |
 | *2028* | *5 (E)* | *13 (L)* | *2056* | *5 (E)* | *6 (E)* | *2084* | *5 (E)* | *27 (Sh)* |
 
-**Tablet II (Continued: Years 2085 to 2168)**
+<sup class="folio-badge">[p. 570]</sup> **Tablet II (Continued: Years 2085 to 2168)**
 
 | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1475,7 +1475,7 @@ For all 532 years of the 15th Indiction from the creation of the world (Years 19
 | 2111 | 3 (G) | 29 (Yer) | 2139 | 3 (G) | 15 (N) | 2167 | 3 (G) | 8 (S) |
 | *2112* | *5 (E)* | *13 (L)* | *2140* | *5 (E)* | *6 (E)* | *2168* | *5 (E)* | *27 (Sh)* |
 
-**Tablet II (Continued: Years 2169 to 2252)**
+<sup class="folio-badge">[p. 571]</sup> **Tablet II (Continued: Years 2169 to 2252)**
 
 | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1508,7 +1508,7 @@ For all 532 years of the 15th Indiction from the creation of the world (Years 19
 | 2195 | 3 (G) | 29 (Yer) | 2223 | 3 (G) | 22 (F) | 2251 | 3 (G) | 8 (S) |
 | *2196* | *5 (E)* | *20 (T)* | *2224* | *5 (E)* | *6 (E)* | *2252* | *5 (E)* | *27 (Sh)* |
 
-**Tablet II (Continued: Years 2253 to 2336)**
+<sup class="folio-badge">[p. 572]</sup> **Tablet II (Continued: Years 2253 to 2336)**
 
 | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1541,7 +1541,7 @@ For all 532 years of the 15th Indiction from the creation of the world (Years 19
 | 2279 | 3 (G) | 29 (Yer) | 2307 | 3 (G) | 22 (F) | 2335 | 3 (G) | 15 (N) |
 | *2280* | *5 (E)* | *20 (T)* | *2308* | *5 (E)* | *13 (L)* | *2336* | *5 (E)* | *34 (Yus B.)* |
 
-**Tablet II (Continued: Years 2337 to 2420)**
+<sup class="folio-badge">[p. 573]</sup> **Tablet II (Continued: Years 2337 to 2420)**
 
 | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1574,7 +1574,7 @@ For all 532 years of the 15th Indiction from the creation of the world (Years 19
 | 2363 | 3 (G) | 29 (Yer) | 2391 | 3 (G) | 22 (F) | 2419 | 3 (G) | 15 (N) |
 | *2364* | *5 (E)* | *20 (T)* | *2392* | *5 (E)* | *13 (L)* | *2420* | *5 (E)* | *34 (Yus B.)* |
 
-**Tablet II (Concluded: Years 2421 to 2472)**
+<sup class="folio-badge">[p. 574]</sup> **Tablet II (Concluded: Years 2421 to 2472)**
 
 | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key | Year A.D. | Dominical Letter | Boundary Key |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1597,7 +1597,7 @@ For all 532 years of the 15th Indiction from the creation of the world (Years 19
 | 2437 | 5 (E) | 27 (Sh) | 2455 | 6 (S) | 5 (D) |  | |  |
 | 2438 | 6 (S) | 12 (K) | *2456* | *1 (A)* | *24 (O)* |  | |  |
 
-**Roman and Greek Paschas**
+<sup class="folio-badge">[p. 575]</sup> **Roman and Greek Paschas**
 **Difference**
 For the last 40 years of the 14th Indiction.[^742]  
 Apr. = April. — Mar. = March. — 0 = equal (same day).
@@ -1625,7 +1625,7 @@ Apr. = April. — Mar. = March. — 0 = equal (same day).
 | 1919 | Apr. 20 | Apr. 7 | 0 | 1939 | Apr. 9 | Mar. 27 | 0 |
 | *1920* | *Apr. 4* | *Mar. 29* | *1* | *1940* | *Mar. 24* | *Apr. 15* | *5* |
 
-**Tablet III: Perpetual Table**
+<sup class="folio-badge">[p. 576]</sup> **Tablet III: Perpetual Table**
 Containing 35 Columns of the Sundays of the Entire Year, with Indication of the Regular Gospels and Tones.
 
 **Part 1: Columns 1–21 (Keys 1 to 21: A to U)**
@@ -1672,7 +1672,7 @@ Containing 35 Columns of the Sundays of the Entire Year, with Indication of the 
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 10. | Tone 1 | Gospel 10 |
 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 11. | Tone 2 | Gospel 11 |
 
-**Tablet III: Perpetual Table (Continued)**
+<sup class="folio-badge">[p. 577]</sup> **Tablet III: Perpetual Table (Continued)**
 **Sundays 12 to 29 after Pentecost**
 
 **Part 1: Columns 1–21 (Sundays 12 to 29 after Pentecost)**
@@ -1719,7 +1719,7 @@ Containing 35 Columns of the Sundays of the Entire Year, with Indication of the 
 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 28. | Tone 3 | Gospel 6 |
 | 20 | 21 | 22 | 23 | 24 | 25 | 26 | 27 | 28 | 29 | 30 | 31 | 1 | 2 | 29. | Tone 4 | Gospel 7 |
 
-**Tablet III: Perpetual Table (Concluded)**
+<sup class="folio-badge">[p. 578]</sup> **Tablet III: Perpetual Table (Concluded)**
 **Sundays 30 to 32 after Pentecost, Pre-Lenten Cycle, and Legend of Concurring Gospels**
 
 **Part 1: Columns 1–21 (Sundays 30 to 32, Pre-Lenten Cycle, February)**
@@ -1774,7 +1774,7 @@ Concurring with the Gospels of the Ordinary Sundays.
 - **i)** Sunday before the Enlightenment (Theophany).
 - **l)** Sunday after the Enlightenment (Theophany).
 
-**Explanation of the Tablet**
+<sup class="folio-badge">[p. 579]</sup> **Explanation of the Tablet**
 
 **1.** The Tablet contains 35 Columns of the Sundays of the entire year according to the number of the 35 Boundary Keys, and the 35 Paschal days corresponding to them.
 
