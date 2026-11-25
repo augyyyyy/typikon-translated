@@ -17,6 +17,7 @@ from typing import Any, Dict, List, Optional
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+DEFAULT_LOCAL_BIB = PROJECT_ROOT / "data" / "dictionaries" / "authoritative_bibliography.json"
 DEFAULT_SHARED_BIB = PROJECT_ROOT.parent / "Shared_Lexicon" / "authoritative_bibliography.json"
 
 DEFAULT_BIBLIOGRAPHY = {
@@ -27,7 +28,7 @@ DEFAULT_BIBLIOGRAPHY = {
         "city": "Lviv"
     },
     "MIKITA_1901": {
-    "title": "Typikon cerkve rusko-katoliceskija",
+        "title": "Typikon cerkve rusko-katoliceskija",
         "author": "Alexander Mikita",
         "year": 1901,
         "city": "Uzhhorod"
@@ -38,10 +39,10 @@ DEFAULT_BIBLIOGRAPHY = {
         "year": 1891,
         "city": "Lviv"
     },
-    "KACHMAR_2020": {
-        "title": "Tradition of the Kyivan Typikon",
-        "author": "Vasyl Kachmar",
-        "year": 2020,
+    "KACHMAR_2022": {
+        "title": "Heirmologia of the Late 16th-17th Centuries: Codicology, Paleography, Structure",
+        "author": "Maria Kachmar",
+        "year": 2022,
         "city": "Lviv"
     },
     "DMITRIEVSKY_1901": {
@@ -62,7 +63,14 @@ class EpistemicBibliographyLinter:
     CITATION_PATTERN = r"\[([A-Z0-9_]{4,})\]"
 
     def __init__(self, bib_path: Optional[Path] = None):
-        target_bib_path = bib_path or (DEFAULT_SHARED_BIB if DEFAULT_SHARED_BIB.exists() else None)
+        if bib_path:
+            target_bib_path = bib_path
+        elif DEFAULT_LOCAL_BIB.exists():
+            target_bib_path = DEFAULT_LOCAL_BIB
+        elif DEFAULT_SHARED_BIB.exists():
+            target_bib_path = DEFAULT_SHARED_BIB
+        else:
+            target_bib_path = None
         self.bib_path = target_bib_path
         if self.bib_path and self.bib_path.exists():
             with open(self.bib_path, "r", encoding="utf-8") as f:

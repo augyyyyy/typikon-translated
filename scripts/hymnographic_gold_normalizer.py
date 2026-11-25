@@ -1908,7 +1908,11 @@ def generate_father_paul_digest(
     total_pod_invocations = explicit_pod_count + len(same_pod_events)
     ws_dir = PROJECT_ROOT / mon_meta["workspace_dir"]
     complete_file = ws_dir / "Final MD" / f"{monument_id}_complete.md"
-    if complete_file.exists() and mon_meta.get("opening_geometry") == "1-up":
+    is_modern_1up_octoechos = (
+        mon_meta.get("opening_geometry") == "1-up"
+        and int(mon_meta.get("publication_year") or 0) >= 1800
+    )
+    if complete_file.exists() and is_modern_1up_octoechos:
         comp_txt = complete_file.read_text(encoding="utf-8")
         comp_body = re.split(r"\n#\s*FOOTNOTES AND SCHOLARLY COMMENTARY", comp_txt, flags=re.IGNORECASE)[0]
         total_pod_invocations = sum(1 for ln in comp_body.splitlines() if re.search(r"\bpodoben:", ln, re.IGNORECASE))
@@ -2221,9 +2225,9 @@ def generate_propers_corpus(
     write_outputs: bool = True,
 ) -> Dict[str, Any]:
     """
-    Delegates propers corpus generation to the canonical v4.0.0 Tabula Rasa
+    Delegates propers corpus generation to the canonical v5.0.0 Tabula Rasa
     extractor (`universal_corpus_extractor.extract_monument_atomic_corpus`) so
-    Step 5 and Step 10.5 of `compile_final_edition.py` produce identical v4.0.0
+    Step 5 and Step 10.5 of `compile_final_edition.py` produce identical v5.0.0
     schemas with anchor-synchronized bilingual alignment and dual SGC-02 provenance.
     """
     from scripts.universal_corpus_extractor import (
@@ -2248,7 +2252,7 @@ def generate_propers_corpus(
 
     return {
         "monument_id": monument_id,
-        "corpus_schema": "4.0.0",
+        "corpus_schema": "5.0.0",
         "corpus_type": "OCTOECHOS_PROPERS_BILINGUAL_COMPLETE",
         "source_provenance": {
             "source_dir": f"{ws_rel}/Source Text",
@@ -2416,7 +2420,11 @@ def refresh_monument_primitives_and_drift_companions(
 
     propers_path = final_md_dir / f"{monument_id}_propers_corpus.json"
     corpus_items = json.loads(propers_path.read_text(encoding="utf-8")).get("items", []) if propers_path.exists() else []
-    stitched_arg: Optional[List[str]] = None if mon_meta.get("opening_geometry") == "1-up" else all_stitched_cohorts
+    is_modern_1up_octoechos = (
+        mon_meta.get("opening_geometry") == "1-up"
+        and int(mon_meta.get("publication_year") or 0) >= 1800
+    )
+    stitched_arg: Optional[List[str]] = None if is_modern_1up_octoechos else all_stitched_cohorts
 
     primitives_review = generate_father_paul_digest(
         monument_id=monument_id,

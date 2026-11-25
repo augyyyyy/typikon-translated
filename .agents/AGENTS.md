@@ -26,7 +26,7 @@ Upon context reset, restart, or suspected state hallucination, first execute `py
 | **### 9. P05 – Hardcoded Path** | Never hardcode user-home or drive paths; resolve relative to project root or environment variables. |
 | **### 10. P09 – Missing Encoding** | Always specify `encoding="utf-8"` in all text file I/O (`open()`, `read_text()`, `write_text()`). |
 | **### 11. P12 – State Hallucination** | Never invent logs or file states; back every claim about existing content with a recent tool call. |
-| **### 12. Pre-Flight Checklist** | Before any edit: (1) Read `.agents/AGENTS.md` & run `python scratch/search_anti_patterns.py`; (2) Inspect target dirs (`Final/`, `Final MD/`, `scratch/`); (3) Confirm zero third-party APIs and relative `pathlib.Path` usage. |
+| **### 12. Pre-Flight Checklist** | Before any edit: (0) Pass `EXEC-GATE-01..03` (`Model & Cache Gate`, `_brain/EPOCH_PIN.json`, `>=120K` `/compact`) & `CACHE-01..04`; (1) Read `.agents/AGENTS.md` & run `python scratch/search_anti_patterns.py`; (2) Inspect target dirs (`Final/`, `Final MD/`, `scratch/`); (3) Confirm zero third-party APIs and relative `pathlib.Path` usage. |
 | **### 13. Post-Flight Checklist** | After any edit/audit: (1) Run `git --no-pager diff --stat`, `py -m pytest tests/ -v`, and `python "../scripts/verify_ecosystem_integrity.py" --spoke "Translation"`; (2) Route cross-spoke milestone status and state handoffs strictly via `../Typikon Coded/Data/Inbox/spoke_status/translation.json` (`py scripts/sync_spoke_status.py`), `pipeline_events/*.ready.json`, and `handoff_note.md` (never write directly to write-locked `../GLOBAL_ECOSYSTEM_STATE.md`, §7). |
 
 ---

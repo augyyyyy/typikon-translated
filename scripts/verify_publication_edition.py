@@ -143,10 +143,11 @@ def verify_monument_publication(monument_id: str) -> bool:
         file_violations = []
         for line_num, line in enumerate(content.splitlines(), start=1):
             # Skip footnote definitions in scholarly apparatus / local notes
-            if re.match(r"^\s*\[\^\d+\]:", line):
+            if re.match(r"^\s*\[\^[A-Za-z0-9_-]+\]:", line):
                 continue
+            probe_line = re.sub(r'<sup\s+class="folio-badge">\[[^\]]+\]</sup>', "", line)
             for pat, desc in PLACEHOLDER_PATTERNS:
-                if re.search(pat, line, flags=re.IGNORECASE | re.MULTILINE):
+                if re.search(pat, probe_line, flags=re.IGNORECASE | re.MULTILINE):
                     file_violations.append((line_num, desc, line.strip()[:80]))
         if file_violations:
             total_violations += len(file_violations)
@@ -333,7 +334,7 @@ def verify_monument_publication(monument_id: str) -> bool:
             print(f"  [FAIL] {mf.name}: Contains UTF-8 BOM (\\ufeff)!")
 
         content = mf.read_text(encoding="utf-8")
-        if re.search(r"<sup>.*?</sup>", content, re.IGNORECASE):
+        if re.search(r'<sup(?![^>]*class=["\']folio-badge["\'])[^>]*>.*?</sup>', content, re.IGNORECASE):
             banned_hits += 1
             print(f"  [FAIL] {mf.name}: Contains stray HTML <sup>...</sup> tag!")
 
@@ -635,19 +636,19 @@ def verify_monument_publication(monument_id: str) -> bool:
                 len(c_items) < min_propers
                 or len(c_tones) < min_p_tones
                 or "source_provenance" not in corpus_data
-                or corpus_data.get("corpus_schema") != "4.0.0"
+                or corpus_data.get("corpus_schema") not in ("4.0.0", "5.0.0")
                 or sgc06_leaks
                 or missing_v4
             ):
                 print(
-                    f"  [FAIL] Gate 7D: Propers corpus failed v4.0.0 / anti-stub gate "
+                    f"  [FAIL] Gate 7D: Propers corpus failed v5.0.0 / anti-stub gate "
                     f"(schema={corpus_data.get('corpus_schema')}, items={len(c_items)}, tones={sorted(c_tones)}, "
                     f"sgc06_leaks={len(sgc06_leaks)}, missing_v4={len(missing_v4)})"
                 )
                 gate7_violations += 1
             else:
                 print(
-                    f"  [PASS] Gate 7D: Bilingual Cross-Propers Corpus v4.0.0 verified "
+                    f"  [PASS] Gate 7D: Bilingual Cross-Propers Corpus v{corpus_data.get('corpus_schema')} verified "
                     f"({len(c_items):,} atomic stanzas across Tones {sorted(c_tones)}; 0 SGC-06 leaks)."
                 )
 
@@ -719,10 +720,10 @@ def verify_monument_publication(monument_id: str) -> bool:
             all_passed = False
 
     # -------------------------------------------------------------
-    # Check 7G: Universal 5-Class Atomic Liturgical Corpus & 4-Shard Provenance Gate
+    # Check 7G: Universal 6-Class Atomic Liturgical Corpus & 6-Shard Provenance Gate
     # -------------------------------------------------------------
     if atomic_corpus_file.exists():
-        print("\n[Gate 7G] Auditing Universal 5-Class Atomic Liturgical Corpus & 4-Shard Provenance...")
+        print("\n[Gate 7G] Auditing Universal 6-Class Atomic Liturgical Corpus & 6-Shard Provenance...")
         atomic_data = json.loads(atomic_corpus_file.read_text(encoding="utf-8"))
         a_units = atomic_data.get("units", [])
         valid_classes = {
@@ -731,12 +732,15 @@ def verify_monument_publication(monument_id: str) -> bool:
             "LITANY_OR_DIALOGUE",
             "FIXED_ORDINARY_OR_LECTION",
             "RUBRIC_OR_STATUTE",
+            "FOOTNOTE_CRITICAL_APPARATUS",
         }
         valid_shards = {
             "01_ordinarium_primitives.json",
             "02_sticherarion.json",
             "03_irmologion.json",
             "04_kanonnik.json",
+            "05_typikon_and_statutes.json",
+            "07_scholarly_commentary_and_concordance_index.json",
         }
         bad_class = [u.get("corpus_id") for u in a_units if u.get("unit_class") not in valid_classes]
         bad_shard = [u.get("corpus_id") for u in a_units if u.get("target_shard") not in valid_shards]
@@ -750,7 +754,7 @@ def verify_monument_publication(monument_id: str) -> bool:
             or "structural_id" in u
             or "greek_incipit" in u
         ]
-        if not a_units or atomic_data.get("corpus_schema") != "4.0.0" or bad_class or bad_shard or bad_prov:
+        if not a_units or atomic_data.get("corpus_schema") not in ("4.0.0", "5.0.0") or bad_class or bad_shard or bad_prov:
             print(
                 f"  [FAIL] Gate 7G: Atomic corpus validation failed "
                 f"(schema={atomic_data.get('corpus_schema')}, units={len(a_units)}, "
@@ -760,12 +764,14 @@ def verify_monument_publication(monument_id: str) -> bool:
         else:
             c_summary = atomic_data.get("summary", {}).get("counts_by_unit_class", {})
             print(
-                f"  [PASS] Gate 7G: Universal 5-Class Atomic Corpus v4.0.0 verified "
+                f"  [PASS] Gate 7G: Universal 6-Class Atomic Corpus v{atomic_data.get('corpus_schema')} verified "
                 f"({len(a_units):,} total units; PROPER_HYMN={c_summary.get('PROPER_HYMN', 0):,}, "
                 f"SACERDOTAL_PRAYER={c_summary.get('SACERDOTAL_PRAYER', 0):,}, "
                 f"LITANY_OR_DIALOGUE={c_summary.get('LITANY_OR_DIALOGUE', 0):,}, "
                 f"ORDINARY_LECTION={c_summary.get('FIXED_ORDINARY_OR_LECTION', 0):,}, "
-                f"RUBRIC_STATUTE={c_summary.get('RUBRIC_OR_STATUTE', 0):,}; 100% 4-Shard SGC-02 & SGC-06 verified)."
+                f"RUBRIC_STATUTE={c_summary.get('RUBRIC_OR_STATUTE', 0):,}, "
+                f"FOOTNOTE_APPARATUS={c_summary.get('FOOTNOTE_CRITICAL_APPARATUS', 0):,}; "
+                f"100% 6-Shard SGC-02 & SGC-06 verified)."
             )
 
     # -------------------------------------------------------------

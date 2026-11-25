@@ -89,7 +89,7 @@ CORE_DELIVERABLE_SPECS: Tuple[Tuple[str, str, str], ...] = (
     (
         "CODEX_REGISTRY",
         "Liturgical Monuments/codex_registry.json",
-        "Master 132-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
+        "Master 136-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
     ),
     (
         "LITURGICAL_PRIMITIVES_REGISTRY",

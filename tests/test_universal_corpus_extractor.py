@@ -155,9 +155,9 @@ def test_t2_and_t4_procedural_detectors_and_italic_rubric_filtering() -> None:
 
 
 def test_universal_extractor_horologion_and_liturgikon_5_classes() -> None:
-    """Verifies 5-class extraction, 4-shard routing, v4.0.0 schema, and SGC-02 dual provenance."""
+    """Verifies 6-class extraction, 6-shard routing, v5.0.0 schema, and SGC-02 dual provenance."""
     hor_payload = extract_monument_atomic_corpus("1491_krakow_fiol_horologion", sync_hub=False, write_outputs=False)
-    assert hor_payload["corpus_schema"] == "4.0.0"
+    assert hor_payload["corpus_schema"] == "5.0.0"
     assert hor_payload["google_model_epoch"]["epoch_stratum"] == "DR1_PRE_HYDROGEN_BOOKEND"
     hor_units = hor_payload["units"]
     assert len(hor_units) > 500
@@ -166,7 +166,7 @@ def test_universal_extractor_horologion_and_liturgikon_5_classes() -> None:
     assert hor_classes["RUBRIC_OR_STATUTE"] > 100
 
     lit_payload = extract_monument_atomic_corpus("1604_striatyn_balaban_liturgikon", sync_hub=False, write_outputs=False)
-    assert lit_payload["corpus_schema"] == "4.0.0"
+    assert lit_payload["corpus_schema"] == "5.0.0"
     assert lit_payload["google_model_epoch"]["epoch_stratum"] == "DR1_PRE_HYDROGEN_BOOKEND"
     lit_units = lit_payload["units"]
     assert len(lit_units) > 500
@@ -180,6 +180,8 @@ def test_universal_extractor_horologion_and_liturgikon_5_classes() -> None:
         "02_sticherarion.json",
         "03_irmologion.json",
         "04_kanonnik.json",
+        "05_typikon_and_statutes.json",
+        "07_scholarly_commentary_and_concordance_index.json",
     }
     valid_att = {"ATTESTED_FULL", "INCIPIT_ONLY_POINTER", "DELEGATED_TO_COMMON"}
     for u in lit_units[:50] + hor_units[:50]:
@@ -214,7 +216,7 @@ def test_t3_t5_t9_octoechos_and_typikon_tabula_rasa_purity() -> None:
 
     # T-3 + T-5..T-9: 1630 Lviv Octoechos propers regeneration via normalizer convergence
     propers_payload = generate_propers_corpus("1630_lviv_octoechos", write_outputs=False)
-    assert propers_payload["corpus_schema"] == "4.0.0"
+    assert propers_payload["corpus_schema"] == "5.0.0"
     items = propers_payload["items"]
     assert len(items) > 1000
     p7_items = [it for it in items if it["leaf"] == "p7"]

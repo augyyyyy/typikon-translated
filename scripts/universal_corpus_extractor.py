@@ -126,7 +126,164 @@ VALID_UNIT_CLASSES = (
     "LITANY_OR_DIALOGUE",
     "FIXED_ORDINARY_OR_LECTION",
     "RUBRIC_OR_STATUTE",
+    "FOOTNOTE_CRITICAL_APPARATUS",
 )
+
+ALL_TARGET_SHARDS = (
+    "01_ordinarium_primitives.json",
+    "02_sticherarion.json",
+    "03_irmologion.json",
+    "04_kanonnik.json",
+    "05_typikon_and_statutes.json",
+    "07_scholarly_commentary_and_concordance_index.json",
+)
+
+RE_GREEK_STANDALONE_ROLE = re.compile(
+    r"^\*?(?:Ἦχος|ᾨδὴ|Δόξα|Καὶ\s+νῦν|Θεοτοκίον|Σταυροθεοτοκίον|Κοντάκιον|Οἶκος|Κάθισμα|Εἱρμός|Ἱερεύς|Διάκονος|Ἀναγνώστης|Χορός)\b[^\n]{0,60}?[:\.]?\*?(?:\s*(?:\[\^[A-Za-z0-9_-]+\])+)?$",
+    re.IGNORECASE,
+)
+RE_LATIN_STANDALONE_ROLE = re.compile(
+    r"^\*?(?:Titulus|Caput|Canon|Decretum|Appendix|Sacerdos|Diaconus|Lector|Chorus|Gloria|Nunc\s+dimittis|Oremus)\b[^\n]{0,60}?[:\.]?\*?(?:\s*(?:\[\^[A-Za-z0-9_-]+\])+)?$",
+    re.IGNORECASE,
+)
+
+DITTO_CELL_TOKENS = {"тойже", "те ж", "тотъ же", "та ж", "idem", "ibid.", "ibid", "—", "--", "-", "\"", "„"}
+
+
+def _starts_lowercase_alpha(s: str) -> bool:
+    st = s.lstrip("* ")
+    return bool(st) and st[0].isalpha() and st[0].islower()
+
+
+def _ends_lowercase_alpha(s: str) -> bool:
+    st = s.rstrip("* ")
+    return bool(st) and st[-1].isalpha() and st[-1].islower()
+
+
+def parse_markdown_table_with_ditto(table_text: str) -> Dict[str, Any]:
+    """
+    Parses a Markdown pipe table into structured row dicts while resolving stateful
+    ditto markers ('Тойже', 'Те ж', 'Idem', 'Ibid.', '—', blank) against the prior row.
+    """
+    raw_lines = [ln.strip() for ln in table_text.splitlines() if ln.strip().startswith("|")]
+    if len(raw_lines) < 2:
+        return {"headers": [], "row_count": 0, "parsed_rows": []}
+
+    def _split_row(ln: str) -> List[str]:
+        parts = [c.strip() for c in ln.strip("|").split("|")]
+        return parts
+
+    headers = _split_row(raw_lines[0])
+    start_idx = 1
+    if len(raw_lines) >= 2 and all(re.fullmatch(r":?-{2,}:?", c.strip()) for c in _split_row(raw_lines[1]) if c.strip()):
+        start_idx = 2
+
+    parsed_rows: List[Dict[str, str]] = []
+    prev_vals: List[str] = [""] * len(headers)
+
+    for ln in raw_lines[start_idx:]:
+        cells = _split_row(ln)
+        if len(cells) < len(headers):
+            cells.extend([""] * (len(headers) - len(cells)))
+        elif len(cells) > len(headers):
+            cells = cells[: len(headers)]
+
+        row_dict: Dict[str, str] = {}
+        for idx, hdr in enumerate(headers):
+            raw_cell = cells[idx].strip()
+            low_cell = raw_cell.lower().strip("* ")
+            if (not raw_cell or low_cell in DITTO_CELL_TOKENS) and prev_vals[idx]:
+                resolved = prev_vals[idx]
+            else:
+                resolved = raw_cell
+                if raw_cell:
+                    prev_vals[idx] = raw_cell
+            row_dict[hdr or f"col_{idx + 1}"] = resolved
+        parsed_rows.append(row_dict)
+
+    return {
+        "headers": headers,
+        "row_count": len(parsed_rows),
+        "parsed_rows": parsed_rows,
+    }
+
+
+def resolve_monument_footnote_file(ws_dir: Path) -> Optional[Path]:
+    final_md = ws_dir / "Final MD"
+    if final_md.is_dir():
+        cands = sorted(p for p in final_md.glob("*footnote*.md") if p.is_file())
+        if cands:
+            return cands[0]
+    final_txt = ws_dir / "Final"
+    if final_txt.is_dir():
+        cands = sorted(p for p in final_txt.glob("*footnote*.txt") if p.is_file())
+        if cands:
+            return cands[0]
+    return None
+
+
+def parse_standalone_footnote_definitions(fn_path: Path) -> List[Dict[str, Any]]:
+    """
+    Parses `[^N]: ...` definitions from Final MD/*_footnotes.md or Final/*_footnotes.txt
+    with exact 1-based start_line..end_line and file SHA-256 for SGC-02 verification.
+    """
+    raw_bytes = fn_path.read_bytes()
+    file_sha256 = hashlib.sha256(raw_bytes).hexdigest()
+    rel_path = f"Translation/{fn_path.resolve().relative_to(PROJECT_ROOT).as_posix()}"
+    lines = raw_bytes.decode("utf-8-sig", errors="ignore").splitlines()
+
+    defs: List[Dict[str, Any]] = []
+    cur_key: Optional[str] = None
+    cur_start = 0
+    cur_lines: List[str] = []
+    fn_start_re = re.compile(r"^\s*\[\^([A-Za-z0-9_-]+)\]:\s*(.*)$")
+
+    def _flush(end_ln: int) -> None:
+        if cur_key is None or not cur_lines:
+            return
+        body = "\n".join(cur_lines).strip()
+        if not body:
+            return
+        verbatim = "\n".join(lines[cur_start - 1 : end_ln]).strip()[:1200]
+        defs.append(
+            {
+                "fn_key": cur_key,
+                "text": body,
+                "provenance": {
+                    "source_file": rel_path,
+                    "source_sha256": file_sha256,
+                    "source_format": "TEXT_LINES",
+                    "start_line": cur_start,
+                    "end_line": end_ln,
+                    "verbatim_source": verbatim,
+                },
+            }
+        )
+
+    for idx, raw_ln in enumerate(lines, start=1):
+        m = fn_start_re.match(raw_ln)
+        if m:
+            if cur_key is not None:
+                _flush(idx - 1)
+            cur_key = m.group(1).strip()
+            cur_start = idx
+            cur_lines = [raw_ln.strip()]
+        elif cur_key is not None:
+            s = raw_ln.strip()
+            if not s or s.startswith("#") or s == "---":
+                _flush(idx - 1)
+                cur_key = None
+                cur_lines = []
+            elif raw_ln.startswith((" ", "\t")) or not s.startswith("["):
+                cur_lines.append(s)
+            else:
+                _flush(idx - 1)
+                cur_key = None
+                cur_lines = []
+    if cur_key is not None:
+        _flush(len(lines))
+
+    return defs
 
 # Structural & Running Header Patterns
 RE_LEAF_BANNER = re.compile(
@@ -768,32 +925,34 @@ def parse_slavonic_blocks_by_leaf(
             by_leaf.setdefault(blk["leaf"], []).append(blk)
 
     elif (ws_dir / "Ukrainian TXTs").exists():
-        # Monument 0 fallback with full TEXT_LINES provenance and deterministic part-key matching
-        def _mon0_part_key(fname: str) -> Tuple[int, str]:
+        # Monument 0 semantic part-key matching (`intro`=1, `part1`=11 .. `part5`=51, `appendix`=61)
+        def _mon0_part_leaf(fname: str) -> Tuple[int, str]:
             low_f = fname.lower()
             if "intro" in low_f:
                 return (1, low_f)
             m_p = re.search(r"part\s*0?(\d+)", low_f)
             if m_p:
-                return (1 + int(m_p.group(1)), low_f)
+                return (1 + int(m_p.group(1)) * 10, low_f)
             if "appendix" in low_f:
-                return (90, low_f)
-            return (50, low_f)
+                return (61, low_f)
+            if "glossary" in low_f:
+                return (71, low_f)
+            return (81, low_f)
 
         u_files = sorted(
             [
                 uf
                 for uf in (ws_dir / "Ukrainian TXTs").glob("*.txt")
-                if "footnote" not in uf.name.lower()
+                if "footnote" not in uf.name.lower() and "complete" not in uf.name.lower()
             ],
-            key=lambda p: _mon0_part_key(p.name),
+            key=lambda p: _mon0_part_leaf(p.name),
         )
-        for idx, uf in enumerate(u_files, start=1):
+        for uf in u_files:
             raw_bytes = uf.read_bytes()
             file_sha256 = hashlib.sha256(raw_bytes).hexdigest()
             rel_path = f"Translation/{uf.resolve().relative_to(PROJECT_ROOT).as_posix()}"
             lines = raw_bytes.decode("utf-8-sig", errors="ignore").splitlines()
-            curr_leaf = (idx - 1) * 10 + 1
+            curr_leaf, _ = _mon0_part_leaf(uf.name)
             leaf_blks: List[Dict[str, Any]] = []
             cur_start = 1
             cur_lines: List[str] = []
@@ -909,27 +1068,30 @@ def collect_cohort_blocks(
             c_idx = int(m_c.group(1)) if m_c else 1
             input_files.append((c_idx, cf))
     elif final_dir.exists():
-        def _mon0_eng_part_key(fname: str) -> Tuple[int, str]:
+        def _mon0_eng_part_leaf(fname: str) -> Tuple[int, str]:
             low_f = fname.lower()
             if "intro" in low_f:
                 return (1, low_f)
             m_p = re.search(r"part\s*0?(\d+)", low_f)
             if m_p:
-                return (1 + int(m_p.group(1)), low_f)
+                return (1 + int(m_p.group(1)) * 10, low_f)
             if "appendix" in low_f:
-                return (90, low_f)
-            return (50, low_f)
+                return (61, low_f)
+            if "glossary" in low_f:
+                return (71, low_f)
+            return (81, low_f)
 
         part_files = sorted(
             [
                 pf
                 for pf in final_dir.glob("*.txt")
-                if "footnote" not in pf.name.lower()
+                if "footnote" not in pf.name.lower() and "complete" not in pf.name.lower()
             ],
-            key=lambda p: _mon0_eng_part_key(p.name),
+            key=lambda p: _mon0_eng_part_leaf(p.name),
         )
-        for idx, pf in enumerate(part_files, start=1):
-            input_files.append((idx, pf))
+        for pf in part_files:
+            leaf_id, _ = _mon0_eng_part_leaf(pf.name)
+            input_files.append((leaf_id, pf))
 
     raw_blocks: List[Dict[str, Any]] = []
     file_lines_map: Dict[str, List[str]] = {}
@@ -942,7 +1104,7 @@ def collect_cohort_blocks(
         lines = text.splitlines()
         file_lines_map[rel_path] = lines
 
-        curr_leaf = (c_idx - 1) * 10 + 1
+        curr_leaf = c_idx if not (cohorts_dir.exists() and list(cohorts_dir.glob("*cohort*.md"))) else (c_idx - 1) * 10 + 1
         curr_locus = f"f. {curr_leaf - folio_offset}r" if (folio_offset and curr_leaf > folio_offset) else f"p{curr_leaf}"
         curr_running_header: Optional[str] = None
 
@@ -1053,7 +1215,7 @@ def collect_cohort_blocks(
                     pending_rescued_footnotes.extend(re.findall(r"\[\^\d+\]", sl))
                     continue
 
-                if sl == "---" or re.match(r"^\s*\[\^\d+\]:", sl):
+                if sl == "---" or re.match(r"^\s*\[\^[A-Za-z0-9_-]+\]:", sl):
                     continue
 
                 surviving_lines.append(raw_l)
@@ -1180,10 +1342,12 @@ def collect_cohort_blocks(
                 and not curr_probe.startswith('"')
                 and curr_probe.endswith('"')
             )
-            starts_new_unit = not bool(re.match(r"^[a-z]", curr_clean)) and (
+            starts_new_unit = not _starts_lowercase_alpha(curr_clean) and (
                 curr_clean.startswith(("#", "[", "|", "**"))
                 or bool(RE_EXPLICIT_HYMN_START.match(curr_clean))
                 or bool(RE_STANDALONE_HYMN_ROLE.match(curr_clean))
+                or bool(RE_GREEK_STANDALONE_ROLE.match(curr_clean))
+                or bool(RE_LATIN_STANDALONE_ROLE.match(curr_clean))
                 or bool(RE_VERSE_HEADER.match(curr_clean))
                 or bool(RE_PODOBEN_HEADER.match(curr_clean))
                 or bool(RE_SECTION_RUBRIC_CUE.match(curr_clean))
@@ -1197,7 +1361,7 @@ def collect_cohort_blocks(
                 )
             )
             lowercase_cont = (
-                bool(re.match(r"^[a-z]", curr_probe))
+                _starts_lowercase_alpha(curr_probe)
                 and not starts_new_unit
                 and not is_pure_italic_rubric(prev["text"])
             )
@@ -1210,7 +1374,7 @@ def collect_cohort_blocks(
                 or prev_txt.endswith("-")
                 or unclosed_quote
                 or lowercase_cont
-                or bool(re.search(r"[a-z]$", prev_txt))
+                or _ends_lowercase_alpha(prev_txt)
             )
             is_curr_cont = (
                 curr_probe.startswith("...")
@@ -1219,7 +1383,7 @@ def collect_cohort_blocks(
                 or unclosed_quote
                 or "(continued)" in txt[:35].lower()
                 or (
-                    bool(re.search(r"[a-z]$", prev_txt))
+                    _ends_lowercase_alpha(prev_txt)
                     and not starts_new_unit
                     and (not is_pure_italic_rubric(curr_clean) or is_pure_italic_rubric(prev["text"]))
                 )
@@ -2202,13 +2366,71 @@ CANONICAL_WITNESS_PRIORITY_ORDER: Tuple[str, ...] = (
 
 def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     """
-    Deterministically resolves the unified canonical recension witness identity
-    ('kyivan_ruthenian_critical' — Kyivan-Galician Ruthenian Critical Recension)
-    and its chronological stratum (Pre-Nikonian Golden-Age Primacy vs. Post-Zamość Galician).
+    Deterministically resolves recension witness identity, 3-rank native Kyivan-Galician
+    stratum, or SGC-06b segregated foil / secondary scholarly commentary classification.
+    Preserves backward compatibility when bare unit-test dicts omit v3.0.0 registry fields.
     """
     info = mon_info or {}
     year = resolve_monument_year(monument_id, info)
-    if year < 1720:
+    compass = list(info.get("compass_traditions") or ["KYIVAN_CORE"])
+    epistemic_role = str(info.get("epistemic_role") or "PRIMARY_LITURGICAL_WITNESS")
+    rec_family = str(info.get("recension_family") or "").strip()
+    is_foil = bool(info.get("is_comparative_segregated_foil", False))
+
+    if epistemic_role == "SECONDARY_SCHOLARLY_COMMENTARY":
+        return {
+            "canonical_recension_witness_id": "scholarly_secondary_commentary",
+            "canonical_recension_title": "Secondary Scholarly Commentary (Shard 07 / SGC-06b)",
+            "canonical_witness_priority_rank": 99,
+            "historical_stratum": "SECONDARY_SCHOLARLY_COMMENTARY",
+            "stratum_witness_id": "scholarly_secondary_commentary",
+            "stratum_title": "Secondary Scholarly Commentary & Historical Apparatus",
+            "stratum_primacy_rank": 99,
+            "chronology_year": year,
+            "compass_traditions": compass,
+            "recension_family": rec_family or "scholarly_secondary_commentary",
+            "epistemic_role": epistemic_role,
+            "is_comparative_segregated_foil": True,
+            "allows_shared_slot_override": False,
+        }
+
+    if is_foil:
+        foil_id = rec_family or "comparative_segregated_foil"
+        return {
+            "canonical_recension_witness_id": foil_id,
+            "canonical_recension_title": f"Comparative Segregated Witness ({foil_id}, SGC-06b)",
+            "canonical_witness_priority_rank": 99,
+            "historical_stratum": "COMPARATIVE_SEGREGATED_FOIL",
+            "stratum_witness_id": foil_id,
+            "stratum_title": f"Comparative Segregated Foil ({foil_id})",
+            "stratum_primacy_rank": 99,
+            "chronology_year": year,
+            "compass_traditions": compass,
+            "recension_family": foil_id,
+            "epistemic_role": epistemic_role,
+            "is_comparative_segregated_foil": True,
+            "allows_shared_slot_override": False,
+        }
+
+    explicit_rank = info.get("native_stratum_rank")
+    if explicit_rank == 3:
+        return {
+            "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
+            "canonical_recension_title": CANONICAL_RECENSION_TITLE,
+            "canonical_witness_priority_rank": 4,
+            "historical_stratum": "POST_1721_KYIV_LAVRA_SYNODAL_CENSORED",
+            "stratum_witness_id": "kyivan_synodal_period_witness",
+            "stratum_title": "Post-1721 Kyiv-Pechersk Lavra & Chernihiv Synodal-Period Witness (Rank 3 — Local Supplement Only)",
+            "stratum_primacy_rank": 3,
+            "chronology_year": year,
+            "compass_traditions": compass,
+            "recension_family": rec_family or "kyivan_synodal_period_witness",
+            "epistemic_role": epistemic_role,
+            "is_comparative_segregated_foil": False,
+            "allows_shared_slot_override": False,
+        }
+
+    if explicit_rank == 1 or (explicit_rank is None and year < 1720):
         stratum_code = "PRE_NIKONIAN_KYIVAN_STAUROPEGION"
         stratum_witness_id = "kyivan_prenikonian_critical"
         stratum_title = "Pre-Nikonian Kyivan & Stauropegion Critical Recension (1491–1719)"
@@ -2228,6 +2450,11 @@ def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict
         "stratum_title": stratum_title,
         "stratum_primacy_rank": stratum_primacy_rank,
         "chronology_year": year,
+        "compass_traditions": compass,
+        "recension_family": rec_family or stratum_witness_id,
+        "epistemic_role": epistemic_role,
+        "is_comparative_segregated_foil": False,
+        "allows_shared_slot_override": True,
     }
 
 
@@ -2276,12 +2503,16 @@ def emit_pipeline_ready_event(
 
     sync_state = {
         "stage": "READY_FOR_COMPARISON",
-        "transformation_schema_version": "4.0.0",
+        "transformation_schema_version": "5.0.0",
         "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
         "canonical_recension_title": stratum_meta["canonical_recension_title"],
         "historical_stratum": stratum_meta["historical_stratum"],
         "stratum_witness_id": stratum_meta["stratum_witness_id"],
         "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+        "compass_traditions": stratum_meta["compass_traditions"],
+        "recension_family": stratum_meta["recension_family"],
+        "epistemic_role": stratum_meta["epistemic_role"],
+        "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
         "chronology_year": chronology_year,
         "monument_type": mon_type,
         "has_propers_corpus": has_propers_corpus,
@@ -2313,7 +2544,7 @@ def emit_pipeline_ready_event(
 
     event_payload = {
         "event_type": "TRANSLATION_MONUMENT_READY",
-        "schema_version": "4.0.0",
+        "schema_version": "5.0.0",
         "producer_spoke": "Translation",
         "monument_or_codex_id": monument_id,
         "monument_id": monument_id,
@@ -2322,6 +2553,11 @@ def emit_pipeline_ready_event(
         "historical_stratum": stratum_meta["historical_stratum"],
         "stratum_witness_id": stratum_meta["stratum_witness_id"],
         "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+        "compass_traditions": stratum_meta["compass_traditions"],
+        "recension_family": stratum_meta["recension_family"],
+        "epistemic_role": stratum_meta["epistemic_role"],
+        "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
+        "allows_shared_slot_override": stratum_meta["allows_shared_slot_override"],
         "chronology_year": chronology_year,
         "monument_type": mon_type,
         "has_propers_corpus": has_propers_corpus,
@@ -2353,6 +2589,25 @@ def emit_pipeline_ready_event(
     }
     event_file.write_text(json.dumps(event_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     print(f"  [Pipeline Event] Emitted {event_rel}")
+
+    if stratum_meta["epistemic_role"] == "SECONDARY_SCHOLARLY_COMMENTARY":
+        sch_file = events_dir / f"scholarly_{monument_id}.ready.json"
+        sch_payload = {
+            "schema_version": "1.0",
+            "tryzub_prong": "PRONG_2_SECONDARY_SCHOLARLY",
+            "producer_spoke": "Translation",
+            "work_id": monument_id.upper(),
+            "storage_slug": monument_id,
+            "target_shard": "07_scholarly_commentary_and_concordance_index.json",
+            "atomic_corpus_path": atomic_rel,
+            "atomic_corpus_sha256": atomic_sha256,
+            "compass_traditions": stratum_meta["compass_traditions"],
+            "is_comparative_segregated_foil": True,
+            "atomic_units_count": total_atomic_units,
+            "generated_at_utc": now_iso,
+        }
+        sch_file.write_text(json.dumps(sch_payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        print(f"  [Shard 07 Event] Emitted Typikon Coded/Data/Inbox/pipeline_events/{sch_file.name}")
 
 
 def resolve_monument_model_epoch(
@@ -2410,6 +2665,7 @@ def extract_monument_atomic_corpus(
 
     folio_offset = int(mon_info.get("folio_offset", 0) or 0)
     total_pages = int(mon_info.get("total_physical_pages", 0) or 0)
+    source_language = str(mon_info.get("source_language") or "cu")
 
     pod_catalog, stichoi_catalog = load_primitives_data()
     blocks = collect_cohort_blocks(ws_dir, folio_offset=folio_offset)
@@ -2420,7 +2676,7 @@ def extract_monument_atomic_corpus(
         english_cross_leaf_starts=eng_cross_leaf_starts,
     )
 
-    # Pre-align unit-emitting English blocks with Slavonic blocks on each physical leaf (T-1)
+    # Pre-align unit-emitting English blocks with source blocks on each physical leaf (T-1)
     eng_units_by_leaf: Dict[int, List[Dict[str, Any]]] = {}
     for blk in blocks:
         if not blk["text"].strip().startswith("#"):
@@ -2428,9 +2684,34 @@ def extract_monument_atomic_corpus(
 
     for lf_num, e_leaf_list in eng_units_by_leaf.items():
         s_leaf_list = slavonic_blocks_by_leaf.get(lf_num, [])
-        aligned_s = align_bilingual_leaf_blocks(s_leaf_list, e_leaf_list)
-        for e_b, s_b in zip(e_leaf_list, aligned_s):
-            e_b["aligned_slavonic_block"] = s_b
+        if len(e_leaf_list) > 60 and len(s_leaf_list) > 30:
+            # Windowed proportional alignment for large synthetic part-leaves (Monument 0)
+            win_e = 28
+            n_e = len(e_leaf_list)
+            n_s = len(s_leaf_list)
+            used_s_global = 0
+            for start_e in range(0, n_e, win_e):
+                end_e = min(n_e, start_e + win_e)
+                exp_s_start = max(used_s_global, int((start_e / n_e) * n_s) - 6)
+                exp_s_end = min(n_s, max(exp_s_start + 12, int((end_e / n_e) * n_s) + 8))
+                sub_e = e_leaf_list[start_e:end_e]
+                sub_s = s_leaf_list[exp_s_start:exp_s_end]
+                aligned_sub = align_bilingual_leaf_blocks(sub_s, sub_e) if sub_s else [None] * len(sub_e)
+                max_matched_offset = 0
+                for e_b, s_b in zip(sub_e, aligned_sub):
+                    e_b["aligned_slavonic_block"] = s_b
+                    if s_b is not None:
+                        try:
+                            rel_idx = sub_s.index(s_b)
+                            if rel_idx + 1 > max_matched_offset:
+                                max_matched_offset = rel_idx + 1
+                        except ValueError:
+                            pass
+                used_s_global = max(used_s_global, exp_s_start + max_matched_offset)
+        else:
+            aligned_s = align_bilingual_leaf_blocks(s_leaf_list, e_leaf_list)
+            for e_b, s_b in zip(e_leaf_list, aligned_s):
+                e_b["aligned_slavonic_block"] = s_b
 
     # Determine if Part 0 is Front Matter with a verified Part 1 start_landmark within first 20 leaves (T-8 / SGC-06)
     pub_parts = mon_info.get("publication_spec", {}).get("parts", [])
@@ -2838,8 +3119,16 @@ def extract_monument_atomic_corpus(
         # Determine Unit Class & Subtype
         unit_class = "RUBRIC_OR_STATUTE"
         unit_subtype = "CEREMONIAL_ACTION"
-        target_shard = "01_ordinarium_primitives.json"
-        codex_domain = "ORDINARIUM_PRIMITIVES"
+        if stratum_meta["epistemic_role"] == "SECONDARY_SCHOLARLY_COMMENTARY":
+            target_shard = "07_scholarly_commentary_and_concordance_index.json"
+            codex_domain = "SCHOLARLY_COMMENTARY_AND_APPARATUS"
+        elif mon_type in ("typikon", "juridical_synodal", "lexicon_scholarly"):
+            target_shard = "05_typikon_and_statutes.json"
+            codex_domain = "STATUTES_AND_LEXICA"
+        else:
+            target_shard = "01_ordinarium_primitives.json"
+            codex_domain = "ORDINARIUM_PRIMITIVES"
+        table_metadata: Optional[Dict[str, Any]] = None
 
         # Class-specific fields
         rite_name = part_h1
@@ -3371,23 +3660,42 @@ def extract_monument_atomic_corpus(
                 else:
                     active_hymn_subtype_cue = None
 
-                if m_men:
+                if txt.startswith("|") and "\n|" in txt:
+                    table_metadata = parse_markdown_table_with_ditto(txt)
+                    if any(k in low_t for k in ("pascha", "indiction", "lunar", "solar", "key of boundaries", "sunday letter", "paschalion", "epact", "calendar", "month")):
+                        unit_subtype = "PASCHALION_OR_CALENDAR_TABLE"
+                    else:
+                        unit_subtype = "LITURGICAL_ORDO_TABLE"
+                    if mon_type in ("typikon", "juridical_synodal"):
+                        target_shard = "05_typikon_and_statutes.json"
+                        codex_domain = "STATUTES_AND_LEXICA"
+                elif m_men:
                     unit_subtype = "MENOLOGION_DAY_HEADER"
                 elif RE_NOMOCANON_HEADER.match(first_line) or (mon_type == "juridical_synodal" and len(txt) >= 80):
                     unit_subtype = "NOMOCANON_CANON_OR_DEGREE" if mon_type == "trebnyk_euchologion" else "CANONICAL_STATUTE"
+                elif stratum_meta["epistemic_role"] == "SECONDARY_SCHOLARLY_COMMENTARY":
+                    unit_subtype = "SCHOLARLY_COMMENTARY_PROSE"
                 elif re.search(
                     r"\b(?:Instruction\s+of\s+Saint|Discourse\s+of\s+Saint|Catechetical\s+Word\s+of|Homily)\b",
                     txt,
                     re.IGNORECASE,
                 ) or current_section_slug == "patristic_homily":
                     unit_subtype = "PATRISTIC_HOMILY"
+                elif re.search(r"\b(?:Canon\s+\d+|Council\s+of\s+(?:Nicaea|Constantinople|Chalcedon|Trullo|Carthage|Laodicea)|St\.\s+(?:Basil|John\s+Chrysostom|Theodore\s+the\s+Studite|Sava|Sabbas))\b", txt, re.IGNORECASE):
+                    unit_subtype = "PATRISTIC_OR_CONCILIAR_CITATION"
                 elif "synaxarion" in low_t or current_section_slug == "synaxarion" or ("in the same month" in low_t and len(txt) >= 200):
                     unit_subtype = "HAGIOGRAPHICAL_SYNAXARION"
+                elif mon_type == "lexicon_scholarly":
+                    unit_subtype = "LEXICAL_ENTRY"
                 elif re.search(
                     r"\b(?:if\s+it\s+be\s+a\s+Sunday|if\s+the\s+Feast\s+falls|it\s+should\s+be\s+known\s+that|when\s+the\s+feast\s+of)\b",
                     low_t,
                 ):
                     unit_subtype = "COLLISION_MARKIAN_RULE"
+                elif re.search(r"\b(?:temple\s+chapter|mark['’]?s?\s+chapter|chapter\s+\d+|section\s+\d+\.\d+)\b", low_t) or (
+                    mon_type == "typikon" and len(txt) >= 120
+                ):
+                    unit_subtype = "TYPIKON_TEMPLE_OR_FESTAL_CHAPTER"
                 elif re.search(r"\b(?:if\s+a\s+child\s+be\s+weak|in\s+danger\s+of\s+death|cautela|warning\s+to\s+the\s+priest)\b", low_t):
                     unit_subtype = "SACRAMENTAL_CAUTELA"
                 elif re.search(
@@ -3409,7 +3717,7 @@ def extract_monument_atomic_corpus(
         corpus_id = f"{book_prefix}.{monument_id.upper()}.C{c_idx:03d}.P{leaf_num:04d}.U{leaf_seq:03d}"
         physical_unit_id = corpus_id
 
-        fn_refs = [f"[^{m}]" for m in re.findall(r"\[\^(\d+)\]", txt)]
+        fn_refs = [f"[^{m}]" for m in re.findall(r"\[\^([A-Za-z0-9_-]+)\]", txt)]
         actors_found = [a for a in ACTOR_KEYWORDS if re.search(rf"\b{a}\b", txt, re.IGNORECASE)]
         realia_found = [r for r in REALIA_KEYWORDS if re.search(rf"\b{r}\b", txt, re.IGNORECASE)]
         first_txt_sentence = re.split(r"[.!?\n]", txt, maxsplit=1)[0]
@@ -3447,10 +3755,15 @@ def extract_monument_atomic_corpus(
             "corpus_id": corpus_id,
             "monument_id": monument_id,
             "monument_type": mon_type,
+            "source_language": source_language,
             "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
             "historical_stratum": stratum_meta["historical_stratum"],
             "stratum_witness_id": stratum_meta["stratum_witness_id"],
             "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+            "compass_traditions": stratum_meta["compass_traditions"],
+            "recension_family": stratum_meta["recension_family"],
+            "epistemic_role": stratum_meta["epistemic_role"],
+            "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
             "unit_class": unit_class,
             "unit_subtype": unit_subtype,
             "attestation_mode": attestation_mode,
@@ -3499,6 +3812,8 @@ def extract_monument_atomic_corpus(
                 "actors_referenced": actors_found,
                 "realia_referenced": realia_found,
             },
+            "verbatim_source_incipit": slav_incipit,
+            "verbatim_source_text": slav_text,
             "slavonic_incipit": slav_incipit,
             "slavonic_stem_tier2": slav_stem,
             "slavonic_diplomatic": slav_text,
@@ -3511,6 +3826,8 @@ def extract_monument_atomic_corpus(
             "cohort_provenance": blk["provenance"],
             "provenance": blk["provenance"],
         }
+        if table_metadata is not None:
+            unit_record["table_metadata"] = table_metadata
         atomic_units.append(unit_record)
 
         if unit_class == "PROPER_HYMN":
@@ -3559,16 +3876,103 @@ def extract_monument_atomic_corpus(
             # Consume preceding_stichos once attached to its governed hymn (T-4)
             active_stichos = None
 
+    # Append 1:1 SGC-02-pinned FOOTNOTE_CRITICAL_APPARATUS units after body units (zero body ID drift)
+    fn_ref_to_unit_ids: Dict[str, List[str]] = {}
+    for bu in atomic_units:
+        for ref_tok in bu.get("footnotes_referenced", []):
+            fn_ref_to_unit_ids.setdefault(ref_tok, []).append(bu["physical_unit_id"])
+
+    fn_file = resolve_monument_footnote_file(ws_dir)
+    seen_fn_ids: Set[str] = set()
+    if fn_file is not None:
+        fn_defs = parse_standalone_footnote_definitions(fn_file)
+        for fn_seq, fn_d in enumerate(fn_defs, start=1):
+            fn_key = fn_d["fn_key"]
+            marker = f"[^{fn_key}]"
+            fn_txt = fn_d["text"]
+            if fn_key.isdigit():
+                base_fn_id = f"{book_prefix}.{monument_id.upper()}.FN.{int(fn_key):04d}"
+            else:
+                base_fn_id = f"{book_prefix}.{monument_id.upper()}.FN.{fn_seq:04d}_{fn_key.upper()}"
+            fn_uid = base_fn_id
+            dup_idx = 2
+            while fn_uid in seen_fn_ids:
+                fn_uid = f"{base_fn_id}_D{dup_idx}"
+                dup_idx += 1
+            seen_fn_ids.add(fn_uid)
+
+            low_fn = fn_txt.lower()
+            apparatus_kind = (
+                "SCRIBAL_MARGINAL_GLOSS"
+                if any(k in low_fn for k in ("marginal", "scribal", "gloss", "in the margin", "faded", "catchword", "colophon", "erratum", "variant"))
+                else "TRANSLATOR_CRITICAL_NOTE"
+            )
+            atomic_units.append(
+                {
+                    "physical_unit_id": fn_uid,
+                    "corpus_id": fn_uid,
+                    "monument_id": monument_id,
+                    "monument_type": mon_type,
+                    "source_language": source_language,
+                    "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
+                    "historical_stratum": stratum_meta["historical_stratum"],
+                    "stratum_witness_id": stratum_meta["stratum_witness_id"],
+                    "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+                    "compass_traditions": stratum_meta["compass_traditions"],
+                    "recension_family": stratum_meta["recension_family"],
+                    "epistemic_role": stratum_meta["epistemic_role"],
+                    "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
+                    "unit_class": "FOOTNOTE_CRITICAL_APPARATUS",
+                    "unit_subtype": apparatus_kind,
+                    "attestation_mode": "ATTESTED_FULL",
+                    "target_shard": "07_scholarly_commentary_and_concordance_index.json",
+                    "codex_domain": "SCHOLARLY_COMMENTARY_AND_APPARATUS",
+                    "cohort": 0,
+                    "leaf": "apparatus",
+                    "leaf_span": ["apparatus"],
+                    "locus": "Critical Apparatus",
+                    "running_header": None,
+                    "verbatim_book_heading": "Critical Apparatus :: Footnotes",
+                    "verbatim_section_rubric": None,
+                    "internal_coordinates": {
+                        "cycle_code": cycle_name,
+                        "feast_or_tone_slug": "critical_apparatus",
+                        "day_of_week": None,
+                        "office_slug": "apparatus",
+                        "section_slug": "footnotes",
+                        "tone": None,
+                        "ode_number": None,
+                        "canon_number": None,
+                        "local_slot_suffix": f"_fn_{fn_key}",
+                        "podoben_label_raw": None,
+                        "podoben_slavonic_incipit": None,
+                    },
+                    "footnote_marker": marker,
+                    "governed_unit_ids": fn_ref_to_unit_ids.get(marker, []),
+                    "verbatim_source_incipit": "",
+                    "verbatim_source_text": "",
+                    "slavonic_incipit": "",
+                    "slavonic_stem_tier2": "",
+                    "slavonic_diplomatic": "",
+                    "english_cohort_translation": fn_txt,
+                    "slavonic_text": "",
+                    "english_text": fn_txt,
+                    "alignment_method": "APPARATUS_STANDALONE",
+                    "footnotes_referenced": [marker],
+                    "slavonic_provenance": None,
+                    "cohort_provenance": fn_d["provenance"],
+                    "provenance": fn_d["provenance"],
+                }
+            )
+
     # Build summary statistics
     counts_by_class: Dict[str, int] = {k: 0 for k in VALID_UNIT_CLASSES}
     counts_by_subtype: Dict[str, int] = {}
-    counts_by_shard: Dict[str, int] = {
-        "01_ordinarium_primitives.json": 0,
-        "02_sticherarion.json": 0,
-        "03_irmologion.json": 0,
-        "04_kanonnik.json": 0,
-    }
-    leaves_covered = sorted(list({u["leaf"] for u in atomic_units}), key=lambda s: int(s.lstrip("p") or 0))
+    counts_by_shard: Dict[str, int] = {sh: 0 for sh in ALL_TARGET_SHARDS}
+    leaves_covered = sorted(
+        list({u["leaf"] for u in atomic_units if u.get("leaf", "").startswith("p")}),
+        key=lambda s: int(m.group(1)) if (m := re.search(r"(\d+)", s)) else 0,
+    )
     stitched_count = sum(1 for u in atomic_units if len(u.get("leaf_span", [])) > 1)
 
     for u in atomic_units:
@@ -3580,13 +3984,19 @@ def extract_monument_atomic_corpus(
         "monument_id": monument_id,
         "monument_title": mon_info.get("title", monument_id),
         "monument_type": mon_type,
+        "source_language": source_language,
         "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
         "canonical_recension_title": stratum_meta["canonical_recension_title"],
         "historical_stratum": stratum_meta["historical_stratum"],
         "stratum_witness_id": stratum_meta["stratum_witness_id"],
         "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+        "compass_traditions": stratum_meta["compass_traditions"],
+        "recension_family": stratum_meta["recension_family"],
+        "epistemic_role": stratum_meta["epistemic_role"],
+        "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
+        "allows_shared_slot_override": stratum_meta["allows_shared_slot_override"],
         "google_model_epoch": model_epoch_meta,
-        "corpus_schema": "4.0.0",
+        "corpus_schema": "5.0.0",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_provenance": {
             "workspace_dir": ws_rel,
@@ -3594,6 +4004,7 @@ def extract_monument_atomic_corpus(
             "leaves_covered_count": len(leaves_covered),
             "cross_leaf_stitched_units": stitched_count,
             "total_atomic_units": len(atomic_units),
+            "footnotes_extracted_count": counts_by_class.get("FOOTNOTE_CRITICAL_APPARATUS", 0),
         },
         "summary": {
             "counts_by_unit_class": counts_by_class,
@@ -3608,13 +4019,18 @@ def extract_monument_atomic_corpus(
         propers_payload = {
             "monument_id": monument_id,
             "monument_type": mon_type,
+            "source_language": source_language,
             "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
             "canonical_recension_title": stratum_meta["canonical_recension_title"],
             "historical_stratum": stratum_meta["historical_stratum"],
             "stratum_witness_id": stratum_meta["stratum_witness_id"],
             "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+            "compass_traditions": stratum_meta["compass_traditions"],
+            "recension_family": stratum_meta["recension_family"],
+            "epistemic_role": stratum_meta["epistemic_role"],
+            "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
             "google_model_epoch": model_epoch_meta,
-            "corpus_schema": "4.0.0",
+            "corpus_schema": "5.0.0",
             "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
             "source_provenance": {
                 "source_dir": f"{ws_rel}/Source Text",
@@ -3629,7 +4045,7 @@ def extract_monument_atomic_corpus(
         in_memory_result["_propers_payload"] = propers_payload or {
             "monument_id": monument_id,
             "google_model_epoch": model_epoch_meta,
-            "corpus_schema": "4.0.0",
+            "corpus_schema": "5.0.0",
             "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
             "source_provenance": {
                 "source_dir": f"{ws_rel}/Source Text",
@@ -3732,12 +4148,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
 
     summaries: List[Dict[str, Any]] = []
     global_by_class: Dict[str, int] = {k: 0 for k in VALID_UNIT_CLASSES}
-    global_by_shard: Dict[str, int] = {
-        "01_ordinarium_primitives.json": 0,
-        "02_sticherarion.json": 0,
-        "03_irmologion.json": 0,
-        "04_kanonnik.json": 0,
-    }
+    global_by_shard: Dict[str, int] = {sh: 0 for sh in ALL_TARGET_SHARDS}
     total_units_all = 0
 
     from scripts.sync_spoke_status import auto_sync_if_live_production, suspend_auto_spoke_status_sync
@@ -3776,10 +4187,14 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
             stratum_meta = resolve_monument_recension_stratum(mon_id, mon_info)
             summaries.append({
                 "monument_id": mon_id,
+                "source_language": payload.get("source_language", "cu"),
                 "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
                 "historical_stratum": stratum_meta["historical_stratum"],
                 "stratum_witness_id": stratum_meta["stratum_witness_id"],
                 "stratum_primacy_rank": stratum_meta["stratum_primacy_rank"],
+                "compass_traditions": stratum_meta["compass_traditions"],
+                "epistemic_role": stratum_meta["epistemic_role"],
+                "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
                 "chronology_year": stratum_meta["chronology_year"],
                 "monument_type": payload["monument_type"],
                 "status": status,
@@ -3792,6 +4207,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
                 "LITANY_OR_DIALOGUE": c_class.get("LITANY_OR_DIALOGUE", 0),
                 "FIXED_ORDINARY_OR_LECTION": c_class.get("FIXED_ORDINARY_OR_LECTION", 0),
                 "RUBRIC_OR_STATUTE": c_class.get("RUBRIC_OR_STATUTE", 0),
+                "FOOTNOTE_CRITICAL_APPARATUS": c_class.get("FOOTNOTE_CRITICAL_APPARATUS", 0),
                 "euchological_units_count": euch_cnt,
                 "event_file": f"Typikon Coded/Data/Inbox/pipeline_events/translation_{mon_id}.ready.json",
                 "atomic_corpus_path": f"Translation/{ws_rel}/Final MD/{mon_id}_atomic_corpus.json",
@@ -3808,7 +4224,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
 
     ledger = {
         "generated_at": now_iso,
-        "corpus_schema": "4.0.0",
+        "corpus_schema": "5.0.0",
         "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
         "canonical_recension_title": CANONICAL_RECENSION_TITLE,
         "canonical_witness_priority_order": list(CANONICAL_WITNESS_PRIORITY_ORDER),
@@ -3834,7 +4250,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         manifest_path = events_dir / "translation_corpus_manifest.ready.json"
         manifest_payload = {
             "event_type": "TRANSLATION_CORPUS_MANIFEST_READY",
-            "schema_version": "4.0.0",
+            "schema_version": "5.0.0",
             "producer_spoke": "Translation",
             "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
             "canonical_recension_title": CANONICAL_RECENSION_TITLE,
@@ -3844,6 +4260,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
             "propers_bearing_monuments_count": len(propers_monument_ids),
             "total_atomic_units": total_units_all,
             "total_propers_units": global_by_class.get("PROPER_HYMN", 0),
+            "total_footnotes_units": global_by_class.get("FOOTNOTE_CRITICAL_APPARATUS", 0),
             "monument_chronology_year_map": chronology_map,
             "propers_monument_ids": propers_monument_ids,
             "monuments": summaries,
@@ -3855,14 +4272,14 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         )
 
     md_lines = [
-        "# Universal Atomic Liturgical Corpus Ledger (Propers + Non-Propers)",
+        "# Universal Atomic Liturgical Corpus Ledger (Propers + Non-Propers + Apparatus)",
         "",
         f"- **Generated At**: `{ledger['generated_at']}`",
-        "- **Corpus Schema**: `4.0.0`",
+        "- **Corpus Schema**: `5.0.0`",
         f"- **Total Monuments Extracted**: `{len(summaries)}`",
         f"- **Total Atomic Units Extracted**: `{total_units_all:,}`",
         "",
-        "## Global Distribution by 5 Atomic Unit Classes",
+        "## Global Distribution by 6 Atomic Unit Classes",
         "",
         "| Unit Class | Total Atomic Units | Target `Shared_Lexicon` Shard(s) |",
         "| :--- | :---: | :--- |",
@@ -3870,9 +4287,10 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         f"| **`SACERDOTAL_PRAYER`** | `{global_by_class['SACERDOTAL_PRAYER']:,}` | `01_ordinarium_primitives.json` |",
         f"| **`LITANY_OR_DIALOGUE`** | `{global_by_class['LITANY_OR_DIALOGUE']:,}` | `01_ordinarium_primitives.json` |",
         f"| **`FIXED_ORDINARY_OR_LECTION`** | `{global_by_class['FIXED_ORDINARY_OR_LECTION']:,}` | `01_ordinarium_primitives.json` |",
-        f"| **`RUBRIC_OR_STATUTE`** | `{global_by_class['RUBRIC_OR_STATUTE']:,}` | `01_ordinarium_primitives.json` |",
+        f"| **`RUBRIC_OR_STATUTE`** | `{global_by_class['RUBRIC_OR_STATUTE']:,}` | `01_ordinarium_primitives.json`, `05_typikon_and_statutes.json`, `07_scholarly_...` |",
+        f"| **`FOOTNOTE_CRITICAL_APPARATUS`** | `{global_by_class['FOOTNOTE_CRITICAL_APPARATUS']:,}` | `07_scholarly_commentary_and_concordance_index.json` |",
         "",
-        "## Global Distribution by `Shared_Lexicon` 4-Shard Routing",
+        "## Global Distribution by `Shared_Lexicon` 6-Shard Routing",
         "",
         "| Target Shard | Domain | Total Atomic Units |",
         "| :--- | :--- | :---: |",
@@ -3880,17 +4298,20 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         f"| `02_sticherarion.json` | `STICHERARION` | `{global_by_shard['02_sticherarion.json']:,}` |",
         f"| `03_irmologion.json` | `IRMOLOGION` | `{global_by_shard['03_irmologion.json']:,}` |",
         f"| `04_kanonnik.json` | `KANONNIK` | `{global_by_shard['04_kanonnik.json']:,}` |",
+        f"| `05_typikon_and_statutes.json` | `STATUTES_AND_LEXICA` | `{global_by_shard['05_typikon_and_statutes.json']:,}` |",
+        f"| `07_scholarly_commentary_and_concordance_index.json` | `SCHOLARLY_COMMENTARY_AND_APPARATUS` | `{global_by_shard['07_scholarly_commentary_and_concordance_index.json']:,}` |",
         "",
         "## Per-Monument Atomic Decomposition",
         "",
-        "| Monument ID | Type | Leaves | Stitched | Total Units | `PROPER_HYMN` | `SACERDOTAL_PRAYER` | `LITANY_OR_DIALOGUE` | `ORDINARY_LECTION` | `RUBRIC_STATUTE` |",
-        "| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
+        "| Monument ID | Type | Rank/Foil | Leaves | Stitched | Total Units | `PROPER_HYMN` | `SACERDOTAL` | `LITANY` | `ORDINARY` | `RUBRIC` | `FOOTNOTES` |",
+        "| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |",
     ]
     for s in summaries:
+        rk_lbl = "FOIL" if s["is_comparative_segregated_foil"] else f"R{s['stratum_primacy_rank']}"
         md_lines.append(
-            f"| `{s['monument_id']}` | `{s['monument_type']}` | {s['leaves_covered']} | {s['cross_leaf_stitched']} | "
+            f"| `{s['monument_id']}` | `{s['monument_type']}` | `{rk_lbl}` | {s['leaves_covered']} | {s['cross_leaf_stitched']} | "
             f"**{s['total_units']:,}** | {s['PROPER_HYMN']:,} | {s['SACERDOTAL_PRAYER']:,} | "
-            f"{s['LITANY_OR_DIALOGUE']:,} | {s['FIXED_ORDINARY_OR_LECTION']:,} | {s['RUBRIC_OR_STATUTE']:,} |"
+            f"{s['LITANY_OR_DIALOGUE']:,} | {s['FIXED_ORDINARY_OR_LECTION']:,} | {s['RUBRIC_OR_STATUTE']:,} | {s['FOOTNOTE_CRITICAL_APPARATUS']:,} |"
         )
     ledger_md.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
     print(f"\n[Ledger] Wrote {ledger_md.relative_to(PROJECT_ROOT)} ({len(summaries)} monuments, {total_units_all:,} atomic units).")

@@ -101,19 +101,50 @@ def is_explicit_leaf_marker(s: str) -> bool:
         return True
     return False
 
-def stitch_leaf_stream(input_text: str) -> Tuple[str, List[Tuple[str, str, str]]]:
+def _format_folio_badge(leaf_num: Optional[int], folio_offset: int = 0) -> str:
+    if leaf_num is None or leaf_num <= 0:
+        return ""
+    if folio_offset > 0:
+        if leaf_num <= folio_offset:
+            return f'<sup class="folio-badge">[p. {leaf_num}]</sup> '
+        return f'<sup class="folio-badge">[fol. {leaf_num - folio_offset}r]</sup> '
+    return f'<sup class="folio-badge">[p. {leaf_num}]</sup> '
+
+
+def _prepend_badge_to_line(line: str, badge: str) -> str:
+    if not badge:
+        return line
+    s = line.lstrip()
+    if not s or s.startswith(("#", "|", "---", "![")) or re.match(r"^\s*\[\^[A-Za-z0-9_-]+\]:", s):
+        return line
+    indent = line[: len(line) - len(s)]
+    if s.startswith("> "):
+        return f"{indent}> {badge}{s[2:]}"
+    return f"{indent}{badge}{s}"
+
+
+def stitch_leaf_stream(
+    input_text: str,
+    emit_foliar_badges: bool = False,
+    folio_offset: int = 0,
+) -> Tuple[str, List[Tuple[str, str, str]]]:
     """
     Parses document line-by-line, stripping leaf markers, banners, and running headers.
     When a leaf boundary cuts off a sentence mid-phrase, it stitches the lines into
     a single seamless paragraph, deduplicating catchwords and merging styling boundaries.
     Any footnote markers [^N] attached to stripped milestones/headers are rescued onto
     the first surviving content line immediately following the stripped marker.
+    When `emit_foliar_badges=True`, inserts subtle `<sup class="folio-badge">[...]</sup>`
+    locators at leaf transitions (outside headings and tables).
     """
     lines = input_text.splitlines()
     stitched_log: List[Tuple[str, str, str]] = []
     output_segments: List[str] = []
     i = 0
     n = len(lines)
+    current_leaf: Optional[int] = None
+    last_badged_leaf: Optional[int] = None
+    leaf_banner_re = re.compile(r"^===\s*LEAF\s+p?(\d+)\b", re.IGNORECASE)
 
     while i < n:
         line = lines[i]
@@ -131,6 +162,9 @@ def stitch_leaf_stream(input_text: str) -> Tuple[str, List[Tuple[str, str, str]]
                     i += 1
                 elif is_explicit_leaf_marker(curr_s):
                     has_leaf_marker = True
+                    m_lf_b = leaf_banner_re.match(curr_s)
+                    if m_lf_b:
+                        current_leaf = int(m_lf_b.group(1))
                     for fn_tag in re.findall(r"\[\^\d+\]", curr_s):
                         if fn_tag not in rescued_footnotes:
                             rescued_footnotes.append(fn_tag)
@@ -152,6 +186,15 @@ def stitch_leaf_stream(input_text: str) -> Tuple[str, List[Tuple[str, str, str]]
                             output_segments[-1] = output_segments[-1].rstrip() + f" {fn_tag}"
 
             if not output_segments:
+                if (
+                    emit_foliar_badges
+                    and i < n
+                    and current_leaf is not None
+                    and current_leaf != last_badged_leaf
+                    and not lines[i].lstrip().startswith(("#", "|", "---"))
+                ):
+                    lines[i] = _prepend_badge_to_line(lines[i], _format_folio_badge(current_leaf, folio_offset))
+                    last_badged_leaf = current_leaf
                 continue
             if i >= n:
                 break
@@ -224,6 +267,14 @@ def stitch_leaf_stream(input_text: str) -> Tuple[str, List[Tuple[str, str, str]]
                     i += 1
                 else:
                     output_segments.append("")
+                    if (
+                        emit_foliar_badges
+                        and current_leaf is not None
+                        and current_leaf != last_badged_leaf
+                        and not next_s.startswith(("#", "|", "---"))
+                    ):
+                        lines[i] = _prepend_badge_to_line(lines[i], _format_folio_badge(current_leaf, folio_offset))
+                        last_badged_leaf = current_leaf
             else:
                 if has_hr:
                     output_segments.append("")
@@ -239,7 +290,11 @@ def stitch_leaf_stream(input_text: str) -> Tuple[str, List[Tuple[str, str, str]]
     result_text = re.sub(r'\n{3,}', '\n\n', result_text)
     return result_text.strip(), stitched_log
 
-def purge_scaffolding_and_stitch_seams(cohort_texts: List[str]) -> str:
+def purge_scaffolding_and_stitch_seams(
+    cohort_texts: List[str],
+    emit_foliar_badges: bool = False,
+    folio_offset: int = 0,
+) -> str:
     """
     Cleans raw translation drafts and stitches all inter-cohort and intra-cohort
     seams into continuous, publication-grade text.
@@ -371,7 +426,11 @@ def purge_scaffolding_and_stitch_seams(cohort_texts: List[str]) -> str:
         cleaned_cohorts.append(c_clean.strip())
 
     full_raw = "\n\n".join(cleaned_cohorts)
-    stitched_text, log = stitch_leaf_stream(full_raw)
+    stitched_text, log = stitch_leaf_stream(
+        full_raw,
+        emit_foliar_badges=emit_foliar_badges,
+        folio_offset=folio_offset,
+    )
     print(f"  [Seam Stitcher] Successfully stitched {len(log)} mid-sentence page breaks into continuous text.")
     return stitched_text
 
@@ -380,9 +439,17 @@ def strip_academic_placeholders(text: str) -> str:
     cleaned, _ = stitch_leaf_stream(text)
     return cleaned
 
-def stitch_cohort_boundaries(cohort_texts: List[str]) -> str:
+def stitch_cohort_boundaries(
+    cohort_texts: List[str],
+    emit_foliar_badges: bool = False,
+    folio_offset: int = 0,
+) -> str:
     """Backwards-compatible wrapper."""
-    return purge_scaffolding_and_stitch_seams(cohort_texts)
+    return purge_scaffolding_and_stitch_seams(
+        cohort_texts,
+        emit_foliar_badges=emit_foliar_badges,
+        folio_offset=folio_offset,
+    )
 
 def format_liturgical_typography(text: str) -> str:
     """Enhances liturgical dialogue formatting, blockquotes, and rubrical notes."""
@@ -1024,7 +1091,7 @@ def _safe_write_text(target: Path, content: str, newline: Optional[str] = "\n") 
             time.sleep(0.35)
 
 
-def clean_and_parse_footnotes(footnotes_file: Path) -> Dict[int, str]:
+def clean_and_parse_footnotes(footnotes_file: Path, write_back: bool = True) -> Dict[int, str]:
     """Cleans cohort headers and heals MTS-1 vocabulary/slop/-eth in footnotes file, returning footnote_number -> definition text."""
     if not footnotes_file.exists():
         return {}
@@ -1035,7 +1102,7 @@ def clean_and_parse_footnotes(footnotes_file: Path) -> Dict[int, str]:
     cleaned_content = re.sub(r"\n{3,}", "\n\n", cleaned_content).strip()
     cleaned_content, _ = heal_cohort_and_apparatus_text(cleaned_content, is_footnotes=True)
 
-    if cleaned_content != content or ("\r\n" in raw_content):
+    if write_back and (cleaned_content != content or ("\r\n" in raw_content)):
         _safe_write_text(footnotes_file, cleaned_content + "\n")
 
     fn_map: Dict[int, str] = {}
@@ -1089,7 +1156,7 @@ def adapt_toc_for_part0(toc_markdown: str, part_slug_map: Dict[str, str], part0_
     return re.sub(r'\[([^\]]+)\]\(#([^\)]+)\)', replacer, toc_markdown)
 
 class UniversalPublicationEngine:
-    def __init__(self, monument_id: str):
+    def __init__(self, monument_id: str, readonly_cohorts: Optional[bool] = None):
         self.monument_id = monument_id
         if not REGISTRY_FILE.exists():
             raise FileNotFoundError(f"Registry file not found at {REGISTRY_FILE}")
@@ -1099,6 +1166,12 @@ class UniversalPublicationEngine:
             raise ValueError(f"Monument '{monument_id}' not found in codex_registry.json!")
 
         self.cfg = self.registry["monuments"][monument_id]
+        self.readonly_cohorts = (
+            readonly_cohorts
+            if readonly_cohorts is not None
+            else (self.cfg.get("status") == "completed")
+        )
+        self.folio_offset = int(self.cfg.get("folio_offset") or self.cfg.get("front_matter_leaf_offset") or 0)
         self.ws_dir = PROJECT_ROOT / self.cfg["workspace_dir"]
         self.cohorts_dir = self.ws_dir / "Cohorts"
         self.final_md_dir = self.ws_dir / "Final MD"
@@ -1148,12 +1221,17 @@ class UniversalPublicationEngine:
         print("[Step 2] Verifying Closed Mathematical Leaf Conservation...")
         verify_closed_leaf_conservation(cohort_files, self.total_pages, self.monument_id, is_final_assembly=True)
 
-        # 3. Archive raw cohorts to Cohorts/
-        print("[Step 3] Archiving raw cohort drafts to Cohorts/ folder...")
-        self._archive_cohorts(cohort_files)
+        # 3. Archive raw cohorts to Cohorts/ (skipped when readonly_cohorts=True to preserve SGC-02 pins)
+        if not self.readonly_cohorts:
+            print("[Step 3] Archiving raw cohort drafts to Cohorts/ folder...")
+            self._archive_cohorts(cohort_files)
 
-        # 4. Read and deterministically heal archived cohorts in strict order (persisting to disk)
-        archived_cohorts = sorted(list(self.cohorts_dir.glob("*.md")), key=self._cohort_sort_key)
+        # 4. Read and deterministically heal cohorts in strict order
+        archived_cohorts = (
+            sorted(list(self.cohorts_dir.glob("*cohort*.md")), key=self._cohort_sort_key)
+            if (self.readonly_cohorts and list(self.cohorts_dir.glob("*cohort*.md")))
+            else sorted(list(self.cohorts_dir.glob("*.md")), key=self._cohort_sort_key)
+        )
         cohort_texts: List[str] = []
         healed_cohort_count = 0
         draft_dir = self.ws_dir / "Draft"
@@ -1161,7 +1239,7 @@ class UniversalPublicationEngine:
             raw_c_orig = cf.read_text(encoding="utf-8-sig")
             raw_c = raw_c_orig.replace("\r\n", "\n")
             healed_c, was_healed = heal_cohort_and_apparatus_text(raw_c, is_footnotes=False)
-            if was_healed or ("\r\n" in raw_c_orig):
+            if not self.readonly_cohorts and (was_healed or ("\r\n" in raw_c_orig)):
                 _safe_write_text(cf, healed_c)
                 if was_healed:
                     healed_cohort_count += 1
@@ -1182,14 +1260,14 @@ class UniversalPublicationEngine:
         if healed_cohort_count > 0:
             print(f"  [Self-Healer] Synchronized MTS-1 vocabulary/slop/-eth healing across {healed_cohort_count} cohort files on disk.")
 
-        # 5. Parse master footnotes (purging cohort headers & healing apparatus on disk)
-        fn_map = clean_and_parse_footnotes(self.footnotes_file)
+        # 5. Parse master footnotes
+        fn_map = clean_and_parse_footnotes(self.footnotes_file, write_back=not self.readonly_cohorts)
         print(f"[Step 4] Parsed {len(fn_map)} clean master footnote definitions.")
 
         # 6. Scaffolding Purging & Seam Stitching
         print("[Step 5] Purging academic scaffolding and stitching cohort seams...")
         source_dir = self.ws_dir / "Source Text"
-        if source_dir.exists():
+        if not self.readonly_cohorts and source_dir.exists():
             from scripts.audit_transcript_trajectory import heal_source_orthographic_hypercorrections
             for sf_v5c in sorted(source_dir.glob("*cohort*_source.txt")):
                 raw_sf = sf_v5c.read_text(encoding="utf-8")
@@ -1199,7 +1277,10 @@ class UniversalPublicationEngine:
         is_hymnographic_2up = (
             source_dir.exists()
             and bool(list(source_dir.glob("*source.txt")))
-            and self.cfg.get("opening_geometry") != "1-up"
+            and not (
+                self.cfg.get("opening_geometry") == "1-up"
+                and int(self.cfg.get("historical_year") or self.cfg.get("edition_imprint_year") or 0) >= 1800
+            )
             and "octoechos" in self.monument_id.lower()
         )
 
@@ -1214,17 +1295,46 @@ class UniversalPublicationEngine:
             )
             print(f"  [Hymnographic Engine] Successfully stitched {stats['total_stitches']} 2-up seams; {stats['drift_events_count']} drift events tracked.")
         else:
-            stitched_body = stitch_cohort_boundaries(cohort_texts)
+            stitched_body = stitch_cohort_boundaries(
+                cohort_texts,
+                emit_foliar_badges=True,
+                folio_offset=self.folio_offset,
+            )
         stitched_body = heal_mixed_script_homoglyphs(stitched_body)
 
         # 7. Apply Liturgical Typography
         print("[Step 6] Applying liturgical typography rules (Monument 0 parity)...")
         typography_body = format_liturgical_typography(stitched_body)
 
-        # 8. Modular Part Slicing
+        # 8. Modular Part Slicing + Selective 300 DPI Plates + Segregated Editorial Concordance
         print("[Step 7] Slicing codex into canonical modular Parts...")
         parts_raw = self._slice_parts(typography_body)
         print(f"  Sliced into {len(parts_raw)} modular parts: {list(parts_raw.keys())}")
+
+        apparatus_tail_blocks: List[str] = []
+        try:
+            from scripts.build_monument_plates_and_concordance import (
+                build_editorial_concordance,
+                build_selective_plates,
+            )
+            plate_items = build_selective_plates(self.monument_id, max_plates=8)
+            if plate_items:
+                p_lines = ["## Facsimile Plates", ""]
+                for pl in plate_items:
+                    p_lines.append(f"![{pl['caption']}]({pl['rel_markdown_path']})")
+                    p_lines.append(f"*{pl['caption']} ({pl['folio_label']})*")
+                    p_lines.append("")
+                apparatus_tail_blocks.append("\n".join(p_lines).strip())
+            conc_path = build_editorial_concordance(self.monument_id)
+            if conc_path.is_file():
+                apparatus_tail_blocks.append(conc_path.read_text(encoding="utf-8").strip())
+        except (OSError, ValueError, KeyError, ImportError) as exc:
+            print(f"  [Stage 2-Beta Plates/Concordance] Note: {exc}")
+
+        if apparatus_tail_blocks:
+            last_pid = self.pub_spec["parts"][-1]["id"]
+            if last_pid in parts_raw:
+                parts_raw[last_pid] = parts_raw[last_pid].rstrip() + "\n\n---\n\n" + "\n\n---\n\n".join(apparatus_tail_blocks)
 
         # Deduplicate repeated master titles in body of modular parts
         master_title = self.pub_spec.get("master_title")
@@ -1318,8 +1428,8 @@ class UniversalPublicationEngine:
             _safe_write_text(md_path, content)
             print(f"  Emitted Final MD: {filename} ({len(content):,} chars)")
 
-            # Text mirror in Final/
-            if filename.endswith(".md"):
+            # Text mirror in Final/ (skipped when readonly_cohorts=True to preserve SGC-02 pins)
+            if not self.readonly_cohorts and filename.endswith(".md"):
                 txt_path = self.final_dir / (filename[:-3] + ".txt")
                 _safe_write_text(txt_path, content)
 

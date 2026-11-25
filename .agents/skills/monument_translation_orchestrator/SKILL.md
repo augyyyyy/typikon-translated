@@ -11,14 +11,14 @@ Use this skill whenever onboarding, planning, executing, auditing, pausing, resu
 1. **Phase 0 (`PHASE_0_ARGON_PLANNING` on `Gemini 4 Carbon / Argon (High)`)**:
    - Run `py scripts/autonomous_orchestrator.py --preflight --monument <ID>` to generate `Audit_Reports/phase0_preflight_brief.json` and `recommended_publication_spec`.
    - **Hard Vision Cap (`<= 8` Leaves / `<= 2` Batches)**: Inspect at most Batch 1 (`Page_0001.jpg`–`Page_0005.jpg`) and Batch 2 (`Page_(N-2).jpg`–`Page_N.jpg`). Mid-codex visual searches (`p6`..`p(N-3)`) are prohibited. Normalize rotated scans via `--rotate-jpgs 90/180/270`.
-   - **Gate 0 Fast-Fail (`--defer-monument`)**: If Batch 1 reveals a modern excerpt, secondary monograph, or truncated scan, stop immediately and run `--defer-monument --monument <ID> --reason "..."`.
-   - **Circuit-Breaker**: Cohort 1 dispatch is blocked until `implementation_plan.md` is approved, UI is pinned per `_brain/EPOCH_PIN.json` (`Gemini 4 Hydrogen (High)`), and `--unlock-flash-sprint` is executed.
+   - **Gate 0 Fast-Fail**: On modern excerpts, monographs, or truncated scans, run `--defer-monument --monument <ID> --reason "..."`.
+   - **Circuit-Breaker**: Cohort 1 dispatch is blocked until `implementation_plan.md` is approved, `EXEC-GATE-03` `Model & Cache Gate` is passed (recommend `/compact` first if `>= 120K` tokens before switching), UI is pinned per `_brain/EPOCH_PIN.json` (`Gemini 4 Hydrogen (High)`), and `--unlock-flash-sprint` is executed.
 2. **Phase 1 (`PHASE_1_FLASH_SPRINT` on `Gemini 4 Hydrogen (High)`)**:
-   - Dispatch 10-leaf cohorts strictly via `invoke_subagent` (`ephemeral_translator`, `Model="inherit"`, `EnableWriteTools=True`, `EnableSubagentTools=False`, `EnableMCPTools=False`; unpinned floating model aliases are banned by `SME-01`). Never use two-chat copy-paste relay.
+   - Dispatch 10-leaf cohorts via `invoke_subagent` (`ephemeral_translator`, `Model="inherit"`, `EnableWriteTools=True`; floating aliases banned by `SME-01`). Never use two-chat relay.
    - Verify each cohort via `py scripts/autonomous_orchestrator.py --verify-cohort --monument <ID>` (4-part self-healing + max 1 `Model="inherit"` retry + 4-signal `argon_review_queue.json` quarantine).
 3. **Phase 2 (`PHASE_2_ARGON_DEEP_AUDIT` on `Gemini 4 Carbon / Argon (High)`)**:
-   - At `remaining_pages == 0`, halt at `AWAITING_ARGON_POST_SPRINT_AUDIT` for UI switch to `Carbon / Argon (High)`.
-   - Run `--run-argon-audit`, then `--compile-publication`, and upon operator sign-off run `--approve-grand-pause` (syncs `../Typikon Coded/Data/Inbox/`, commits/pushes, emits next onboarding prompt, and retires the chat session).
+   - At `remaining_pages == 0`, halt at `AWAITING_ARGON_POST_SPRINT_AUDIT`, emit an `EXEC-GATE-03` `Model & Cache Gate` (recommend `/compact` first if `>= 120K` tokens), and wait for UI switch to `Carbon / Argon (High)`.
+   - Run `--run-argon-audit`, `--compile-publication`, and on sign-off `--approve-grand-pause` (syncs `../Typikon Coded/Data/Inbox/`, commits/pushes, emits next onboarding prompt, retires chat).
 
 ## 2. Zero-Redundancy `/grill-me` & Sequestered Concurrency
 * Never re-ask the **8 Engine-Codified Liturgical Defaults** or **Statutory Mandates 1–13** during Phase 0 `/grill-me`; only ask questions if the 8 bookend leaves expose a genuine physical anomaly.

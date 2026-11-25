@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.0.0",
+  "description": "Strictly Source-Ink 5-Dimension Kachmar Recension Grid (Church Slavonic, Polytonic Greek, Latin, Ukrainian, Russian) — zero English translation-vocabulary circularity",
+  "dimensions": [
+    "prosphora_count",
+    "credo_filioque",
+    "epiclesis_third_hour",
+    "commemoration_formulas",
+    "chant_models_and_realia"
+  ],
+  "recensions": {
+    "ruthenian_kyivan": {
+      "display_name": "Pre-Nikonian Kyivan & Stauropegion Ruthenian (1491–1719)",
+      "compass_traditions": ["KYIVAN_CORE", "WEST", "NORTH"]
+    },
+    "post_zamosc_galician": {
+      "display_name": "Post-Zamość Galician & Subcarpathian Ruthenian (1720–present)",
+      "compass_traditions": ["KYIVAN_CORE", "WEST"]
+    },
+    "muscovite_synodal": {
+      "display_name": "Muscovite Pre-Nikonian & Post-1721 Imperial Synodal",
+      "compass_traditions": ["EAST"]
+    },
+    "neo_sabbaitic_greek": {
+      "display_name": "Byzantine / Constantinopolitan Patriarchal Greek",
+      "compass_traditions": ["SOUTH"]
+    }
+  },
+  "markers": [
+    {
+      "id": "SRC-REC-01-PROSPHORA",
+      "dimension": "prosphora_count",
+      "name": "Proskomedia Prosphora Count in Source Ink",
+      "signatures": {
+        "ruthenian_kyivan": {
+          "token": "єдина просфора / единъ хлѣбъ",
+          "regex": "(?:єдино[йю]\\s+просфор[оѣу]|єди́на\\s+просфора́|одна\\s+просфора|єдинъ\\s+хлѣбъ)"
+        },
+        "muscovite_synodal": {
+          "token": "пять просфоръ / просфиры 5",
+          "regex": "(?:пя́т[ьи]\\s+просф[оі]р|пяти\\s+просфор|є҃\\s+просфор)"
+        }
+      }
+    },
+    {
+      "id": "SRC-REC-02-FILIOQUE",
+      "dimension": "credo_filioque",
+      "name": "Credo Procession Formula in Source Ink",
+      "signatures": {
+        "ruthenian_kyivan": {
+          "token": "иже от Отца исходящаго (without и Сына)",
+          "regex": "(?:и҆́?же\\s+ѿ\\s+ѻ҆?тца̀?\\s+и҆сход[яѧ]щагѡ(?!\\s+и҆?\\s+сн҃а|\\s+и\\s+сына)|іже\\s+від\\s+Отця\\s+ісходить(?!\\s+і\\s+Сина))"
+        },
+        "post_zamosc_galician": {
+          "token": "и от Сына / і від Сина / Filioque",
+          "regex": "(?:и҆?\\s+ѿ\\s+сн҃а\\s+и҆сход[яѧ]|і\\s+від\\s+Сина\\s+ісходить|\\bFilioque\\b)"
+        },
+        "neo_sabbaitic_greek": {
+          "token": "τὸ ἐκ τοῦ Πατρὸς ἐκπορευόμενον",
+          "regex": "τὸ\\s+ἐκ\\s+τοῦ\\s+Πατρὸς\\s+ἐκπορευόμενον"
+        }
+      }
+    },
+    {
+      "id": "SRC-REC-03-EPICLESIS",
+      "dimension": "epiclesis_third_hour",
+      "name": "Third Hour Troparion at Anaphora Epiclesis in Source Ink",
+      "signatures": {
+        "muscovite_synodal": {
+          "token": "Господи, Иже Пресвятаго Твоего Духа въ третій часъ",
+          "regex": "Гдⷭ҇и[,\\s]+И҆́?же\\s+Пресв[яѧ]та́гѡ\\s+Твоегѡ̀\\s+Дх҃а\\s+въ\\s+тре́тїй\\s+ча́съ"
+        },
+        "ruthenian_kyivan": {
+          "token": "Опущення тропаря Третього часу",
+          "regex": "(?:без\\s+тропаря\\s+Третього\\s+часу|sine\\s+tropario\\s+horae\\s+tertiae)"
+        }
+      }
+    },
+    {
+      "id": "SRC-REC-04-COMMEMORATIONS",
+      "dimension": "commemoration_formulas",
+      "name": "Hierarchical & Sovereign Commemorations in Source Ink",
+      "signatures": {
+        "post_zamosc_galician": {
+          "token": "Roman Pontiff / Synod of Zamość or Lviv (Slavonic/Ukrainian/Latin)",
+          "regex": "(?:Святѣйш(?:аго|ого)\\s+Вселенск(?:аго|ого)\\s+Архіере[ая]|Пап[уы]\\s+Римск|Святішого\\s+Вселенського\\s+Архиєрея|Summ[iu]\\s+Pontific|Synod[iu]\\s+(?:Zamosc|Leopol))"
+        },
+        "ruthenian_kyivan": {
+          "token": "Митрополитъ Кіевскій и Галицкій / Православнаго Епіскопа",
+          "regex": "(?:Митрополит[ау]\\s+К[іи]евск|К[іи]евскаго\\s+и\\s+Галицк|Арх[іи]еп[іи]скоп[ау]\\s+Л[ь]?в[оі]вск)"
+        },
+        "muscovite_synodal": {
+          "token": "Святейший Правительствующий Синод / Всероссийский Император / Екатерина",
+          "regex": "(?:Правительств[ующ]{2,}[^\\s]*\\s+С[ѵиі]нод|[ИІЇ]мперат(?:ор|риц)|Всеросс[іиї]йск[^\\s]*\\s+(?:Государ|Самодерж|Патріарх)|Московск[^\\s]*\\s+С[ѵи]нод|[ЕЄ]катерин[уыꙋ])"
+        },
+        "neo_sabbaitic_greek": {
+          "token": "Οἰκουμενικοῦ Πατριάρχου / Μεγάλης Ἐκκλησίας",
+          "regex": "(?:Οἰκουμενικ(?:οῦ|ὸν)\\s+Πατριάρχ|Ἀρχιεπισκόπου\\s+Κωνσταντινουπόλεως|Μεγάλης\\s+τοῦ\\s+Χριστοῦ\\s+Ἐκκλησίας|Πατριαρχικ(?:οῦ|ῆς)\\s+Τυπικ)"
+        }
+      }
+    },
+    {
+      "id": "SRC-REC-05-CHANT-REALIA",
+      "dimension": "chant_models_and_realia",
+      "name": "Melodic Headings & Sanctuary Realia in Original Scripts",
+      "signatures": {
+        "ruthenian_kyivan": {
+          "token": "Самогласенъ / Подобенъ / Тетраподъ / Клепало / Ірмолой",
+          "regex": "(?:[Сс]амоглас[ен]|Подобен[ъ:]|[Тт]етрапод|[Кк]лепал|[ІИ]рмолог|[Гг]ласопіс)"
+        },
+        "post_zamosc_galician": {
+          "token": "Ставропигійська / Почаїв / Галицьк / Синод Львовскій",
+          "regex": "(?:Почаєв|Почаев|Ставроп[іи]г|Львовск[а-яїіѣ]*\\s+Собор|З[ао]мост)"
+        },
+        "muscovite_synodal": {
+          "token": "Знаменный / Кіевскаго распѣва / Аналогій посреди церкви",
+          "regex": "(?:[Зз]наменн[а-яѣ]*\\s+распѣв|[Кк]іевскаго\\s+распѣва|нало[йі]\\s+посред[иѣ]\\s+церкв|Московск[а-яѣ]*\\s+Синодальной\\s+типограф)"
+        },
+        "neo_sabbaitic_greek": {
+          "token": "Προσόμοιον / Ἰδιόμελον / Αὐτόμελον / Ἀπολυτίκιον / Εἱρμός / Ἦχος",
+          "regex": "(?:Προσόμοι|Ἰδιόμελ|Αὐτόμελ|Ἀπολυτίκι|Εἱρμ[όὸ]|Ἦχος\\s+[α-θ]|[Κκ]αθίσματ|Τυπικὸν\\s+τῆς)"
+        }
+      }
+    }
+  ]
+}

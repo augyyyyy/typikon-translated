@@ -24,6 +24,7 @@ import sys
 import os
 import re
 import json
+import unicodedata
 import argparse
 from datetime import datetime, timezone
 from pathlib import Path
@@ -36,15 +37,14 @@ if sys.stderr and hasattr(sys.stderr, 'reconfigure'):
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
-DEFAULT_GRID_PATH = PROJECT_ROOT.parent / "Shared_Lexicon" / "typikon_recension_grid.json"
+DEFAULT_GRID_PATH = PROJECT_ROOT / "data" / "dictionaries" / "source_ink_recension_grid.json"
+LEGACY_SHARED_GRID_PATH = PROJECT_ROOT.parent / "Shared_Lexicon" / "typikon_recension_grid.json"
 
 def load_grid(grid_path: Optional[Path] = None) -> Dict[str, Any]:
     path = grid_path or DEFAULT_GRID_PATH
     if not path.exists():
-        # Fallback check inside project
-        local_path = PROJECT_ROOT / "Shared_Lexicon" / "typikon_recension_grid.json"
-        if local_path.exists():
-            path = local_path
+        if LEGACY_SHARED_GRID_PATH.exists():
+            path = LEGACY_SHARED_GRID_PATH
         else:
             raise FileNotFoundError(f"Recension grid definition not found at: {path}")
 
@@ -104,9 +104,13 @@ def audit_recension(target_path: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         if not s or s.startswith("<!--"):
             continue
 
-        # Check markers
+        # Check markers (strip combining accents/titlos on probe copy so accented Slavonic & Greek match cleanly)
+        probe_s = "".join(
+            ch for ch in unicodedata.normalize("NFD", s)
+            if unicodedata.category(ch) != "Mn"
+        )
         for cm in compiled_markers:
-            m = cm["compiled"].search(s)
+            m = cm["compiled"].search(probe_s) or cm["compiled"].search(s)
             if m:
                 rec = cm["recension"]
                 dim = cm["dimension"]
@@ -156,6 +160,74 @@ def audit_recension(target_path: Path, grid: Dict[str, Any]) -> Dict[str, Any]:
         "comparative_notes_count": len(comparative_notes),
         "comparative_apparatus_sample": comparative_notes[:15],
         "hits_sample": hit_ledger[:30]
+    }
+
+
+def audit_monument_source_ink(monument_id: str, grid: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
+    """
+    Aggregates source-ink recension diagnostics across all `Source Text/*.txt`
+    (or `Ukrainian TXTs/*.txt` for Monument 0) for `monument_id`, completely
+    eliminating English translation-vocabulary circularity.
+    """
+    reg_path = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
+    registry = json.loads(reg_path.read_text(encoding="utf-8"))
+    mon_info = registry.get("monuments", {}).get(monument_id)
+    if not mon_info:
+        raise KeyError(f"Unknown monument_id: {monument_id}")
+
+    ws_dir = PROJECT_ROOT / mon_info["workspace_dir"]
+    src_dir = ws_dir / "Source Text"
+    txt_files = sorted(src_dir.glob("*.txt")) if src_dir.is_dir() else []
+    if not txt_files and monument_id == "2010_lviv_typikon":
+        uk_dir = ws_dir / "Ukrainian TXTs"
+        txt_files = sorted(uk_dir.glob("*.txt")) if uk_dir.is_dir() else []
+
+    active_grid = grid if grid is not None else load_grid()
+    recensions = active_grid.get("recensions", {})
+    dimensions = active_grid.get("dimensions", [])
+
+    agg_rec: Dict[str, int] = {k: 0 for k in recensions}
+    agg_dim: Dict[str, Dict[str, int]] = {d: {k: 0 for k in recensions} for d in dimensions}
+    total_lines = 0
+    hits_sample: List[Dict[str, Any]] = []
+
+    for tf in txt_files:
+        rep = audit_recension(tf, active_grid)
+        total_lines += rep["total_lines_analyzed"]
+        for k, v in rep["hits_by_recension"].items():
+            agg_rec[k] = agg_rec.get(k, 0) + v
+        for d, dmap in rep["hits_by_dimension"].items():
+            if d in agg_dim:
+                for k, v in dmap.items():
+                    agg_dim[d][k] = agg_dim[d].get(k, 0) + v
+        if len(hits_sample) < 30:
+            for hs in rep["hits_sample"]:
+                hs_copy = dict(hs)
+                hs_copy["source_file"] = tf.name
+                hits_sample.append(hs_copy)
+                if len(hits_sample) >= 30:
+                    break
+
+    total_hits = sum(agg_rec.values())
+    affinity_scores = {
+        k: round((v / total_hits * 100.0), 2) if total_hits > 0 else 0.0
+        for k, v in agg_rec.items()
+    }
+    sorted_aff = sorted(affinity_scores.items(), key=lambda x: x[1], reverse=True)
+    primary = sorted_aff[0][0] if sorted_aff and sorted_aff[0][1] > 0 else "undetermined"
+
+    return {
+        "timestamp": datetime.now(timezone.utc).isoformat(),
+        "monument_id": monument_id,
+        "source_files_scanned": len(txt_files),
+        "total_lines_analyzed": total_lines,
+        "total_recension_hits": total_hits,
+        "primary_recension": primary,
+        "primary_recension_name": recensions.get(primary, {}).get("display_name", "Undetermined"),
+        "affinity_scores": affinity_scores,
+        "hits_by_recension": agg_rec,
+        "hits_by_dimension": agg_dim,
+        "hits_sample": hits_sample,
     }
 
 def format_markdown_report(report: Dict[str, Any], recensions_meta: Dict[str, Any]) -> str:

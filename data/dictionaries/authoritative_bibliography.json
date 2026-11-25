@@ -1,0 +1,128 @@
+{
+  "DOLNYTSKY_1899": {
+    "title": "Typik Cerkovnyj (Lviv Stauropegion, 1899)",
+    "author": "Isidore Dolnytsky",
+    "year": 1899,
+    "city": "Lviv",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "MIKITA_1901": {
+    "title": "Typikon cerkve rusko-katoličeskija (Uzhhorod, 1901)",
+    "author": "Alexander Mikita",
+    "year": 1901,
+    "city": "Uzhhorod",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "LVIV_SYNOD_1891": {
+    "title": "Acta et Decreta Synodi Provincialis Ruthenorum Galiciae (1891)",
+    "author": "Ruthenian Greek-Catholic Metropolitan Church",
+    "year": 1891,
+    "city": "Lviv",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "ZAMOSC_1720": {
+    "title": "Synodus Provincialis Ruthenorum habita in civitate Zamosciae anno 1720",
+    "author": "Ruthenian Uniate Metropolitan Church",
+    "year": 1720,
+    "city": "Zamość / Rome",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "DMITRIEVSKY_1895": {
+    "title": "Opisanie liturgicheskikh rukopisei, khraniashchikhsia v bibliotekakh pravoslavnogo Vostoka, Vol. I: Typika, Part 1",
+    "author": "Aleksei Dmitrievsky",
+    "year": 1895,
+    "city": "Kyiv",
+    "compass": ["SOUTH", "EAST"]
+  },
+  "DMITRIEVSKY_1901": {
+    "title": "Opisanie liturgicheskikh rukopisei, khraniashchikhsia v bibliotekakh pravoslavnogo Vostoka, Vol. II: Euchologia",
+    "author": "Aleksei Dmitrievsky",
+    "year": 1901,
+    "city": "Kyiv",
+    "compass": ["SOUTH", "EAST"]
+  },
+  "DMITRIEVSKY_1917": {
+    "title": "Opisanie liturgicheskikh rukopisei, khraniashchikhsia v bibliotekakh pravoslavnogo Vostoka, Vol. III: Typika, Part 2",
+    "author": "Aleksei Dmitrievsky",
+    "year": 1917,
+    "city": "Petrograd",
+    "compass": ["SOUTH", "EAST"]
+  },
+  "SKABALLANOVICH_1910": {
+    "title": "Tolkovyi Tipikon: Ob'iasnitel'noe izlozhenie Tipikona s istoricheskim vvedeniem",
+    "author": "Mikhail Skaballanovich",
+    "year": 1910,
+    "city": "Kyiv",
+    "compass": ["EAST", "SOUTH"]
+  },
+  "VIOLAKIS_1888": {
+    "title": "Typikon tes tou Christou Megales Ekklesias (Constantinople, 1888)",
+    "author": "George Violakis",
+    "year": 1888,
+    "city": "Constantinople",
+    "compass": ["SOUTH"]
+  },
+  "MOHYLA_1646": {
+    "title": "Evkhologion albo Molytvoslov syrich Trebnyk (Kyiv-Pechersk Lavra, 1646)",
+    "author": "St. Petro Mohyla",
+    "year": 1646,
+    "city": "Kyiv",
+    "compass": ["KYIVAN_CORE"]
+  },
+  "BERYNDA_1627": {
+    "title": "Leksykon slovenoroskyi i imen tolkovanie (Kyiv, 1627)",
+    "author": "Pamvo Berynda",
+    "year": 1627,
+    "city": "Kyiv",
+    "compass": ["KYIVAN_CORE"]
+  },
+  "KACHMAR_2016": {
+    "title": "Heirmologia of Lviv Scriptoria of the Late 16th–17th Centuries: Typology, Structure, Musical-Poetic Features",
+    "author": "Maria Kachmar",
+    "year": 2016,
+    "city": "Lviv",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "KACHMAR_2022": {
+    "title": "Heirmologia of the Late 16th–17th Centuries: Codicology, Paleography, Structure",
+    "author": "Maria Kachmar",
+    "year": 2022,
+    "city": "Lviv",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "YASINOVSKYI_1996": {
+    "title": "Ukrainski ta biloruski notoliniini irmoloiony XVI–XVIII stolit: Kataloh i kodykolohichno-paleohrafichne doslidzhennia",
+    "author": "Yuriy Yasinovskyi",
+    "year": 1996,
+    "city": "Lviv",
+    "compass": ["KYIVAN_CORE", "WEST", "NORTH"]
+  },
+  "GALADZA_2004": {
+    "title": "The Theology and Liturgical Work of Andrei Sheptytsky (1865–1944)",
+    "author": "Peter Galadza",
+    "year": 2004,
+    "city": "Rome / Ottawa",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "PIDRUCHNYJ_2018": {
+    "title": "Basilian Legislation (1617–2017): Analecta OSBM Vol. 57",
+    "author": "Porfyriy Pidruchnyj",
+    "year": 2018,
+    "city": "Rome",
+    "compass": ["KYIVAN_CORE", "WEST", "NORTH"]
+  },
+  "TESLIA_2016": {
+    "title": "Vespers Dimension of Kyivan Liturgical Chant of the Late 16th–18th Centuries",
+    "author": "Tetiana Teslia",
+    "year": 2016,
+    "city": "Lviv",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  },
+  "YUSYPIV_2021": {
+    "title": "Prosomoia (Podobny) in the Structure of Vespers of Ukrainian Heirmologia of the 17th–18th Centuries",
+    "author": "Nataliia Yusypiv",
+    "year": 2021,
+    "city": "Lviv",
+    "compass": ["KYIVAN_CORE", "WEST"]
+  }
+}
