@@ -97,6 +97,111 @@ MAX_PHASE_0_VISION_BATCHES = 2
 MAX_PHASE_0_VISION_LEAVES = 8
 MAX_PHASE_0_FRONT_LEAVES = 5
 MAX_PHASE_0_REAR_LEAVES = 3
+REL_COHORTS_SCRATCH_DIR = Path("scratch") / "cohorts"
+MAX_STDOUT_JSON_BYTES = 2000
+
+
+def _compact_json_str(payload: Dict[str, Any], max_bytes: int = MAX_STDOUT_JSON_BYTES) -> str:
+    """Serialize payload as single-line UTF-8 compact JSON strictly <= max_bytes."""
+    data = dict(payload)
+    dumped = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
+    if len(dumped.encode("utf-8")) <= max_bytes:
+        return dumped
+
+    for drop_key in ("prompt", "define_subagent_if_missing", "leaf_briefs", "active_blockers", "brake", "leases"):
+        if drop_key in data:
+            data.pop(drop_key, None)
+            dumped = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
+            if len(dumped.encode("utf-8")) <= max_bytes:
+                return dumped
+
+    for text_key in ("error", "reason", "agent_directive", "title"):
+        if isinstance(data.get(text_key), str) and len(data[text_key]) > 120:
+            data[text_key] = data[text_key][:117] + "..."
+            dumped = json.dumps(data, separators=(",", ":"), ensure_ascii=False)
+            if len(dumped.encode("utf-8")) <= max_bytes:
+                return dumped
+
+    minimal: Dict[str, Any] = {}
+    for k in ("status", "action", "monument_id", "cohort", "next_cohort", "remaining_pages", "manifest_path", "verify_artifact_path"):
+        if k in data:
+            minimal[k] = data[k]
+    dumped = json.dumps(minimal, separators=(",", ":"), ensure_ascii=False)
+    while len(dumped.encode("utf-8")) > max_bytes and minimal:
+        minimal.pop(next(reversed(minimal)))
+        dumped = json.dumps(minimal, separators=(",", ":"), ensure_ascii=False)
+    return dumped
+
+
+def _write_cohort_scratch_artifacts(
+    resolved_id: str,
+    cohort_num: int,
+    start_page: int,
+    end_page: int,
+    mon_info: Dict[str, Any],
+    manifest: Dict[str, Any],
+    h1_inst: str,
+) -> Tuple[str, str, List[Dict[str, Any]]]:
+    """Write full cohort manifest and per-leaf briefs under scratch/cohorts/ via relative pathlib.Path."""
+    rel_dir = REL_COHORTS_SCRATCH_DIR
+    abs_dir = PROJECT_ROOT / rel_dir
+    abs_dir.mkdir(parents=True, exist_ok=True)
+
+    rel_ws = mon_info.get("workspace_dir", resolved_id).replace("\\", "/")
+    work_order_rel = manifest.get("work_order_path", "")
+    leaf_briefs: List[Dict[str, Any]] = []
+
+    for leaf_num in range(start_page, end_page + 1):
+        img_rel = f"{rel_ws}/Source Text/images/Page_{leaf_num:04d}.jpg"
+        brief_rel = (rel_dir / f"{resolved_id}_cohort{cohort_num}_leaf_{leaf_num:04d}_brief.json").as_posix()
+        leaf_src_rel = (rel_dir / f"{resolved_id}_cohort{cohort_num}_leaf_{leaf_num:04d}_source.txt").as_posix()
+        leaf_drf_rel = (rel_dir / f"{resolved_id}_cohort{cohort_num}_leaf_{leaf_num:04d}_draft.md").as_posix()
+        leaf_fn_rel = (rel_dir / f"{resolved_id}_cohort{cohort_num}_leaf_{leaf_num:04d}_footnotes.txt").as_posix()
+        brief_payload: Dict[str, Any] = {
+            "monument_id": resolved_id,
+            "title": mon_info.get("title", resolved_id),
+            "cohort": cohort_num,
+            "leaf_num": leaf_num,
+            "image_path": img_rel,
+            "work_order_path": work_order_rel,
+            "cohort_source_path": f"{rel_ws}/Source Text/{resolved_id}_cohort{cohort_num}_source.txt",
+            "cohort_draft_path": f"{rel_ws}/Draft/{resolved_id}_cohort{cohort_num}_raw_draft.md",
+            "cohort_footnotes_path": f"{rel_ws}/Draft/{resolved_id}_cohort{cohort_num}_footnotes.txt",
+            "leaf_source_out_path": leaf_src_rel,
+            "leaf_draft_out_path": leaf_drf_rel,
+            "leaf_footnotes_out_path": leaf_fn_rel,
+            "canonical_h1_instruction": h1_inst,
+            "banner": f"=== LEAF p{leaf_num} ===",
+        }
+        atomic_write_json(PROJECT_ROOT / brief_rel, brief_payload)
+        leaf_briefs.append(
+            {
+                "leaf_num": leaf_num,
+                "image_path": img_rel,
+                "brief_path": brief_rel,
+            }
+        )
+
+    manifest_rel = (rel_dir / f"{resolved_id}_cohort{cohort_num}_manifest.json").as_posix()
+    manifest_full = dict(manifest)
+    manifest_full["manifest_path"] = manifest_rel
+    manifest_full["leaf_briefs_dir"] = rel_dir.as_posix()
+    manifest_full["leaf_briefs"] = leaf_briefs
+    atomic_write_json(PROJECT_ROOT / manifest_rel, manifest_full)
+    return manifest_rel, rel_dir.as_posix(), leaf_briefs
+
+
+def _write_verify_scratch_artifact(
+    resolved_id: str,
+    cohort_num: int,
+    payload: Dict[str, Any],
+) -> str:
+    """Write full verification payload under scratch/cohorts/ via relative pathlib.Path."""
+    rel_dir = REL_COHORTS_SCRATCH_DIR
+    (PROJECT_ROOT / rel_dir).mkdir(parents=True, exist_ok=True)
+    verify_rel = (rel_dir / f"{resolved_id}_cohort{cohort_num}_verify.json").as_posix()
+    atomic_write_json(PROJECT_ROOT / verify_rel, payload)
+    return verify_rel
 
 EPHEMERAL_TRANSLATOR_DEFINITION: Dict[str, Any] = {
     "Name": "ephemeral_translator",
@@ -546,11 +651,12 @@ def prepare_cohort(
     cohort_num: Optional[int] = None,
     force_unlock: bool = False,
     five_hour_quota_pct: Optional[float] = None,
+    quiet: bool = False,
 ) -> Dict[str, Any]:
     """
     Step A: Enforces Phase 0 circuit-breaker lock and SME-05 dual-axis session brake,
-    extracts leaves at 300 DPI, generates work order, and returns an invoke_subagent
-    manifest locked to subagent_type='ephemeral_translator' and epoch-pinned model.
+    extracts leaves at 300 DPI, generates work order, writes full leaf briefs & manifest
+    to scratch/cohorts/, and returns an invoke_subagent manifest.
     """
     state, mon_info, resolved_id = get_current_context(monument_id)
 
@@ -566,7 +672,8 @@ def prepare_cohort(
             f"have the user switch the Main Window UI dropdown from Argon to {pinned_display}, "
             f"and run 'py scripts/autonomous_orchestrator.py --unlock-flash-sprint --monument {resolved_id}'."
         )
-        print(f"\n[CIRCUIT BREAKER BLOCKED] {err_msg}", file=sys.stderr)
+        if not quiet:
+            print(f"\n[CIRCUIT BREAKER BLOCKED] {err_msg}", file=sys.stderr)
         raise PermissionError(err_msg)
 
     # SME-05 Dual-Axis Quota Guardrail: 5h > 15% floor + hard 300-leaf / 30-cohort session brake
@@ -583,7 +690,8 @@ def prepare_cohort(
             f"Verify 7-day UI quota meter manually, then run "
             f"'py scripts/autonomous_orchestrator.py --reset-session-brake --monument {resolved_id}'."
         )
-        print(f"\n[SME-05 SESSION BRAKE] {err_msg}", file=sys.stderr)
+        if not quiet:
+            print(f"\n[SME-05 SESSION BRAKE] {err_msg}", file=sys.stderr)
         raise PermissionError(err_msg)
 
     if cohort_num is None:
@@ -595,10 +703,11 @@ def prepare_cohort(
     start_page = ((cohort_num - 1) * cohort_size) + 1
     end_page = min(total_pages, cohort_num * cohort_size)
 
-    print(f"\n[Autonomous Loop] Preparing Cohort #{cohort_num} for '{mon_info.get('title')}' (Leaves {start_page}..{end_page})...")
+    if not quiet:
+        print(f"\n[Autonomous Loop] Preparing Cohort #{cohort_num} for '{mon_info.get('title')}' (Leaves {start_page}..{end_page})...")
+        print("  -> Extracting 300 DPI leaf facsimiles...")
 
     # 1. Extract leaves
-    print("  -> Extracting 300 DPI leaf facsimiles...")
     extract_leaves(
         monument_id=resolved_id,
         cohort_num=cohort_num,
@@ -608,7 +717,8 @@ def prepare_cohort(
     )
 
     # 2. Generate Work Order
-    print("  -> Generating formal Work Order and subagent manifest...")
+    if not quiet:
+        print("  -> Generating formal Work Order and subagent manifest...")
     work_order_path = generate_work_order(
         monument_id=resolved_id,
         cohort_num=cohort_num,
@@ -638,18 +748,25 @@ def prepare_cohort(
         or scaffold.get("canonical_h1_instruction")
         or "Emit top-level H1 ('# ...') headers at major Part, Tone, or Service headpiece openings."
     )
+    try:
+        wo_rel = work_order_path.relative_to(PROJECT_ROOT).as_posix()
+    except ValueError:
+        wo_rel = str(work_order_path).replace("\\", "/")
     manifest: Dict[str, Any] = {
+        "status": "COHORT_PREPARED",
         "action": "INVOKE_SUBAGENT",
+        "monument_id": resolved_id,
+        "cohort": cohort_num,
         "subagent_type": "ephemeral_translator",
         "model": worker_model,
         "define_subagent_if_missing": EPHEMERAL_TRANSLATOR_DEFINITION,
         "role": f"Liturgical Translator ({mon_info.get('short_title')} Cohort {cohort_num})",
         "target_pages": f"{start_page}..{end_page}",
-        "work_order_path": str(work_order_path.relative_to(PROJECT_ROOT)),
+        "work_order_path": wo_rel,
         "images_dir": f"{rel_ws}/Source Text/images/",
         "prompt": (
             f"You are the Context-Sequestered Liturgical Scribe and Translator for {mon_info.get('title')} — Cohort {cohort_num}.\n\n"
-            f"Execute the work order at: {work_order_path.relative_to(PROJECT_ROOT)}\n"
+            f"Execute the work order at: {wo_rel}\n"
             f"Transcribe and translate physical leaves p{start_page} through p{end_page} directly from 300 DPI images in '{rel_ws}/Source Text/images/'.\n"
             f"Write all three output files to disk (Source, Draft MD, Footnotes) with UTF-8 encoding, flushing incrementally every 2-3 physical leaves.\n"
             f"Ensure every physical leaf p{start_page}..p{end_page} has an explicit '=== LEAF pN ===' banner.\n"
@@ -659,17 +776,21 @@ def prepare_cohort(
         ),
     }
 
-    print(f"  -> Cohort preparation complete. Subagent manifest generated (Model='{worker_model}', subagent_type='ephemeral_translator').")
-    print("=" * 70)
-    print("  [ORCHESTRATOR DIRECTIVE — DO NOT STOP OR ASK USER FOR CONFIRMATION]")
-    print("  1. Define subagent 'ephemeral_translator' (EnableWriteTools=True, EnableSubagentTools=False, EnableMCPTools=False) if not yet defined.")
-    print(f"  2. Immediately call invoke_subagent(TypeName='ephemeral_translator', Model='{worker_model}') for Cohort #{cohort_num}:")
-    print(f"     - Work Order : {manifest['work_order_path']}")
-    print(f"     - Images Dir : {manifest['images_dir']}")
-    print(f"     - Leaves     : p{start_page}..p{end_page}")
-    print(f"  3. Upon subagent completion, immediately run: py scripts/autonomous_orchestrator.py --verify-cohort --monument {resolved_id}")
-    print("  4. Continue auto-chaining all cohorts non-stop until remaining_pages == 0. Never yield turn to ask user 'ready to dispatch Cohort N?'.")
-    print("=" * 70 + "\n")
+    manifest_rel, leaf_dir_rel, leaf_briefs = _write_cohort_scratch_artifacts(
+        resolved_id=resolved_id,
+        cohort_num=cohort_num,
+        start_page=start_page,
+        end_page=end_page,
+        mon_info=mon_info,
+        manifest=manifest,
+        h1_inst=h1_inst,
+    )
+    manifest["manifest_path"] = manifest_rel
+    manifest["leaf_briefs_dir"] = leaf_dir_rel
+    manifest["leaf_briefs"] = leaf_briefs
+
+    if not quiet:
+        print(f"  -> Cohort preparation complete. Subagent manifest written to {manifest_rel} (Model='{worker_model}', subagent_type='ephemeral_translator').")
     return manifest
 
 
@@ -1381,13 +1502,14 @@ def verify_cohort_and_advance(
     monument_id: Optional[str] = None,
     cohort_num: Optional[int] = None,
     five_hour_quota_pct: Optional[float] = None,
+    quiet: bool = False,
 ) -> Dict[str, Any]:
     """
     Step B: Executes Small Pause Gatekeeper Suite with 2-Tier Unattended Flash Resilience:
       1. Runs run_gate().
       2. On failure, runs 4-part attempt_deterministic_self_healing().
-      3. If still failing and retry_count < 1, emits 1 targeted Model='flash' retry manifest.
-      4. If still failing after 1 Flash retry:
+      3. If still failing and retry_count < 1, emits 1 targeted Model='inherit' retry manifest.
+      4. If still failing after 1 retry:
          - If all === LEAF pN === boundaries exist on disk, quarantines the offending leaf(s)
            into Audit_Reports/argon_review_queue.json (status='QUARANTINED_FOR_ARGON') and
            continues auto-chaining Phase 1.
@@ -1404,14 +1526,17 @@ def verify_cohort_and_advance(
     start_page = ((cohort_num - 1) * cohort_size) + 1
     end_page = min(total_pages, cohort_num * cohort_size)
 
-    print(f"\n[Autonomous Loop] Executing Small Pause Gatekeeper Suite for Cohort #{cohort_num}...")
+    if not quiet:
+        print(f"\n[Autonomous Loop] Executing Small Pause Gatekeeper Suite for Cohort #{cohort_num}...")
     gate_res = run_gate(monument_id=resolved_id, cohort_num=cohort_num, emit_triage=False)
 
     if gate_res != 0:
-        print("  -> Initial gate verification failed. Attempting deterministic self-healing...")
+        if not quiet:
+            print("  -> Initial gate verification failed. Attempting deterministic self-healing...")
         healed = attempt_deterministic_self_healing(resolved_id, cohort_num)
         if healed:
-            print("  -> Deterministic self-healing SUCCESSFUL! Resuming pipeline.")
+            if not quiet:
+                print("  -> Deterministic self-healing SUCCESSFUL! Resuming pipeline.")
             gate_res = 0
         else:
             # Emit triage incident only for genuine post-healing failures
@@ -1451,10 +1576,11 @@ def verify_cohort_and_advance(
 
             if is_tail_truncation:
                 delta_start = min(missing_leaves)
-                print(
-                    f"  -> [Delta-Only Continuation Retry 1/1] {completed_count}/{total_expected} leaves already on disk "
-                    f"(p{start_page}..p{delta_start - 1}). Dispatching Delta-Only retry for missing tail leaves p{delta_start}..p{end_page}..."
-                )
+                if not quiet:
+                    print(
+                        f"  -> [Delta-Only Continuation Retry 1/1] {completed_count}/{total_expected} leaves already on disk "
+                        f"(p{start_page}..p{delta_start - 1}). Dispatching Delta-Only retry for missing tail leaves p{delta_start}..p{end_page}..."
+                    )
                 retry_prompt = (
                     f"DELTA-ONLY CONTINUATION RETRY (Attempt 1/1) for {mon_info.get('title')} — Cohort {cohort_num}.\n"
                     f"Leaves p{start_page}..p{delta_start - 1} are ALREADY transcribed and translated on disk.\n"
@@ -1471,10 +1597,11 @@ def verify_cohort_and_advance(
                 worker_model = resolve_worker_subagent_model()
                 pin_id = str(load_epoch_pin().get("pinned_model_id", "")).lower()
                 retry_label = "HYDROGEN" if pin_id.startswith("gemini-4-hydrogen") else "FLASH"
-                print(
-                    f"  -> [{retry_label.title()} Retry 1/1] Dispatching 1 targeted Model='{worker_model}' subagent retry for Cohort #{cohort_num} "
-                    f"(reasons={reasons}, leaves={leaves})..."
-                )
+                if not quiet:
+                    print(
+                        f"  -> [{retry_label.title()} Retry 1/1] Dispatching 1 targeted Model='{worker_model}' subagent retry for Cohort #{cohort_num} "
+                        f"(reasons={reasons}, leaves={leaves})..."
+                    )
                 retry_prompt = (
                     f"TARGETED {retry_label} RETRY (Attempt 1/1) for {mon_info.get('title')} — Cohort {cohort_num} (leaves p{start_page}..p{end_page}).\n"
                     f"Inspect the gate failure report at: {rel_ws}/Audit_Reports/cohort{cohort_num}_small_pause_report.json\n"
@@ -1487,6 +1614,7 @@ def verify_cohort_and_advance(
             worker_model = resolve_worker_subagent_model()
             retry_manifest = {
                 "status": "RETRY_ON_FLASH_DELTA" if is_tail_truncation else "RETRY_ON_FLASH",
+                "monument_id": resolved_id,
                 "cohort": cohort_num,
                 "retry_attempt": 1,
                 "action": "INVOKE_SUBAGENT",
@@ -1497,6 +1625,8 @@ def verify_cohort_and_advance(
                 "target_pages": target_pages_str,
                 "prompt": retry_prompt,
             }
+            verify_rel = _write_verify_scratch_artifact(resolved_id, cohort_num, retry_manifest)
+            retry_manifest["verify_artifact_path"] = verify_rel
             return retry_manifest
 
         # curr_retries >= 1: Check Tier 2 quarantine eligibility (all physical === LEAF pN === banners present)
@@ -1515,13 +1645,15 @@ def verify_cohort_and_advance(
                 quarantine_leaves=q_leaves,
             )
             quarantined_promotion = True
-            print(
-                f"  -> [Unattended Flash Resilience] All === LEAF pN === boundaries present. "
-                f"Quarantined leaves {q_leaves} into argon_review_queue.json (status='QUARANTINED_FOR_ARGON') "
-                f"and continuing Phase 1 sprint!"
-            )
+            if not quiet:
+                print(
+                    f"  -> [Unattended Flash Resilience] All === LEAF pN === boundaries present. "
+                    f"Quarantined leaves {q_leaves} into argon_review_queue.json (status='QUARANTINED_FOR_ARGON') "
+                    f"and continuing Phase 1 sprint!"
+                )
         else:
-            print(f"  -> SMALL PAUSE GATE HARD-STOPPED: {boundary_msg}")
+            if not quiet:
+                print(f"  -> SMALL PAUSE GATE HARD-STOPPED: {boundary_msg}")
             state["small_pause_gate_status"] = "SMALL_PAUSE_GATE_FAILED"
             blocker_msg = f"Gate failed for Cohort {cohort_num}: {boundary_msg}"
             if blocker_msg not in state.get("active_blockers", []):
@@ -1533,12 +1665,15 @@ def verify_cohort_and_advance(
                 component="small_pause_gate",
                 description=f"Cohort #{cohort_num} hard-stopped after retry: {boundary_msg}",
             )
-            return {"status": "BLOCKED", "cohort": cohort_num, "missing_leaves": missing_leaves, "reason": boundary_msg}
+            blocked_res = {"status": "BLOCKED", "monument_id": resolved_id, "cohort": cohort_num, "missing_leaves": missing_leaves, "reason": boundary_msg}
+            blocked_res["verify_artifact_path"] = _write_verify_scratch_artifact(resolved_id, cohort_num, blocked_res)
+            return blocked_res
 
-    if not quarantined_promotion:
-        print("  -> Small Pause Gate PASSED 100%! Promoting deliverables & updating master edition...")
-    else:
-        print("  -> Promoting Cohort deliverables with Argon Quarantine tags & advancing sprint...")
+    if not quiet:
+        if not quarantined_promotion:
+            print("  -> Small Pause Gate PASSED 100%! Promoting deliverables & updating master edition...")
+        else:
+            print("  -> Promoting Cohort deliverables with Argon Quarantine tags & advancing sprint...")
 
     ingest_and_sync(monument_id=resolved_id, cohort_num=cohort_num)
 
@@ -1550,7 +1685,8 @@ def verify_cohort_and_advance(
             state["argon_review_queue_count"] = int(q_data.get("total_queued_leaves", 0))
             state["unresolved_quarantines"] = int(q_data.get("unresolved_quarantines", 0))
         except (OSError, json.JSONDecodeError, ValueError) as e:
-            print(f"  [Warning] Could not refresh queue telemetry ({e})", file=sys.stderr)
+            if not quiet:
+                print(f"  [Warning] Could not refresh queue telemetry ({e})", file=sys.stderr)
 
     completed = state.get("completed_cohorts", [])
     if cohort_num not in completed:
@@ -1579,7 +1715,8 @@ def verify_cohort_and_advance(
             bench_event=f"Cohort #{cohort_num} promoted (Leaves p{start_page}..p{end_page}).",
         )
     except Exception as e:
-        print(f"[Warning] Failed to sync chronicle bench: {e}", file=sys.stderr)
+        if not quiet:
+            print(f"[Warning] Failed to sync chronicle bench: {e}", file=sys.stderr)
 
     # Strict 3-Phase Bookend Circuit-Breaker (.agents/AGENTS.md Rule 14):
     # When remaining == 0, unconditionally halt at AWAITING_ARGON_POST_SPRINT_AUDIT so the human operator
@@ -1592,21 +1729,27 @@ def verify_cohort_and_advance(
         save_state(state, monument_id=resolved_id)
         sync_epoch_pre_invocation_pin()
 
-        print("\n" + "=" * 70)
-        print("  PHASE 1 FLASH COHORT SPRINT 100% COMPLETE!")
-        print(f"  Queued for Argon Deep Audit: {queued_total} leaves ({quarantined_total} quarantined).")
-        print("  [AGENT DIRECTIVE — STOP YOUR TURN IMMEDIATELY]:")
-        print("  DO NOT execute --run-argon-audit in this turn! You are currently running on Flash.")
-        print("  Report Phase 1 completion to the user and END YOUR TURN so the human operator can")
-        print("  switch the Main Window UI dropdown from Flash -> Gemini 4 Argon (High) before running:")
-        print(f"    py scripts/autonomous_orchestrator.py --run-argon-audit --monument {resolved_id}")
-        print("=" * 70 + "\n")
-        return {
+        if not quiet:
+            print("\n" + "=" * 70)
+            print("  PHASE 1 FLASH COHORT SPRINT 100% COMPLETE!")
+            print(f"  Queued for Argon Deep Audit: {queued_total} leaves ({quarantined_total} quarantined).")
+            print("  [AGENT DIRECTIVE — STOP YOUR TURN IMMEDIATELY]:")
+            print("  DO NOT execute --run-argon-audit in this turn! You are currently running on Flash.")
+            print("  Report Phase 1 completion to the user and END YOUR TURN so the human operator can")
+            print("  switch the Main Window UI dropdown from Flash -> Gemini 4 Argon (High) before running:")
+            print(f"    py scripts/autonomous_orchestrator.py --run-argon-audit --monument {resolved_id}")
+            print("=" * 70 + "\n")
+        done_res = {
             "status": "AWAITING_ARGON_POST_SPRINT_AUDIT",
+            "monument_id": resolved_id,
+            "cohort": cohort_num,
+            "remaining_pages": 0,
             "agent_directive": "STOP_TURN_IMMEDIATELY_WAIT_FOR_HUMAN_UI_SWITCH_TO_ARGON",
             "queued_leaves": queued_total,
             "unresolved_quarantines": quarantined_total,
         }
+        done_res["verify_artifact_path"] = _write_verify_scratch_artifact(resolved_id, cohort_num, done_res)
+        return done_res
 
     # SME-05 Dual-Axis Quota Guardrail: Halt at 300-leaf / 30-cohort session brake or <=15% 5h floor
     brake = evaluate_session_brake(state, five_hour_quota_pct=five_hour_quota_pct)
@@ -1616,36 +1759,50 @@ def verify_cohort_and_advance(
         state["small_pause_gate_status"] = "SESSION_BRAKE_AWAITING_7D_CHECK"
         save_state(state, monument_id=resolved_id)
         sync_epoch_pre_invocation_pin()
-        print("\n" + "=" * 70)
-        print(f"  [SME-05 SESSION BRAKE ENGAGED: {brake['reason']}]")
-        print(f"  Session Dispatched: {brake['session_leaves_dispatched']}/{brake['session_brake_max_leaves']} leaves ({brake['session_cohorts_dispatched']}/{brake['session_brake_max_cohorts']} cohorts)")
-        print(f"  5h Quota Floor    : {brake['five_hour_quota_pct']}% (required > {brake['five_hour_quota_floor_pct']}%)")
-        print("  Stop and inspect the 7-day UI quota meter before resetting via --reset-session-brake.")
-        print("=" * 70 + "\n")
-        return {
+        if not quiet:
+            print("\n" + "=" * 70)
+            print(f"  [SME-05 SESSION BRAKE ENGAGED: {brake['reason']}]")
+            print(f"  Session Dispatched: {brake['session_leaves_dispatched']}/{brake['session_brake_max_leaves']} leaves ({brake['session_cohorts_dispatched']}/{brake['session_brake_max_cohorts']} cohorts)")
+            print(f"  5h Quota Floor    : {brake['five_hour_quota_pct']}% (required > {brake['five_hour_quota_floor_pct']}%)")
+            print("  Stop and inspect the 7-day UI quota meter before resetting via --reset-session-brake.")
+            print("=" * 70 + "\n")
+        brake_res = {
             "status": "SESSION_BRAKE_AWAITING_7D_CHECK",
+            "monument_id": resolved_id,
+            "cohort": cohort_num,
+            "remaining_pages": remaining,
             "agent_directive": "STOP_TURN_VERIFY_7D_UI_METER_AND_5H_FLOOR",
             "brake": brake,
             "next_cohort": next_cohort,
         }
+        brake_res["verify_artifact_path"] = _write_verify_scratch_artifact(resolved_id, cohort_num, brake_res)
+        return brake_res
 
-    # Advance to next cohort on Flash
+    # Advance to next cohort
     next_cohort = cohort_num + 1
     state["current_cohort"] = next_cohort
     state["small_pause_gate_status"] = "READY_FOR_NEXT_COHORT"
     save_state(state, monument_id=resolved_id)
 
-    print(f"\n[Autonomous Loop] Advancing to Cohort #{next_cohort} ({remaining} physical leaves remaining)...")
+    if not quiet:
+        print(f"\n[Autonomous Loop] Advancing to Cohort #{next_cohort} ({remaining} physical leaves remaining)...")
     next_manifest = prepare_cohort(
         monument_id=resolved_id,
         cohort_num=next_cohort,
         five_hour_quota_pct=five_hour_quota_pct,
+        quiet=quiet,
     )
-    return {
+    adv_res = {
         "status": "ADVANCED_WITH_QUARANTINE" if quarantined_promotion else "ADVANCED",
+        "monument_id": resolved_id,
+        "cohort": cohort_num,
         "next_cohort": next_cohort,
+        "remaining_pages": remaining,
+        "manifest_path": next_manifest.get("manifest_path", ""),
         "manifest": next_manifest,
     }
+    adv_res["verify_artifact_path"] = _write_verify_scratch_artifact(resolved_id, cohort_num, adv_res)
+    return adv_res
 
 
 def build_stateless_pipeline_workflow_script(
@@ -2930,10 +3087,38 @@ def main():
 
     if args.status:
         if not args.monument and len(get_active_leased_monuments()) >= 2:
-            display_parallel_status()
+            from orchestrator_state import get_concurrent_active_monuments_map
+            cmap = get_concurrent_active_monuments_map()
+            compact_leases = {
+                mid: {
+                    "phase": info.get("routing_phase"),
+                    "cohort": info.get("current_cohort"),
+                    "done": info.get("translated_pages"),
+                    "total": info.get("total_physical_pages"),
+                    "gate": info.get("small_pause_gate_status"),
+                }
+                for mid, info in cmap.items()
+            }
+            print(_compact_json_str({"status": "OK", "mode": "parallel", "active_leases": len(cmap), "leases": compact_leases}))
             return
-        state, _, _ = get_current_context(args.monument)
-        display_status(state)
+        state, _, resolved_id = get_current_context(args.monument)
+        status_payload = {
+            "status": "OK",
+            "mode": "single",
+            "monument_id": resolved_id,
+            "active_lease": state.get("active_lease", True),
+            "routing_phase": state.get("routing_phase", ""),
+            "current_cohort": state.get("current_cohort", 1),
+            "translated_pages": state.get("translated_pages", 0),
+            "total_physical_pages": state.get("total_physical_pages", 0),
+            "remaining_pages": state.get("remaining_pages", 0),
+            "small_pause_gate_status": state.get("small_pause_gate_status", "UNKNOWN"),
+            "argon_review_queue_count": state.get("argon_review_queue_count", 0),
+            "unresolved_quarantines": state.get("unresolved_quarantines", 0),
+            "session_leaves_dispatched": state.get("session_leaves_dispatched", 0),
+            "session_cohorts_dispatched": state.get("session_cohorts_dispatched", 0),
+        }
+        print(_compact_json_str(status_payload))
         return
 
     if args.defer_monument:
@@ -2996,13 +3181,27 @@ def main():
                 monument_id=args.monument,
                 cohort_num=args.cohort,
                 five_hour_quota_pct=args.quota_pct,
+                quiet=True,
             )
-            if args.json:
-                print(json.dumps(manifest, indent=2, ensure_ascii=False))
+            compact_prep = {
+                "status": manifest.get("status", "COHORT_PREPARED"),
+                "action": manifest.get("action", "INVOKE_SUBAGENT"),
+                "monument_id": manifest.get("monument_id", ""),
+                "cohort": manifest.get("cohort"),
+                "target_pages": manifest.get("target_pages", ""),
+                "model": manifest.get("model", ""),
+                "subagent_type": manifest.get("subagent_type", ""),
+                "work_order_path": manifest.get("work_order_path", ""),
+                "images_dir": manifest.get("images_dir", ""),
+                "manifest_path": manifest.get("manifest_path", ""),
+                "leaf_briefs_dir": manifest.get("leaf_briefs_dir", ""),
+                "leaf_count": len(manifest.get("leaf_briefs") or []),
+                "leaf_briefs": manifest.get("leaf_briefs") or [],
+            }
+            print(_compact_json_str(compact_prep))
         except PermissionError as e:
             err_status = "SESSION_BRAKE_AWAITING_7D_CHECK" if "SESSION_BRAKE" in str(e) or "FIVE_HOUR_QUOTA" in str(e) else "PHASE_0_LOCKED"
-            if args.json:
-                print(json.dumps({"status": err_status, "error": str(e)}, indent=2, ensure_ascii=False))
+            print(_compact_json_str({"status": err_status, "monument_id": args.monument or "", "error": str(e)}))
             sys.exit(2)
         return
 
@@ -3011,9 +3210,24 @@ def main():
             monument_id=args.monument,
             cohort_num=args.cohort,
             five_hour_quota_pct=args.quota_pct,
+            quiet=True,
         )
-        if args.json:
-            print(json.dumps(res, indent=2, ensure_ascii=False))
+        compact_verify = {
+            "status": res.get("status", ""),
+            "monument_id": res.get("monument_id", ""),
+            "cohort": res.get("cohort"),
+            "next_cohort": res.get("next_cohort"),
+            "remaining_pages": res.get("remaining_pages"),
+            "queued_leaves": res.get("queued_leaves"),
+            "unresolved_quarantines": res.get("unresolved_quarantines"),
+            "manifest_path": res.get("manifest_path", ""),
+            "verify_artifact_path": res.get("verify_artifact_path", ""),
+            "agent_directive": res.get("agent_directive", ""),
+            "missing_leaves": res.get("missing_leaves"),
+            "reason": res.get("reason", ""),
+        }
+        compact_verify = {k: v for k, v in compact_verify.items() if v is not None and v != ""}
+        print(_compact_json_str(compact_verify))
         return
 
     if args.step:

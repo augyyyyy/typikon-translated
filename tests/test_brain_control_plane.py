@@ -68,9 +68,9 @@ def test_agents_md_compression_and_rules_1_to_23_completeness() -> None:
     assert AGENTS_MD.is_file(), ".agents/AGENTS.md must exist"
     raw_bytes = AGENTS_MD.read_bytes()
     size_bytes = len(raw_bytes)
-    assert size_bytes < 15500, (
-        f".agents/AGENTS.md must be strictly < 15,500 bytes (got {size_bytes} B) "
-        "to preserve safety headroom below the 16,000 B SGC-08c ceiling."
+    assert size_bytes <= 7000, (
+        f".agents/AGENTS.md must be <= 7,000 bytes (got {size_bytes} B) "
+        "for v9.0 context-diet compliance."
     )
 
     text = raw_bytes.decode("utf-8")
@@ -587,6 +587,14 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
     assert any("ecosystem_runtime_hook.py --mode pre-tool" in c for c in cmds)
     assert any("governance_gate.py" in c for c in cmds)
 
+    assert "ecosystem_runtime_hook.py" in str(pre_tool[0])
+    assert "read_file" in str(pre_tool[0].get("matcher") or "")
+    assert "read_file" in str(pre_tool[1].get("matcher") or "")
+
+    repo_map = PROJECT_ROOT / "_brain" / "REPO_MAP.md"
+    assert repo_map.is_file(), "_brain/REPO_MAP.md must exist"
+    assert repo_map.stat().st_size <= 3000, "_brain/REPO_MAP.md must be <= 3,000 bytes"
+
     # _brain/EPOCH_PIN.json must enforce gemini-4-hydrogen-high and forbid flash
     epoch_pin_path = PROJECT_ROOT / "_brain" / "EPOCH_PIN.json"
     assert epoch_pin_path.is_file(), "_brain/EPOCH_PIN.json must exist"
@@ -709,11 +717,13 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
 def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> None:
     from scripts.sync_spoke_status import sync_spoke_status
 
-    # 1. Verify pinned Audit_Reports/ without split-brain Translation/reports/
+    # 1. Verify pinned Audit_Reports/ and v9.0 reports/CHRONICLE_INDEX.md + reports/archive_cold/
     assert (PROJECT_ROOT / "Audit_Reports").is_dir()
-    assert not (PROJECT_ROOT / "reports").exists(), (
-        "Translation must preserve pinned Audit_Reports/ without creating split-brain Translation/reports/"
+    assert (PROJECT_ROOT / "reports" / "CHRONICLE_INDEX.md").is_file(), (
+        "reports/CHRONICLE_INDEX.md must exist for v9.0 cold-archive indexing"
     )
+    assert (PROJECT_ROOT / "reports" / "archive_cold" / "1630_lviv_octoechos_drift_ledger.json").is_file()
+    assert not (PROJECT_ROOT / "Audit_Reports" / "1630_lviv_octoechos_drift_ledger.json").exists()
 
     manifest_path = PROJECT_ROOT / "_brain" / "deliverables_manifest.json"
     assert manifest_path.is_file(), "_brain/deliverables_manifest.json must exist"

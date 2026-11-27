@@ -666,5 +666,105 @@ def test_sme05_300_leaf_session_brake_and_stateless_pipeline_workflow(monkeypatc
         )
 
 
+def test_v9_compact_json_stdout_and_emit_monument_workflow(monkeypatch, tmp_path):
+    """v9.0: Verifies <=2000B single-line JSON CLI outputs, scratch/cohorts/ briefs, and emit_monument_workflow.py."""
+    import ast
+    import subprocess
+    import chronicle_manager as cm
+    import emit_monument_workflow
+
+    fake_state_file = tmp_path / "ACTIVE_ORCHESTRATOR_STATE.json"
+    fake_mon_state = tmp_path / "mon7_ws" / "orchestrator_state.json"
+    fake_reg_file = tmp_path / "codex_registry.json"
+    fake_ws = tmp_path / "mon7_ws"
+    (fake_ws / "Source Text" / "images").mkdir(parents=True)
+    (fake_ws / "Draft").mkdir(parents=True)
+    (fake_ws / "Audit_Reports").mkdir(parents=True)
+    (fake_ws / "Work_Orders").mkdir(parents=True)
+    fake_chronicle = tmp_path / "CHRONICLE.md"
+    fake_chronicle.write_text("# Fake Chronicle\n", encoding="utf-8")
+
+    fake_registry = {
+        "monuments": {
+            "1895_dmitrievsky_vol1": {
+                "monument_id": "1895_dmitrievsky_vol1",
+                "title": "1895 Dmitrievsky Vol 1",
+                "short_title": "1895 Dmitrievsky Vol 1",
+                "total_physical_pages": 350,
+                "default_cohort_size": 10,
+                "status": "in_progress",
+                "workspace_dir": str(fake_ws),
+            }
+        }
+    }
+    fake_reg_file.write_text(json.dumps(fake_registry, indent=2), encoding="utf-8")
+    monkeypatch.setattr(orchestrator_state, "PROJECT_ROOT", tmp_path)
+    monkeypatch.setattr(autonomous_orchestrator, "PROJECT_ROOT", tmp_path)
+    monkeypatch.setattr(emit_monument_workflow, "PROJECT_ROOT", tmp_path)
+    monkeypatch.setattr(orchestrator_state, "STATE_FILE", fake_state_file)
+    monkeypatch.setattr(autonomous_orchestrator, "STATE_FILE", fake_state_file)
+    monkeypatch.setattr(orchestrator_state, "REGISTRY_FILE", fake_reg_file)
+    monkeypatch.setattr(autonomous_orchestrator, "REGISTRY_FILE", fake_reg_file)
+    monkeypatch.setattr(orchestrator_state, "get_state_file_path", lambda mid=None: fake_mon_state)
+    monkeypatch.setattr(cm, "CHRONICLE_PATH", fake_chronicle)
+    monkeypatch.setattr(cm.ChronicleManager, "CHRONICLE_PATH", fake_chronicle)
+    monkeypatch.setattr(autonomous_orchestrator, "extract_leaves", lambda **kwargs: None)
+    monkeypatch.setattr(autonomous_orchestrator, "generate_work_order", lambda **kwargs: fake_ws / "Work_Orders" / "WO_Cohort_1.md")
+
+    orchestrator_state.set_monument("1895_dmitrievsky_vol1")
+    autonomous_orchestrator.unlock_flash_sprint("1895_dmitrievsky_vol1")
+
+    prep_res = autonomous_orchestrator.prepare_cohort(monument_id="1895_dmitrievsky_vol1", cohort_num=1, quiet=True)
+    assert len(prep_res["leaf_briefs"]) == 10
+    assert (tmp_path / prep_res["manifest_path"]).is_file()
+    for lb in prep_res["leaf_briefs"]:
+        assert (tmp_path / lb["brief_path"]).is_file()
+
+    compact_prep = autonomous_orchestrator._compact_json_str(
+        {k: v for k, v in prep_res.items() if k not in ("prompt", "define_subagent_if_missing")}
+    )
+    assert "\n" not in compact_prep
+    assert len(compact_prep.encode("utf-8")) <= 2000
+    assert json.loads(compact_prep)["monument_id"] == "1895_dmitrievsky_vol1"
+
+    # Assemble 10 leaf fragments via emit_monument_workflow.assemble_cohort_leaf_outputs
+    for p in range(1, 11):
+        (tmp_path / "scratch" / "cohorts" / f"1895_dmitrievsky_vol1_cohort1_leaf_{p:04d}_source.txt").write_text(
+            f"=== LEAF p{p} ===\nSlavonic {p}\n", encoding="utf-8"
+        )
+        (tmp_path / "scratch" / "cohorts" / f"1895_dmitrievsky_vol1_cohort1_leaf_{p:04d}_draft.md").write_text(
+            f"=== LEAF p{p} ===\nEnglish {p}\n", encoding="utf-8"
+        )
+        (tmp_path / "scratch" / "cohorts" / f"1895_dmitrievsky_vol1_cohort1_leaf_{p:04d}_footnotes.txt").write_text(
+            "", encoding="utf-8"
+        )
+    asm = emit_monument_workflow.assemble_cohort_leaf_outputs("1895_dmitrievsky_vol1", 1)
+    assert asm["status"] == "ASSEMBLED"
+    assert asm["leaves_assembled"] == 10
+
+    emitted = emit_monument_workflow.emit_monument_workflow_script("1895_dmitrievsky_vol1")
+    assert emitted["execution_primitive"] == "run_workflow"
+    assert emitted["worker_model"] == "inherit"
+    assert len(emitted["cohort_ids"]) == 30
+    assert "await pipeline(" in emitted["script"]
+    assert "await parallel(" in emitted["script"]
+    assert "model=WORKER_MODEL" in emitted["script"]
+    compile(emitted["script"], "<workflow>", "exec", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
+
+    proc_status = subprocess.run(
+        ["py", "scripts/autonomous_orchestrator.py", "--status"],
+        cwd=str(PROJECT_ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert proc_status.returncode == 0
+    lines = [ln for ln in proc_status.stdout.splitlines() if ln.strip()]
+    assert len(lines) == 1
+    assert len(lines[0].encode("utf-8")) <= 2000
+    assert json.loads(lines[0])["status"] == "OK"
+
+
+
 
 

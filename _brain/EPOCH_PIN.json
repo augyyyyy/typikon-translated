@@ -1,5 +1,5 @@
 {
-  "schema_version": "SME-01-v1.0",
+  "schema_version": "SME-01-v1.1",
   "spoke": "Translation",
   "pinned_model_id": "gemini-4-hydrogen-high",
   "pinned_model_display": "Gemini 4 Hydrogen (High)",
@@ -11,8 +11,11 @@
   ],
   "enforce_pre_invocation_pin": false,
   "sub_batch_units": 10,
+  "parallel_leaf_workers": 10,
   "execution_primitive": "run_workflow",
   "workflow_pattern": "stateless_python_pipeline",
+  "workflow_emitter": "scripts/emit_monument_workflow.py",
+  "max_coordinator_stdout_bytes": 2000,
   "zero_coordinator_llm_tokens_between_cohorts": true,
   "session_brake_max_leaves": 300,
   "session_brake_max_cohorts": 30,
