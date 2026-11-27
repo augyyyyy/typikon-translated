@@ -1,7 +1,7 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-11-24T19:00:37.438054+00:00",
+  "generated_at_utc": "2026-11-27T00:16:45.968407+00:00",
   "total_deliverables_indexed": 16,
   "audit_reports_md_indexed": 8,
   "reports_md_indexed": 0,
@@ -24,8 +24,8 @@
       "deliverable_id": "EPOCH_PIN",
       "path": "_brain/EPOCH_PIN.json",
       "description": "SME-01..05 Sovereign Model Epoch Pin (gemini-4-hydrogen-high, Model=inherit)",
-      "sha256": "2feb0f72426b6553d63f1e8a2952a06aa5df871f529843004a89cd70c4ca9d19",
-      "size_bytes": 646
+      "sha256": "b050cd2f623105301629372fc659b9bbbef023f02637c532392b286597b83eca",
+      "size_bytes": 1116
     },
     {
       "deliverable_id": "RUNTIME_HOOKS",

@@ -424,6 +424,17 @@ def sync_spoke_status(
         }
 
     existing_status = _load_json_dict(status_out_path)
+    preserved_consumed_ids: List[str] = []
+    seen_consumed_ids: set[str] = set()
+    for id_key in ("consumed_dispatch_ids", "consumed_inbox_dispatches"):
+        raw_list = existing_status.get(id_key)
+        if isinstance(raw_list, list):
+            for raw_id in raw_list:
+                s_id = str(raw_id).strip()
+                if s_id and s_id not in seen_consumed_ids:
+                    seen_consumed_ids.add(s_id)
+                    preserved_consumed_ids.append(s_id)
+
     now_iso = datetime.now(timezone.utc).isoformat()
     candidate_status_no_ts: Dict[str, Any] = {
         "schema_version": "1.0.0",
@@ -432,9 +443,12 @@ def sync_spoke_status(
         "governance_standard": "v8.0_SGC09_STEP1_RESOLVER",
         "verification_status": f"SGC02_STAGE1A_{completed_count}_MONUMENTS_VERIFIED_100_PERCENT",
         "downstream_shared_lexicon_sync_status": "SYNCHRONIZED",
+        "consumed_dispatch_ids": preserved_consumed_ids,
         "metrics": metrics,
         "artifacts": artifacts,
     }
+    if isinstance(existing_status.get("last_flush_notes"), str) and existing_status["last_flush_notes"].strip():
+        candidate_status_no_ts["last_flush_notes"] = existing_status["last_flush_notes"]
     existing_status_no_ts = {k: v for k, v in existing_status.items() if k != "updated_at"}
     status_ts = (
         str(existing_status["updated_at"])
@@ -450,9 +464,12 @@ def sync_spoke_status(
         "governance_standard": "v8.0_SGC09_STEP1_RESOLVER",
         "verification_status": f"SGC02_STAGE1A_{completed_count}_MONUMENTS_VERIFIED_100_PERCENT",
         "downstream_shared_lexicon_sync_status": "SYNCHRONIZED",
+        "consumed_dispatch_ids": preserved_consumed_ids,
         "metrics": metrics,
         "artifacts": artifacts,
     }
+    if "last_flush_notes" in candidate_status_no_ts:
+        status_payload["last_flush_notes"] = candidate_status_no_ts["last_flush_notes"]
 
     # Step S: Write ../Typikon Coded/Data/Inbox/spoke_status/translation.json SECOND
     if status_out_path.parent.exists() or spoke_status_path is not None:

@@ -85,6 +85,9 @@ from orchestrator_state import (
     load_monument_scaffold,
     load_epoch_pin,
     resolve_worker_subagent_model,
+    get_dual_axis_quota_guardrail,
+    evaluate_session_brake,
+    reset_session_brake,
     set_epoch_pre_invocation_pin,
     sync_epoch_pre_invocation_pin,
 )
@@ -506,6 +509,8 @@ def claim_next_monument() -> Dict[str, Any]:
         "active_subagent_model": resolve_worker_subagent_model(),
         "argon_review_queue_count": 0,
         "unresolved_quarantines": 0,
+        "session_leaves_dispatched": 0,
+        "session_cohorts_dispatched": 0,
         "cohort_retry_counts": {},
         "small_pause_gate_status": "PHASE_0_ARGON_PLANNING_LOCKED",
         "active_blockers": [],
@@ -540,11 +545,12 @@ def prepare_cohort(
     monument_id: Optional[str] = None,
     cohort_num: Optional[int] = None,
     force_unlock: bool = False,
+    five_hour_quota_pct: Optional[float] = None,
 ) -> Dict[str, Any]:
     """
-    Step A: Enforces Phase 0 circuit-breaker lock, extracts leaves at 300 DPI,
-    generates work order, and returns an invoke_subagent manifest locked to
-    subagent_type='ephemeral_translator' and model='flash'.
+    Step A: Enforces Phase 0 circuit-breaker lock and SME-05 dual-axis session brake,
+    extracts leaves at 300 DPI, generates work order, and returns an invoke_subagent
+    manifest locked to subagent_type='ephemeral_translator' and epoch-pinned model.
     """
     state, mon_info, resolved_id = get_current_context(monument_id)
 
@@ -561,6 +567,23 @@ def prepare_cohort(
             f"and run 'py scripts/autonomous_orchestrator.py --unlock-flash-sprint --monument {resolved_id}'."
         )
         print(f"\n[CIRCUIT BREAKER BLOCKED] {err_msg}", file=sys.stderr)
+        raise PermissionError(err_msg)
+
+    # SME-05 Dual-Axis Quota Guardrail: 5h > 15% floor + hard 300-leaf / 30-cohort session brake
+    brake = evaluate_session_brake(state, five_hour_quota_pct=five_hour_quota_pct)
+    if brake["brake_triggered"]:
+        state["small_pause_gate_status"] = "SESSION_BRAKE_AWAITING_7D_CHECK"
+        save_state(state, monument_id=resolved_id)
+        sync_epoch_pre_invocation_pin()
+        err_msg = (
+            f"SESSION_BRAKE_AWAITING_7D_CHECK ({brake['reason']}): "
+            f"Dispatched {brake['session_leaves_dispatched']}/{brake['session_brake_max_leaves']} leaves "
+            f"({brake['session_cohorts_dispatched']}/{brake['session_brake_max_cohorts']} cohorts), "
+            f"5h quota={brake['five_hour_quota_pct']}% (floor >{brake['five_hour_quota_floor_pct']}%). "
+            f"Verify 7-day UI quota meter manually, then run "
+            f"'py scripts/autonomous_orchestrator.py --reset-session-brake --monument {resolved_id}'."
+        )
+        print(f"\n[SME-05 SESSION BRAKE] {err_msg}", file=sys.stderr)
         raise PermissionError(err_msg)
 
     if cohort_num is None:
@@ -1354,7 +1377,11 @@ def _extract_failed_gate_reasons_and_leaves(
     return (reasons or ["small_pause_gate_content_anomaly"]), sorted(flagged_leaves)
 
 
-def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Optional[int] = None) -> Dict[str, Any]:
+def verify_cohort_and_advance(
+    monument_id: Optional[str] = None,
+    cohort_num: Optional[int] = None,
+    five_hour_quota_pct: Optional[float] = None,
+) -> Dict[str, Any]:
     """
     Step B: Executes Small Pause Gatekeeper Suite with 2-Tier Unattended Flash Resilience:
       1. Runs run_gate().
@@ -1540,6 +1567,10 @@ def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Opt
     state["translated_pages"] = translated_count
     remaining = max(0, total_pages - translated_count)
     state["remaining_pages"] = remaining
+    state["session_leaves_dispatched"] = int(state.get("session_leaves_dispatched", 0) or 0) + (end_page - start_page + 1)
+    state["session_cohorts_dispatched"] = int(state.get("session_cohorts_dispatched", 0) or 0) + 1
+    if five_hour_quota_pct is not None:
+        state["five_hour_quota_pct"] = float(five_hour_quota_pct)
 
     try:
         ChronicleManager.sync_bench(
@@ -1577,6 +1608,27 @@ def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Opt
             "unresolved_quarantines": quarantined_total,
         }
 
+    # SME-05 Dual-Axis Quota Guardrail: Halt at 300-leaf / 30-cohort session brake or <=15% 5h floor
+    brake = evaluate_session_brake(state, five_hour_quota_pct=five_hour_quota_pct)
+    if brake["brake_triggered"]:
+        next_cohort = cohort_num + 1
+        state["current_cohort"] = next_cohort
+        state["small_pause_gate_status"] = "SESSION_BRAKE_AWAITING_7D_CHECK"
+        save_state(state, monument_id=resolved_id)
+        sync_epoch_pre_invocation_pin()
+        print("\n" + "=" * 70)
+        print(f"  [SME-05 SESSION BRAKE ENGAGED: {brake['reason']}]")
+        print(f"  Session Dispatched: {brake['session_leaves_dispatched']}/{brake['session_brake_max_leaves']} leaves ({brake['session_cohorts_dispatched']}/{brake['session_brake_max_cohorts']} cohorts)")
+        print(f"  5h Quota Floor    : {brake['five_hour_quota_pct']}% (required > {brake['five_hour_quota_floor_pct']}%)")
+        print("  Stop and inspect the 7-day UI quota meter before resetting via --reset-session-brake.")
+        print("=" * 70 + "\n")
+        return {
+            "status": "SESSION_BRAKE_AWAITING_7D_CHECK",
+            "agent_directive": "STOP_TURN_VERIFY_7D_UI_METER_AND_5H_FLOOR",
+            "brake": brake,
+            "next_cohort": next_cohort,
+        }
+
     # Advance to next cohort on Flash
     next_cohort = cohort_num + 1
     state["current_cohort"] = next_cohort
@@ -1584,11 +1636,97 @@ def verify_cohort_and_advance(monument_id: Optional[str] = None, cohort_num: Opt
     save_state(state, monument_id=resolved_id)
 
     print(f"\n[Autonomous Loop] Advancing to Cohort #{next_cohort} ({remaining} physical leaves remaining)...")
-    next_manifest = prepare_cohort(monument_id=resolved_id, cohort_num=next_cohort)
+    next_manifest = prepare_cohort(
+        monument_id=resolved_id,
+        cohort_num=next_cohort,
+        five_hour_quota_pct=five_hour_quota_pct,
+    )
     return {
         "status": "ADVANCED_WITH_QUARANTINE" if quarantined_promotion else "ADVANCED",
         "next_cohort": next_cohort,
         "manifest": next_manifest,
+    }
+
+
+def build_stateless_pipeline_workflow_script(
+    monument_id: Optional[str] = None,
+    start_cohort: Optional[int] = None,
+    max_cohorts: Optional[int] = None,
+    five_hour_quota_pct: Optional[float] = None,
+) -> Dict[str, Any]:
+    """
+    Generates a stateless run_workflow Python pipeline() script (SME-01 & SME-05):
+      - 0 Coordinator LLM tokens between 10-leaf cohorts.
+      - Fresh agent(model='inherit', type_name='ephemeral_translator') per cohort.
+      - Hard-capped at <= 30 cohorts (300 leaves) per workflow wave under dual_axis_quota_guardrail.
+    """
+    state, mon_info, resolved_id = get_current_context(monument_id)
+    guardrail = get_dual_axis_quota_guardrail()
+    worker_model = resolve_worker_subagent_model()
+
+    total_pages = int(mon_info.get("total_physical_pages", 0) or 0)
+    cohort_size = int(mon_info.get("default_cohort_size", 10) or 10)
+    total_cohorts = max(1, (total_pages + cohort_size - 1) // cohort_size) if total_pages > 0 else 1
+
+    c_start = int(start_cohort or state.get("current_cohort", 1) or 1)
+    cap_cohorts = int(guardrail["session_brake_max_cohorts"])
+    if max_cohorts is not None:
+        cap_cohorts = min(cap_cohorts, max(1, int(max_cohorts)))
+
+    remaining_session_cohorts = max(0, guardrail["session_brake_max_cohorts"] - int(state.get("session_cohorts_dispatched", 0) or 0))
+    remaining_session_leaves = max(0, guardrail["session_brake_max_leaves"] - int(state.get("session_leaves_dispatched", 0) or 0))
+    effective_cap = min(cap_cohorts, remaining_session_cohorts, max(0, remaining_session_leaves // max(1, cohort_size)))
+
+    cohort_ids = [c for c in range(c_start, total_cohorts + 1)][:effective_cap]
+    quota_arg = f" --quota-pct {float(five_hour_quota_pct)}" if five_hour_quota_pct is not None else ""
+
+    script_text = f'''# Stateless run_workflow Python pipeline() loop (SME-01 & SME-05)
+# Zero Coordinator LLM tokens between 10-leaf cohorts; hard 300-leaf / 30-cohort session brake.
+import json
+
+MONUMENT_ID = {resolved_id!r}
+COHORTS = {cohort_ids!r}
+WORKER_MODEL = {worker_model!r}
+
+async def run_cohort(c_num: int):
+    prep_out = await call_tool(
+        "run_command",
+        CommandLine=f"py scripts/autonomous_orchestrator.py --prepare-cohort --monument {{MONUMENT_ID}} --cohort {{c_num}}{quota_arg} --json",
+        WaitMsBeforeAsync=10000,
+        toolSummary=f"Prepare Cohort {{c_num}}",
+    )
+    manifest = json.loads(prep_out.strip().splitlines()[-1]) if prep_out.strip() else {{}}
+    prompt = manifest.get("prompt") or f"Execute Cohort {{c_num}} work order for {{MONUMENT_ID}}."
+    worker_res = await agent(
+        prompt=prompt,
+        schema={{"type": "string"}},
+        role=f"Cohort {{c_num}} ({{MONUMENT_ID}})",
+        type_name="ephemeral_translator",
+        model=WORKER_MODEL,
+    )
+    verify_out = await call_tool(
+        "run_command",
+        CommandLine=f"py scripts/autonomous_orchestrator.py --verify-cohort --monument {{MONUMENT_ID}} --cohort {{c_num}}{quota_arg} --json",
+        WaitMsBeforeAsync=10000,
+        toolSummary=f"Verify Cohort {{c_num}}",
+    )
+    return {{"cohort": c_num, "worker": worker_res, "verify": verify_out}}
+
+phase(f"Stateless Hydrogen Pipeline: {{MONUMENT_ID}} ({{len(COHORTS)}} cohorts)")
+results = await pipeline(COHORTS, run_cohort)
+log(f"Completed {{len(results)}} cohorts under SME-05 300-leaf session brake.")
+'''
+    return {
+        "status": "STATELESS_PIPELINE_WORKFLOW_READY",
+        "monument_id": resolved_id,
+        "execution_primitive": "run_workflow",
+        "workflow_pattern": "stateless_python_pipeline",
+        "worker_model": worker_model,
+        "cohort_ids": cohort_ids,
+        "session_brake_max_leaves": guardrail["session_brake_max_leaves"],
+        "session_brake_max_cohorts": guardrail["session_brake_max_cohorts"],
+        "five_hour_quota_floor_pct": guardrail["five_hour_quota_floor_pct"],
+        "script": script_text,
     }
 
 
@@ -2716,9 +2854,34 @@ def main():
     parser.add_argument("--no-git-push", action="store_true", help="Skip remote git push during Grand Pause approval")
     parser.add_argument("--monument", help="Override monument ID")
     parser.add_argument("--cohort", type=int, help="Override cohort number")
+    parser.add_argument("--max-cohorts", type=int, default=None, help="Cap cohorts emitted in stateless pipeline workflow (<=30)")
+    parser.add_argument("--quota-pct", type=float, default=None, help="Live 5h quota percentage for SME-05 floor enforcement")
+    parser.add_argument("--reset-session-brake", action="store_true", help="Reset 300-leaf / 30-cohort session brake counters after manual 7d check")
+    parser.add_argument("--emit-pipeline-workflow", action="store_true", help="Emit stateless run_workflow Python pipeline() script for Phase 1")
     parser.add_argument("--json", action="store_true", help="Output results in JSON format")
 
     args = parser.parse_args()
+
+    if args.reset_session_brake:
+        res = reset_session_brake(monument_id=args.monument)
+        if args.json:
+            print(json.dumps(res, indent=2, ensure_ascii=False))
+        else:
+            print(f"[SME-05] Session brake reset for {res['monument_id']}: {res['previous_session_leaves']} leaves -> 0")
+        return
+
+    if args.emit_pipeline_workflow:
+        res = build_stateless_pipeline_workflow_script(
+            monument_id=args.monument,
+            start_cohort=args.cohort,
+            max_cohorts=args.max_cohorts,
+            five_hour_quota_pct=args.quota_pct,
+        )
+        if args.json:
+            print(json.dumps(res, indent=2, ensure_ascii=False))
+        else:
+            print(res["script"])
+        return
 
     if args.rotate_jpgs is not None:
         res = normalize_jpg_orientation(
@@ -2829,17 +2992,26 @@ def main():
 
     if args.prepare_cohort:
         try:
-            manifest = prepare_cohort(monument_id=args.monument, cohort_num=args.cohort)
+            manifest = prepare_cohort(
+                monument_id=args.monument,
+                cohort_num=args.cohort,
+                five_hour_quota_pct=args.quota_pct,
+            )
             if args.json:
                 print(json.dumps(manifest, indent=2, ensure_ascii=False))
         except PermissionError as e:
+            err_status = "SESSION_BRAKE_AWAITING_7D_CHECK" if "SESSION_BRAKE" in str(e) or "FIVE_HOUR_QUOTA" in str(e) else "PHASE_0_LOCKED"
             if args.json:
-                print(json.dumps({"status": "PHASE_0_LOCKED", "error": str(e)}, indent=2, ensure_ascii=False))
+                print(json.dumps({"status": err_status, "error": str(e)}, indent=2, ensure_ascii=False))
             sys.exit(2)
         return
 
     if args.verify_cohort:
-        res = verify_cohort_and_advance(monument_id=args.monument, cohort_num=args.cohort)
+        res = verify_cohort_and_advance(
+            monument_id=args.monument,
+            cohort_num=args.cohort,
+            five_hour_quota_pct=args.quota_pct,
+        )
         if args.json:
             print(json.dumps(res, indent=2, ensure_ascii=False))
         return
@@ -2859,6 +3031,8 @@ def main():
             if args.json:
                 print(json.dumps({"status": "PHASE_0_LOCKED", "message": msg}, indent=2, ensure_ascii=False))
             sys.exit(2)
+        elif status == "SESSION_BRAKE_AWAITING_7D_CHECK":
+            print(f"Status is SESSION_BRAKE_AWAITING_7D_CHECK for {resolved_id}. Verify 7d UI meter and 5h floor (>15%), then run '--reset-session-brake --monument {resolved_id}'.")
         elif status in ["READY_FOR_STARTUP_PROMPT", "READY_FOR_NEXT_COHORT", "UNKNOWN"]:
             manifest = prepare_cohort(monument_id=resolved_id, cohort_num=curr_cohort)
             if args.json:

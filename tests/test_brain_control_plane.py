@@ -597,6 +597,14 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
     assert pin["subagent_model_parameter"] == "inherit"
     assert "flash" in pin["forbidden_subagent_models"]
     assert isinstance(pin["enforce_pre_invocation_pin"], bool)
+    assert pin["execution_primitive"] == "run_workflow"
+    assert pin["workflow_pattern"] == "stateless_python_pipeline"
+    assert pin["session_brake_max_leaves"] == 300
+    assert pin["session_brake_max_cohorts"] == 30
+    dg = pin.get("dual_axis_quota_guardrail") or {}
+    assert dg.get("five_hour_quota_floor_pct") == 15
+    assert dg.get("session_brake_max_leaves") == 300
+    assert dg.get("session_brake_max_cohorts") == 30
 
     # Hermetic Subprocess Test 1: SessionStart on blind child worker transcript -> {} with 0 Hub report writes
     hub_radar_file = PROJECTS_ROOT / "reports" / "ecosystem_step1_radar.json"
@@ -806,6 +814,14 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
     assert res2["deliverables_indexed"] == 8
     assert (fake_proj / "_brain" / "deliverables_manifest.json").read_bytes() == first_manifest_bytes
     assert fake_st_out.read_bytes() == first_status_bytes
+
+    # Preserves existing consumed_dispatch_ids without clobbering across sync calls
+    seeded = json.loads(fake_st_out.read_text(encoding="utf-8"))
+    seeded["consumed_dispatch_ids"] = ["campaign_v8_gc_and_hygiene_1_to_14"]
+    fake_st_out.write_text(json.dumps(seeded, indent=2) + "\n", encoding="utf-8")
+    sync_spoke_status(project_root=fake_proj, spoke_status_path=fake_st_out)
+    after_sync = json.loads(fake_st_out.read_text(encoding="utf-8"))
+    assert after_sync["consumed_dispatch_ids"] == ["campaign_v8_gc_and_hygiene_1_to_14"]
 
     # 4. Verify monument status partition sum and monkeypatch-immune is_live_production_path isolation
     from scripts import orchestrator_state as os_mod

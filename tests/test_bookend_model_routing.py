@@ -608,4 +608,63 @@ def test_multi_monument_concurrency_sync_epoch_pre_invocation_pin(monkeypatch, t
     assert json.loads(orchestrator_state.EPOCH_PIN_FILE.read_text(encoding="utf-8"))["enforce_pre_invocation_pin"] is False
 
 
+def test_sme05_300_leaf_session_brake_and_stateless_pipeline_workflow(monkeypatch, tmp_path):
+    """SME-01 & SME-05: Verifies 300-leaf / 30-cohort session brake, 15% 5h floor, and stateless run_workflow pipeline() generation."""
+    import chronicle_manager as cm
+
+    _sandbox_mon7_env(monkeypatch, tmp_path)
+    fake_chronicle = tmp_path / "CHRONICLE.md"
+    fake_chronicle.write_text("# Fake Chronicle\n", encoding="utf-8")
+    monkeypatch.setattr(cm, "CHRONICLE_PATH", fake_chronicle)
+    monkeypatch.setattr(cm.ChronicleManager, "CHRONICLE_PATH", fake_chronicle)
+
+    orchestrator_state.set_monument("1895_dmitrievsky_vol1")
+    autonomous_orchestrator.unlock_flash_sprint("1895_dmitrievsky_vol1")
+
+    # 1. Stateless run_workflow pipeline() script is capped at <= 30 cohorts (300 leaves) and uses model='inherit'
+    wf = autonomous_orchestrator.build_stateless_pipeline_workflow_script("1895_dmitrievsky_vol1")
+    assert wf["execution_primitive"] == "run_workflow"
+    assert wf["workflow_pattern"] == "stateless_python_pipeline"
+    assert wf["worker_model"] == "inherit"
+    assert len(wf["cohort_ids"]) == 30
+    assert wf["cohort_ids"] == list(range(1, 31))
+    assert "await pipeline(" in wf["script"]
+    assert "type_name=\"ephemeral_translator\"" in wf["script"]
+
+    # 2. Simulate 290 leaves (29 cohorts) already dispatched in current session; Cohort 30 pushes to 300 -> brake triggers
+    st = orchestrator_state.load_state("1895_dmitrievsky_vol1")
+    st["completed_cohorts"] = list(range(1, 30))
+    st["session_leaves_dispatched"] = 290
+    st["session_cohorts_dispatched"] = 29
+    orchestrator_state.save_state(st, "1895_dmitrievsky_vol1")
+
+    monkeypatch.setattr(autonomous_orchestrator, "run_gate", lambda **kwargs: 0)
+    monkeypatch.setattr(autonomous_orchestrator, "ingest_and_sync", lambda **kwargs: None)
+
+    res_brake = autonomous_orchestrator.verify_cohort_and_advance(
+        monument_id="1895_dmitrievsky_vol1",
+        cohort_num=30,
+        five_hour_quota_pct=42.0,
+    )
+    assert res_brake["status"] == "SESSION_BRAKE_AWAITING_7D_CHECK"
+    assert res_brake["brake"]["reason"] == "SESSION_BRAKE_300_LEAVES_REACHED"
+    assert res_brake["brake"]["session_leaves_dispatched"] == 300
+    assert res_brake["brake"]["session_cohorts_dispatched"] == 30
+
+    # Attempting to prepare Cohort 31 while brake is active must raise PermissionError
+    with pytest.raises(PermissionError, match="SESSION_BRAKE_AWAITING_7D_CHECK"):
+        autonomous_orchestrator.prepare_cohort(monument_id="1895_dmitrievsky_vol1", cohort_num=31)
+
+    # Resetting session brake clears counters, but <=15% 5h floor must still trip the brake
+    reset_res = orchestrator_state.reset_session_brake("1895_dmitrievsky_vol1")
+    assert reset_res["status"] == "SESSION_BRAKE_RESET"
+    with pytest.raises(PermissionError, match="FIVE_HOUR_QUOTA_FLOOR_BREACHED"):
+        autonomous_orchestrator.prepare_cohort(
+            monument_id="1895_dmitrievsky_vol1",
+            cohort_num=31,
+            five_hour_quota_pct=15.0,
+        )
+
+
+
 

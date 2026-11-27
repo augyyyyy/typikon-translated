@@ -11,8 +11,20 @@
   ],
   "enforce_pre_invocation_pin": false,
   "sub_batch_units": 10,
+  "execution_primitive": "run_workflow",
+  "workflow_pattern": "stateless_python_pipeline",
+  "zero_coordinator_llm_tokens_between_cohorts": true,
+  "session_brake_max_leaves": 300,
+  "session_brake_max_cohorts": 30,
   "wave_quantization_max_cohorts_per_24h": 35,
   "quota_floor_pct": 15,
+  "dual_axis_quota_guardrail": {
+    "five_hour_quota_floor_pct": 15,
+    "session_brake_max_leaves": 300,
+    "session_brake_max_cohorts": 30,
+    "wave_quantization_max_cohorts_per_24h": 35,
+    "requires_manual_7d_ui_meter_check_at_brake": true
+  },
   "calibration_bench_id": "BENCH_B_1895_DMITRIEVSKY_VOL1_COHORT_15",
   "calibration_artifact": "../reports/sme04_gemini_4_hydrogen_high_calibration_2026_11_12.json",
   "pinned_at_utc": "2026-11-14T00:00:00Z"

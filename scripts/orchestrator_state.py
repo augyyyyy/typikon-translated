@@ -80,6 +80,98 @@ def resolve_worker_subagent_model() -> str:
     return "flash"
 
 
+def get_dual_axis_quota_guardrail() -> Dict[str, Any]:
+    """
+    Returns SME-05 dual-axis quota guardrail configuration from _brain/EPOCH_PIN.json
+    (15% 5h floor + hard 300-leaf / 30-cohort session brake for 7-day UI meter verification).
+    """
+    pin = load_epoch_pin()
+    dg = pin.get("dual_axis_quota_guardrail") if isinstance(pin.get("dual_axis_quota_guardrail"), dict) else {}
+    return {
+        "five_hour_quota_floor_pct": int(dg.get("five_hour_quota_floor_pct") or pin.get("quota_floor_pct") or 15),
+        "session_brake_max_leaves": int(dg.get("session_brake_max_leaves") or pin.get("session_brake_max_leaves") or 300),
+        "session_brake_max_cohorts": int(dg.get("session_brake_max_cohorts") or pin.get("session_brake_max_cohorts") or 30),
+        "wave_quantization_max_cohorts_per_24h": int(
+            dg.get("wave_quantization_max_cohorts_per_24h") or pin.get("wave_quantization_max_cohorts_per_24h") or 35
+        ),
+        "requires_manual_7d_ui_meter_check_at_brake": bool(dg.get("requires_manual_7d_ui_meter_check_at_brake", True)),
+    }
+
+
+def evaluate_session_brake(
+    state: Dict[str, Any],
+    five_hour_quota_pct: Optional[float] = None,
+) -> Dict[str, Any]:
+    """
+    Evaluates SME-05 dual-axis quota guardrail:
+      1. 5h shared quota floor (> 15%)
+      2. Hard 300-leaf / 30-cohort session brake for manual 7-day UI meter check.
+    """
+    guardrail = get_dual_axis_quota_guardrail()
+    session_leaves = int(state.get("session_leaves_dispatched", 0) or 0)
+    session_cohorts = int(state.get("session_cohorts_dispatched", 0) or 0)
+    max_leaves = guardrail["session_brake_max_leaves"]
+    max_cohorts = guardrail["session_brake_max_cohorts"]
+    floor_pct = guardrail["five_hour_quota_floor_pct"]
+
+    quota_val = five_hour_quota_pct if five_hour_quota_pct is not None else state.get("five_hour_quota_pct")
+    if quota_val is not None and float(quota_val) <= float(floor_pct):
+        return {
+            "brake_triggered": True,
+            "reason": "FIVE_HOUR_QUOTA_FLOOR_BREACHED",
+            "five_hour_quota_pct": float(quota_val),
+            "five_hour_quota_floor_pct": floor_pct,
+            "session_leaves_dispatched": session_leaves,
+            "session_cohorts_dispatched": session_cohorts,
+            "session_brake_max_leaves": max_leaves,
+            "session_brake_max_cohorts": max_cohorts,
+        }
+
+    if session_leaves >= max_leaves or session_cohorts >= max_cohorts:
+        return {
+            "brake_triggered": True,
+            "reason": "SESSION_BRAKE_300_LEAVES_REACHED",
+            "five_hour_quota_pct": float(quota_val) if quota_val is not None else None,
+            "five_hour_quota_floor_pct": floor_pct,
+            "session_leaves_dispatched": session_leaves,
+            "session_cohorts_dispatched": session_cohorts,
+            "session_brake_max_leaves": max_leaves,
+            "session_brake_max_cohorts": max_cohorts,
+        }
+
+    return {
+        "brake_triggered": False,
+        "reason": "OK",
+        "five_hour_quota_pct": float(quota_val) if quota_val is not None else None,
+        "five_hour_quota_floor_pct": floor_pct,
+        "session_leaves_dispatched": session_leaves,
+        "session_cohorts_dispatched": session_cohorts,
+        "session_brake_max_leaves": max_leaves,
+        "session_brake_max_cohorts": max_cohorts,
+    }
+
+
+def reset_session_brake(monument_id: Optional[str] = None) -> Dict[str, Any]:
+    """Resets per-session leaf/cohort counters after manual 7-day UI meter & 5h floor verification."""
+    mon_id = resolve_monument_id(monument_id)
+    state = load_state(monument_id=mon_id)
+    prev_leaves = int(state.get("session_leaves_dispatched", 0) or 0)
+    prev_cohorts = int(state.get("session_cohorts_dispatched", 0) or 0)
+    state["session_leaves_dispatched"] = 0
+    state["session_cohorts_dispatched"] = 0
+    if state.get("small_pause_gate_status") == "SESSION_BRAKE_AWAITING_7D_CHECK":
+        state["small_pause_gate_status"] = "READY_FOR_NEXT_COHORT"
+    save_state(state, monument_id=mon_id)
+    sync_epoch_pre_invocation_pin()
+    return {
+        "status": "SESSION_BRAKE_RESET",
+        "monument_id": mon_id,
+        "previous_session_leaves": prev_leaves,
+        "previous_session_cohorts": prev_cohorts,
+        "small_pause_gate_status": state.get("small_pause_gate_status"),
+    }
+
+
 def set_epoch_pre_invocation_pin(enabled: bool) -> bool:
     """
     Sprint-scoped PreInvocation pin toggle (Decision 3):
@@ -112,6 +204,7 @@ NON_SPRINT_GATE_STATUSES = {
     "MONUMENT_PAUSED",
     "PHASE_0_ARGON_PLANNING_LOCKED",
     "AWAITING_ARGON_POST_SPRINT_AUDIT",
+    "SESSION_BRAKE_AWAITING_7D_CHECK",
     "GRAND_PAUSE_READY_FOR_HUMAN_INSPECTION",
 }
 
@@ -767,6 +860,11 @@ def display_status(state: Dict[str, Any]) -> None:
     print(f"  Routing Phase         : {state.get('routing_phase', 'PHASE_1_FLASH_SPRINT')}")
     print(f"  Subagent Model Lock   : {state.get('active_subagent_model', 'flash')}")
     print(f"  Argon Review Queue    : {state.get('argon_review_queue_count', 0)} queued ({state.get('unresolved_quarantines', 0)} quarantined)")
+    guardrail = get_dual_axis_quota_guardrail()
+    print(
+        f"  Session Brake (SME-05): {state.get('session_leaves_dispatched', 0)}/{guardrail['session_brake_max_leaves']} leaves, "
+        f"{state.get('session_cohorts_dispatched', 0)}/{guardrail['session_brake_max_cohorts']} cohorts (5h floor >{guardrail['five_hour_quota_floor_pct']}%)"
+    )
     print(f"  Gate Status           : {state.get('small_pause_gate_status')}")
     blockers = state.get("active_blockers", [])
     if blockers:
@@ -880,6 +978,8 @@ def set_monument(monument_id: str) -> None:
         "active_subagent_model": resolve_worker_subagent_model(),
         "argon_review_queue_count": 0,
         "unresolved_quarantines": 0,
+        "session_leaves_dispatched": 0,
+        "session_cohorts_dispatched": 0,
         "cohort_retry_counts": {},
         "small_pause_gate_status": "PHASE_0_ARGON_PLANNING_LOCKED",
         "active_blockers": [],
@@ -900,8 +1000,14 @@ def main() -> None:
     parser.add_argument("--resume-monument", action="store_true", help="Resume a paused monument and acquire its active lease")
     parser.add_argument("--add-blocker", help="Register an active blocker")
     parser.add_argument("--clear-blockers", action="store_true", help="Clear all blockers")
+    parser.add_argument("--reset-session-brake", action="store_true", help="Reset 300-leaf / 30-cohort session brake counters after manual 7d UI meter verification")
 
     args = parser.parse_args()
+
+    if args.reset_session_brake:
+        res = reset_session_brake(monument_id=args.monument)
+        print(f"Reset session brake ({res['monument_id']}): {res['previous_session_leaves']} leaves -> 0")
+        return
 
     if args.pause_monument:
         if not args.monument:
