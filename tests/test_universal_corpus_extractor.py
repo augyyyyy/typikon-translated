@@ -418,5 +418,149 @@ def test_sme03_google_model_epoch_6_fields_and_immutable_historical_timestamp() 
     assert ep_41["subagent_model_parameter"] == "inherit"
 
 
+def test_sgc10d_dot_alias_rule_class_derivation_and_parity() -> None:
+    """SGC-10d: Verifies rule-class 5-segment dot alias derivation, oxymoron rejection, and parity check."""
+    from scripts.universal_corpus_extractor import (
+        SGC10_DOT_5SEG_RE,
+        derive_sgc10_dot_alias,
+        is_liturgical_slot_oxymoron,
+        resolve_sgc10_book_code,
+        verify_dot_alias_parity,
+    )
+
+    assert resolve_sgc10_book_code("anthologion", "1761_pochaiv_minea_01_sep", "1761 Pochaiv Menaion") == "men"
+    assert resolve_sgc10_book_code("anthologion", "1773_pochaiv_general_menaion", "General Menaion") == "gmen"
+    assert resolve_sgc10_book_code("octoechos", "1630_lviv_octoechos") == "oct"
+    assert resolve_sgc10_book_code("lenten_triodion", "1906_lviv_triodion_lenten") == "tri"
+    assert resolve_sgc10_book_code("pentecostarion", "1907_lviv_pentecostarion") == "pen"
+    assert resolve_sgc10_book_code("euchologion_liturgikon", "1604_striatyn_balaban_liturgikon") == "lit"
+    assert resolve_sgc10_book_code("horologion", "1491_krakow_fiol_horologion") == "hor"
+    assert resolve_sgc10_book_code("typikon", "1899_dolnytsky_typikon") == "typ"
+    assert resolve_sgc10_book_code("lexicon_scholarly", "1910_skaballanovich_typikon") == "typ"
+
+    # Menaion MMDD
+    d_men, *_ = derive_sgc10_dot_alias(
+        book="men",
+        feast_or_tone_slug="month_09_day_01",
+        office_slug="sat_vespers",
+        section_slug="stichera_lord_i_call",
+        unit_class="PROPER_HYMN",
+        local_slot_suffix="_1",
+    )
+    assert d_men == "men.0901.sat_vespers.stichera_lord_i_call.1"
+
+    # Octoechos Tone 1..8
+    d_oct, *_ = derive_sgc10_dot_alias(
+        book="oct",
+        feast_or_tone_slug="tone_4",
+        office_slug="sun_matins",
+        section_slug="canon_ode_3",
+        unit_class="PROPER_HYMN",
+        local_slot_suffix="_c1_irmos",
+        current_tone=4,
+    )
+    assert d_oct == "oct.t4.sun_matins.canon_ode_3.c1_irmos"
+
+    # Triodion & Pentecostarion cross-season oxymoron prevention + office/section legality
+    d_pen_oxy, *_ = derive_sgc10_dot_alias(
+        book="pen",
+        feast_or_tone_slug="great_friday",
+        office_slug="liturgy",
+        section_slug="stichera_lord_i_call",
+        unit_class="RUBRIC_OR_STATUTE",
+        slot_seq=2,
+    )
+    assert d_pen_oxy == "pen.paschal_cycle.liturgy.liturgy_ordinary.rubric_2"
+    assert not is_liturgical_slot_oxymoron(d_pen_oxy)
+
+    # Ordinary Liturgy & Horologion & 1899 Dolnytsky Typikon section anchors
+    d_lit, *_ = derive_sgc10_dot_alias(
+        book="lit",
+        feast_or_tone_slug="euchologion_divine_liturgy",
+        office_slug="liturgy",
+        section_slug="anaphora",
+        unit_class="SACERDOTAL_PRAYER",
+        part_h1="PART I: ORDER OF THE DIVINE LITURGY OF ST. JOHN CHRYSOSTOM",
+        slot_seq=3,
+    )
+    assert d_lit == "lit.chrysostom.liturgy.anaphora.prayer_3"
+
+    d_hor, *_ = derive_sgc10_dot_alias(
+        book="hor",
+        feast_or_tone_slug="month_01_day_06",
+        office_slug="matins",
+        section_slug="troparia",
+        unit_class="PROPER_HYMN",
+        local_slot_suffix="_1",
+    )
+    assert d_hor == "hor.men_0106.matins.troparia.1"
+
+    d_typ, *_ = derive_sgc10_dot_alias(
+        book="typ",
+        feast_or_tone_slug="liturgical_ordo_typikon",
+        office_slug="general_office",
+        section_slug="part_i_the_general_order_of_divine_worship",
+        unit_class="RUBRIC_OR_STATUTE",
+        part_h1="1899 Dolnytsky Typikon",
+        office_h2="Part I. The General Order of Divine Worship",
+        slot_seq=1,
+    )
+    assert d_typ == "typ.part_1.general_office.part_i_the_general_order_of_divine_worship.statute_1"
+
+    for d_val in (d_men, d_oct, d_pen_oxy, d_lit, d_hor, d_typ):
+        assert SGC10_DOT_5SEG_RE.match(d_val)
+
+    # Parity verifier rejects bad dot_alias and accepts valid payload
+    bad_res = verify_dot_alias_parity(
+        {
+            "units": [
+                {"physical_unit_id": "BAD.1", "dot_alias": "pen.great_friday.liturgy.lord_i_call.1", "internal_coordinates": {"dot_alias": "pen.great_friday.liturgy.lord_i_call.1"}},
+                {"physical_unit_id": "BAD.2", "dot_alias": "bad_3_seg.a.b", "internal_coordinates": {"dot_alias": "bad_3_seg.a.b"}},
+            ]
+        }
+    )
+    assert bad_res["verified"] is False
+    assert bad_res["violations_count"] == 2
+
+    good_res = verify_dot_alias_parity(
+        {
+            "units": [
+                {"physical_unit_id": "OK.1", "dot_alias": d_men, "internal_coordinates": {"dot_alias": d_men}},
+                {"physical_unit_id": "OK.2", "dot_alias": d_typ, "internal_coordinates": {"dot_alias": d_typ}},
+            ]
+        }
+    )
+    assert good_res["verified"] is True
+    assert good_res["parity_pct"] == 100.0
+
+
+def test_sgc10d_live_extraction_dot_alias_parity_across_books() -> None:
+    """Verifies 100% 5-segment dot alias parity across Menaion, Octoechos, Triodion, Pentecostarion, Liturgy, Horologion, and Dolnytsky Typikon."""
+    from scripts.universal_corpus_extractor import SGC10_DOT_5SEG_RE, is_liturgical_slot_oxymoron
+
+    for mon_id, expected_book in (
+        ("1761_pochaiv_minea_01_sep", "men"),
+        ("1630_lviv_octoechos", "oct"),
+        ("1906_lviv_triodion_lenten", "tri"),
+        ("1907_lviv_pentecostarion", "pen"),
+        ("1604_striatyn_balaban_liturgikon", "lit"),
+        ("1491_krakow_fiol_horologion", "hor"),
+        ("1899_dolnytsky_typikon", "typ"),
+    ):
+        payload = extract_monument_atomic_corpus(mon_id, sync_hub=False, write_outputs=False)
+        parity = payload["summary"]["dot_alias_parity"]
+        assert parity["verified"] is True, f"{mon_id}: {parity}"
+        assert parity["parity_pct"] == 100.0
+        assert parity["violations_count"] == 0
+        units = payload["units"]
+        assert len(units) > 100
+        for u in units[:40]:
+            d = u["dot_alias"]
+            assert d.startswith(f"{expected_book}.")
+            assert SGC10_DOT_5SEG_RE.match(d)
+            assert not is_liturgical_slot_oxymoron(d)
+
+
+
 
 

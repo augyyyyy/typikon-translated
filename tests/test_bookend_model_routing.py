@@ -621,15 +621,21 @@ def test_sme05_300_leaf_session_brake_and_stateless_pipeline_workflow(monkeypatc
     orchestrator_state.set_monument("1895_dmitrievsky_vol1")
     autonomous_orchestrator.unlock_flash_sprint("1895_dmitrievsky_vol1")
 
-    # 1. Stateless run_workflow pipeline() script is capped at <= 30 cohorts (300 leaves) and uses model='inherit'
+    # 1. Stateless run_workflow pipeline() script is capped at <= 30 cohorts (300 leaves) and uses schema=LEAF_RESULT_SCHEMA & model='inherit'
+    import ast as _ast
+
     wf = autonomous_orchestrator.build_stateless_pipeline_workflow_script("1895_dmitrievsky_vol1")
     assert wf["execution_primitive"] == "run_workflow"
     assert wf["workflow_pattern"] == "stateless_python_pipeline"
     assert wf["worker_model"] == "inherit"
     assert len(wf["cohort_ids"]) == 30
     assert wf["cohort_ids"] == list(range(1, 31))
-    assert "await pipeline(" in wf["script"]
+    assert "LEAF_RESULT_SCHEMA =" in wf["script"]
+    assert "schema=LEAF_RESULT_SCHEMA" in wf["script"]
+    assert 'model="inherit"' in wf["script"]
+    assert "await pipeline(COHORTS, run_cohort)" in wf["script"]
     assert "type_name=\"ephemeral_translator\"" in wf["script"]
+    compile(wf["script"], "<stateless_wf>", "exec", flags=_ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
 
     # 2. Simulate 290 leaves (29 cohorts) already dispatched in current session; Cohort 30 pushes to 300 -> brake triggers
     st = orchestrator_state.load_state("1895_dmitrievsky_vol1")
@@ -745,11 +751,34 @@ def test_v9_compact_json_stdout_and_emit_monument_workflow(monkeypatch, tmp_path
     emitted = emit_monument_workflow.emit_monument_workflow_script("1895_dmitrievsky_vol1")
     assert emitted["execution_primitive"] == "run_workflow"
     assert emitted["worker_model"] == "inherit"
+    assert emitted["session_brake_max_leaves"] == 300
+    assert emitted["session_brake_max_cohorts"] == 30
     assert len(emitted["cohort_ids"]) == 30
-    assert "await pipeline(" in emitted["script"]
-    assert "await parallel(" in emitted["script"]
-    assert "model=WORKER_MODEL" in emitted["script"]
+    assert "LEAF_RESULT_SCHEMA =" in emitted["script"]
+    assert "schema=LEAF_RESULT_SCHEMA" in emitted["script"]
+    assert 'model="inherit"' in emitted["script"]
+    assert "await pipeline(COHORTS, run_cohort)" in emitted["script"]
+    assert "await parallel(leaf_briefs, run_leaf)" in emitted["script"]
     compile(emitted["script"], "<workflow>", "exec", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
+
+    indented_wf = "\n".join("    " + ln for ln in emitted["script"].splitlines())
+    wf_tree = ast.parse(f"async def __wf_test__():\n{indented_wf}\n")
+    agent_calls = [
+        n for n in ast.walk(wf_tree)
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id == "agent"
+    ]
+    assert len(agent_calls) >= 1
+    for ac in agent_calls:
+        kw_map = {kw.arg: kw.value for kw in ac.keywords if kw.arg}
+        assert isinstance(kw_map.get("schema"), ast.Name) and kw_map["schema"].id == "LEAF_RESULT_SCHEMA"
+        assert isinstance(kw_map.get("model"), ast.Constant) and kw_map["model"].value == "inherit"
+    pipeline_calls = [
+        n for n in ast.walk(wf_tree)
+        if isinstance(n, ast.Call) and isinstance(n.func, ast.Name) and n.func.id in ("pipeline", "parallel")
+    ]
+    assert {pc.func.id for pc in pipeline_calls} == {"pipeline", "parallel"}
+    for pc in pipeline_calls:
+        assert len(pc.args) == 2 and not pc.keywords
 
     proc_status = subprocess.run(
         ["py", "scripts/autonomous_orchestrator.py", "--status"],

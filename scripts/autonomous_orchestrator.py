@@ -1836,6 +1836,17 @@ def build_stateless_pipeline_workflow_script(
 
     cohort_ids = [c for c in range(c_start, total_cohorts + 1)][:effective_cap]
     quota_arg = f" --quota-pct {float(five_hour_quota_pct)}" if five_hour_quota_pct is not None else ""
+    leaf_schema_literal = json.dumps(
+        {
+            "type": "object",
+            "properties": {
+                "cohort": {"type": "integer"},
+                "status": {"type": "string"},
+            },
+            "required": ["cohort", "status"],
+        },
+        ensure_ascii=False,
+    )
 
     script_text = f'''# Stateless run_workflow Python pipeline() loop (SME-01 & SME-05)
 # Zero Coordinator LLM tokens between 10-leaf cohorts; hard 300-leaf / 30-cohort session brake.
@@ -1844,6 +1855,7 @@ import json
 MONUMENT_ID = {resolved_id!r}
 COHORTS = {cohort_ids!r}
 WORKER_MODEL = {worker_model!r}
+LEAF_RESULT_SCHEMA = {leaf_schema_literal}
 
 async def run_cohort(c_num: int):
     prep_out = await call_tool(
@@ -1856,10 +1868,10 @@ async def run_cohort(c_num: int):
     prompt = manifest.get("prompt") or f"Execute Cohort {{c_num}} work order for {{MONUMENT_ID}}."
     worker_res = await agent(
         prompt=prompt,
-        schema={{"type": "string"}},
+        schema=LEAF_RESULT_SCHEMA,
         role=f"Cohort {{c_num}} ({{MONUMENT_ID}})",
         type_name="ephemeral_translator",
-        model=WORKER_MODEL,
+        model="inherit",
     )
     verify_out = await call_tool(
         "run_command",

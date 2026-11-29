@@ -28,12 +28,22 @@
   "source_provenance": {
     "source_dir": "Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Source Text",
     "cohorts_dir": "Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Cohorts",
-    "total_stanzas_extracted": 11
+    "total_stanzas_extracted": 12,
+    "dot_alias_parity": {
+      "verified": true,
+      "total_records_checked": 3439,
+      "total_units": 3427,
+      "valid_dot_aliases": 3439,
+      "parity_pct": 100.0,
+      "violations_count": 0,
+      "violations_sample": []
+    }
   },
   "items": [
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C002.P0011.U007",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C002.P0011.U007",
+      "dot_alias": "lit.part_i_order_of_the_divine_liturgy_and_diaconate.liturgy.part_i_order_of_the_divine_liturgy_and_diaconate.1",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -54,6 +64,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "lit.part_i_order_of_the_divine_liturgy_and_diaconate.liturgy.part_i_order_of_the_divine_liturgy_and_diaconate.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -109,6 +120,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C002.P0012.U004",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C002.P0012.U004",
+      "dot_alias": "lit.part_i_order_of_the_divine_liturgy_and_diaconate.liturgy.part_i_order_of_the_divine_liturgy_and_diaconate.both_now",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -129,6 +141,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "lit.part_i_order_of_the_divine_liturgy_and_diaconate.liturgy.part_i_order_of_the_divine_liturgy_and_diaconate.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -184,6 +197,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C002.P0013.U005",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C002.P0013.U005",
+      "dot_alias": "lit.part_i_order_of_the_divine_liturgy_and_diaconate.liturgy.part_i_order_of_the_divine_liturgy_and_diaconate.2",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -204,6 +218,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "lit.part_i_order_of_the_divine_liturgy_and_diaconate.liturgy.part_i_order_of_the_divine_liturgy_and_diaconate.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -261,6 +276,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C009.P0088.U002",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C009.P0088.U002",
+      "dot_alias": "lit.chrysostom.liturgy.beatitudes.1",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -281,6 +297,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "lit.chrysostom.liturgy.beatitudes.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -329,6 +346,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C012.P0118.U003",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C012.P0118.U003",
+      "dot_alias": "lit.chrysostom.liturgy.beatitudes.both_now",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -349,6 +367,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "lit.chrysostom.liturgy.beatitudes.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -404,6 +423,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C018.P0180.U004",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C018.P0180.U004",
+      "dot_alias": "lit.basil.liturgy.beatitudes.1",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -424,6 +444,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "lit.basil.liturgy.beatitudes.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -479,6 +500,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C018.P0180.U006",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C018.P0180.U006",
+      "dot_alias": "lit.basil.liturgy.kontakion_ikos.glory",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -499,6 +521,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "lit.basil.liturgy.kontakion_ikos.glory",
         "podoben_label_raw": "Thou hast appeared today",
         "podoben_slavonic_incipit": "Ꙗ҆ви́сѧ дне́сь"
       },
@@ -554,6 +577,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C018.P0180.U008",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C018.P0180.U008",
+      "dot_alias": "lit.basil.liturgy.kontakion_ikos.both_now",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -574,6 +598,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "lit.basil.liturgy.kontakion_ikos.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -627,8 +652,86 @@
       }
     },
     {
+      "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C022.P0216.U002",
+      "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C022.P0216.U002",
+      "dot_alias": "lit.presanctified.liturgy.general.1",
+      "monument_id": "1604_striatyn_balaban_liturgikon",
+      "monument_type": "euchologion_liturgikon",
+      "canonical_recension_witness_id": "kyivan_ruthenian_critical",
+      "historical_stratum": "PRE_NIKONIAN_KYIVAN_STAUROPEGION",
+      "stratum_witness_id": "kyivan_prenikonian_critical",
+      "stratum_primacy_rank": 1,
+      "attestation_mode": "ATTESTED_FULL",
+      "alignment_method": "NW_DIRECT",
+      "verbatim_book_heading": "PART III: THE DIVINE LITURGY OF THE PRESANCTIFIED GIFTS :: While the priest is praying, the deacon says the diaconal petitions, as at the Liturgy of Saint John Chrysostom:*[^563]",
+      "verbatim_section_rubric": "*While the priest is praying, the deacon says the diaconal petitions, as at the Liturgy of Saint John Chrysostom:*[^563]",
+      "internal_coordinates": {
+        "cycle_code": "EUCHOLOGION_DIVINE_LITURGY",
+        "feast_or_tone_slug": "the_order_of_the_divine_service_of_the_presanctified_of_our_fath",
+        "day_of_week": "tuesday",
+        "office_slug": "liturgy",
+        "section_slug": "general",
+        "tone": 8,
+        "ode_number": null,
+        "canon_number": null,
+        "local_slot_suffix": "_1",
+        "dot_alias": "lit.presanctified.liturgy.general.1",
+        "podoben_label_raw": null,
+        "podoben_slavonic_incipit": null
+      },
+      "tone": 8,
+      "cohort": 22,
+      "leaf": "p216",
+      "locus": "Fol. 216v (p. 421)",
+      "office": "While the priest is praying, the deacon says the diaconal petitions, as at the Liturgy of Saint John Chrysostom:*[^563]",
+      "section": "General",
+      "season_or_tone": "The Order of the Divine Service of the Presanctified of Our Father among the Saints Gregory Dialogos, Pope of Rome",
+      "day_or_date": "Tuesday, or Wednesday: while \"Let my prayer be set forth...\" is being sung, the priest says the Prayer before the Gospel",
+      "ode": null,
+      "canon_number": null,
+      "hymn_type": "TROPARION",
+      "target_shard": "02_sticherarion.json",
+      "codex_domain": "STICHERARION",
+      "podoben_id": null,
+      "podoben_slavonic_witness": null,
+      "parent_heirmos_id": null,
+      "preceding_stichos": null,
+      "doxology_tag": null,
+      "stamford_slug_suffix": "_1",
+      "local_slot_suffix": "_1",
+      "slavonic_diplomatic": "равосла́вїю наста́вни че бл҃гоче́стїа ᲂу҆чи́телю и҆ чистотѣ̀ : въселе́ннѣ́и свѣ́- тилниче : а҆рхїереѡⷭ бг҃одх҃но- ве́нное ᲂу҆добре́нїе : грїго́рїе премꙋ́дре : ᲂу҆че́нми свои́ми въсѧ̑ просвѣти́лъ є҆сѝ цѣвни́- це дх҃овнаѧ : мл҃и х҃а б҃а , сп҃тисѧ дꙋша́мъ на́шимъ : - Сла́ : И҆ нн҃ѣ : Бг҃оро́дичен ·",
+      "english_cohort_translation": "**Choir:** \"O teacher of Orthodoxy, instructor of piety and purity, luminary of the universe, God-inspired adornment of hierarchs, O all-wise Gregory: by thy teachings thou hast enlightened all, O spiritual harp; entreat Christ God that our souls may be saved.\"",
+      "slavonic_text": "равосла́вїю наста́вни че бл҃гоче́стїа ᲂу҆чи́телю и҆ чистотѣ̀ : въселе́ннѣ́и свѣ́- тилниче : а҆рхїереѡⷭ бг҃одх҃но- ве́нное ᲂу҆добре́нїе : грїго́рїе премꙋ́дре : ᲂу҆че́нми свои́ми въсѧ̑ просвѣти́лъ є҆сѝ цѣвни́- це дх҃овнаѧ : мл҃и х҃а б҃а , сп҃тисѧ дꙋша́мъ на́шимъ : - Сла́ : И҆ нн҃ѣ : Бг҃оро́дичен ·",
+      "english_text": "**Choir:** \"O teacher of Orthodoxy, instructor of piety and purity, luminary of the universe, God-inspired adornment of hierarchs, O all-wise Gregory: by thy teachings thou hast enlightened all, O spiritual harp; entreat Christ God that our souls may be saved.\"",
+      "slavonic_provenance": {
+        "source_file": "Translation/Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Source Text/1604_striatyn_balaban_liturgikon_cohort22_source.txt",
+        "source_sha256": "6f8564dead36b33ff77528c8e7e6813de414640dcfb11bee4e270da8ea140205",
+        "source_format": "TEXT_LINES",
+        "start_line": 198,
+        "end_line": 207,
+        "verbatim_source": "равосла́вїю наста́вни\nче бл҃гоче́стїа ᲂу҆чи́телю\nи҆ чистотѣ̀ : въселе́ннѣ́и свѣ́-\nтилниче : а҆рхїереѡⷭ бг҃одх҃но-\nве́нное ᲂу҆добре́нїе : грїго́рїе\nпремꙋ́дре : ᲂу҆че́нми свои́ми\nвъсѧ̑ просвѣти́лъ є҆сѝ цѣвни́-\nце дх҃овнаѧ : мл҃и х҃а б҃а ,\nсп҃тисѧ дꙋша́мъ на́шимъ : -\nСла́ : И҆ нн҃ѣ : Бг҃оро́дичен ·"
+      },
+      "cohort_provenance": {
+        "source_file": "Translation/Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort22.md",
+        "source_sha256": "4db26fbe08906c68534cadd118a1f691fcf9a72974bccb5f7526c12ee91e5681",
+        "source_format": "TEXT_LINES",
+        "start_line": 110,
+        "end_line": 110,
+        "verbatim_source": "**Choir:** \"O teacher of Orthodoxy, instructor of piety and purity, luminary of the universe, God-inspired adornment of hierarchs, O all-wise Gregory: by thy teachings thou hast enlightened all, O spiritual harp; entreat Christ God that our souls may be saved.\""
+      },
+      "provenance": {
+        "source_file": "Translation/Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Cohorts/1604_striatyn_balaban_liturgikon_cohort22.md",
+        "source_sha256": "4db26fbe08906c68534cadd118a1f691fcf9a72974bccb5f7526c12ee91e5681",
+        "source_format": "TEXT_LINES",
+        "start_line": 110,
+        "end_line": 110,
+        "verbatim_source": "**Choir:** \"O teacher of Orthodoxy, instructor of piety and purity, luminary of the universe, God-inspired adornment of hierarchs, O all-wise Gregory: by thy teachings thou hast enlightened all, O spiritual harp; entreat Christ God that our souls may be saved.\""
+      }
+    },
+    {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C025.P0244.U013",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C025.P0244.U013",
+      "dot_alias": "lit.the_all_night_vigil_office_matins.sun_matins.general.1",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -644,11 +747,12 @@
         "feast_or_tone_slug": "the_all_night_vigil_office_matins",
         "day_of_week": "sunday",
         "office_slug": "sun_matins",
-        "section_slug": "stichera_aposticha",
+        "section_slug": "general",
         "tone": 8,
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "lit.the_all_night_vigil_office_matins.sun_matins.general.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -657,7 +761,7 @@
       "leaf": "p244",
       "locus": "Fol. 245r (p. 477)",
       "office": "At Matins And he censes the holy table and the whole church. And the choir says",
-      "section": "But if it be Great Vespers and there be no blessing of loaves, then after the Aposticha",
+      "section": "General",
       "season_or_tone": "THE ALL-NIGHT VIGIL OFFICE [MATINS]",
       "day_or_date": "THE ALL-NIGHT VIGIL OFFICE [MATINS]",
       "ode": null,
@@ -704,6 +808,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C025.P0244.U017",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C025.P0244.U017",
+      "dot_alias": "lit.the_all_night_vigil_office_matins.sun_matins.general.2",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -719,11 +824,12 @@
         "feast_or_tone_slug": "the_all_night_vigil_office_matins",
         "day_of_week": "sunday",
         "office_slug": "sun_matins",
-        "section_slug": "stichera_aposticha",
+        "section_slug": "general",
         "tone": 8,
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "lit.the_all_night_vigil_office_matins.sun_matins.general.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -732,7 +838,7 @@
       "leaf": "p244",
       "locus": "Fol. 245r (p. 477)",
       "office": "At Matins And he censes the holy table and the whole church. And the choir says",
-      "section": "But if it be Great Vespers and there be no blessing of loaves, then after the Aposticha",
+      "section": "General",
       "season_or_tone": "THE ALL-NIGHT VIGIL OFFICE [MATINS]",
       "day_or_date": "THE ALL-NIGHT VIGIL OFFICE [MATINS]",
       "ode": null,
@@ -779,6 +885,7 @@
     {
       "physical_unit_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C025.P0246.U011",
       "corpus_id": "LIT.1604_STRIATYN_BALABAN_LITURGIKON.C025.P0246.U011",
+      "dot_alias": "lit.the_all_night_vigil_office_matins.sun_matins.sessionals.1",
       "monument_id": "1604_striatyn_balaban_liturgikon",
       "monument_type": "euchologion_liturgikon",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -799,6 +906,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "lit.the_all_night_vigil_office_matins.sun_matins.sessionals.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },

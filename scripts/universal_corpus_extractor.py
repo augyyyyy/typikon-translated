@@ -138,6 +138,292 @@ ALL_TARGET_SHARDS = (
     "07_scholarly_commentary_and_concordance_index.json",
 )
 
+# SGC-10 / SGC-10d Canonical 13-Book 5-Segment Lowercase Dot Spine (<book>.<locus>.<office>.<section>.<slot>)
+SGC10_VALID_BOOKS: Tuple[str, ...] = (
+    "men",
+    "oct",
+    "pen",
+    "typ",
+    "tri",
+    "gmen",
+    "irm",
+    "lit",
+    "hor",
+    "trb",
+    "psa",
+    "aka",
+    "syn",
+)
+SGC10_DOT_5SEG_RE = re.compile(
+    r"^(?:" + "|".join(SGC10_VALID_BOOKS) + r")\.[a-z0-9_]+\.[a-z0-9_]+\.[a-z0-9_]+\.[a-z0-9_]+$"
+)
+SGC10_TRIODION_ONLY_LOCI_RE = re.compile(
+    r"^(?:lazarus_saturday|palm_sunday|great_(?:monday|tuesday|wednesday|thursday|friday|saturday)|good_friday|holy_week|clean_|cheesefare|meatfare|publican|prodigal|lent_)"
+)
+SGC10_PENTECOSTARION_ONLY_LOCI_RE = re.compile(
+    r"^(?:thomas_sunday|myrrhbearers|paralytic|mid_pentecost|samaritan|blind_man|ascension|pentecost|all_saints)"
+)
+SGC10_LITURGY_FORBIDDEN_SEC_RE = re.compile(
+    r"(?:lord_i_call|lucernarium|aposticha|litya|praises|polyeleos|hypakoe|sessional)"
+)
+SGC10_MATINS_FORBIDDEN_SEC_RE = re.compile(r"(?:lord_i_call|lucernarium|litya)")
+SGC10_VESPERS_FORBIDDEN_SEC_RE = re.compile(
+    r"(?:praises|lauds|polyeleos|evlogitaria|anaphora|cherubic|koinonikon)"
+)
+SGC10_HOURS_FORBIDDEN_SEC_RE = re.compile(
+    r"(?:lord_i_call|lucernarium|litya|aposticha|praises|polyeleos|cherubic|anaphora)"
+)
+SGC10_SNOWFLAKE_HIST_EXT_RE = re.compile(
+    r"(?:-HIST_EXTENSION-[A-Z0-9_-]+_U\d{3,}$|\.hist_ext(?:ension)?\.[a-z0-9_]*_u\d{3,}$)"
+)
+
+_ROMAN_PART_NUM_MAP: Dict[str, int] = {
+    "i": 1, "ii": 2, "iii": 3, "iv": 4, "v": 5, "vi": 6, "vii": 7, "viii": 8,
+}
+
+
+def _sanitize_dot_segment(raw: str, default: str = "general", max_len: int = 48) -> str:
+    """Normalize any coordinate segment to a strict lowercase [a-z0-9_]+ dot token."""
+    s = re.sub(r"\[\^[^\]]+\]", "", str(raw or "")).lower()
+    s = re.sub(r"[^a-z0-9]+", "_", s)
+    s = re.sub(r"_+", "_", s).strip("_")
+    if len(s) > max_len:
+        s = s[:max_len].rstrip("_")
+    return s or default
+
+
+def resolve_sgc10_book_code(mon_type: str, monument_id: str = "", title: str = "") -> str:
+    """Rule-class mapping from monument_type/metadata to the 13 SGC-10 Service Book prefixes."""
+    mt = str(mon_type or "").strip().lower()
+    mid_low = str(monument_id or "").strip().lower()
+    title_low = str(title or "").strip().lower()
+    if mt == "anthologion":
+        if "general_menaion" in mid_low or "general menaion" in title_low:
+            return "gmen"
+        return "men"
+    if mt == "lexicon_scholarly":
+        return "typ"
+    book_map = {
+        "octoechos": "oct",
+        "lenten_triodion": "tri",
+        "pentecostarion": "pen",
+        "akathistnik": "aka",
+        "irmologion": "irm",
+        "horologion": "hor",
+        "psalter": "psa",
+        "euchologion_liturgikon": "lit",
+        "trebnyk_euchologion": "trb",
+        "typikon": "typ",
+        "juridical_synodal": "syn",
+    }
+    return book_map.get(mt, "typ")
+
+
+def is_liturgical_slot_oxymoron(dot_or_sid: str) -> bool:
+    """Return True iff a 5-segment dot alias or structural_id violates the 13-book SGC-10 legality matrix."""
+    norm = str(dot_or_sid or "").strip().replace("-", ".").lower()
+    parts = [p for p in norm.split(".") if p]
+    if len(parts) < 4:
+        return False
+    book, locus, office, section = parts[0], parts[1], parts[2], parts[3]
+    if book == "pen" and SGC10_TRIODION_ONLY_LOCI_RE.search(locus):
+        return True
+    if book == "tri" and SGC10_PENTECOSTARION_ONLY_LOCI_RE.search(locus):
+        return True
+    if office in ("liturgy", "divine_liturgy", "presanctified") and SGC10_LITURGY_FORBIDDEN_SEC_RE.search(section):
+        return True
+    if office in ("matins", "orthros") and SGC10_MATINS_FORBIDDEN_SEC_RE.search(section):
+        return True
+    if office in ("vespers", "great_vespers", "small_vespers", "sat_vespers", "sun_vespers") and SGC10_VESPERS_FORBIDDEN_SEC_RE.search(section):
+        return True
+    if (office.endswith("_hour") or office in ("hours", "royal_hours")) and SGC10_HOURS_FORBIDDEN_SEC_RE.search(section):
+        return True
+    return False
+
+
+def derive_sgc10_dot_alias(
+    *,
+    book: str,
+    feast_or_tone_slug: str,
+    office_slug: str,
+    section_slug: str,
+    unit_class: str,
+    unit_subtype: str = "",
+    local_slot_suffix: Optional[str] = None,
+    part_h1: str = "",
+    office_h2: str = "",
+    active_month_num: Optional[int] = None,
+    current_tone: Optional[int] = None,
+    slot_seq: int = 1,
+    fn_key: str = "",
+    fn_dup_suffix: str = "",
+) -> Tuple[str, str, str, str, str]:
+    """
+    Derive a valid SGC-10 5-segment lowercase dot alias `<book>.<locus>.<office>.<section>.<slot>`
+    using general rule-class transforms (SGC-10d: zero per-folio or single-feast overrides).
+    """
+    bk = book if book in SGC10_VALID_BOOKS else "typ"
+    office = _sanitize_dot_segment(office_slug, "general_office", max_len=36)
+    feast_clean = _sanitize_dot_segment(feast_or_tone_slug, "general", max_len=48)
+
+    if office == "apparatus" or feast_clean == "critical_apparatus":
+        locus = "critical_apparatus"
+    elif office == "front_matter" or _sanitize_dot_segment(section_slug, "general") == "front_matter":
+        locus = "front_matter"
+    elif bk == "oct":
+        if current_tone in range(1, 9):
+            locus = f"t{current_tone}"
+        else:
+            m_t = re.match(r"^tone_([1-8])$", feast_clean)
+            locus = f"t{m_t.group(1)}" if m_t else "common"
+    elif bk == "men":
+        m_md = re.match(r"^month_(\d{2})_day_(\d{2})$", feast_clean)
+        if m_md:
+            locus = f"{m_md.group(1)}{m_md.group(2)}"
+        elif active_month_num and feast_clean in ("fixed_menaion_anthologion", "general", "introductory_material"):
+            locus = f"month_{active_month_num:02d}"
+        else:
+            locus = feast_clean
+    elif bk == "gmen":
+        trimmed = re.sub(r"^(?:common|general)_service_(?:to_(?:a_|the_)?)?", "", feast_clean).strip("_")
+        locus = _sanitize_dot_segment(trimmed or feast_clean, "common")
+    elif bk == "tri":
+        locus = feast_clean if feast_clean != "movable_lenten_triodion" else "lenten_cycle"
+        if SGC10_PENTECOSTARION_ONLY_LOCI_RE.search(locus):
+            locus = "lenten_cycle"
+    elif bk == "pen":
+        locus = feast_clean if feast_clean != "movable_paschal_pentecostarion" else "paschal_cycle"
+        if SGC10_TRIODION_ONLY_LOCI_RE.search(locus):
+            locus = "paschal_cycle"
+    elif bk == "lit":
+        probe = f"{part_h1} {office_h2} {feast_clean}".lower()
+        if "presanctified" in probe:
+            locus = "presanctified"
+        elif "basil" in probe:
+            locus = "basil"
+        elif "chrysostom" in probe:
+            locus = "chrysostom"
+        elif "proskomedia" in probe or "prothesis" in probe:
+            locus = "proskomedia"
+        elif "vesting" in probe:
+            locus = "vesting"
+        elif "ablution" in probe:
+            locus = "ablutions"
+        elif "dismissal" in probe:
+            locus = "dismissals"
+        elif feast_clean not in ("euchologion_divine_liturgy", "general"):
+            locus = feast_clean
+        else:
+            locus = "chrysostom" if office == "liturgy" else "ordinary_liturgy"
+    elif bk == "hor":
+        m_md = re.match(r"^month_(\d{2})_day_(\d{2})$", feast_clean)
+        m_t = re.match(r"^tone_([1-8])$", feast_clean)
+        if m_md:
+            locus = f"men_{m_md.group(1)}{m_md.group(2)}"
+        elif m_t:
+            locus = f"oct_t{m_t.group(1)}"
+        elif feast_clean in ("daily_office_and_menologion", "general"):
+            locus = "daily_office"
+        else:
+            locus = feast_clean
+    elif bk == "typ":
+        m_part = re.search(r"\bpart\s+(i{1,3}|iv|vi{0,3}|[1-9])\b", f"{part_h1} {office_h2}".lower())
+        if m_part:
+            tok = m_part.group(1)
+            p_num = int(tok) if tok.isdigit() else _ROMAN_PART_NUM_MAP.get(tok, 1)
+            locus = f"part_{p_num}"
+        elif feast_clean not in ("liturgical_ordo_typikon", "scholarly_liturgical_compendium", "general"):
+            locus = feast_clean
+        else:
+            locus = "typikon_ordo"
+    else:
+        locus = feast_clean
+
+    section = _sanitize_dot_segment(section_slug, "general", max_len=48)
+    if "hist_ext" in section:
+        section = "proper_section"
+    if office in ("liturgy", "divine_liturgy", "presanctified") and SGC10_LITURGY_FORBIDDEN_SEC_RE.search(section):
+        section = "liturgy_ordinary"
+    elif office in ("matins", "orthros") and SGC10_MATINS_FORBIDDEN_SEC_RE.search(section):
+        section = "matins_ordinary"
+    elif office in ("vespers", "great_vespers", "small_vespers", "sat_vespers", "sun_vespers") and SGC10_VESPERS_FORBIDDEN_SEC_RE.search(section):
+        section = "vespers_ordinary"
+    elif (office.endswith("_hour") or office in ("hours", "royal_hours")) and SGC10_HOURS_FORBIDDEN_SEC_RE.search(section):
+        section = "hours_ordinary"
+
+    if unit_class == "FOOTNOTE_CRITICAL_APPARATUS":
+        fn_tok = _sanitize_dot_segment(fn_key, "note", max_len=24)
+        slot = f"fn_{fn_tok}{fn_dup_suffix}"
+    elif unit_class == "PROPER_HYMN" and local_slot_suffix:
+        slot = _sanitize_dot_segment(local_slot_suffix.lstrip("_"), str(max(1, slot_seq)), max_len=36)
+    elif unit_class == "SACERDOTAL_PRAYER":
+        slot = f"prayer_{max(1, slot_seq)}"
+    elif unit_class == "LITANY_OR_DIALOGUE":
+        prefix = "litany" if "litany" in str(unit_subtype or "").lower() else "dialogue"
+        slot = f"{prefix}_{max(1, slot_seq)}"
+    elif unit_class == "FIXED_ORDINARY_OR_LECTION":
+        slot = f"ordinary_{max(1, slot_seq)}"
+    else:
+        prefix = "statute" if bk in ("typ", "syn") else "rubric"
+        slot = f"{prefix}_{max(1, slot_seq)}"
+
+    dot_alias = f"{bk}.{locus}.{office}.{section}.{slot}"
+    return dot_alias, locus, office, section, slot
+
+
+def verify_dot_alias_parity(payload: Dict[str, Any]) -> Dict[str, Any]:
+    """
+    Verify 100% 5-segment lowercase dot alias (<book>.<locus>.<office>.<section>.<slot>) parity,
+    1:1 uppercase-hyphen bijectivity, zero oxymorons, and zero snowflake suffixes across all units.
+    """
+    units = payload.get("units") if isinstance(payload.get("units"), list) else []
+    propers = (
+        payload.get("_propers_payload", {}).get("items")
+        if isinstance(payload.get("_propers_payload"), dict)
+        else []
+    )
+    all_records = [("unit", u) for u in units] + [("proper", p) for p in (propers or [])]
+    violations: List[str] = []
+    valid_count = 0
+
+    for kind, rec in all_records:
+        if not isinstance(rec, dict):
+            continue
+        uid = str(rec.get("physical_unit_id") or rec.get("corpus_id") or "?")
+        dot_val = rec.get("dot_alias")
+        ic = rec.get("internal_coordinates") if isinstance(rec.get("internal_coordinates"), dict) else {}
+        ic_dot = ic.get("dot_alias")
+        if not isinstance(dot_val, str) or not SGC10_DOT_5SEG_RE.match(dot_val):
+            violations.append(f"{kind}:{uid}:invalid_dot({dot_val!r})")
+            continue
+        if ic_dot != dot_val:
+            violations.append(f"{kind}:{uid}:internal_coordinates_mismatch({ic_dot!r}!={dot_val!r})")
+            continue
+        if is_liturgical_slot_oxymoron(dot_val):
+            violations.append(f"{kind}:{uid}:oxymoron({dot_val})")
+            continue
+        if SGC10_SNOWFLAKE_HIST_EXT_RE.search(dot_val):
+            violations.append(f"{kind}:{uid}:snowflake({dot_val})")
+            continue
+        canon_sid = dot_val.replace(".", "-").upper()
+        sid_parts = canon_sid.split("-")
+        if len(sid_parts) != 5 or any(not re.fullmatch(r"[A-Z0-9_]+", sp) for sp in sid_parts):
+            violations.append(f"{kind}:{uid}:bijective_sid_invalid({canon_sid})")
+            continue
+        valid_count += 1
+
+    total = len(all_records)
+    parity_pct = round((valid_count / total) * 100.0, 4) if total > 0 else 100.0
+    return {
+        "verified": len(violations) == 0,
+        "total_records_checked": total,
+        "total_units": len(units),
+        "valid_dot_aliases": valid_count,
+        "parity_pct": parity_pct,
+        "violations_count": len(violations),
+        "violations_sample": violations[:10],
+    }
+
 RE_GREEK_STANDALONE_ROLE = re.compile(
     r"^\*?(?:Ἦχος|ᾨδὴ|Δόξα|Καὶ\s+νῦν|Θεοτοκίον|Σταυροθεοτοκίον|Κοντάκιον|Οἶκος|Κάθισμα|Εἱρμός|Ἱερεύς|Διάκονος|Ἀναγνώστης|Χορός)\b[^\n]{0,60}?[:\.]?\*?(?:\s*(?:\[\^[A-Za-z0-9_-]+\])+)?$",
     re.IGNORECASE,
@@ -2090,9 +2376,9 @@ def is_occasion_or_rite_heading(hdr_clean: str) -> bool:
     low = hdr_clean.strip().lower()
     if not low:
         return False
-    # Exclude sub-office, ode, stichera, or single-prayer sub-headings
+    # Exclude sub-office, ode, stichera, conditional collision rubrics, or single-prayer sub-headings
     if re.match(
-        r"^(?:at\s+(?:small\s+vespers|little\s+vespers|great\s+vespers|vespers|matins|compline|the\s+midnight\s+office|the\s+liturgy|the\s+hours|\"?lord,\s+i\s+have\s+cried|\"?lord,\s+i\s+call|the\s+aposticha|the\s+litiya|the\s+praises|the\s+beatitudes)|on\s+\"?lord,\s+i\s+have\s+cried|the\s+canon\b|canon\s+to\b|another\s+canon\b|penitential\s+canon\b|ode\s+[1-9]\b|canticle\s+[1-9]\b|kontakion\b|ikos\b|sessional\b|exapostilarion\b|synaxarion\b|stichera\b|other\s+stichera\b|troparia\b|first\s+hour\b|third\s+hour\b|sixth\s+hour\b|ninth\s+hour\b|and\s+the\s+(?:first|third|sixth|ninth)\s+hour\b|prayer\s+(?:of|for|at|over)\b|the\s+(?:first|second|third)\s+prayer\b)",
+        r"^(?:at\s+(?:small\s+vespers|little\s+vespers|great\s+vespers|vespers|matins|compline|the\s+midnight\s+office|the\s+liturgy|the\s+hours|\"?lord,\s+i\s+have\s+cried|\"?lord,\s+i\s+call|the\s+aposticha|the\s+litiya|the\s+praises|the\s+beatitudes)|on\s+\"?lord,\s+i\s+have\s+cried|the\s+canon\b|canon\s+to\b|another\s+canon\b|penitential\s+canon\b|ode\s+[1-9]\b|canticle\s+[1-9]\b|kontakion\b|ikos\b|sessional\b|exapostilarion\b|synaxarion\b|stichera\b|other\s+stichera\b|troparia\b|first\s+hour\b|third\s+hour\b|sixth\s+hour\b|ninth\s+hour\b|and\s+the\s+(?:first|third|sixth|ninth)\s+hour\b|prayer\s+(?:of|for|at|over)\b|the\s+(?:first|second|third)\s+prayer\b|concerning\b|if\s+(?:the\s+feast|it\s+fall)|rule\s+(?:for|concerning)\b|note\s*:)",
         low,
     ):
         return False
@@ -2135,7 +2421,7 @@ def detect_office_slug_from_text(
         if day_in_line == "saturday" and "sunday evening" not in low:
             return "sat_vespers"
         return "vespers"
-    if re.search(r"\b(?:at\s+matins|matins|orthros|the\s+beatitudes)\b", low):
+    if re.search(r"\b(?:at\s+matins|matins|orthros)\b", low):
         if mon_type == "octoechos" and day_in_line in ("sunday", "saturday", None):
             return "sun_matins"
         if day_in_line == "sunday":
@@ -2470,6 +2756,7 @@ def emit_pipeline_ready_event(
     total_atomic_units: int,
     total_propers_units: int,
     counts_by_class: Optional[Dict[str, int]] = None,
+    dot_alias_parity: Optional[Dict[str, Any]] = None,
 ) -> None:
     """
     Updates pipeline_sync_state in codex_registry.json under cross-process lock and writes
@@ -2528,6 +2815,8 @@ def emit_pipeline_ready_event(
         "euchological_units_count": euchological_units_count,
         "sgc02_verified": True,
         "sgc06_tabula_rasa_verified": True,
+        "sgc10_dot_alias_verified": bool((dot_alias_parity or {}).get("verified", True)),
+        "dot_alias_parity_pct": float((dot_alias_parity or {}).get("parity_pct", 100.0)),
         "ready_for_comparison_ingest": True,
         "ready_for_chant_lab_omr": False,
         "ready_for_shared_lexicon_merge": False,
@@ -2570,6 +2859,8 @@ def emit_pipeline_ready_event(
         "extracted_units_count": total_atomic_units,
         "sgc02_verified": True,
         "sgc06_tabula_rasa_verified": True,
+        "sgc10_dot_alias_verified": bool((dot_alias_parity or {}).get("verified", True)),
+        "dot_alias_parity_pct": float((dot_alias_parity or {}).get("parity_pct", 100.0)),
         "ready_for_ingest": True,
         "ready_for_comparison_ingest": True,
         "artifacts": {
@@ -2652,6 +2943,7 @@ def extract_monument_atomic_corpus(
 
     mon_type = resolve_monument_type(monument_id, mon_info)
     book_prefix = MONUMENT_TYPE_TO_PREFIX.get(mon_type, "LIT")
+    sgc10_book = resolve_sgc10_book_code(mon_type, monument_id, str(mon_info.get("title", "")))
     cycle_name = MONUMENT_TYPE_TO_CYCLE.get(mon_type, "LITURGICAL_CORPUS")
     stratum_meta = resolve_monument_recension_stratum(monument_id, mon_info)
 
@@ -2826,6 +3118,7 @@ def extract_monument_atomic_corpus(
     atomic_units: List[Dict[str, Any]] = []
     propers_items: List[Dict[str, Any]] = []
     leaf_seq_counter: Dict[int, int] = {}
+    non_proper_slot_counter: Dict[Tuple[str, str, str, str], int] = {}
 
     for blk in blocks:
         txt = blk["text"].strip()
@@ -2913,6 +3206,9 @@ def extract_monument_atomic_corpus(
 
             off_h = detect_office_slug_from_text(txt, current_day_slug, mon_type)
             if off_h:
+                if off_h != current_office_slug:
+                    current_section_slug = "general"
+                    current_section = "General"
                 current_office_slug = off_h
 
             sec_h = detect_section_slug_from_text(txt, current_section_slug)
@@ -3028,6 +3324,9 @@ def extract_monument_atomic_corpus(
 
         off_in = detect_office_slug_from_text(txt, current_day_slug, mon_type)
         if off_in:
+            if off_in != current_office_slug:
+                current_section_slug = "general"
+                current_section = "General"
             current_office_slug = off_in
             if pure_italic_rubric and len(first_line) < 160:
                 office_h2 = first_line.strip("* :.")
@@ -3736,6 +4035,37 @@ def extract_monument_atomic_corpus(
         else:
             feast_or_tone_slug = slugify_coordinate(current_season_or_tone)
         attestation_mode = classify_attestation_mode(txt, slav_text)
+        dot_probe = derive_sgc10_dot_alias(
+            book=sgc10_book,
+            feast_or_tone_slug=feast_or_tone_slug,
+            office_slug=current_office_slug,
+            section_slug=current_section_slug,
+            unit_class=unit_class,
+            unit_subtype=unit_subtype,
+            local_slot_suffix=local_slot_suffix,
+            part_h1=part_h1,
+            office_h2=office_h2,
+            active_month_num=active_month_num,
+            current_tone=current_tone,
+            slot_seq=1,
+        )
+        np_seq_key = (dot_probe[1], dot_probe[2], dot_probe[3], unit_class)
+        np_seq = non_proper_slot_counter.get(np_seq_key, 0) + 1
+        non_proper_slot_counter[np_seq_key] = np_seq
+        dot_alias, _dot_locus, _dot_office, _dot_section, _dot_slot = derive_sgc10_dot_alias(
+            book=sgc10_book,
+            feast_or_tone_slug=feast_or_tone_slug,
+            office_slug=current_office_slug,
+            section_slug=current_section_slug,
+            unit_class=unit_class,
+            unit_subtype=unit_subtype,
+            local_slot_suffix=local_slot_suffix,
+            part_h1=part_h1,
+            office_h2=office_h2,
+            active_month_num=active_month_num,
+            current_tone=current_tone,
+            slot_seq=np_seq,
+        )
         internal_coordinates = {
             "cycle_code": cycle_name,
             "feast_or_tone_slug": feast_or_tone_slug,
@@ -3746,6 +4076,7 @@ def extract_monument_atomic_corpus(
             "ode_number": current_ode,
             "canon_number": max(1, current_canon_num) if current_ode is not None else None,
             "local_slot_suffix": local_slot_suffix,
+            "dot_alias": dot_alias,
             "podoben_label_raw": active_podoben_label_raw if unit_class == "PROPER_HYMN" else None,
             "podoben_slavonic_incipit": active_podoben_slavonic if unit_class == "PROPER_HYMN" else None,
         }
@@ -3753,6 +4084,7 @@ def extract_monument_atomic_corpus(
         unit_record: Dict[str, Any] = {
             "physical_unit_id": physical_unit_id,
             "corpus_id": corpus_id,
+            "dot_alias": dot_alias,
             "monument_id": monument_id,
             "monument_type": mon_type,
             "source_language": source_language,
@@ -3834,6 +4166,7 @@ def extract_monument_atomic_corpus(
             propers_items.append({
                 "physical_unit_id": physical_unit_id,
                 "corpus_id": corpus_id,
+                "dot_alias": dot_alias,
                 "monument_id": monument_id,
                 "monument_type": mon_type,
                 "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
@@ -3900,6 +4233,16 @@ def extract_monument_atomic_corpus(
                 fn_uid = f"{base_fn_id}_D{dup_idx}"
                 dup_idx += 1
             seen_fn_ids.add(fn_uid)
+            fn_dup_sfx = f"_d{dup_idx - 1}" if fn_uid != base_fn_id else ""
+            fn_dot_alias, _, _, _, _ = derive_sgc10_dot_alias(
+                book=sgc10_book,
+                feast_or_tone_slug="critical_apparatus",
+                office_slug="apparatus",
+                section_slug="footnotes",
+                unit_class="FOOTNOTE_CRITICAL_APPARATUS",
+                fn_key=fn_key,
+                fn_dup_suffix=fn_dup_sfx,
+            )
 
             low_fn = fn_txt.lower()
             apparatus_kind = (
@@ -3911,6 +4254,7 @@ def extract_monument_atomic_corpus(
                 {
                     "physical_unit_id": fn_uid,
                     "corpus_id": fn_uid,
+                    "dot_alias": fn_dot_alias,
                     "monument_id": monument_id,
                     "monument_type": mon_type,
                     "source_language": source_language,
@@ -3944,6 +4288,7 @@ def extract_monument_atomic_corpus(
                         "ode_number": None,
                         "canon_number": None,
                         "local_slot_suffix": f"_fn_{fn_key}",
+                        "dot_alias": fn_dot_alias,
                         "podoben_label_raw": None,
                         "podoben_slavonic_incipit": None,
                     },
@@ -4039,6 +4384,16 @@ def extract_monument_atomic_corpus(
             },
             "items": propers_items,
         }
+
+    dot_parity = verify_dot_alias_parity({"units": atomic_units, "_propers_payload": propers_payload})
+    if not dot_parity["verified"]:
+        raise ValueError(
+            f"SGC-10 5-segment dot alias parity failure for {monument_id}: "
+            f"{dot_parity['violations_count']} violation(s): {dot_parity['violations_sample']}"
+        )
+    atomic_payload["summary"]["dot_alias_parity"] = dot_parity
+    if propers_payload is not None:
+        propers_payload["source_provenance"]["dot_alias_parity"] = dot_parity
 
     if not write_outputs:
         in_memory_result = dict(atomic_payload)
@@ -4136,6 +4491,7 @@ def extract_monument_atomic_corpus(
             total_atomic_units=len(atomic_units),
             total_propers_units=len(propers_items),
             counts_by_class=counts_by_class,
+            dot_alias_parity=dot_parity,
         )
 
     return atomic_payload
@@ -4209,6 +4565,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
                 "RUBRIC_OR_STATUTE": c_class.get("RUBRIC_OR_STATUTE", 0),
                 "FOOTNOTE_CRITICAL_APPARATUS": c_class.get("FOOTNOTE_CRITICAL_APPARATUS", 0),
                 "euchological_units_count": euch_cnt,
+                "dot_alias_parity_pct": float((payload["summary"].get("dot_alias_parity") or {}).get("parity_pct", 100.0)),
                 "event_file": f"Typikon Coded/Data/Inbox/pipeline_events/translation_{mon_id}.ready.json",
                 "atomic_corpus_path": f"Translation/{ws_rel}/Final MD/{mon_id}_atomic_corpus.json",
                 "propers_corpus_path": (

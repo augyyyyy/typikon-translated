@@ -42,6 +42,18 @@ from orchestrator_state import (
 
 REL_COHORTS_DIR = Path("scratch") / "cohorts"
 
+LEAF_RESULT_SCHEMA: Dict[str, Any] = {
+    "type": "object",
+    "properties": {
+        "leaf_num": {"type": "integer"},
+        "status": {"type": "string"},
+        "source_path": {"type": "string"},
+        "draft_path": {"type": "string"},
+        "footnotes_path": {"type": "string"},
+    },
+    "required": ["leaf_num", "status"],
+}
+
 
 def emit_monument_workflow_script(
     monument_id: Optional[str] = None,
@@ -78,6 +90,7 @@ def emit_monument_workflow_script(
 
     cohort_ids = pending[:effective_cap]
     quota_arg = f" --quota-pct {float(five_hour_quota_pct)}" if five_hour_quota_pct is not None else ""
+    leaf_schema_literal = json.dumps(LEAF_RESULT_SCHEMA, ensure_ascii=False)
 
     script_text = f'''# Native run_workflow loop for {resolved_id} (SME-01 & SME-05 300-leaf session brake)
 import json
@@ -87,6 +100,7 @@ MONUMENT_ID = {resolved_id!r}
 COHORTS = {cohort_ids!r}
 WORKER_MODEL = {worker_model!r}
 QUOTA_ARG = {quota_arg!r}
+LEAF_RESULT_SCHEMA = {leaf_schema_literal}
 
 
 def _load_leaf_briefs(prep_meta: dict) -> list:
@@ -112,10 +126,10 @@ async def run_leaf(leaf_meta: dict):
     )
     return await agent(
         prompt=prompt,
-        schema={{"type": "string"}},
+        schema=LEAF_RESULT_SCHEMA,
         role=f"Leaf p{{leaf_num}} ({{MONUMENT_ID}})",
         type_name="ephemeral_translator",
-        model=WORKER_MODEL,
+        model="inherit",
     )
 
 

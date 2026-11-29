@@ -28,12 +28,22 @@
   "source_provenance": {
     "source_dir": "Liturgical Monuments/Monument - 1738_univ_festal_offices/Source Text",
     "cohorts_dir": "Liturgical Monuments/Monument - 1738_univ_festal_offices/Cohorts",
-    "total_stanzas_extracted": 244
+    "total_stanzas_extracted": 244,
+    "dot_alias_parity": {
+      "verified": true,
+      "total_records_checked": 785,
+      "total_units": 541,
+      "valid_dot_aliases": 785,
+      "parity_pct": 100.0,
+      "violations_count": 0,
+      "violations_sample": []
+    }
   },
   "items": [
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U009",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -54,6 +64,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
         "podoben_label_raw": "On the Third Day",
         "podoben_slavonic_incipit": "Трїдне́венъ"
       },
@@ -109,6 +120,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U010",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -129,6 +141,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
         "podoben_label_raw": "On the Third Day",
         "podoben_slavonic_incipit": "Трїдне́венъ"
       },
@@ -184,6 +197,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U011",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -204,6 +218,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
         "podoben_label_raw": "On the Third Day",
         "podoben_slavonic_incipit": "Трїдне́венъ"
       },
@@ -259,6 +274,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0003.U013",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -279,6 +295,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -334,6 +351,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U006",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -354,6 +372,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -409,6 +428,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U007",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -429,6 +449,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -484,6 +505,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U008",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U008",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -504,6 +526,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -559,6 +582,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U009",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -579,6 +603,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -634,6 +659,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U011",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -654,6 +680,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_litiya.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -709,6 +736,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U013",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -729,6 +757,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
         "podoben_label_raw": "O Ye Heavenly Ranks",
         "podoben_slavonic_incipit": "Небє́сныхъ чинѡ́въ"
       },
@@ -784,6 +813,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U014",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -804,6 +834,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
         "podoben_label_raw": "O Ye Heavenly Ranks",
         "podoben_slavonic_incipit": "Небє́сныхъ чинѡ́въ"
       },
@@ -859,6 +890,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U016",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -879,6 +911,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
         "podoben_label_raw": "O Ye Heavenly Ranks",
         "podoben_slavonic_incipit": "Небє́сныхъ чинѡ́въ"
       },
@@ -934,6 +967,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0004.U018",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -954,6 +988,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1009,6 +1044,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U002",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1029,6 +1065,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1084,6 +1121,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U004",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1104,6 +1142,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1159,6 +1198,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U007",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1179,6 +1219,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1234,6 +1275,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U009",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1254,6 +1296,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1309,6 +1352,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U011",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1329,6 +1373,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1384,6 +1429,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U013",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1404,6 +1450,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1459,6 +1506,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U015",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1479,6 +1527,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1534,6 +1583,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U022",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U022",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1554,6 +1604,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
         "podoben_label_raw": "Awed by the Beauty",
         "podoben_slavonic_incipit": "Красотѣ̀ дв҃ства"
       },
@@ -1609,6 +1660,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U027",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1629,6 +1681,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1684,6 +1737,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U028",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0005.U028",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1704,6 +1758,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1759,6 +1814,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U002",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1779,6 +1835,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1834,6 +1891,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U003",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U003",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1854,6 +1912,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1902,6 +1961,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U004",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1922,6 +1982,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -1977,6 +2038,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U006",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -1997,6 +2059,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2052,6 +2115,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U008",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U008",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2072,6 +2136,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2127,6 +2192,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U009",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2147,6 +2213,7 @@
         "ode_number": 1,
         "canon_number": 2,
         "local_slot_suffix": "_c2_irmos",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2202,6 +2269,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U010",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2222,6 +2290,7 @@
         "ode_number": 1,
         "canon_number": 2,
         "local_slot_suffix": "_c2_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2277,6 +2346,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U012",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2297,6 +2367,7 @@
         "ode_number": 1,
         "canon_number": 2,
         "local_slot_suffix": "_c2_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2352,6 +2423,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U014",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2372,6 +2444,7 @@
         "ode_number": 1,
         "canon_number": 2,
         "local_slot_suffix": "_c2_theotokion",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_1.c2_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2427,6 +2500,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U015",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2447,6 +2521,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2502,6 +2577,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U017",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2522,6 +2598,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2577,6 +2654,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U018",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2597,6 +2675,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2652,6 +2731,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U019",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2672,6 +2752,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2727,6 +2808,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U021",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2747,6 +2829,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2802,6 +2885,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U023",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2822,6 +2906,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2877,6 +2962,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U024",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U024",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2897,6 +2983,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -2952,6 +3039,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U025",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -2972,6 +3060,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3027,6 +3116,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U027",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3047,6 +3137,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3102,6 +3193,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U029",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U029",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3122,6 +3214,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3177,6 +3270,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U030",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U030",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.6",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3197,6 +3291,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.6",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3252,6 +3347,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U031",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0006.U031",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.7",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3272,6 +3368,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_7",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.7",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3327,6 +3424,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U002",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3347,6 +3445,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3402,6 +3501,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U004",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3422,6 +3522,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.sessionals.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3477,6 +3578,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U005",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3497,6 +3599,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3552,6 +3655,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U006",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.ikos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3572,6 +3676,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_ikos",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.ikos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3627,6 +3732,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U007",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3647,6 +3753,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3702,6 +3809,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U008",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U008",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3722,6 +3830,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3777,6 +3886,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U010",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3797,6 +3907,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3852,6 +3963,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U012",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3872,6 +3984,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -3927,6 +4040,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U013",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -3947,6 +4061,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4002,6 +4117,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U014",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.6",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4022,6 +4138,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.6",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4077,6 +4194,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U016",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4097,6 +4215,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4152,6 +4271,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U018",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4172,6 +4292,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.kontakion_ikos.both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4227,6 +4348,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U019",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4247,6 +4369,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4302,6 +4425,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U021",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4322,6 +4446,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4377,6 +4502,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U022",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U022",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4397,6 +4523,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_irmos",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4452,6 +4579,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U023",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4472,6 +4600,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4527,6 +4656,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U025",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4547,6 +4677,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_glory",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4602,6 +4733,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U027",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4622,6 +4754,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_theotokion",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.canon_ode_9.c2_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4677,6 +4810,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U028",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U028",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.exapostilarion.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4697,6 +4831,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.exapostilarion.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4752,6 +4887,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U030",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0007.U030",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.exapostilarion.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4772,6 +4908,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.exapostilarion.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -4827,6 +4964,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U002",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4847,6 +4985,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.1",
         "podoben_label_raw": "A Marvelous Wonder",
         "podoben_slavonic_incipit": "Ди́вное чꙋ́до"
       },
@@ -4902,6 +5041,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U003",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U003",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4922,6 +5062,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.2",
         "podoben_label_raw": "A Marvelous Wonder",
         "podoben_slavonic_incipit": "Ди́вное чꙋ́до"
       },
@@ -4977,6 +5118,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U004",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -4997,6 +5139,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.3",
         "podoben_label_raw": "A Marvelous Wonder",
         "podoben_slavonic_incipit": "Ди́вное чꙋ́до"
       },
@@ -5052,6 +5195,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U005",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5072,6 +5216,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.4",
         "podoben_label_raw": "A Marvelous Wonder",
         "podoben_slavonic_incipit": "Ди́вное чꙋ́до"
       },
@@ -5127,6 +5272,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U007",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5147,6 +5293,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_praises.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5202,6 +5349,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U010",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5222,6 +5370,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5277,6 +5426,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U014",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5297,6 +5447,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5352,6 +5503,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U018",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5372,6 +5524,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5427,6 +5580,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U019",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5447,6 +5601,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5502,6 +5657,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U021",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5522,6 +5678,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5577,6 +5734,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U023",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5597,6 +5755,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5652,6 +5811,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U025",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.6",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5672,6 +5832,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.6",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5727,6 +5888,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U026",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U026",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.7",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5747,6 +5909,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_7",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.gradual.7",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5802,6 +5965,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U027",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.kontakion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5822,6 +5986,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_kontakion",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.kontakion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5877,6 +6042,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U031",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0008.U031",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5897,6 +6063,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -5952,6 +6119,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U002",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -5972,6 +6140,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6027,6 +6196,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U005",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6047,6 +6217,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.liturgy.kontakion_ikos.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6102,6 +6273,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U010",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6122,6 +6294,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6177,6 +6350,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U011",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6197,6 +6371,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6252,6 +6427,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U012",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6272,6 +6448,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6327,6 +6504,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U013",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6347,6 +6525,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6402,6 +6581,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U014",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6422,6 +6602,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6477,6 +6658,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U015",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.6",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6497,6 +6679,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.6",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6552,6 +6735,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U017",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6572,6 +6756,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6627,6 +6812,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U019",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6647,6 +6833,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -6702,6 +6889,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U021",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6722,6 +6910,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -6777,6 +6966,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0009.U023",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6797,6 +6987,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -6852,6 +7043,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U002",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6872,6 +7064,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -6927,6 +7120,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U005",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -6947,6 +7141,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.1",
         "podoben_label_raw": "As One Valiant",
         "podoben_slavonic_incipit": "Ꙗ҆́кѡ до́блѧ"
       },
@@ -7002,6 +7197,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U007",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7022,6 +7218,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.2",
         "podoben_label_raw": "As One Valiant",
         "podoben_slavonic_incipit": "Ꙗ҆́кѡ до́блѧ"
       },
@@ -7077,6 +7274,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U009",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7097,6 +7295,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.3",
         "podoben_label_raw": "As One Valiant",
         "podoben_slavonic_incipit": "Ꙗ҆́кѡ до́блѧ"
       },
@@ -7152,6 +7351,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U011",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7172,6 +7372,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7227,6 +7428,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U014",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7247,6 +7449,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7302,6 +7505,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U015",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7322,6 +7526,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7377,6 +7582,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U016",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7397,6 +7603,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7452,6 +7659,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U018",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7472,6 +7680,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7527,6 +7736,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U020",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U020",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7547,6 +7757,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -7602,6 +7813,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U022",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C001.P0010.U022",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7622,6 +7834,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -7677,6 +7890,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U002",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7697,6 +7911,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -7752,6 +7967,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U004",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7772,6 +7988,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7827,6 +8044,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U010",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7847,6 +8065,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7902,6 +8121,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U011",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7922,6 +8142,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -7977,6 +8198,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U012",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -7997,6 +8219,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_lord_i_call.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -8052,6 +8275,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U015",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8072,6 +8296,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.1",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -8127,6 +8352,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U017",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8147,6 +8373,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.2",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -8202,6 +8429,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U019",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8222,6 +8450,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.3",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -8277,6 +8506,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U021",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8297,6 +8527,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.vespers.stichera_aposticha.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -8352,6 +8583,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U024",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U024",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8372,6 +8604,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.1",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -8427,6 +8660,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U026",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U026",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8447,6 +8681,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.2",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -8502,6 +8737,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U028",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U028",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8522,6 +8758,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.3",
         "podoben_label_raw": "O House of Ephratha",
         "podoben_slavonic_incipit": "До́ме Є҆ѵфра́ѳовъ"
       },
@@ -8577,6 +8814,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U030",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0011.U030",
+      "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8597,6 +8835,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.part_i_office_of_the_feast_of_the_most_holy_myst.matins.stichera_aposticha.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -8652,6 +8891,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U006",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8672,6 +8912,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -8727,6 +8968,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U008",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U008",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8747,6 +8989,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -8802,6 +9045,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U010",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8822,6 +9066,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -8877,6 +9122,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U012",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8897,6 +9143,7 @@
         "ode_number": 1,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_1.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -8952,6 +9199,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U014",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -8972,6 +9220,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9027,6 +9276,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U016",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9047,6 +9297,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9102,6 +9353,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U017",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9122,6 +9374,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9177,6 +9430,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U019",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9197,6 +9451,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9252,6 +9507,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U021",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9272,6 +9528,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_3.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9327,6 +9584,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U023",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9347,6 +9605,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9402,6 +9661,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U025",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9422,6 +9682,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9477,6 +9738,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0012.U027",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9497,6 +9759,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9545,6 +9808,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U001",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U001",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9565,6 +9829,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9620,6 +9885,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U003",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U003",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9640,6 +9906,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9695,6 +9962,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U005",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9715,6 +9983,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_4.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9770,6 +10039,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U007",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9790,6 +10060,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9845,6 +10116,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U009",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9865,6 +10137,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9920,6 +10193,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U010",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -9940,6 +10214,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -9995,6 +10270,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U012",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10015,6 +10291,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10070,6 +10347,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U014",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10090,6 +10368,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_5.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10145,6 +10424,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U016",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10165,6 +10445,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10220,6 +10501,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U018",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10240,6 +10522,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10295,6 +10578,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U019",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10315,6 +10599,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10370,6 +10655,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U021",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10390,6 +10676,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10445,6 +10732,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U023",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10465,6 +10753,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_6.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10520,6 +10809,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U025",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.kontakion_ikos.kontakion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10540,6 +10830,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_kontakion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.kontakion_ikos.kontakion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10595,6 +10886,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U026",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U026",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.kontakion_ikos.ikos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10615,6 +10907,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_ikos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.kontakion_ikos.ikos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10670,6 +10963,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U027",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10690,6 +10984,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10745,6 +11040,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U029",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U029",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10765,6 +11061,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10820,6 +11117,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U030",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U030",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10840,6 +11138,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10895,6 +11194,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U032",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U032",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10915,6 +11215,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -10970,6 +11271,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U034",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U034",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -10990,6 +11292,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11047,6 +11350,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U035",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U035",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_katavasia",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11067,6 +11371,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_katavasia",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_7.c1_katavasia",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11124,6 +11429,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U036",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U036",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11144,6 +11450,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11199,6 +11506,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U038",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U038",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11219,6 +11527,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11274,6 +11583,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U039",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U039",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11294,6 +11604,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11349,6 +11660,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U041",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0013.U041",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11369,6 +11681,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11424,6 +11737,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U001",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U001",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11444,6 +11758,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11499,6 +11814,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U003",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U003",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11519,6 +11835,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_8.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11574,6 +11891,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U005",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11594,6 +11912,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11649,6 +11968,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U006",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11669,6 +11989,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_irmos",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11717,6 +12038,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U009",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11737,6 +12059,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11792,6 +12115,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U010",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11812,6 +12136,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11867,6 +12192,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U012",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11887,6 +12213,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_glory",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -11942,6 +12269,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U014",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -11962,6 +12290,7 @@
         "ode_number": 9,
         "canon_number": 2,
         "local_slot_suffix": "_c2_theotokion",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.canon_ode_9.c2_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12017,6 +12346,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U017",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.exapostilarion.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12037,6 +12367,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.exapostilarion.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12092,6 +12423,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U021",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12112,6 +12444,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.1",
         "podoben_label_raw": "Thine Angels shall go forth, O Savior",
         "podoben_slavonic_incipit": "А҆́гг҃ли твоѝ прїи́дꙋтъ"
       },
@@ -12167,6 +12500,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U022",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U022",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12187,6 +12521,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.2",
         "podoben_label_raw": "Thine Angels shall go forth, O Savior",
         "podoben_slavonic_incipit": "А҆́гг҃ли твоѝ прїи́дꙋтъ"
       },
@@ -12242,6 +12577,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U023",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12262,6 +12598,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.3",
         "podoben_label_raw": "Thine Angels shall go forth, O Savior",
         "podoben_slavonic_incipit": "А҆́гг҃ли твоѝ прїи́дꙋтъ"
       },
@@ -12317,6 +12654,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U025",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12337,6 +12675,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.liturgy_ordinary.glory_both_now",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12392,6 +12731,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U030",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U030",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12412,6 +12752,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12467,6 +12808,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U033",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0014.U033",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12487,6 +12829,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12542,6 +12885,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U002",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12562,6 +12906,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12617,6 +12962,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U005",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12637,6 +12983,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12692,6 +13039,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U007",
+      "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12712,6 +13060,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.office_of_the_feast_of_the_compassion_of_the_mos.liturgy.beatitudes.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -12767,6 +13116,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U013",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12787,6 +13137,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.1",
         "podoben_label_raw": "O All-Praised Martyrs",
         "podoben_slavonic_incipit": "Прехва́льнїи мч҃ницы"
       },
@@ -12842,6 +13193,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U014",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12862,6 +13214,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.2",
         "podoben_label_raw": "O All-Praised Martyrs",
         "podoben_slavonic_incipit": "Прехва́льнїи мч҃ницы"
       },
@@ -12917,6 +13270,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U015",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -12937,6 +13291,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.3",
         "podoben_label_raw": "O All-Praised Martyrs",
         "podoben_slavonic_incipit": "Прехва́льнїи мч҃ницы"
       },
@@ -12992,6 +13347,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U016",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13012,6 +13368,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.4",
         "podoben_label_raw": "O All-Praised Martyrs",
         "podoben_slavonic_incipit": "Прехва́льнїи мч҃ницы"
       },
@@ -13067,6 +13424,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0015.U017",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13087,6 +13445,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.5",
         "podoben_label_raw": "O All-Praised Martyrs",
         "podoben_slavonic_incipit": "Прехва́льнїи мч҃ницы"
       },
@@ -13142,6 +13501,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0016.U001",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0016.U001",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.6",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13162,6 +13522,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_6",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.6",
         "podoben_label_raw": "O All-Praised Martyrs",
         "podoben_slavonic_incipit": "Прехва́льнїи мч҃ницы"
       },
@@ -13217,6 +13578,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0016.U003",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0016.U003",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13237,6 +13599,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -13292,6 +13655,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0016.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0016.U013",
+      "dot_alias": "men.0916.liturgy.stichera_litiya.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13312,6 +13676,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.liturgy.stichera_litiya.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -13367,6 +13732,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U002",
+      "dot_alias": "men.0916.liturgy.stichera_litiya.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13387,6 +13753,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.0916.liturgy.stichera_litiya.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -13442,6 +13809,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U003",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U003",
+      "dot_alias": "men.0916.liturgy.stichera_litiya.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13462,6 +13830,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.0916.liturgy.stichera_litiya.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -13517,6 +13886,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U004",
+      "dot_alias": "men.0916.liturgy.gradual.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13537,6 +13907,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.0916.liturgy.gradual.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -13592,6 +13963,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U006",
+      "dot_alias": "men.0916.liturgy.gradual.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13612,6 +13984,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.0916.liturgy.gradual.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -13667,6 +14040,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U010",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U010",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13687,6 +14061,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.1",
         "podoben_label_raw": "As One Valiant",
         "podoben_slavonic_incipit": "Ꙗ҆́кѡ до́блѧ"
       },
@@ -13742,6 +14117,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U012",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13762,6 +14138,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.2",
         "podoben_label_raw": "As One Valiant",
         "podoben_slavonic_incipit": "Ꙗ҆́кѡ до́блѧ"
       },
@@ -13817,6 +14194,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U014",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13837,6 +14215,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.3",
         "podoben_label_raw": "As One Valiant",
         "podoben_slavonic_incipit": "Ꙗ҆́кѡ до́блѧ"
       },
@@ -13892,6 +14271,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U016",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13912,6 +14292,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -13967,6 +14348,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0017.U019",
+      "dot_alias": "men.0916.liturgy.liturgy_ordinary.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -13987,6 +14369,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.0916.liturgy.liturgy_ordinary.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14042,6 +14425,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U002",
+      "dot_alias": "men.0916.matins.sessionals.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14062,6 +14446,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.matins.sessionals.1",
         "podoben_label_raw": "Of Wisdom",
         "podoben_slavonic_incipit": "Премꙋ́дрости"
       },
@@ -14117,6 +14502,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U005",
+      "dot_alias": "men.0916.matins.sessionals.glory_both_now",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14137,6 +14523,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory_both_now",
+        "dot_alias": "men.0916.matins.sessionals.glory_both_now",
         "podoben_label_raw": "Joseph Was Amazed",
         "podoben_slavonic_incipit": "Оу҆диви́сѧ І҆ѡ́сифъ"
       },
@@ -14192,6 +14579,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U009",
+      "dot_alias": "men.0916.matins.sessionals.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14212,6 +14600,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.0916.matins.sessionals.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14267,6 +14656,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U017",
+      "dot_alias": "men.0916.matins.sessionals.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14287,6 +14677,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.0916.matins.sessionals.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14342,6 +14733,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U023",
+      "dot_alias": "men.0916.matins.matins_ordinary.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14362,6 +14754,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.matins.matins_ordinary.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14417,6 +14810,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U025",
+      "dot_alias": "men.0916.matins.matins_ordinary.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14437,6 +14831,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.0916.matins.matins_ordinary.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14492,6 +14887,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U026",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U026",
+      "dot_alias": "men.0916.matins.matins_ordinary.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14512,6 +14908,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.0916.matins.matins_ordinary.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14567,6 +14964,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0018.U027",
+      "dot_alias": "men.0916.matins.matins_ordinary.4",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14587,6 +14985,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_4",
+        "dot_alias": "men.0916.matins.matins_ordinary.4",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14642,6 +15041,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U001",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U001",
+      "dot_alias": "men.0916.matins.matins_ordinary.5",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14662,6 +15062,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_5",
+        "dot_alias": "men.0916.matins.matins_ordinary.5",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14717,6 +15118,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U003",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U003",
+      "dot_alias": "men.0916.matins.canon_ode_3.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14737,6 +15139,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.0916.matins.canon_ode_3.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14792,6 +15195,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U005",
+      "dot_alias": "men.0916.matins.canon_ode_3.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14812,6 +15216,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.0916.matins.canon_ode_3.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14867,6 +15272,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U006",
+      "dot_alias": "men.0916.matins.canon_ode_3.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14887,6 +15293,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.0916.matins.canon_ode_3.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -14942,6 +15349,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U007",
+      "dot_alias": "men.0916.matins.canon_ode_3.c1_3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -14962,6 +15370,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
+        "dot_alias": "men.0916.matins.canon_ode_3.c1_3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15017,6 +15426,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U008",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U008",
+      "dot_alias": "men.0916.matins.canon_ode_3.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15037,6 +15447,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.0916.matins.canon_ode_3.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15092,6 +15503,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U009",
+      "dot_alias": "men.0916.matins.canon_ode_3.c1_katavasia",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15112,6 +15524,7 @@
         "ode_number": 3,
         "canon_number": 1,
         "local_slot_suffix": "_c1_katavasia",
+        "dot_alias": "men.0916.matins.canon_ode_3.c1_katavasia",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15167,6 +15580,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U011",
+      "dot_alias": "men.0916.matins.sessionals.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15187,6 +15601,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.matins.sessionals.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15242,6 +15657,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U013",
+      "dot_alias": "men.0916.matins.canon_ode_4.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15262,6 +15678,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.0916.matins.canon_ode_4.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15317,6 +15734,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U015",
+      "dot_alias": "men.0916.matins.canon_ode_4.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15337,6 +15755,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.0916.matins.canon_ode_4.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15385,6 +15804,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U016",
+      "dot_alias": "men.0916.matins.canon_ode_4.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15405,6 +15825,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.0916.matins.canon_ode_4.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15460,6 +15881,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U017",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U017",
+      "dot_alias": "men.0916.matins.canon_ode_4.c1_3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15480,6 +15902,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
+        "dot_alias": "men.0916.matins.canon_ode_4.c1_3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15535,6 +15958,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U018",
+      "dot_alias": "men.0916.matins.canon_ode_4.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15555,6 +15979,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.0916.matins.canon_ode_4.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15610,6 +16035,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U019",
+      "dot_alias": "men.0916.matins.canon_ode_4.c1_katavasia",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15630,6 +16056,7 @@
         "ode_number": 4,
         "canon_number": 1,
         "local_slot_suffix": "_c1_katavasia",
+        "dot_alias": "men.0916.matins.canon_ode_4.c1_katavasia",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15685,6 +16112,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U020",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U020",
+      "dot_alias": "men.0916.matins.canon_ode_5.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15705,6 +16133,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.0916.matins.canon_ode_5.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15760,6 +16189,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U022",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U022",
+      "dot_alias": "men.0916.matins.canon_ode_5.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15780,6 +16210,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.0916.matins.canon_ode_5.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15835,6 +16266,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U023",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U023",
+      "dot_alias": "men.0916.matins.canon_ode_5.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15855,6 +16287,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.0916.matins.canon_ode_5.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15910,6 +16343,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U024",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U024",
+      "dot_alias": "men.0916.matins.canon_ode_5.c1_3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -15930,6 +16364,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
+        "dot_alias": "men.0916.matins.canon_ode_5.c1_3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -15985,6 +16420,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U025",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U025",
+      "dot_alias": "men.0916.matins.canon_ode_5.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16005,6 +16441,7 @@
         "ode_number": 5,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.0916.matins.canon_ode_5.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16060,6 +16497,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U027",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U027",
+      "dot_alias": "men.0916.matins.canon_ode_6.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16080,6 +16518,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.0916.matins.canon_ode_6.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16135,6 +16574,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U029",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U029",
+      "dot_alias": "men.0916.matins.canon_ode_6.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16155,6 +16595,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.0916.matins.canon_ode_6.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16210,6 +16651,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U030",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U030",
+      "dot_alias": "men.0916.matins.canon_ode_6.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16230,6 +16672,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.0916.matins.canon_ode_6.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16285,6 +16728,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U031",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U031",
+      "dot_alias": "men.0916.matins.canon_ode_6.c1_3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16305,6 +16749,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
+        "dot_alias": "men.0916.matins.canon_ode_6.c1_3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16360,6 +16805,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U032",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U032",
+      "dot_alias": "men.0916.matins.canon_ode_6.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16380,6 +16826,7 @@
         "ode_number": 6,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.0916.matins.canon_ode_6.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16435,6 +16882,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U034",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0019.U034",
+      "dot_alias": "men.0916.matins.kontakion_ikos.kontakion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16455,6 +16903,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_kontakion",
+        "dot_alias": "men.0916.matins.kontakion_ikos.kontakion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16510,6 +16959,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U001",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U001",
+      "dot_alias": "men.0916.matins.kontakion_ikos.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16530,6 +16980,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.0916.matins.kontakion_ikos.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16585,6 +17036,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U002",
+      "dot_alias": "men.0916.matins.canon_ode_7.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16605,6 +17057,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.0916.matins.canon_ode_7.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16660,6 +17113,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U004",
+      "dot_alias": "men.0916.matins.canon_ode_7.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16680,6 +17134,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.0916.matins.canon_ode_7.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16735,6 +17190,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U005",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U005",
+      "dot_alias": "men.0916.matins.canon_ode_7.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16755,6 +17211,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.0916.matins.canon_ode_7.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16810,6 +17267,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U006",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U006",
+      "dot_alias": "men.0916.matins.canon_ode_7.c1_3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16830,6 +17288,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
+        "dot_alias": "men.0916.matins.canon_ode_7.c1_3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16885,6 +17344,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U007",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U007",
+      "dot_alias": "men.0916.matins.canon_ode_7.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16905,6 +17365,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.0916.matins.canon_ode_7.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -16962,6 +17423,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U008",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U008",
+      "dot_alias": "men.0916.matins.canon_ode_7.c1_katavasia",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -16982,6 +17444,7 @@
         "ode_number": 7,
         "canon_number": 1,
         "local_slot_suffix": "_c1_katavasia",
+        "dot_alias": "men.0916.matins.canon_ode_7.c1_katavasia",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17039,6 +17502,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U009",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U009",
+      "dot_alias": "men.0916.matins.canon_ode_8.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17059,6 +17523,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.0916.matins.canon_ode_8.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17114,6 +17579,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U011",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U011",
+      "dot_alias": "men.0916.matins.canon_ode_8.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17134,6 +17600,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.0916.matins.canon_ode_8.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17182,6 +17649,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U012",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U012",
+      "dot_alias": "men.0916.matins.canon_ode_8.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17202,6 +17670,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.0916.matins.canon_ode_8.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17257,6 +17726,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U013",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U013",
+      "dot_alias": "men.0916.matins.canon_ode_8.c1_3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17277,6 +17747,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_3",
+        "dot_alias": "men.0916.matins.canon_ode_8.c1_3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17332,6 +17803,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U014",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U014",
+      "dot_alias": "men.0916.matins.canon_ode_8.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17352,6 +17824,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.0916.matins.canon_ode_8.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17407,6 +17880,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U015",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U015",
+      "dot_alias": "men.0916.matins.canon_ode_8.c1_katavasia",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17427,6 +17901,7 @@
         "ode_number": 8,
         "canon_number": 1,
         "local_slot_suffix": "_c1_katavasia",
+        "dot_alias": "men.0916.matins.canon_ode_8.c1_katavasia",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17482,6 +17957,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U016",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U016",
+      "dot_alias": "men.0916.matins.canon_ode_9.c1_irmos",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17502,6 +17978,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_irmos",
+        "dot_alias": "men.0916.matins.canon_ode_9.c1_irmos",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17557,6 +18034,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U018",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U018",
+      "dot_alias": "men.0916.matins.canon_ode_9.c1_glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17577,6 +18055,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_glory",
+        "dot_alias": "men.0916.matins.canon_ode_9.c1_glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17632,6 +18111,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U019",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U019",
+      "dot_alias": "men.0916.matins.canon_ode_9.c1_1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17652,6 +18132,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_1",
+        "dot_alias": "men.0916.matins.canon_ode_9.c1_1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17707,6 +18188,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U020",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U020",
+      "dot_alias": "men.0916.matins.canon_ode_9.c1_2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17727,6 +18209,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_2",
+        "dot_alias": "men.0916.matins.canon_ode_9.c1_2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17782,6 +18265,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U021",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U021",
+      "dot_alias": "men.0916.matins.canon_ode_9.c1_theotokion",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17802,6 +18286,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_theotokion",
+        "dot_alias": "men.0916.matins.canon_ode_9.c1_theotokion",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17857,6 +18342,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U022",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U022",
+      "dot_alias": "men.0916.matins.canon_ode_9.c1_katavasia",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17877,6 +18363,7 @@
         "ode_number": 9,
         "canon_number": 1,
         "local_slot_suffix": "_c1_katavasia",
+        "dot_alias": "men.0916.matins.canon_ode_9.c1_katavasia",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -17932,6 +18419,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U024",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U024",
+      "dot_alias": "men.0916.matins.exapostilarion.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -17952,6 +18440,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.matins.exapostilarion.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -18007,6 +18496,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U028",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C002.P0020.U028",
+      "dot_alias": "men.0916.matins.stichera_praises.1",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -18027,6 +18517,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_1",
+        "dot_alias": "men.0916.matins.stichera_praises.1",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -18082,6 +18573,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C003.P0021.U001",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C003.P0021.U001",
+      "dot_alias": "men.0916.matins.stichera_praises.2",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -18102,6 +18594,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_2",
+        "dot_alias": "men.0916.matins.stichera_praises.2",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -18157,6 +18650,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C003.P0021.U002",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C003.P0021.U002",
+      "dot_alias": "men.0916.matins.stichera_praises.3",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -18177,6 +18671,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_3",
+        "dot_alias": "men.0916.matins.stichera_praises.3",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
@@ -18232,6 +18727,7 @@
     {
       "physical_unit_id": "ANT.1738_UNIV_FESTAL_OFFICES.C003.P0021.U004",
       "corpus_id": "ANT.1738_UNIV_FESTAL_OFFICES.C003.P0021.U004",
+      "dot_alias": "men.0916.matins.stichera_praises.glory",
       "monument_id": "1738_univ_festal_offices",
       "monument_type": "anthologion",
       "canonical_recension_witness_id": "kyivan_ruthenian_critical",
@@ -18252,6 +18748,7 @@
         "ode_number": null,
         "canon_number": null,
         "local_slot_suffix": "_glory",
+        "dot_alias": "men.0916.matins.stichera_praises.glory",
         "podoben_label_raw": null,
         "podoben_slavonic_incipit": null
       },
