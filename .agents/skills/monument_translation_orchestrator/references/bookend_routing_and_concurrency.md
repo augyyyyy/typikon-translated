@@ -42,8 +42,8 @@
 
 ## 2. Phase 1: Epoch-Pinned Sprint (`PHASE_1_FLASH_SPRINT` — `Gemini 4 Hydrogen (High)`)
 
-### 2.1 Lean Custom Worker Subagent (`ephemeral_translator`)
-- Define via `define_subagent` (`EnableWriteTools=True`, `EnableSubagentTools=False`, `EnableMCPTools=False`) and invoke with `Model="inherit"` strictly pinned per `_brain/EPOCH_PIN.json` across 100% of Phase 1 cohorts and retries (unpinned floating aliases are prohibited by `SME-01`).
+### 2.1 Stateless `run_workflow` & Lean Worker Subagent (`ephemeral_translator`)
+- Phase 1 dispatches via the stateless `run_workflow` loop emitted by `py scripts/emit_monument_workflow.py --monument <ID> --out scratch/run_<ID>.py --json` (`pipeline()` over cohorts up to the SME-05 300-leaf/30-cohort brake, calling `parallel()` over 10 single-leaf `agent(..., schema=LEAF_RESULT_SCHEMA, type_name="ephemeral_translator", model="inherit")` workers; unpinned floating aliases are prohibited by `SME-01`).
 - Runtime tool calls and post-cohort trajectories are enforced by `.agents/scripts/governance_gate.py` (`PreToolUse` hook, `timeout: 15`) and `scripts/audit_transcript_trajectory.py` (Vector 11):
   1. Blocks `search_web` (`Rule 1` & `Rule 16`).
   2. Blocks `.py` generator script creation (`SGC-01A`) and restricts file writes strictly to `Source Text/`, `Draft/`, `Audit_Reports/`, `scratch/`, or `.gemini/antigravity/brain/`.

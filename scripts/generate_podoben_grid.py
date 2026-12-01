@@ -35,9 +35,22 @@ if sys.stdout and hasattr(sys.stdout, "reconfigure"):
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+HUB_SCRIPTS_DIR = PROJECT_ROOT.parent / "scripts"
+if str(HUB_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(HUB_SCRIPTS_DIR))
+
+from ecosystem_genome import SUPERSCRIPT_CYRILLIC_MAP, normalize_slavonic_stem  # noqa: E402
+
 REGISTRY_FILE = PROJECT_ROOT / "data" / "liturgical_primitives_registry.json"
 
-DIACRITICS_RE = re.compile(r"[\u0300-\u036f\u0483-\u0487\u2de0-\u2dff\ua670-\ua67f]")
+DIACRITICS_RE = re.compile(r"[\u0300-\u036f\u0483-\u0487\ua670-\ua67f]")
+
+
+def _fold_superscript_cyrillic(text: str) -> str:
+    """Fold U+2DE0..U+2DFF superscript Cyrillic letters to base Cyrillic letters (SGC-11)."""
+    if not text or not any("\u2de0" <= ch <= "\u2dff" for ch in text):
+        return text
+    return "".join(SUPERSCRIPT_CYRILLIC_MAP.get(ch, ch) for ch in text)
 SLAV_POD_RE = re.compile(
     r"(?:^|[\s\.\*:])(Подо́?б?е?н?ъ?|Подѡ́?б?е?н?ъ?|По́?д(?:о́?б?)?|По̀?|Гла́мо(?:\s*\[Подобен\])?)(?:\s*:\s*|\s*,\s+|\.\s+)(.*)$",
     re.IGNORECASE,
@@ -127,6 +140,10 @@ TITLO_CONTRACTIONS: Dict[str, str] = {
     "кртаобразно": "крестообразно",
     "кртообразно": "крестообразно",
     "гди": "господи",
+    "гдси": "господи",
+    "гдсь": "господь",
+    "гдса": "господа",
+    "гдсу": "господу",
     "гдни": "господни",
     "гдь": "господь",
     "гд": "господь",
@@ -196,7 +213,7 @@ def normalize_slavonic_tier2(text: str) -> str:
     """Normalizes Church Slavonic and Ruthenian/Ukrainian orthography & titla to a canonical stem."""
     if not text:
         return ""
-    s = DIACRITICS_RE.sub("", text.lower())
+    s = DIACRITICS_RE.sub("", _fold_superscript_cyrillic(text.lower()))
     s = s.replace("\u1c82у", "у").replace("оу", "у")
     replacements = {
         "\u0450": "е",
@@ -434,7 +451,7 @@ def transliterate_to_ascii_slug(text: str, max_words: int = 5, max_chars: int = 
     if not text:
         return ""
     cleaned = re.sub(r"\[\^\d+\]", "", text)
-    decomposed = unicodedata.normalize("NFD", cleaned.lower())
+    decomposed = unicodedata.normalize("NFD", _fold_superscript_cyrillic(cleaned.lower()))
     stripped = DIACRITICS_RE.sub("", decomposed)
     stripped = stripped.replace("\u1c82у", "у").replace("оу", "у").replace("\u1c82", "о").replace("\u1c8a", "у")
     out_chars: List[str] = []
@@ -1002,7 +1019,7 @@ def extract_podoben_grid_data(monument_id: str = "1630_lviv_octoechos") -> Tuple
                 s_lns = source_leaves.get(curr_leaf, [])
                 s_pods: List[str] = []
                 for sl_idx, sl in enumerate(s_lns):
-                    sl_no_diac = DIACRITICS_RE.sub("", sl)
+                    sl_no_diac = DIACRITICS_RE.sub("", _fold_superscript_cyrillic(sl))
                     ms = SLAV_POD_RE.search(sl) or SLAV_POD_RE.search(sl_no_diac)
                     if ms:
                         colon_parts = re.split(

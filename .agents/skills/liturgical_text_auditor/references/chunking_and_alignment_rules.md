@@ -28,8 +28,8 @@ Enforced by `scripts/structural_audit.py` during Phase 1 Small Pause Gates and b
 ---
 
 ## 3. Quantitative Recension Affinity Auditing (`scripts/recension_detector.py`)
-Run on any completed monument or cohort to classify recensional markers against `../Shared_Lexicon/typikon_recension_grid.json`:
+Run on any completed monument or cohort to classify recensional markers against `data/dictionaries/source_ink_recension_grid.json`:
 ```powershell
-py scripts/recension_detector.py --target "<workspace>"
+py scripts/recension_detector.py --monument <ID>
 ```
 Evaluates the 5 Kachmar diagnostic dimensions: (1) Prosphora count (1 vs. 4 vs. 5), (2) Creed *Filioque* treatment, (3) Third Hour Epiclesis presence/absence, (4) Hierarchical commemoration formulas, and (5) Ruthenian chant/realia markers (*Samohlasen, Podoben, Tetrapod, Klepalo*).

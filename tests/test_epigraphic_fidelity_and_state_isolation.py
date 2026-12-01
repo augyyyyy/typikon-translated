@@ -76,8 +76,8 @@ def test_monument_state_isolation():
     p8 = get_state_file_path("1629_kyiv_octoechos")
     p9 = get_state_file_path("1630_lviv_octoechos")
     assert p8 != p9
-    assert "Monument 8 - 1629 Kyiv Octoechos" in str(p8)
-    assert "Monument 9 - 1630 Lviv Octoechos" in str(p9)
+    assert "1629_kyiv_octoechos" in str(p8)
+    assert "1630_lviv_octoechos" in str(p9)
 
     st8 = load_state("1629_kyiv_octoechos")
     st9 = load_state("1630_lviv_octoechos")

@@ -25,11 +25,15 @@ if sys.stdout and hasattr(sys.stdout, "reconfigure"):
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+HUB_SCRIPTS_DIR = PROJECT_ROOT.parent / "scripts"
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+if str(HUB_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(HUB_SCRIPTS_DIR))
 
+from ecosystem_genome import SUPERSCRIPT_CYRILLIC_MAP, normalize_slavonic_stem  # noqa: E402
 from scripts.generate_podoben_grid import (
     TONE_WORD_MAP,
     extract_podoben_clause_and_tone,
@@ -41,10 +45,17 @@ from scripts.generate_podoben_grid import (
 CONCORDANCE_FILE = PROJECT_ROOT / "data" / "byzantine_automela_concordance.json"
 OUT_REGISTRY_FILE = PROJECT_ROOT / "data" / "liturgical_primitives_registry.json"
 CODEX_REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
-MONUMENT_WS = PROJECT_ROOT / "Liturgical Monuments" / "Monument 9 - 1630 Lviv Octoechos"
+MONUMENT_WS = PROJECT_ROOT / "Liturgical Monuments" / "1630_lviv_octoechos"
 IRMOLOGION_SHARD = PROJECT_ROOT.parent / "Shared_Lexicon" / "atomic_corpus" / "03_irmologion.json"
 
-DIACRITICS_RE = re.compile(r"[\u0300-\u036f\u0483-\u0487\u2de0-\u2dff\ua670-\ua67f]")
+DIACRITICS_RE = re.compile(r"[\u0300-\u036f\u0483-\u0487\ua670-\ua67f]")
+
+
+def _fold_superscript_cyrillic(text: str) -> str:
+    """Fold U+2DE0..U+2DFF superscript Cyrillic letters to base Cyrillic letters (SGC-11)."""
+    if not text or not any("\u2de0" <= ch <= "\u2dff" for ch in text):
+        return text
+    return "".join(SUPERSCRIPT_CYRILLIC_MAP.get(ch, ch) for ch in text)
 
 
 def normalize_slav_stem(s: str) -> str:
@@ -305,7 +316,7 @@ def build_primitives_registry() -> Dict[str, Any]:
     def _extract_slav_pods_from_lines(s_lines: List[str]) -> List[str]:
         out: List[str] = []
         for idx_s, sl in enumerate(s_lines):
-            sl_no_diac = DIACRITICS_RE.sub("", sl)
+            sl_no_diac = DIACRITICS_RE.sub("", _fold_superscript_cyrillic(sl))
             ms = slav_pod_re.search(sl) or slav_pod_re.search(sl_no_diac)
             if ms:
                 rest = _extract_slavonic_podoben_incipit(sl)

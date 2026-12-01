@@ -16,35 +16,66 @@ scratch_*.png
 __pycache__/
 *.pyc
 
-# Local backup and scratch temp files
+# Local backup, quarantine, and scratch directories
+_antigravity_cold_evictions/
 archive/
-scratch/.locks/
-**/scratch/CLEANED_RAW_*
-**/scratch/STITCHED_*
-**/scratch/temp_*
-**/scratch/step*
-**/scratch/dump*
-**/scratch/thinking*
-**/scratch/*_dump*
-**/scratch/inspect_*
-**/scratch/check_*
-**/scratch/find_*
+archive*/
+scratch/
+**/scratch/
 
-# Ignore Windows Desktop customization files
+# Ignore Windows & macOS metadata files
 desktop.ini
 [Dd]esktop.ini
+Thumbs.db
+.DS_Store
 
-# Page extractions and temporary vision files
-**/scratch/*.png
-**/scratch/*.jpg
-**/scratch/*.jpeg
-**/scratch/*.pdf
-**/scratch/*.txt
-**/scratch/**/*.png
-**/scratch/**/*.jpg
-**/scratch/**/*.jpeg
-**/scratch/**/*.pdf
-**/scratch/**/*.txt
+# Heavy archives, media, and databases
+*.zip
+*.7z
+*.rar
+*.tar.gz
+*.db
+*.sqlite*
+*.parquet
+*.pkl
+*.bin
+*.wav
+*.flac
+*.mp4
+
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+*credentials*.json
+*client_secret*
+*.pem
+*.key
+*.pfx
+
+# Individual corpus deliverables >= 25 MB (preserve < 25 MB deliverables per Rule D3)
+Liturgical Monuments/1491_krakow_fiol_horologion/Final MD/1491_krakow_fiol_horologion_atomic_corpus.json
+Liturgical Monuments/1606_striatyn_balaban_trebnyk/Final MD/1606_striatyn_balaban_trebnyk_atomic_corpus.json
+Liturgical Monuments/1630_lviv_octoechos/Final MD/1630_lviv_octoechos_atomic_corpus.json
+Liturgical Monuments/1640_kyiv_triodion/Final MD/1640_kyiv_triodion_atomic_corpus.json
+Liturgical Monuments/1642_lviv_slozka_pentecostarion/Final MD/1642_lviv_slozka_pentecostarion_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_01_sep/Final MD/1761_pochaiv_minea_01_sep_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_02_oct/Final MD/1761_pochaiv_minea_02_oct_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_03_nov/Final MD/1761_pochaiv_minea_03_nov_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_04_dec/Final MD/1761_pochaiv_minea_04_dec_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_05_jan/Final MD/1761_pochaiv_minea_05_jan_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_10_jun/Final MD/1761_pochaiv_minea_10_jun_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_11_jul/Final MD/1761_pochaiv_minea_11_jul_atomic_corpus.json
+Liturgical Monuments/1761_pochaiv_minea_12_aug/Final MD/1761_pochaiv_minea_12_aug_atomic_corpus.json
+Liturgical Monuments/1785_kyiv_caves_fathers_services/Final MD/1785_kyiv_caves_fathers_services_atomic_corpus.json
+Liturgical Monuments/1888_violakis_typikon/Final MD/1888_violakis_typikon_atomic_corpus.json
+Liturgical Monuments/1895_lviv_octoechos/Final MD/1895_lviv_octoechos_atomic_corpus.json
+Liturgical Monuments/1895_lviv_octoechos/Final MD/1895_lviv_octoechos_propers_corpus.json
+Liturgical Monuments/1899_dolnytsky_typikon/Final MD/1899_dolnytsky_typikon_atomic_corpus.json
+Liturgical Monuments/1906_lviv_triodion_lenten/Final MD/1906_lviv_triodion_lenten_atomic_corpus.json
+Liturgical Monuments/1907_lviv_pentecostarion/Final MD/1907_lviv_pentecostarion_atomic_corpus.json
+Liturgical Monuments/1910_skaballanovich_typikon/Final MD/1910_skaballanovich_typikon_atomic_corpus.json
+Liturgical Monuments/2010_lviv_typikon/Final MD/2010_lviv_typikon_atomic_corpus.json
 
 # Python Virtual Environments
 .venv/

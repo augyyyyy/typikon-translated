@@ -61,7 +61,7 @@ def test_v5_footnote_critical_apparatus_sgc02_and_body_id_stability() -> None:
     corpus_path = (
         PROJECT_ROOT
         / "Liturgical Monuments"
-        / "Monument 2 - 1899 Dolnytsky Typikon"
+        / "1899_dolnytsky_typikon"
         / "Final MD"
         / "1899_dolnytsky_typikon_atomic_corpus.json"
     )
@@ -200,17 +200,17 @@ def test_wave1_showcase_pdfs_exist_with_hierarchical_bookmarks() -> None:
     showcase_pdfs = [
         PROJECT_ROOT
         / "Liturgical Monuments"
-        / "Monument 2 - 1899 Dolnytsky Typikon"
+        / "1899_dolnytsky_typikon"
         / "Final MD"
         / "1899_dolnytsky_typikon_complete.pdf",
         PROJECT_ROOT
         / "Liturgical Monuments"
-        / "Monument 22.10 - 1761 Pochayiv Menaion June"
+        / "1761_pochaiv_minea_10_jun"
         / "Final MD"
         / "1761_pochaiv_minea_10_jun_complete.pdf",
         PROJECT_ROOT
         / "Liturgical Monuments"
-        / "Monument - 1491_krakow_fiol_octoechos"
+        / "1491_krakow_fiol_octoechos"
         / "Final MD"
         / "1491_krakow_fiol_octoechos_complete.pdf",
     ]

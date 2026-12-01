@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:14:09.751478+00:00",
+  "generated_at": "2026-11-30T13:44:48.641568+00:00",
   "corpus_schema": "5.0.0",
   "canonical_recension_witness_id": "kyivan_ruthenian_critical",
   "canonical_recension_title": "Kyivan-Galician Ruthenian Critical Recension",
@@ -15,22 +15,22 @@
   ],
   "total_monuments_extracted": 40,
   "propers_bearing_monuments_count": 33,
-  "total_atomic_units_extracted": 230030,
+  "total_atomic_units_extracted": 218814,
   "global_counts_by_unit_class": {
-    "PROPER_HYMN": 79817,
+    "PROPER_HYMN": 79520,
     "SACERDOTAL_PRAYER": 801,
     "LITANY_OR_DIALOGUE": 3674,
-    "FIXED_ORDINARY_OR_LECTION": 17909,
-    "RUBRIC_OR_STATUTE": 75692,
-    "FOOTNOTE_CRITICAL_APPARATUS": 52137
+    "FIXED_ORDINARY_OR_LECTION": 17874,
+    "RUBRIC_OR_STATUTE": 76026,
+    "FOOTNOTE_CRITICAL_APPARATUS": 40919
   },
   "global_counts_by_target_shard": {
-    "01_ordinarium_primitives.json": 68906,
-    "02_sticherarion.json": 30699,
-    "03_irmologion.json": 9622,
-    "04_kanonnik.json": 39496,
+    "01_ordinarium_primitives.json": 69205,
+    "02_sticherarion.json": 30519,
+    "03_irmologion.json": 9621,
+    "04_kanonnik.json": 39380,
     "05_typikon_and_statutes.json": 23481,
-    "07_scholarly_commentary_and_concordance_index.json": 57826
+    "07_scholarly_commentary_and_concordance_index.json": 46608
   },
   "monument_chronology_year_map": {
     "2010_lviv_typikon": 2010,
@@ -139,7 +139,7 @@
       "euchological_units_count": 261,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_2010_lviv_typikon.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 0 - 2010 Lviv Typikon/Final MD/2010_lviv_typikon_atomic_corpus.json",
+      "atomic_corpus_path": "Translation/Liturgical Monuments/2010_lviv_typikon/Final MD/2010_lviv_typikon_atomic_corpus.json",
       "propers_corpus_path": null
     },
     {
@@ -171,7 +171,7 @@
       "euchological_units_count": 10,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1891_lviv_synod.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 1 - 1891 Lviv Synod/Final MD/1891_lviv_synod_atomic_corpus.json",
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1891_lviv_synod/Final MD/1891_lviv_synod_atomic_corpus.json",
       "propers_corpus_path": null
     },
     {
@@ -203,7 +203,7 @@
       "euchological_units_count": 38,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1899_dolnytsky_typikon.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 2 - 1899 Dolnytsky Typikon/Final MD/1899_dolnytsky_typikon_atomic_corpus.json",
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1899_dolnytsky_typikon/Final MD/1899_dolnytsky_typikon_atomic_corpus.json",
       "propers_corpus_path": null
     },
     {
@@ -235,7 +235,7 @@
       "euchological_units_count": 79,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1901_mikita_typikon.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 3 - 1901 Mikita Typikon/Final MD/1901_mikita_typikon_atomic_corpus.json",
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1901_mikita_typikon/Final MD/1901_mikita_typikon_atomic_corpus.json",
       "propers_corpus_path": null
     },
     {
@@ -267,7 +267,7 @@
       "euchological_units_count": 100,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1852_doskovsky_typikon.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 4 - 1852 Doskovsky Typikon/Final MD/1852_doskovsky_typikon_atomic_corpus.json",
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1852_doskovsky_typikon/Final MD/1852_doskovsky_typikon_atomic_corpus.json",
       "propers_corpus_path": null
     },
     {
@@ -298,7 +298,7 @@
       "euchological_units_count": 373,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1888_violakis_typikon.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 5 - 1888 Violakis Typikon/Final MD/1888_violakis_typikon_atomic_corpus.json",
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1888_violakis_typikon/Final MD/1888_violakis_typikon_atomic_corpus.json",
       "propers_corpus_path": null
     },
     {
@@ -330,7 +330,7 @@
       "euchological_units_count": 36,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1910_skaballanovich_typikon.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 6 - 1910 Skaballanovich Typikon/Final MD/1910_skaballanovich_typikon_atomic_corpus.json",
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1910_skaballanovich_typikon/Final MD/1910_skaballanovich_typikon_atomic_corpus.json",
       "propers_corpus_path": null
     },
     {
@@ -362,8 +362,8 @@
       "euchological_units_count": 223,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1630_lviv_octoechos.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Final MD/1630_lviv_octoechos_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 9 - 1630 Lviv Octoechos/Final MD/1630_lviv_octoechos_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1630_lviv_octoechos/Final MD/1630_lviv_octoechos_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1630_lviv_octoechos/Final MD/1630_lviv_octoechos_propers_corpus.json"
     },
     {
       "monument_id": "1629_kyiv_octoechos",
@@ -393,8 +393,8 @@
       "euchological_units_count": 179,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1629_kyiv_octoechos.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 8 - 1629 Kyiv Octoechos/Final MD/1629_kyiv_octoechos_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 8 - 1629 Kyiv Octoechos/Final MD/1629_kyiv_octoechos_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1629_kyiv_octoechos/Final MD/1629_kyiv_octoechos_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1629_kyiv_octoechos/Final MD/1629_kyiv_octoechos_propers_corpus.json"
     },
     {
       "monument_id": "1905_lviv_nativity_theophany",
@@ -416,17 +416,17 @@
       "leaves_covered": 294,
       "cross_leaf_stitched": 71,
       "total_units": 3929,
-      "PROPER_HYMN": 785,
+      "PROPER_HYMN": 645,
       "SACERDOTAL_PRAYER": 9,
       "LITANY_OR_DIALOGUE": 191,
-      "FIXED_ORDINARY_OR_LECTION": 934,
-      "RUBRIC_OR_STATUTE": 915,
+      "FIXED_ORDINARY_OR_LECTION": 945,
+      "RUBRIC_OR_STATUTE": 1044,
       "FOOTNOTE_CRITICAL_APPARATUS": 1095,
-      "euchological_units_count": 1134,
+      "euchological_units_count": 1145,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1905_lviv_nativity_theophany.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 10 - 1905 Lviv Nativity Theophany/Final MD/1905_lviv_nativity_theophany_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 10 - 1905 Lviv Nativity Theophany/Final MD/1905_lviv_nativity_theophany_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1905_lviv_nativity_theophany/Final MD/1905_lviv_nativity_theophany_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1905_lviv_nativity_theophany/Final MD/1905_lviv_nativity_theophany_propers_corpus.json"
     },
     {
       "monument_id": "1906_lviv_triodion_lenten",
@@ -448,17 +448,17 @@
       "leaves_covered": 532,
       "cross_leaf_stitched": 56,
       "total_units": 10325,
-      "PROPER_HYMN": 4085,
+      "PROPER_HYMN": 4086,
       "SACERDOTAL_PRAYER": 0,
       "LITANY_OR_DIALOGUE": 137,
       "FIXED_ORDINARY_OR_LECTION": 1318,
-      "RUBRIC_OR_STATUTE": 3300,
+      "RUBRIC_OR_STATUTE": 3299,
       "FOOTNOTE_CRITICAL_APPARATUS": 1485,
       "euchological_units_count": 1455,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1906_lviv_triodion_lenten.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 11 - 1906 Lviv Lenten Triodion/Final MD/1906_lviv_triodion_lenten_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 11 - 1906 Lviv Lenten Triodion/Final MD/1906_lviv_triodion_lenten_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1906_lviv_triodion_lenten/Final MD/1906_lviv_triodion_lenten_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1906_lviv_triodion_lenten/Final MD/1906_lviv_triodion_lenten_propers_corpus.json"
     },
     {
       "monument_id": "1907_lviv_pentecostarion",
@@ -489,8 +489,8 @@
       "euchological_units_count": 2186,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1907_lviv_pentecostarion.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Final MD/1907_lviv_pentecostarion_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Final MD/1907_lviv_pentecostarion_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1907_lviv_pentecostarion/Final MD/1907_lviv_pentecostarion_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1907_lviv_pentecostarion/Final MD/1907_lviv_pentecostarion_propers_corpus.json"
     },
     {
       "monument_id": "1642_lviv_slozka_pentecostarion",
@@ -512,17 +512,17 @@
       "leaves_covered": 439,
       "cross_leaf_stitched": 179,
       "total_units": 9197,
-      "PROPER_HYMN": 4153,
+      "PROPER_HYMN": 4024,
       "SACERDOTAL_PRAYER": 11,
       "LITANY_OR_DIALOGUE": 211,
-      "FIXED_ORDINARY_OR_LECTION": 1287,
-      "RUBRIC_OR_STATUTE": 2469,
+      "FIXED_ORDINARY_OR_LECTION": 1231,
+      "RUBRIC_OR_STATUTE": 2654,
       "FOOTNOTE_CRITICAL_APPARATUS": 1066,
-      "euchological_units_count": 1509,
+      "euchological_units_count": 1453,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1642_lviv_slozka_pentecostarion.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 14 - 1642 Lviv Slozka Pentecostarion/Final MD/1642_lviv_slozka_pentecostarion_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 14 - 1642 Lviv Slozka Pentecostarion/Final MD/1642_lviv_slozka_pentecostarion_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1642_lviv_slozka_pentecostarion/Final MD/1642_lviv_slozka_pentecostarion_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1642_lviv_slozka_pentecostarion/Final MD/1642_lviv_slozka_pentecostarion_propers_corpus.json"
     },
     {
       "monument_id": "1640_kyiv_triodion",
@@ -543,17 +543,17 @@
       "leaves_covered": 891,
       "cross_leaf_stitched": 300,
       "total_units": 12243,
-      "PROPER_HYMN": 4125,
+      "PROPER_HYMN": 4127,
       "SACERDOTAL_PRAYER": 1,
       "LITANY_OR_DIALOGUE": 76,
       "FIXED_ORDINARY_OR_LECTION": 1570,
-      "RUBRIC_OR_STATUTE": 3102,
+      "RUBRIC_OR_STATUTE": 3100,
       "FOOTNOTE_CRITICAL_APPARATUS": 3369,
       "euchological_units_count": 1647,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1640_kyiv_triodion.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 15 - 1640 Kyiv Lenten Triodion/Final MD/1640_kyiv_triodion_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 15 - 1640 Kyiv Lenten Triodion/Final MD/1640_kyiv_triodion_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1640_kyiv_triodion/Final MD/1640_kyiv_triodion_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1640_kyiv_triodion/Final MD/1640_kyiv_triodion_propers_corpus.json"
     },
     {
       "monument_id": "1895_lviv_octoechos",
@@ -574,18 +574,18 @@
       "has_propers_corpus": true,
       "leaves_covered": 1029,
       "cross_leaf_stitched": 383,
-      "total_units": 25134,
-      "PROPER_HYMN": 9278,
+      "total_units": 13918,
+      "PROPER_HYMN": 9274,
       "SACERDOTAL_PRAYER": 3,
       "LITANY_OR_DIALOGUE": 41,
-      "FIXED_ORDINARY_OR_LECTION": 1531,
-      "RUBRIC_OR_STATUTE": 3063,
-      "FOOTNOTE_CRITICAL_APPARATUS": 11218,
-      "euchological_units_count": 1575,
+      "FIXED_ORDINARY_OR_LECTION": 1532,
+      "RUBRIC_OR_STATUTE": 3068,
+      "FOOTNOTE_CRITICAL_APPARATUS": 0,
+      "euchological_units_count": 1576,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1895_lviv_octoechos.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Final MD/1895_lviv_octoechos_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Final MD/1895_lviv_octoechos_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1895_lviv_octoechos/Final MD/1895_lviv_octoechos_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1895_lviv_octoechos/Final MD/1895_lviv_octoechos_propers_corpus.json"
     },
     {
       "monument_id": "1491_krakow_fiol_horologion",
@@ -607,17 +607,17 @@
       "leaves_covered": 565,
       "cross_leaf_stitched": 331,
       "total_units": 4718,
-      "PROPER_HYMN": 744,
+      "PROPER_HYMN": 747,
       "SACERDOTAL_PRAYER": 9,
       "LITANY_OR_DIALOGUE": 65,
       "FIXED_ORDINARY_OR_LECTION": 780,
-      "RUBRIC_OR_STATUTE": 1755,
+      "RUBRIC_OR_STATUTE": 1752,
       "FOOTNOTE_CRITICAL_APPARATUS": 1365,
       "euchological_units_count": 854,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1491_krakow_fiol_horologion.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1491_krakow_fiol_horologion/Final MD/1491_krakow_fiol_horologion_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1491_krakow_fiol_horologion/Final MD/1491_krakow_fiol_horologion_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1491_krakow_fiol_horologion/Final MD/1491_krakow_fiol_horologion_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1491_krakow_fiol_horologion/Final MD/1491_krakow_fiol_horologion_propers_corpus.json"
     },
     {
       "monument_id": "1491_krakow_fiol_octoechos",
@@ -648,8 +648,8 @@
       "euchological_units_count": 113,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1491_krakow_fiol_octoechos.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1491_krakow_fiol_octoechos/Final MD/1491_krakow_fiol_octoechos_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1491_krakow_fiol_octoechos/Final MD/1491_krakow_fiol_octoechos_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1491_krakow_fiol_octoechos/Final MD/1491_krakow_fiol_octoechos_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1491_krakow_fiol_octoechos/Final MD/1491_krakow_fiol_octoechos_propers_corpus.json"
     },
     {
       "monument_id": "1600s_prykarpattia_ms_octoechos",
@@ -680,8 +680,8 @@
       "euchological_units_count": 287,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1600s_prykarpattia_ms_octoechos.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1600s_prykarpattia_ms_octoechos/Final MD/1600s_prykarpattia_ms_octoechos_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1600s_prykarpattia_ms_octoechos/Final MD/1600s_prykarpattia_ms_octoechos_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1600s_prykarpattia_ms_octoechos/Final MD/1600s_prykarpattia_ms_octoechos_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1600s_prykarpattia_ms_octoechos/Final MD/1600s_prykarpattia_ms_octoechos_propers_corpus.json"
     },
     {
       "monument_id": "1604_striatyn_balaban_liturgikon",
@@ -712,8 +712,8 @@
       "euchological_units_count": 1373,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1604_striatyn_balaban_liturgikon.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Final MD/1604_striatyn_balaban_liturgikon_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Final MD/1604_striatyn_balaban_liturgikon_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Final MD/1604_striatyn_balaban_liturgikon_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1604_striatyn_balaban_liturgikon/Final MD/1604_striatyn_balaban_liturgikon_propers_corpus.json"
     },
     {
       "monument_id": "1606_striatyn_balaban_trebnyk",
@@ -744,8 +744,8 @@
       "euchological_units_count": 1918,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1606_striatyn_balaban_trebnyk.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1606_striatyn_balaban_trebnyk/Final MD/1606_striatyn_balaban_trebnyk_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1606_striatyn_balaban_trebnyk/Final MD/1606_striatyn_balaban_trebnyk_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1606_striatyn_balaban_trebnyk/Final MD/1606_striatyn_balaban_trebnyk_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1606_striatyn_balaban_trebnyk/Final MD/1606_striatyn_balaban_trebnyk_propers_corpus.json"
     },
     {
       "monument_id": "1773_pochaiv_general_menaion",
@@ -776,8 +776,8 @@
       "euchological_units_count": 364,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1773_pochaiv_general_menaion.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1773_pochaiv_general_menaion/Final MD/1773_pochaiv_general_menaion_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1773_pochaiv_general_menaion/Final MD/1773_pochaiv_general_menaion_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1773_pochaiv_general_menaion/Final MD/1773_pochaiv_general_menaion_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1773_pochaiv_general_menaion/Final MD/1773_pochaiv_general_menaion_propers_corpus.json"
     },
     {
       "monument_id": "1738_univ_festal_offices",
@@ -808,8 +808,8 @@
       "euchological_units_count": 122,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1738_univ_festal_offices.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1738_univ_festal_offices/Final MD/1738_univ_festal_offices_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1738_univ_festal_offices/Final MD/1738_univ_festal_offices_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1738_univ_festal_offices/Final MD/1738_univ_festal_offices_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1738_univ_festal_offices/Final MD/1738_univ_festal_offices_propers_corpus.json"
     },
     {
       "monument_id": "1741_pochaiv_festal_offices",
@@ -840,8 +840,8 @@
       "euchological_units_count": 117,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1741_pochaiv_festal_offices.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1741_pochaiv_festal_offices/Final MD/1741_pochaiv_festal_offices_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1741_pochaiv_festal_offices/Final MD/1741_pochaiv_festal_offices_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1741_pochaiv_festal_offices/Final MD/1741_pochaiv_festal_offices_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1741_pochaiv_festal_offices/Final MD/1741_pochaiv_festal_offices_propers_corpus.json"
     },
     {
       "monument_id": "1757_pochaiv_festal_offices",
@@ -872,8 +872,8 @@
       "euchological_units_count": 87,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1757_pochaiv_festal_offices.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1757_pochaiv_festal_offices/Final MD/1757_pochaiv_festal_offices_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1757_pochaiv_festal_offices/Final MD/1757_pochaiv_festal_offices_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1757_pochaiv_festal_offices/Final MD/1757_pochaiv_festal_offices_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1757_pochaiv_festal_offices/Final MD/1757_pochaiv_festal_offices_propers_corpus.json"
     },
     {
       "monument_id": "1763_kyiv_caves_fathers_services",
@@ -904,8 +904,8 @@
       "euchological_units_count": 665,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1763_kyiv_caves_fathers_services.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1763_kyiv_caves_fathers_services/Final MD/1763_kyiv_caves_fathers_services_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1763_kyiv_caves_fathers_services/Final MD/1763_kyiv_caves_fathers_services_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1763_kyiv_caves_fathers_services/Final MD/1763_kyiv_caves_fathers_services_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1763_kyiv_caves_fathers_services/Final MD/1763_kyiv_caves_fathers_services_propers_corpus.json"
     },
     {
       "monument_id": "1785_kyiv_caves_fathers_services",
@@ -936,8 +936,8 @@
       "euchological_units_count": 747,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1785_kyiv_caves_fathers_services.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1785_kyiv_caves_fathers_services/Final MD/1785_kyiv_caves_fathers_services_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1785_kyiv_caves_fathers_services/Final MD/1785_kyiv_caves_fathers_services_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1785_kyiv_caves_fathers_services/Final MD/1785_kyiv_caves_fathers_services_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1785_kyiv_caves_fathers_services/Final MD/1785_kyiv_caves_fathers_services_propers_corpus.json"
     },
     {
       "monument_id": "1716_kyiv_marian_canons_octoechos",
@@ -967,8 +967,8 @@
       "euchological_units_count": 836,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1716_kyiv_marian_canons_octoechos.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1716_kyiv_marian_canons_octoechos/Final MD/1716_kyiv_marian_canons_octoechos_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1716_kyiv_marian_canons_octoechos/Final MD/1716_kyiv_marian_canons_octoechos_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1716_kyiv_marian_canons_octoechos/Final MD/1716_kyiv_marian_canons_octoechos_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1716_kyiv_marian_canons_octoechos/Final MD/1716_kyiv_marian_canons_octoechos_propers_corpus.json"
     },
     {
       "monument_id": "1617_kyiv_kopystensky_horologion",
@@ -989,17 +989,17 @@
       "leaves_covered": 211,
       "cross_leaf_stitched": 18,
       "total_units": 3050,
-      "PROPER_HYMN": 554,
+      "PROPER_HYMN": 540,
       "SACERDOTAL_PRAYER": 8,
       "LITANY_OR_DIALOGUE": 75,
       "FIXED_ORDINARY_OR_LECTION": 591,
-      "RUBRIC_OR_STATUTE": 1277,
+      "RUBRIC_OR_STATUTE": 1291,
       "FOOTNOTE_CRITICAL_APPARATUS": 545,
       "euchological_units_count": 674,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1617_kyiv_kopystensky_horologion.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument - 1617_kyiv_kopystensky_horologion/Final MD/1617_kyiv_kopystensky_horologion_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument - 1617_kyiv_kopystensky_horologion/Final MD/1617_kyiv_kopystensky_horologion_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1617_kyiv_kopystensky_horologion/Final MD/1617_kyiv_kopystensky_horologion_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1617_kyiv_kopystensky_horologion/Final MD/1617_kyiv_kopystensky_horologion_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_01_sep",
@@ -1030,8 +1030,8 @@
       "euchological_units_count": 401,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_01_sep.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.01 - 1761 Pochayiv Menaion September/Final MD/1761_pochaiv_minea_01_sep_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.01 - 1761 Pochayiv Menaion September/Final MD/1761_pochaiv_minea_01_sep_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_01_sep/Final MD/1761_pochaiv_minea_01_sep_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_01_sep/Final MD/1761_pochaiv_minea_01_sep_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_02_oct",
@@ -1062,8 +1062,8 @@
       "euchological_units_count": 273,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_02_oct.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.02 - 1761 Pochayiv Menaion October/Final MD/1761_pochaiv_minea_02_oct_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.02 - 1761 Pochayiv Menaion October/Final MD/1761_pochaiv_minea_02_oct_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_02_oct/Final MD/1761_pochaiv_minea_02_oct_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_02_oct/Final MD/1761_pochaiv_minea_02_oct_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_03_nov",
@@ -1094,8 +1094,8 @@
       "euchological_units_count": 324,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_03_nov.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.03 - 1761 Pochayiv Menaion November/Final MD/1761_pochaiv_minea_03_nov_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.03 - 1761 Pochayiv Menaion November/Final MD/1761_pochaiv_minea_03_nov_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_03_nov/Final MD/1761_pochaiv_minea_03_nov_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_03_nov/Final MD/1761_pochaiv_minea_03_nov_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_04_dec",
@@ -1126,8 +1126,8 @@
       "euchological_units_count": 414,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_04_dec.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.04 - 1761 Pochayiv Menaion December/Final MD/1761_pochaiv_minea_04_dec_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.04 - 1761 Pochayiv Menaion December/Final MD/1761_pochaiv_minea_04_dec_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_04_dec/Final MD/1761_pochaiv_minea_04_dec_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_04_dec/Final MD/1761_pochaiv_minea_04_dec_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_05_jan",
@@ -1149,17 +1149,17 @@
       "leaves_covered": 450,
       "cross_leaf_stitched": 198,
       "total_units": 8689,
-      "PROPER_HYMN": 3507,
+      "PROPER_HYMN": 3491,
       "SACERDOTAL_PRAYER": 2,
       "LITANY_OR_DIALOGUE": 44,
-      "FIXED_ORDINARY_OR_LECTION": 548,
-      "RUBRIC_OR_STATUTE": 1551,
+      "FIXED_ORDINARY_OR_LECTION": 557,
+      "RUBRIC_OR_STATUTE": 1558,
       "FOOTNOTE_CRITICAL_APPARATUS": 3037,
-      "euchological_units_count": 594,
+      "euchological_units_count": 603,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_05_jan.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.05 - 1761 Pochayiv Menaion January/Final MD/1761_pochaiv_minea_05_jan_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.05 - 1761 Pochayiv Menaion January/Final MD/1761_pochaiv_minea_05_jan_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_05_jan/Final MD/1761_pochaiv_minea_05_jan_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_05_jan/Final MD/1761_pochaiv_minea_05_jan_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_06_feb",
@@ -1190,8 +1190,8 @@
       "euchological_units_count": 175,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_06_feb.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.06 - 1761 Pochayiv Menaion February/Final MD/1761_pochaiv_minea_06_feb_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.06 - 1761 Pochayiv Menaion February/Final MD/1761_pochaiv_minea_06_feb_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_06_feb/Final MD/1761_pochaiv_minea_06_feb_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_06_feb/Final MD/1761_pochaiv_minea_06_feb_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_07_mar",
@@ -1222,8 +1222,8 @@
       "euchological_units_count": 88,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_07_mar.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.07 - 1761 Pochayiv Menaion March/Final MD/1761_pochaiv_minea_07_mar_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.07 - 1761 Pochayiv Menaion March/Final MD/1761_pochaiv_minea_07_mar_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_07_mar/Final MD/1761_pochaiv_minea_07_mar_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_07_mar/Final MD/1761_pochaiv_minea_07_mar_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_08_apr",
@@ -1254,8 +1254,8 @@
       "euchological_units_count": 118,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_08_apr.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.08 - 1761 Pochayiv Menaion April/Final MD/1761_pochaiv_minea_08_apr_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.08 - 1761 Pochayiv Menaion April/Final MD/1761_pochaiv_minea_08_apr_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_08_apr/Final MD/1761_pochaiv_minea_08_apr_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_08_apr/Final MD/1761_pochaiv_minea_08_apr_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_09_may",
@@ -1286,8 +1286,8 @@
       "euchological_units_count": 217,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_09_may.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.09 - 1761 Pochayiv Menaion May/Final MD/1761_pochaiv_minea_09_may_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.09 - 1761 Pochayiv Menaion May/Final MD/1761_pochaiv_minea_09_may_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_09_may/Final MD/1761_pochaiv_minea_09_may_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_09_may/Final MD/1761_pochaiv_minea_09_may_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_10_jun",
@@ -1318,8 +1318,8 @@
       "euchological_units_count": 214,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_10_jun.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.10 - 1761 Pochayiv Menaion June/Final MD/1761_pochaiv_minea_10_jun_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.10 - 1761 Pochayiv Menaion June/Final MD/1761_pochaiv_minea_10_jun_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_10_jun/Final MD/1761_pochaiv_minea_10_jun_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_10_jun/Final MD/1761_pochaiv_minea_10_jun_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_11_jul",
@@ -1350,8 +1350,8 @@
       "euchological_units_count": 265,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_11_jul.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.11 - 1761 Pochayiv Menaion July/Final MD/1761_pochaiv_minea_11_jul_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.11 - 1761 Pochayiv Menaion July/Final MD/1761_pochaiv_minea_11_jul_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_11_jul/Final MD/1761_pochaiv_minea_11_jul_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_11_jul/Final MD/1761_pochaiv_minea_11_jul_propers_corpus.json"
     },
     {
       "monument_id": "1761_pochaiv_minea_12_aug",
@@ -1382,8 +1382,8 @@
       "euchological_units_count": 339,
       "dot_alias_parity_pct": 100.0,
       "event_file": "Typikon Coded/Data/Inbox/pipeline_events/translation_1761_pochaiv_minea_12_aug.ready.json",
-      "atomic_corpus_path": "Translation/Liturgical Monuments/Monument 22.12 - 1761 Pochayiv Menaion August/Final MD/1761_pochaiv_minea_12_aug_atomic_corpus.json",
-      "propers_corpus_path": "Translation/Liturgical Monuments/Monument 22.12 - 1761 Pochayiv Menaion August/Final MD/1761_pochaiv_minea_12_aug_propers_corpus.json"
+      "atomic_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_12_aug/Final MD/1761_pochaiv_minea_12_aug_atomic_corpus.json",
+      "propers_corpus_path": "Translation/Liturgical Monuments/1761_pochaiv_minea_12_aug/Final MD/1761_pochaiv_minea_12_aug_propers_corpus.json"
     }
   ]
 }

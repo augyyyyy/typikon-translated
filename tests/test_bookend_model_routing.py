@@ -105,7 +105,7 @@ def test_ephemeral_translator_and_strict_flash_lock(monkeypatch, tmp_path):
     autonomous_orchestrator.unlock_flash_sprint(monument_id="1895_dmitrievsky_vol1")
 
     monkeypatch.setattr(autonomous_orchestrator, "extract_leaves", lambda **kwargs: None)
-    fake_wo = PROJECT_ROOT / "Liturgical Monuments" / "Monument 7 - 1895 Dmitrievsky Vol 1" / "Work_Orders" / "WO_Cohort_1.md"
+    fake_wo = PROJECT_ROOT / "Liturgical Monuments" / "1895_dmitrievsky_vol1" / "Work_Orders" / "WO_Cohort_1.md"
     monkeypatch.setattr(autonomous_orchestrator, "generate_work_order", lambda **kwargs: fake_wo)
 
     manifest = autonomous_orchestrator.prepare_cohort(monument_id="1895_dmitrievsky_vol1", cohort_num=1)

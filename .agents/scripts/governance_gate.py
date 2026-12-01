@@ -14,12 +14,22 @@ header self-identification:
      discovery/concordance queries via run_command (SGC-06a blind worker law).
 """
 
+import argparse
+import importlib.util
+import io
 import json
 import os
 import re
 import sys
 from pathlib import Path
-from typing import Any, Dict
+from typing import Any, Dict, Optional
+
+if sys.stdout and hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8")
+if sys.stderr and hasattr(sys.stderr, "reconfigure"):
+    sys.stderr.reconfigure(encoding="utf-8")
+if sys.stdin and hasattr(sys.stdin, "reconfigure"):
+    sys.stdin.reconfigure(encoding="utf-8")
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent.parent
@@ -192,10 +202,74 @@ def is_ephemeral_translator_subagent(
     return False
 
 
-def main() -> None:
+def _run_ecosystem_hook_in_process(eco_path: str, mode: str, raw_stdin: str) -> Optional[Dict[str, Any]]:
+    """Execute ecosystem_runtime_hook.py in-process without spawning a second child process (EDA-4)."""
+    resolved = Path(eco_path)
+    if not resolved.is_absolute():
+        cand_agents = (SCRIPT_DIR.parent / eco_path).resolve()
+        cand_cwd = Path(eco_path).resolve()
+        resolved = cand_agents if cand_agents.is_file() else cand_cwd
+    if not resolved.is_file():
+        return None
+
+    spec = importlib.util.spec_from_file_location("ecosystem_runtime_hook_inproc", str(resolved))
+    if spec is None or spec.loader is None:
+        return None
+    mod = importlib.util.module_from_spec(spec)
+
+    class _HookBuf(io.StringIO):
+        def reconfigure(self, **kwargs: Any) -> None:
+            pass
+
+    old_argv = sys.argv
+    old_stdin = sys.stdin
+    old_stdout = sys.stdout
+    buf = _HookBuf()
     try:
-        input_data: Dict[str, Any] = json.load(sys.stdin)
+        sys.argv = [str(resolved), "--mode", mode]
+        sys.stdin = io.StringIO(raw_stdin)
+        sys.stdout = buf
+        try:
+            spec.loader.exec_module(mod)
+            if hasattr(mod, "main"):
+                mod.main()
+        except SystemExit:
+            pass
+    finally:
+        sys.argv = old_argv
+        sys.stdin = old_stdin
+        sys.stdout = old_stdout
+
+    out_txt = buf.getvalue().strip()
+    if out_txt:
+        try:
+            return json.loads(out_txt.splitlines()[-1])
+        except Exception:
+            return None
+    return None
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(add_help=False)
+    parser.add_argument("--mode", choices=("pre-tool", "post-tool", "stop"), default="pre-tool")
+    parser.add_argument("--unified", action="store_true", default=False)
+    parser.add_argument("--ecosystem-hook", default=None)
+    cli_args, _ = parser.parse_known_args()
+
+    try:
+        raw_stdin = sys.stdin.read()
+        input_data: Dict[str, Any] = json.loads(raw_stdin) if raw_stdin.strip() else {}
     except Exception:
+        print(json.dumps({"decision": "allow"}))
+        return
+
+    if cli_args.unified and cli_args.ecosystem_hook and cli_args.mode in ("pre-tool", "stop"):
+        eco_res = _run_ecosystem_hook_in_process(cli_args.ecosystem_hook, cli_args.mode, raw_stdin)
+        if isinstance(eco_res, dict) and eco_res.get("decision") in ("deny", "continue", "block"):
+            print(json.dumps(eco_res, ensure_ascii=False))
+            return
+
+    if cli_args.mode in ("post-tool", "stop"):
         print(json.dumps({"decision": "allow"}))
         return
 

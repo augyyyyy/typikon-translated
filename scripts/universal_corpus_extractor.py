@@ -48,11 +48,22 @@ if sys.stderr and hasattr(sys.stderr, "reconfigure"):
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+HUB_SCRIPTS_DIR = PROJECT_ROOT.parent / "scripts"
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+if str(HUB_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(HUB_SCRIPTS_DIR))
 
+from ecosystem_genome import (  # noqa: E402
+    ALL_VALID_DOT_BOOKS,
+    ILLEGAL_OFFICE_SECTION_PAIRS,
+    SUPERSCRIPT_CYRILLIC_MAP,
+    VerificationTier,
+    is_valid_v11_dot,
+    normalize_slavonic_stem,
+)
 from scripts.concurrency_lock import atomic_update_registry
 from scripts.orchestrator_state import (
     load_epoch_pin,
@@ -138,7 +149,7 @@ ALL_TARGET_SHARDS = (
     "07_scholarly_commentary_and_concordance_index.json",
 )
 
-# SGC-10 / SGC-10d Canonical 13-Book 5-Segment Lowercase Dot Spine (<book>.<locus>.<office>.<section>.<slot>)
+# SGC-10 / SGC-11 Canonical Service Books + Curated Paraliturgical / Pedagogical Namespaces
 SGC10_VALID_BOOKS: Tuple[str, ...] = (
     "men",
     "oct",
@@ -153,6 +164,9 @@ SGC10_VALID_BOOKS: Tuple[str, ...] = (
     "psa",
     "aka",
     "syn",
+    "lex",
+    "paralit",
+    "pedag",
 )
 SGC10_DOT_5SEG_RE = re.compile(
     r"^(?:" + "|".join(SGC10_VALID_BOOKS) + r")\.[a-z0-9_]+\.[a-z0-9_]+\.[a-z0-9_]+\.[a-z0-9_]+$"
@@ -164,11 +178,11 @@ SGC10_PENTECOSTARION_ONLY_LOCI_RE = re.compile(
     r"^(?:thomas_sunday|myrrhbearers|paralytic|mid_pentecost|samaritan|blind_man|ascension|pentecost|all_saints)"
 )
 SGC10_LITURGY_FORBIDDEN_SEC_RE = re.compile(
-    r"(?:lord_i_call|lucernarium|aposticha|litya|praises|polyeleos|hypakoe|sessional)"
+    r"(?:^canon_ode|lord_i_call|lucernarium|aposticha|litya|praises|polyeleos|hypakoe|sessional)"
 )
 SGC10_MATINS_FORBIDDEN_SEC_RE = re.compile(r"(?:lord_i_call|lucernarium|litya)")
 SGC10_VESPERS_FORBIDDEN_SEC_RE = re.compile(
-    r"(?:praises|lauds|polyeleos|evlogitaria|anaphora|cherubic|koinonikon)"
+    r"(?:^canon_ode|praises|lauds|polyeleos|evlogitaria|anaphora|cherubic|koinonikon)"
 )
 SGC10_HOURS_FORBIDDEN_SEC_RE = re.compile(
     r"(?:lord_i_call|lucernarium|litya|aposticha|praises|polyeleos|cherubic|anaphora)"
@@ -182,6 +196,48 @@ _ROMAN_PART_NUM_MAP: Dict[str, int] = {
 }
 
 
+def _infer_fixed_feast_mmdd_str(probe: str) -> Optional[str]:
+    """Infer canonical MMDD locus for unnumbered Fixed-Cycle feast headings (e.g. Nativity/Theophany)."""
+    low = str(probe or "").lower()
+    if not low:
+        return None
+    if (
+        "eve of the nativity" in low
+        or "forefeast of the nativity" in low
+        or "royal hours on the eve of the nativity" in low
+        or "vespers together with the divine liturgy on the eve of the nativity" in low
+        or ("vespers together with the divine liturgy" in low and "nativity" in low)
+    ):
+        return "1224"
+    if "nativity of christ" in low or "nativity of our lord" in low:
+        return "1225"
+    if "synaxis of the most holy mother of god" in low or "joseph the betrothed" in low:
+        return "1226"
+    if "archdeacon stephen" in low or "first martyr and archdeacon stephen" in low:
+        return "1227"
+    if "circumcision" in low and ("lord" in low or "basil" in low):
+        return "0101"
+    if (
+        "eve of holy theophany" in low
+        or "forefeast of holy theophany" in low
+        or "royal hours on the eve of holy theophany" in low
+        or ("vespers together with the divine liturgy" in low and "theophany" in low)
+    ):
+        return "0105"
+    if "theophany" in low and ("compline" in low or "matins" in low or "divine liturgy" in low or "sanctification of water" in low):
+        return "0106"
+    if "synaxis of the holy and glorious prophet" in low or ("synaxis" in low and "baptist john" in low):
+        return "0107"
+    return None
+
+
+def _fold_superscript_cyrillic(text: str) -> str:
+    """Fold U+2DE0..U+2DFF superscript Cyrillic letters to base Cyrillic letters (SGC-11)."""
+    if not text or not any("\u2de0" <= ch <= "\u2dff" for ch in text):
+        return text
+    return "".join(SUPERSCRIPT_CYRILLIC_MAP.get(ch, ch) for ch in text)
+
+
 def _sanitize_dot_segment(raw: str, default: str = "general", max_len: int = 48) -> str:
     """Normalize any coordinate segment to a strict lowercase [a-z0-9_]+ dot token."""
     s = re.sub(r"\[\^[^\]]+\]", "", str(raw or "")).lower()
@@ -193,7 +249,7 @@ def _sanitize_dot_segment(raw: str, default: str = "general", max_len: int = 48)
 
 
 def resolve_sgc10_book_code(mon_type: str, monument_id: str = "", title: str = "") -> str:
-    """Rule-class mapping from monument_type/metadata to the 13 SGC-10 Service Book prefixes."""
+    """Rule-class mapping from monument_type/metadata to the SGC-10/SGC-11 Service Book & Curated prefixes."""
     mt = str(mon_type or "").strip().lower()
     mid_low = str(monument_id or "").strip().lower()
     title_low = str(title or "").strip().lower()
@@ -203,6 +259,10 @@ def resolve_sgc10_book_code(mon_type: str, monument_id: str = "", title: str = "
         return "men"
     if mt == "lexicon_scholarly":
         return "typ"
+    if mt in ("paraliturgical", "bogohlasnyk") or "paralit" in mid_low or "bogohlas" in mid_low:
+        return "paralit"
+    if mt == "pedagogical" or "pedag" in mid_low:
+        return "pedag"
     book_map = {
         "octoechos": "oct",
         "lenten_triodion": "tri",
@@ -215,6 +275,8 @@ def resolve_sgc10_book_code(mon_type: str, monument_id: str = "", title: str = "
         "trebnyk_euchologion": "trb",
         "typikon": "typ",
         "juridical_synodal": "syn",
+        "paraliturgical": "paralit",
+        "pedagogical": "pedag",
     }
     return book_map.get(mt, "typ")
 
@@ -280,10 +342,25 @@ def derive_sgc10_dot_alias(
         m_md = re.match(r"^month_(\d{2})_day_(\d{2})$", feast_clean)
         if m_md:
             locus = f"{m_md.group(1)}{m_md.group(2)}"
-        elif active_month_num and feast_clean in ("fixed_menaion_anthologion", "general", "introductory_material"):
-            locus = f"month_{active_month_num:02d}"
+        else:
+            feast_probe = f"{part_h1} {office_h2} {feast_clean}".lower()
+            inferred_mmdd = _infer_fixed_feast_mmdd_str(feast_probe)
+            if inferred_mmdd:
+                locus = inferred_mmdd
+            elif active_month_num and feast_clean in ("fixed_menaion_anthologion", "general", "introductory_material"):
+                locus = f"month_{active_month_num:02d}"
+            else:
+                locus = feast_clean
+    elif bk == "irm":
+        irm_probe = f"{part_h1} {office_h2} {feast_clean} {section_slug}".lower()
+        if any(k in irm_probe for k in ("roznyky", "riznyky", "розники", "різники", "diversa")):
+            locus = "roznyky"
+        elif current_tone in range(1, 9):
+            locus = f"t{current_tone}"
         else:
             locus = feast_clean
+    elif bk == "paralit":
+        locus = feast_clean if feast_clean not in ("general", "introductory_material") else "paraliturgy"
     elif bk == "gmen":
         trimmed = re.sub(r"^(?:common|general)_service_(?:to_(?:a_|the_)?)?", "", feast_clean).strip("_")
         locus = _sanitize_dot_segment(trimmed or feast_clean, "common")
@@ -339,8 +416,8 @@ def derive_sgc10_dot_alias(
     else:
         locus = feast_clean
 
-    section = _sanitize_dot_segment(section_slug, "general", max_len=48)
-    if "hist_ext" in section:
+    section = _sanitize_dot_segment(section_slug, "ordinary_section", max_len=48)
+    if "hist_ext" in section or section == "general_section":
         section = "proper_section"
     if office in ("liturgy", "divine_liturgy", "presanctified") and SGC10_LITURGY_FORBIDDEN_SEC_RE.search(section):
         section = "liturgy_ordinary"
@@ -350,6 +427,9 @@ def derive_sgc10_dot_alias(
         section = "vespers_ordinary"
     elif (office.endswith("_hour") or office in ("hours", "royal_hours")) and SGC10_HOURS_FORBIDDEN_SEC_RE.search(section):
         section = "hours_ordinary"
+    for bad_off, bad_sec_pfx in ILLEGAL_OFFICE_SECTION_PAIRS:
+        if office == bad_off and section.startswith(bad_sec_pfx):
+            section = f"{office}_ordinary"
 
     if unit_class == "FOOTNOTE_CRITICAL_APPARATUS":
         fn_tok = _sanitize_dot_segment(fn_key, "note", max_len=24)
@@ -404,6 +484,10 @@ def verify_dot_alias_parity(payload: Dict[str, Any]) -> Dict[str, Any]:
             continue
         if SGC10_SNOWFLAKE_HIST_EXT_RE.search(dot_val):
             violations.append(f"{kind}:{uid}:snowflake({dot_val})")
+            continue
+        ok_v11, why_v11 = is_valid_v11_dot(dot_val)
+        if not ok_v11 and why_v11 != "SYNTHETIC_FALLBACK_SEGMENT:general_office":
+            violations.append(f"{kind}:{uid}:v11_dot({why_v11}:{dot_val})")
             continue
         canon_sid = dot_val.replace(".", "-").upper()
         sid_parts = canon_sid.split("-")
@@ -758,7 +842,8 @@ def is_pure_italic_rubric(txt: str) -> bool:
 
 
 def _strip_combining(s: str) -> str:
-    return re.sub(r"[\u0300-\u036f\u0483-\u0489\u2de0-\u2dff\ua670-\ua69f\ufe20-\ufe2f]", "", s).lower()
+    folded = _fold_superscript_cyrillic(s)
+    return re.sub(r"[\u0300-\u036f\u0483-\u0489\ua670-\ua69f\ufe20-\ufe2f]", "", folded).lower()
 
 
 def is_slavonic_standalone_role(s: str, plain: Optional[str] = None) -> bool:
@@ -1013,7 +1098,7 @@ def parse_slavonic_blocks_by_leaf(
                                     )
                                 )
                             )
-                            s_cased = re.sub(r"[\u0300-\u036f\u0483-\u0489\u2de0-\u2dff\ua670-\ua69f]", "", s)
+                            s_cased = re.sub(r"[\u0300-\u036f\u0483-\u0489\ua670-\ua69f]", "", _fold_superscript_cyrillic(s))
                             prev_complete = (
                                 prev_s.startswith("===")
                                 or prev_s.startswith("#")
@@ -1132,7 +1217,7 @@ def parse_slavonic_blocks_by_leaf(
                 curr_is_rub = is_slavonic_rubric_line(txt, curr_probe) or bool(
                     re.match(r"^\*?(?:стихъ?|стіхъ?|припѣвъ?)\b", curr_probe)
                 )
-                curr_probe_cased = re.sub(r"[\u0300-\u036f\u0483-\u0489\u2de0-\u2dff\ua670-\ua69f]", "", re.sub(r"^\*+", "", txt).lstrip())
+                curr_probe_cased = re.sub(r"[\u0300-\u036f\u0483-\u0489\ua670-\ua69f]", "", _fold_superscript_cyrillic(re.sub(r"^\*+", "", txt).lstrip()))
                 intervening_milestone_or_cont = (
                     blk["leaf"] > prev["leaf"]
                     or blk["provenance"]["start_line"] > prev["provenance"]["end_line"] + 1
@@ -2431,7 +2516,15 @@ def detect_office_slug_from_text(
         return "midnight_office"
     if re.search(r"\b(?:compline|apodeipnon)\b", low):
         return "compline"
-    if re.search(r"\b(?:first|third|sixth|ninth|royal)\s+hours?\b|\bat\s+the\s+hours\b", low):
+    if re.search(r"\b(?:first\s+hour)\b", low):
+        return "first_hour"
+    if re.search(r"\b(?:third\s+hour)\b", low):
+        return "third_hour"
+    if re.search(r"\b(?:sixth\s+hour)\b", low):
+        return "sixth_hour"
+    if re.search(r"\b(?:ninth\s+hour)\b", low):
+        return "ninth_hour"
+    if re.search(r"\b(?:royal\s+hours?|at\s+the\s+hours)\b", low):
         return "hours"
     if re.search(r"\b(?:divine\s+liturgy|at\s+the\s+liturgy|in\s+the\s+liturgy|liturgy\s+of|at\s+the\s+beatitudes)\b", low):
         return "liturgy"
@@ -2471,6 +2564,9 @@ def detect_section_slug_from_text(
         if "6" in tok or "six" in tok or "kontakion" in low:
             return ("kontakion_ikos", probe.strip("*# :"), None)
         return ("sessionals", probe.strip("*# :"), None)
+
+    if re.search(r"\b(?:beatitudes)\b", low):
+        return ("beatitudes", probe.strip("*# :"), None)
 
     m_ode = re.search(r"\b(?:ode|canticle)\s+([1-9])\b", low)
     if m_ode and (is_heading or is_bold_hdr or is_rubric or re.match(r"^\*?(?:ode|canticle)\s+[1-9]\b", low)):
@@ -2788,9 +2884,36 @@ def emit_pipeline_ready_event(
     event_file = events_dir / f"translation_{monument_id}.ready.json"
     event_rel = f"Typikon Coded/Data/Inbox/pipeline_events/{event_file.name}"
 
+    has_unresolved_argon = False
+    ws_dir_ep = PROJECT_ROOT / ws_rel
+    aq_ep_path = ws_dir_ep / "Audit_Reports" / "argon_review_queue.json"
+    if aq_ep_path.is_file():
+        try:
+            aq_ep = json.loads(aq_ep_path.read_text(encoding="utf-8-sig"))
+            has_unresolved_argon = any(
+                isinstance(it, dict) and it.get("status") in ("QUEUED_FOR_ARGON", "QUARANTINED_FOR_ARGON")
+                for it in (aq_ep.get("items") or [])
+            )
+        except (OSError, json.JSONDecodeError):
+            pass
+    verif_tier_ep = VerificationTier.SCHEMA_VALID
+    hv_ep_path = ws_dir_ep / "Audit_Reports" / "philological_verification.json"
+    if hv_ep_path.is_file():
+        try:
+            hv_ep = json.loads(hv_ep_path.read_text(encoding="utf-8-sig"))
+            if (
+                isinstance(hv_ep, dict)
+                and hv_ep.get("verification_tier") == VerificationTier.HUMAN_VERIFIED
+                and hv_ep.get("human_philologist_status") == "HUMAN_VERIFIED"
+            ):
+                verif_tier_ep = VerificationTier.HUMAN_VERIFIED
+        except (OSError, json.JSONDecodeError):
+            pass
+
     sync_state = {
-        "stage": "READY_FOR_COMPARISON",
+        "stage": "QUARANTINED_UNRESOLVED_ARGON" if has_unresolved_argon else "READY_FOR_COMPARISON",
         "transformation_schema_version": "5.0.0",
+        "verification_tier": verif_tier_ep,
         "canonical_recension_witness_id": stratum_meta["canonical_recension_witness_id"],
         "canonical_recension_title": stratum_meta["canonical_recension_title"],
         "historical_stratum": stratum_meta["historical_stratum"],
@@ -2817,7 +2940,7 @@ def emit_pipeline_ready_event(
         "sgc06_tabula_rasa_verified": True,
         "sgc10_dot_alias_verified": bool((dot_alias_parity or {}).get("verified", True)),
         "dot_alias_parity_pct": float((dot_alias_parity or {}).get("parity_pct", 100.0)),
-        "ready_for_comparison_ingest": True,
+        "ready_for_comparison_ingest": not has_unresolved_argon,
         "ready_for_chant_lab_omr": False,
         "ready_for_shared_lexicon_merge": False,
         "ready_for_typikon_hub_hydration": False,
@@ -2851,7 +2974,8 @@ def emit_pipeline_ready_event(
         "monument_type": mon_type,
         "has_propers_corpus": has_propers_corpus,
         "status": mon_info.get("status", "completed"),
-        "stage": "READY_FOR_COMPARISON",
+        "stage": "QUARANTINED_UNRESOLVED_ARGON" if has_unresolved_argon else "READY_FOR_COMPARISON",
+        "verification_tier": verif_tier_ep,
         "emitted_at": now_iso,
         "workspace_dir": f"Translation/{ws_rel}",
         "artifact_path": primary_artifact_path,
@@ -2861,8 +2985,8 @@ def emit_pipeline_ready_event(
         "sgc06_tabula_rasa_verified": True,
         "sgc10_dot_alias_verified": bool((dot_alias_parity or {}).get("verified", True)),
         "dot_alias_parity_pct": float((dot_alias_parity or {}).get("parity_pct", 100.0)),
-        "ready_for_ingest": True,
-        "ready_for_comparison_ingest": True,
+        "ready_for_ingest": not has_unresolved_argon,
+        "ready_for_comparison_ingest": not has_unresolved_argon,
         "artifacts": {
             "atomic_corpus_path": atomic_rel,
             "atomic_corpus_sha256": atomic_sha256,
@@ -3037,10 +3161,17 @@ def extract_monument_atomic_corpus(
         active_month_name = "December"
 
     # Active hierarchical coordinates
+    default_non_oct_office = {
+        "typikon": "typikon_ordo",
+        "juridical_synodal": "synodal_statute",
+        "lexicon_scholarly": "typikon_ordo",
+        "trebnyk_euchologion": "sacramental_rite",
+        "euchologion_liturgikon": "liturgy",
+    }.get(mon_type, "common_office")
     part_h1 = mon_info.get("short_title", monument_id)
     office_h2 = "Front Matter" if in_front_matter else "Opening Section"
     current_section = "Front Matter" if in_front_matter else "Introductory Material"
-    current_office_slug = "front_matter" if in_front_matter else ("sat_vespers" if mon_type == "octoechos" else "general_office")
+    current_office_slug = "front_matter" if in_front_matter else ("sat_vespers" if mon_type == "octoechos" else default_non_oct_office)
     current_section_slug = "front_matter" if in_front_matter else "introductory_material"
     current_section_rubric_verbatim: Optional[str] = None
     current_season_or_tone = (
@@ -3133,7 +3264,7 @@ def extract_monument_atomic_corpus(
         ):
             in_front_matter = False
             if current_office_slug == "front_matter":
-                current_office_slug = "sat_vespers" if mon_type == "octoechos" else "general_office"
+                current_office_slug = "sat_vespers" if mon_type == "octoechos" else default_non_oct_office
             if current_section_slug == "front_matter":
                 current_section_slug = "introductory_material"
 
@@ -3180,7 +3311,15 @@ def extract_monument_atomic_corpus(
                     active_day_num = cand_day
                     current_day_or_date = f"{active_month_name} {active_day_num}"
                     current_season_or_tone = f"{active_month_name} {active_day_num}"
-                elif re.search(r"\b(?:common\s+service|general\s+service|appendix)\b", hdr_clean, re.IGNORECASE):
+                elif mon_type == "anthologion":
+                    inferred_mmdd = _infer_fixed_feast_mmdd_str(hdr_clean)
+                    if inferred_mmdd:
+                        active_month_num = int(inferred_mmdd[:2])
+                        active_day_num = int(inferred_mmdd[2:])
+                        active_month_name = NUM_TO_MONTH_NAME.get(active_month_num, "December")
+                        current_day_or_date = f"{active_month_name} {active_day_num}"
+                        current_season_or_tone = f"{active_month_name} {active_day_num}"
+                if cand_day is None and re.search(r"\b(?:common\s+service|general\s+service|appendix)\b", hdr_clean, re.IGNORECASE):
                     active_day_num = None
 
             m_t = re.search(
@@ -3300,6 +3439,15 @@ def extract_monument_atomic_corpus(
                     current_day_or_date = f"{active_month_name} {active_day_num}"
                     current_season_or_tone = f"{active_month_name} {active_day_num}"
                     active_psalm_or_lection = False
+                elif mon_type == "anthologion":
+                    inferred_mmdd = _infer_fixed_feast_mmdd_str(first_line)
+                    if inferred_mmdd:
+                        active_month_num = int(inferred_mmdd[:2])
+                        active_day_num = int(inferred_mmdd[2:])
+                        active_month_name = NUM_TO_MONTH_NAME.get(active_month_num, "December")
+                        current_day_or_date = f"{active_month_name} {active_day_num}"
+                        current_season_or_tone = f"{active_month_name} {active_day_num}"
+                        active_psalm_or_lection = False
 
         if pure_italic_rubric or is_bold_rubric or plain_hdr_rubric:
             day_r = detect_day_of_week(first_line)
@@ -3346,6 +3494,8 @@ def extract_monument_atomic_corpus(
         sec_in = detect_section_slug_from_text(txt, current_section_slug)
         if sec_in:
             sec_slug, sec_label, ode_det = sec_in
+            if sec_slug.startswith("canon_ode_") and not off_in and current_office_slug in ("vespers", "great_vespers", "small_vespers", "sat_vespers", "sun_vespers"):
+                current_office_slug = "sun_matins" if (mon_type == "octoechos" and current_day_slug in ("sunday", "saturday", None)) else "matins"
             prev_ode = current_ode
             prev_sec_slug = current_section_slug
             current_section_slug = sec_slug
@@ -4325,6 +4475,32 @@ def extract_monument_atomic_corpus(
         counts_by_subtype[u["unit_subtype"]] = counts_by_subtype.get(u["unit_subtype"], 0) + 1
         counts_by_shard[u["target_shard"]] = counts_by_shard.get(u["target_shard"], 0) + 1
 
+    # Determine verification_tier (automated extraction is schema_valid unless human_verified dossier exists)
+    verification_tier = VerificationTier.SCHEMA_VALID
+    has_unresolved_argon = False
+    audit_dir_ep = ws_dir / "Audit_Reports"
+    if (audit_dir_ep / "philological_verification.json").is_file():
+        try:
+            hv_obj = json.loads((audit_dir_ep / "philological_verification.json").read_text(encoding="utf-8-sig"))
+            if (
+                isinstance(hv_obj, dict)
+                and hv_obj.get("verification_tier") == VerificationTier.HUMAN_VERIFIED
+                and hv_obj.get("human_philologist_status") == "HUMAN_VERIFIED"
+            ):
+                verification_tier = VerificationTier.HUMAN_VERIFIED
+        except (OSError, json.JSONDecodeError):
+            pass
+    if (audit_dir_ep / "argon_review_queue.json").is_file():
+        try:
+            aq_obj = json.loads((audit_dir_ep / "argon_review_queue.json").read_text(encoding="utf-8-sig"))
+            aq_items = aq_obj.get("items", []) if isinstance(aq_obj, dict) else []
+            has_unresolved_argon = any(
+                isinstance(it, dict) and it.get("status") in ("QUEUED_FOR_ARGON", "QUARANTINED_FOR_ARGON")
+                for it in aq_items
+            )
+        except (OSError, json.JSONDecodeError):
+            pass
+
     atomic_payload = {
         "monument_id": monument_id,
         "monument_title": mon_info.get("title", monument_id),
@@ -4341,6 +4517,8 @@ def extract_monument_atomic_corpus(
         "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
         "allows_shared_slot_override": stratum_meta["allows_shared_slot_override"],
         "google_model_epoch": model_epoch_meta,
+        "verification_tier": verification_tier,
+        "ready_for_ingest": not has_unresolved_argon,
         "corpus_schema": "5.0.0",
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "source_provenance": {
@@ -4375,6 +4553,8 @@ def extract_monument_atomic_corpus(
             "epistemic_role": stratum_meta["epistemic_role"],
             "is_comparative_segregated_foil": stratum_meta["is_comparative_segregated_foil"],
             "google_model_epoch": model_epoch_meta,
+            "verification_tier": verification_tier,
+            "ready_for_ingest": not has_unresolved_argon,
             "corpus_schema": "5.0.0",
             "corpus_type": f"{mon_type.upper()}_PROPERS_BILINGUAL_COMPLETE",
             "source_provenance": {

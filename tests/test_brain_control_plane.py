@@ -572,7 +572,7 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
         all_cmd_entries.append(entry)
 
     pre_tool = hooks_map["PreToolUse"]
-    assert isinstance(pre_tool, list) and len(pre_tool) == 2
+    assert isinstance(pre_tool, list) and len(pre_tool) == 1
     for grp in pre_tool:
         inner_hooks = grp.get("hooks") or []
         assert isinstance(inner_hooks, list) and len(inner_hooks) == 1
@@ -582,14 +582,13 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
         assert '"' not in str(h_obj.get("command") or "")
         all_cmd_entries.append(h_obj)
 
-    assert len(all_cmd_entries) == 5
+    assert len(all_cmd_entries) == 4
     cmds = [str(e.get("command") or "") for e in all_cmd_entries]
-    assert any("ecosystem_runtime_hook.py --mode pre-tool" in c for c in cmds)
-    assert any("governance_gate.py" in c for c in cmds)
+    assert any("governance_gate.py" in c and "--unified" in c and "ecosystem_runtime_hook.py" in c and "--mode pre-tool" in c for c in cmds)
 
-    assert "ecosystem_runtime_hook.py" in str(pre_tool[0])
+    assert "governance_gate.py" in str(pre_tool[0])
     assert "read_file" in str(pre_tool[0].get("matcher") or "")
-    assert "read_file" in str(pre_tool[1].get("matcher") or "")
+    assert "search_web" in str(pre_tool[0].get("matcher") or "")
 
     repo_map = PROJECT_ROOT / "_brain" / "REPO_MAP.md"
     assert repo_map.is_file(), "_brain/REPO_MAP.md must exist"
@@ -764,7 +763,8 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
     st_obj = json.loads(spoke_status_path.read_text(encoding="utf-8"))
     assert st_obj["spoke"] == "Translation"
     assert st_obj["spoke_slug"] == "translation"
-    assert st_obj["governance_standard"] == "v8.0_SGC09_STEP1_RESOLVER"
+    assert st_obj["governance_standard"] in ("v8.0_SGC09_STEP1_RESOLVER", "v11.0_SGC11_SCHEMA_VALID")
+    assert st_obj.get("verification_tier") == "schema_valid"
 
     metrics = st_obj.get("metrics") or {}
     assert metrics.get("completed_monuments_count", 0) >= 40

@@ -100,6 +100,22 @@ class TestLintersAndGates(unittest.TestCase):
             if f_path.exists():
                 f_path.unlink()
 
+    def test_hieratic_pronoun_audit_catches_uppercase_non_deity_marian_and_sets_schema_valid(self):
+        """v11B: Capitalized pronouns for Theotokos/saints must fail and report verification_tier='schema_valid'."""
+        marian_prayer = "O Most Holy Theotokos, save us, for Thou art our refuge and we magnify Thee.\n"
+        with tempfile.NamedTemporaryFile("w", encoding="utf-8", suffix=".md", delete=False) as f:
+            f.write(marian_prayer)
+            f_path = Path(f.name)
+
+        try:
+            res = audit_file(f_path)
+            self.assertEqual(res.get("verification_tier"), "schema_valid")
+            self.assertFalse(res["passed"], "Expected audit to fail on capitalized non-Deity pronoun for Theotokos")
+            self.assertGreater(res["violation_count"], 0)
+        finally:
+            if f_path.exists():
+                f_path.unlink()
+
 
 if __name__ == "__main__":
     unittest.main()

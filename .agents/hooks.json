@@ -17,21 +17,11 @@
     ],
     "PreToolUse": [
       {
-        "matcher": "write_file|edit_file|run_command|invoke_subagent|swarm|read_file",
+        "matcher": "write_file|edit_file|run_command|invoke_subagent|swarm|read_file|search_web",
         "hooks": [
           {
             "type": "command",
-            "command": "py ../../scripts/ecosystem_runtime_hook.py --mode pre-tool",
-            "timeout": 15
-          }
-        ]
-      },
-      {
-        "matcher": "search_web|run_command|write_file|edit_file|read_file",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "py scripts/governance_gate.py",
+            "command": "py scripts/governance_gate.py --unified --ecosystem-hook ../../scripts/ecosystem_runtime_hook.py --mode pre-tool",
             "timeout": 15
           }
         ]

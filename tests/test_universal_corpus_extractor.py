@@ -561,6 +561,57 @@ def test_sgc10d_live_extraction_dot_alias_parity_across_books() -> None:
             assert not is_liturgical_slot_oxymoron(d)
 
 
+def test_v11b_superscript_folding_and_new_5seg_domains() -> None:
+    """v11B: U+2DE0..U+2DFF folds to base Cyrillic and men.1224 / paralit / irm.roznyky resolve cleanly."""
+    from scripts.universal_corpus_extractor import (
+        _infer_fixed_feast_mmdd_str,
+        _strip_combining,
+        derive_sgc10_dot_alias,
+        is_valid_v11_dot,
+    )
+
+    folded = _strip_combining("г\u2de3си")
+    assert folded == "гдси"
+
+    assert _infer_fixed_feast_mmdd_str("Forefeast of the Nativity") == "1224"
+    assert _infer_fixed_feast_mmdd_str("Nativity of Christ") == "1225"
+
+    d_men1224, *_ = derive_sgc10_dot_alias(
+        book="men",
+        feast_or_tone_slug="month_12_day_24",
+        office_slug="royal_hours",
+        section_slug="troparia",
+        unit_class="PROPER_HYMN",
+        part_h1="DEC 24: Royal Hours of the Nativity",
+        slot_seq=1,
+    )
+    assert d_men1224.startswith("men.1224.")
+    assert is_valid_v11_dot(d_men1224)
+
+    d_para, *_ = derive_sgc10_dot_alias(
+        book="paralit",
+        feast_or_tone_slug="general",
+        office_slug="rubrics",
+        section_slug="chants",
+        unit_class="PROPER_HYMN",
+        slot_seq=1,
+    )
+    assert d_para.startswith("paralit.")
+    assert is_valid_v11_dot(d_para)
+
+    d_roz, *_ = derive_sgc10_dot_alias(
+        book="irm",
+        feast_or_tone_slug="roznyky",
+        office_slug="vespers_matins",
+        section_slug="chants",
+        unit_class="PROPER_HYMN",
+        slot_seq=1,
+    )
+    assert d_roz.startswith("irm.roznyky.")
+    assert is_valid_v11_dot(d_roz)
+
+
+
 
 
 

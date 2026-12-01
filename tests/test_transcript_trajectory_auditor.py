@@ -290,3 +290,17 @@ def test_discover_cohort_transcript_prefers_transcript_full_when_step0_truncated
     assert found.name == "transcript_full.jsonl"
 
 
+def test_zero_transcript_monument_and_queued_for_argon_fail_v11(tmp_path: Path) -> None:
+    """v11B: 0-transcript monuments must score 0.0/35 Pillar II and QUEUED_FOR_ARGON must fail certification."""
+    from scripts.audit_transcript_trajectory import verify_zero_transcript_and_argon_gate
+
+    res = verify_zero_transcript_and_argon_gate()
+    assert res["status"] == "PASS"
+    assert res["zero_transcript_pillar_2"] == 0.0
+    assert res["zero_transcript_passed"] is False
+    assert res["queued_for_argon_passed"] is False
+    assert res["verification_tier"] == "schema_valid"
+
+
+
+

@@ -25,8 +25,14 @@ if sys.stdout and hasattr(sys.stdout, "reconfigure"):
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+HUB_SCRIPTS_DIR = PROJECT_ROOT.parent / "scripts"
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
+if str(HUB_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(HUB_SCRIPTS_DIR))
+
+from ecosystem_genome import SUPERSCRIPT_CYRILLIC_MAP, normalize_slavonic_stem  # noqa: E402
+
 REGISTRY_FILE = PROJECT_ROOT / "data" / "liturgical_primitives_registry.json"
 CODEX_REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
 
@@ -70,7 +76,14 @@ def load_monument_metadata(monument_id: str) -> Dict[str, Any]:
 # 1. 3-Tier Church Slavonic Drift Classifier
 # ==============================================================================
 
-DIACRITICS_RE = re.compile(r"[\u0300-\u036f\u0483-\u0487\u2de0-\u2dff\ua670-\ua67f]")
+DIACRITICS_RE = re.compile(r"[\u0300-\u036f\u0483-\u0487\ua670-\ua67f]")
+
+
+def _fold_superscript_cyrillic(text: str) -> str:
+    """Fold U+2DE0..U+2DFF superscript Cyrillic letters to base Cyrillic letters (SGC-11)."""
+    if not text or not any("\u2de0" <= ch <= "\u2dff" for ch in text):
+        return text
+    return "".join(SUPERSCRIPT_CYRILLIC_MAP.get(ch, ch) for ch in text)
 
 CONTRACTIONS = {
     "бг": "бог",
@@ -80,6 +93,11 @@ CONTRACTIONS = {
     "бзѣ": "бозѣ",
     "бже": "боже",
     "гд": "господ",
+    "гдси": "господи",
+    "гдсь": "господь",
+    "гдса": "господа",
+    "гдсу": "господу",
+    "гдсем": "господем",
     "гда": "господа",
     "гду": "господу",
     "гдем": "господем",
@@ -157,8 +175,8 @@ def strip_brackets_and_punct(s: str) -> str:
 
 
 def normalize_slavonic_tier1(s: str) -> str:
-    """Tier 1: Strips titla, accents, punctuation, and expands standard sacred contractions."""
-    cleaned = strip_brackets_and_punct(s.lower())
+    """Tier 1: Folds U+2DE0..U+2DFF superscripts, strips titla/accents/punct, expands sacred contractions."""
+    cleaned = strip_brackets_and_punct(_fold_superscript_cyrillic(s.lower()))
     cleaned = DIACRITICS_RE.sub("", cleaned)
     tokens = cleaned.split()
     expanded = []
@@ -284,7 +302,7 @@ def extract_leaf_slavonic_primitives(
         if not sl or sl.startswith("#") or sl.startswith("===") or sl.startswith("[Колонка") or sl.startswith("[Кустод"):
             continue
         sl_clean = sl.strip("*")
-        sl_no_diac = DIACRITICS_RE.sub("", sl_clean)
+        sl_no_diac = DIACRITICS_RE.sub("", _fold_superscript_cyrillic(sl_clean))
         ms_pod = SLAV_POD_RE.search(sl_clean) or SLAV_POD_RE.search(sl_no_diac)
         if ms_pod:
             split_parts = re.split(

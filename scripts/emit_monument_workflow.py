@@ -12,6 +12,7 @@ Emits a stateless run_workflow Python script using:
 from __future__ import annotations
 
 import argparse
+import ast
 import io
 import json
 import re
@@ -244,6 +245,60 @@ def assemble_cohort_leaf_outputs(monument_id: str, cohort_num: int) -> Dict[str,
     }
 
 
+def verify_subgate_3d_ast(monument_id: Optional[str] = None) -> Dict[str, Any]:
+    """Verify emitted workflow script satisfies Sub-Gate 3D AST rules (top-level await, schema=, model='inherit')."""
+    registry = load_registry()
+    mons = registry.get("monuments", {})
+    target_mid = monument_id or next(iter(mons.keys()), "1895_dmitrievsky_vol1")
+    emitted = emit_monument_workflow_script(monument_id=target_mid, start_cohort=1, max_cohorts=2)
+    src = emitted["script"]
+    compile(src, "<subgate_3d_check>", "exec", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
+    wrapped = "async def __wf_sdk_check__():\n" + "\n".join("    " + ln for ln in src.splitlines()) + "\n"
+    tree = ast.parse(wrapped, feature_version=(3, 11))
+
+    agent_calls = 0
+    pipeline_calls = 0
+    parallel_calls = 0
+    violations: List[str] = []
+
+    for node in ast.walk(tree):
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)) and node.name == "run":
+            if any(a.arg == "wf" for a in node.args.args):
+                violations.append("Forbidden def run(wf)")
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
+            if node.func.id == "agent":
+                agent_calls += 1
+                kw_map = {kw.arg: kw.value for kw in node.keywords if kw.arg}
+                if "schema" not in kw_map:
+                    violations.append("agent() missing schema=")
+                m_node = kw_map.get("model")
+                if not (isinstance(m_node, ast.Constant) and m_node.value == "inherit"):
+                    violations.append("agent() model != 'inherit'")
+            elif node.func.id == "pipeline":
+                pipeline_calls += 1
+                if len(node.args) != 2:
+                    violations.append(f"pipeline() args={len(node.args)} != 2")
+            elif node.func.id == "parallel":
+                parallel_calls += 1
+                if len(node.args) != 2:
+                    violations.append(f"parallel() args={len(node.args)} != 2")
+        if isinstance(node, ast.Subscript) and isinstance(node.value, ast.Call):
+            if isinstance(node.value.func, ast.Name) and node.value.func.id == "call_tool":
+                violations.append("Unawaited call_tool()[...]")
+
+    if violations or agent_calls == 0 or pipeline_calls == 0 or parallel_calls == 0:
+        raise ValueError(f"Sub-Gate 3D AST check failed: {violations}")
+    return {
+        "status": "PASS",
+        "subgate_3d_ast_verified": True,
+        "monument_id": target_mid,
+        "agent_calls": agent_calls,
+        "pipeline_calls": pipeline_calls,
+        "parallel_calls": parallel_calls,
+        "violations": violations,
+    }
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="Emit native run_workflow loop or assemble parallel leaf outputs")
     parser.add_argument("--monument", help="Target monument ID")
@@ -253,8 +308,14 @@ def main() -> None:
     parser.add_argument("--out", help="Optional path to write emitted workflow Python script")
     parser.add_argument("--assemble-cohort", action="store_true", help="Assemble 10 per-leaf fragments for --cohort")
     parser.add_argument("--cohort", type=int, default=None, help="Cohort number for --assemble-cohort")
+    parser.add_argument("--verify-subgate-3d-ast", action="store_true", help="Verify emitted workflow passes Sub-Gate 3D AST rules")
     parser.add_argument("--json", action="store_true", help="Emit compact JSON output")
     args = parser.parse_args()
+
+    if args.verify_subgate_3d_ast:
+        res = verify_subgate_3d_ast(monument_id=args.monument)
+        print(json.dumps(res, separators=(",", ":"), ensure_ascii=False))
+        return
 
     if args.assemble_cohort:
         if args.cohort is None:

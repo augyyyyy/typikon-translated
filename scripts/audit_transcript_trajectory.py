@@ -14,15 +14,29 @@ Auditor (v3.0):
     Orchestration Self-Audit Report (Audit_Reports/process_autopsy_report.json).
 """
 
+import argparse
 import json
 import os
 import re
+import sys
+import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, Dict, List, Optional, Set, Tuple
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 PROJECT_ROOT = SCRIPT_DIR.parent
+HUB_SCRIPTS_DIR = PROJECT_ROOT.parent / "scripts"
+if str(HUB_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(HUB_SCRIPTS_DIR))
+
+try:
+    from ecosystem_genome import VerificationTier
+except ImportError:
+    class VerificationTier:  # type: ignore[no-redef]
+        SCHEMA_VALID = "schema_valid"
+        JOIN_VERIFIED = "join_verified"
+        HUMAN_VERIFIED = "human_verified"
 
 # Vector 5C: Synthetic 'Ѿ'/'ѿ' (U+047E/U+047F) before 'ц'/'Ц' in words derived from Отецъ (Father)
 FAKE_OTETS_OMEGA_RE = re.compile(r"([Ѿѿ])([цЦ][\u0300-\u036F\u0483-\u0487]*[ауеиіоъьєюяАУЕИІОЪЬЄЮЯ])")
@@ -579,16 +593,25 @@ def build_monument_process_autopsy(
     # Check Argon Review Queue resolution state first so Argon-resolved leaves are credited
     argon_q_path = audit_dir / "argon_review_queue.json"
     unresolved_quarantines = 0
+    queued_for_argon_count = 0
     total_argon_items = 0
     resolved_argon_items = 0
     resolved_argon_leaves: Set[int] = set()
     if argon_q_path.exists():
         try:
-            aq = json.loads(argon_q_path.read_text(encoding="utf-8"))
-            unresolved_quarantines = int(aq.get("unresolved_quarantines", 0))
+            aq = json.loads(argon_q_path.read_text(encoding="utf-8-sig"))
             items = aq.get("items", [])
             total_argon_items = len(items)
-            resolved_argon_items = sum(1 for it in items if isinstance(it, dict) and it.get("status") == "RESOLVED_BY_ARGON")
+            queued_for_argon_count = sum(
+                1 for it in items if isinstance(it, dict) and it.get("status") == "QUEUED_FOR_ARGON"
+            )
+            quar_count_items = sum(
+                1 for it in items if isinstance(it, dict) and it.get("status") == "QUARANTINED_FOR_ARGON"
+            )
+            unresolved_quarantines = max(int(aq.get("unresolved_quarantines", 0)), quar_count_items)
+            resolved_argon_items = sum(
+                1 for it in items if isinstance(it, dict) and it.get("status") == "RESOLVED_BY_ARGON"
+            )
             resolved_argon_leaves = {
                 int(it.get("leaf_num", -1))
                 for it in items
@@ -728,12 +751,21 @@ def build_monument_process_autopsy(
     pillar_1 = 45.0
     if v5c_violations_total > 0:
         pillar_1 = max(0.0, pillar_1 - min(25.0, v5c_violations_total * 5.0))
-    if unresolved_quarantines > 0:
-        pillar_1 = max(0.0, pillar_1 - min(20.0, unresolved_quarantines * 10.0))
+    unresolved_argon_total = unresolved_quarantines + queued_for_argon_count
+    if unresolved_argon_total > 0:
+        pillar_1 = max(0.0, pillar_1 - min(20.0, unresolved_argon_total * 10.0))
 
     # Pillar II (35%): Trajectory, Sandbox & Pacing Integrity (V7, V8, V11, V12)
-    pillar_2 = 35.0
-    if trajectory_violations_total > 0:
+    # Zero-transcript monuments MUST score 0/35 (never 35/35!)
+    if transcripts_matched == 0:
+        pillar_2 = 0.0
+    elif cohorts_analyzed > 0 and transcripts_matched < cohorts_analyzed:
+        pillar_2 = round(35.0 * (transcripts_matched / float(cohorts_analyzed)), 2)
+    else:
+        pillar_2 = 35.0
+    if not phase0_contract_verified and pillar_2 > 0.0:
+        pillar_2 = max(0.0, pillar_2 - 5.0)
+    if trajectory_violations_total > 0 and pillar_2 > 0.0:
         pillar_2 = max(0.0, pillar_2 - min(25.0, trajectory_violations_total * 10.0))
 
     # Pillar III (20%): Structural & Publication Coherence (V9, V10)
@@ -743,10 +775,42 @@ def build_monument_process_autopsy(
         pillar_3 = max(0.0, pillar_3 - min(10.0, failed_cohorts * 2.0))
 
     phi_score = round(pillar_1 + pillar_2 + pillar_3, 2)
-    passed = (v5c_violations_total == 0 and unresolved_quarantines == 0 and trajectory_violations_total == 0)
+    passed = (
+        v5c_violations_total == 0
+        and unresolved_quarantines == 0
+        and queued_for_argon_count == 0
+        and trajectory_violations_total == 0
+        and transcripts_matched > 0
+        and (cohorts_analyzed == 0 or transcripts_matched == cohorts_analyzed)
+    )
+
+    verification_tier = VerificationTier.SCHEMA_VALID
+    human_verif_path = audit_dir / "philological_verification.json"
+    if human_verif_path.is_file():
+        try:
+            hv_data = json.loads(human_verif_path.read_text(encoding="utf-8-sig"))
+            if (
+                isinstance(hv_data, dict)
+                and hv_data.get("verification_tier") == VerificationTier.HUMAN_VERIFIED
+                and hv_data.get("human_philologist_status") == "HUMAN_VERIFIED"
+            ):
+                verification_tier = VerificationTier.HUMAN_VERIFIED
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    if unresolved_argon_total > 0:
+        certification_status = "FAILED_UNRESOLVED_ARGON_QUEUE"
+    elif transcripts_matched == 0:
+        certification_status = "UNVERIFIED_ZERO_TRANSCRIPT_TRAJECTORY"
+    elif not passed:
+        certification_status = "FAILED_TRAJECTORY_OR_ORTHOGRAPHY"
+    else:
+        certification_status = "SCHEMA_VALID_TRAJECTORY_VERIFIED"
 
     autopsy_report = {
-        "schema_version": "3.0-translation-cross-pollinated",
+        "schema_version": "3.1-translation-cross-pollinated",
+        "verification_tier": verification_tier,
+        "certification_status": certification_status,
         "generated_at": datetime.now(timezone.utc).isoformat(),
         "monument_id": monument_id,
         "total_physical_pages": total_pages,
@@ -766,6 +830,7 @@ def build_monument_process_autopsy(
             "vector_12_phase0_contract_present": phase0_contract_verified,
             "argon_queue_total_items": total_argon_items,
             "argon_queue_resolved_items": resolved_argon_items,
+            "argon_queue_queued_leaves": queued_for_argon_count,
             "argon_queue_unresolved_quarantines": unresolved_quarantines,
         },
         "cohort_trajectories": cohort_trajectories_summary,
@@ -783,3 +848,87 @@ def build_monument_process_autopsy(
             pass
 
     return autopsy_report
+
+
+def verify_zero_transcript_and_argon_gate() -> Dict[str, Any]:
+    """Self-verification gate confirming 0-transcript -> 0/35 Pillar II and QUEUED_FOR_ARGON -> failed."""
+    with tempfile.TemporaryDirectory() as tmp_str:
+        tmp_ws = Path(tmp_str) / "test_zero_tx"
+        audit_dir = tmp_ws / "Audit_Reports"
+        audit_dir.mkdir(parents=True)
+        (audit_dir / "phase0_preflight_brief.json").write_text("{}", encoding="utf-8")
+        (audit_dir / "cohort1_small_pause_report.json").write_text(
+            json.dumps({
+                "cohort": 1,
+                "overall_status": "PASSED",
+                "gates": {
+                    "orthographic_authenticity_v5c": {"passed": True, "violation_count": 0},
+                    "subagent_trajectory": {"passed": True, "transcript_found": False, "violations": []},
+                },
+            }),
+            encoding="utf-8",
+        )
+        rep_zero = build_monument_process_autopsy(
+            "test_zero_tx", tmp_ws, total_pages=10, brain_dir=Path(tmp_str) / "empty_brain", write_artifacts=False
+        )
+        assert rep_zero["pillars"]["pillar_2_trajectory_and_sandbox_max35"] == 0.0, rep_zero
+        assert rep_zero["passed"] is False, rep_zero
+        assert rep_zero["verification_tier"] == VerificationTier.SCHEMA_VALID, rep_zero
+
+        (audit_dir / "argon_review_queue.json").write_text(
+            json.dumps({
+                "monument_id": "test_zero_tx",
+                "total_queued_leaves": 1,
+                "unresolved_quarantines": 0,
+                "items": [{"leaf_num": 1, "cohort": 1, "status": "QUEUED_FOR_ARGON", "reasons": ["test"]}],
+            }),
+            encoding="utf-8",
+        )
+        rep_queued = build_monument_process_autopsy(
+            "test_zero_tx", tmp_ws, total_pages=10, brain_dir=Path(tmp_str) / "empty_brain", write_artifacts=False
+        )
+        assert rep_queued["passed"] is False, rep_queued
+        assert rep_queued["certification_status"] == "FAILED_UNRESOLVED_ARGON_QUEUE", rep_queued
+        assert rep_queued["vectors"]["argon_queue_queued_leaves"] == 1, rep_queued
+
+    return {
+        "status": "PASS",
+        "zero_transcript_pillar_2": rep_zero["pillars"]["pillar_2_trajectory_and_sandbox_max35"],
+        "zero_transcript_passed": rep_zero["passed"],
+        "queued_for_argon_passed": rep_queued["passed"],
+        "verification_tier": rep_zero["verification_tier"],
+    }
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Transcript Trajectory, Sandbox & Orthographic Authenticity Auditor")
+    parser.add_argument("--monument", help="Monument ID to audit")
+    parser.add_argument("--verify-zero-transcript-scoring", action="store_true", help="Run self-check for 0/35 and QUEUED_FOR_ARGON failure")
+    parser.add_argument("--write", action="store_true", help="Write process_autopsy_report.json")
+    args = parser.parse_args()
+
+    if args.verify_zero_transcript_scoring:
+        res = verify_zero_transcript_and_argon_gate()
+        print(json.dumps(res, ensure_ascii=False))
+        sys.exit(0)
+
+    if not args.monument:
+        parser.error("Provide --monument <ID> or --verify-zero-transcript-scoring")
+
+    reg = json.loads((PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json").read_text(encoding="utf-8-sig"))
+    mon_info = reg.get("monuments", {}).get(args.monument)
+    if not mon_info:
+        raise SystemExit(f"Unknown monument: {args.monument}")
+    ws = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{args.monument}")
+    res = build_monument_process_autopsy(
+        args.monument,
+        ws,
+        total_pages=int(mon_info.get("total_physical_pages", 0) or 0),
+        write_artifacts=bool(args.write),
+    )
+    print(json.dumps(res, indent=2, ensure_ascii=False))
+    sys.exit(0 if res["passed"] else 1)
+
+
+if __name__ == "__main__":
+    main()

@@ -13,22 +13,25 @@ Nested under `GLOBAL_SYSTEM_RULES.md` §8 (`SGC-01`..`SGC-05`):
 
 ---
 
-## 2. The 6-Gate Liturgical Canonical Publication Edition (LCPE) Verifier (`scripts/verify_publication_edition.py`)
+## 2. The 8-Gate Liturgical Canonical Publication Edition (LCPE) Verifier (`scripts/verify_publication_edition.py`)
 Run during Phase 2 (`--compile-publication` and `--approve-grand-pause`):
 ```powershell
 py scripts/verify_publication_edition.py --monument <ID>
 ```
+Automated gate passes carry `verification_tier: "schema_valid"` until human philological sign-off (`"human_verified"`).
 
 | Gate | Name | Verification Checks |
 | :-: | :--- | :--- |
-| **Gate 1** | **Scaffolding & Cyrillic Leak Audit** | Zero raw `=== LEAF pN ===` banners in compiled `Final/` Parts; zero leaked `### Notes` headers; zero unparenthesized Cyrillic outside `(*...*)`; zero `[Page N]` / `[Leaf pN]` / `[Blank leaf]` brackets; zero placeholder tags. |
-| **Gate 2** | **Heading Hierarchy & Markdown Discipline** | Enforces monument's `allowed_h1_patterns` from `publication_spec_scaffolds.json`; rejects forbidden `###` or `####` headings in hymnographic codices; verifies Part files are non-empty and properly ordered. |
-| **Gate 3** | **Global Footnote Bijectivity** | Asserts 100% 1:1 bidirectional symmetry (`[^N]` in `Final/part*.md` ↔ `[^N]:` in `Final/Final_footnotes.txt`) with monotonic numbering `1..M`. |
-| **Gate 4** | **MTS-1 Vocabulary, Slop & Pronoun Compliance** | Runs `../Shared_Lexicon/lint_vocabulary.py`, `scripts/lint_liturgical_slop.py` (Gate 1B), and `scripts/hieratic_pronoun_audit.py` across all compiled Part and footnote files. |
-| **Gate 5** | **Apparatus Isolation & Quarantine Resolution** | Asserts `unresolved_quarantines == 0` in `Audit_Reports/argon_review_queue.json` and zero inline footnote definitions in body files. |
-| **Gate 6** | **Closed Leaf Conservation & `SGC-02` 3-Tier Bijection** | Asserts $\bigcup_k \mathbf{Leaves}(C_k) \equiv \{1, \dots, N\}$ across `Source Text/` and `Cohorts/`, non-blank leaf density (`>= 50` chars, `>= 10` words), and word-ratio parity (`[0.35, 3.00]`). |
+| **Gate 1** | **Scaffolding & Cyrillic Leak Audit** | Zero raw `=== LEAF pN ===` banners in compiled `Final MD/` Parts; zero leaked `### Notes` headers; zero `[Page N]` / `[Leaf pN]` / `[Blank leaf]` brackets; zero placeholder tags. |
+| **Gate 2** | **Bijective Footnote Parity** | Asserts 100% 1:1 bidirectional symmetry (`[^N]` in `*_complete.md` / Part body ↔ `[^N]:` in apparatus) with monotonic numbering. |
+| **Gate 3** | **Interactive TOC & Service Headings** | Verifies Master TOC anchors, Part 0 relative links, and Gate 3B/3C Tone/Weekday Part balance. |
+| **Gate 4** | **MTS-1 Vocabulary, Slop, `-eth` & Pronoun Compliance** | Runs `BANNED_PHRASES`, `scripts/lint_liturgical_slop.py` (Gate 1B), and `scripts/hieratic_pronoun_audit.py` across all compiled Part and footnote files. |
+| **Gate 5** | **Typography, Language Purity & Apparatus Isolation** | Zero unparenthesized Cyrillic outside `(*...*)`, zero repeated master titles, zero continuation scaffolding headers, and zero leaked footnote definitions in Part bodies. |
+| **Gate 6** | **Closed Leaf Conservation & `SGC-02` 3-Tier Bijection** | Asserts $\bigcup_k \mathbf{Leaves}(C_k) \equiv \{1, \dots, N\}$ across `Source Text/` and `Cohorts/`, non-blank leaf density, and word conservation. |
+| **Gate 7** | **Hymnographic Normalization & 6-Shard Atomic Corpus (`7G`)** | Verifies 3-layer `Podoben:` headings, `liturgical_primitives_registry.json`, `*_propers_corpus.json`, `*_podoben_grid.{json,md}`, and `*_atomic_corpus.json` (`v5.0.0`, 6-shard SGC-02/SGC-06). |
+| **Gate 8** | **Process, Hallucination & Trajectory Autopsy (`PHI v3.0`)** | Runs `scripts/audit_transcript_trajectory.py` (Vectors 5C, 7, 11, 12); 0-transcript monuments score `0/35` Pillar II and unresolved `QUEUED_FOR_ARGON` / `QUARANTINED_FOR_ARGON` items fail certification. |
 
 ---
 
 ## 3. Shared Atomic Liturgical Corpus Integration (`GLOBAL_SYSTEM_RULES.md` §7)
-When referencing fixed liturgical prayers or psalmody in `../Shared_Lexicon/Atomic_Liturgical_Corpus/`, scripts and validators must consume the canonical 4-shard files (`01_horologion_and_fixed_prayers.json`, `02_octoechos_and_menaion_propers.json`, `03_triodion_and_pentecostarion.json`, `04_euchologion_and_sacraments.json`) strictly **read-only** and never write to `Shared_Lexicon/Atomic_Liturgical_Corpus/`.
+When referencing fixed liturgical prayers or psalmody in `../Shared_Lexicon/atomic_corpus/`, scripts and validators must consume the canonical 6-shard files (`01_ordinarium_primitives.json`, `02_sticherarion.json`, `03_irmologion.json`, `04_kanonnik.json`, `05_typikon_and_statutes.json`, `07_scholarly_apparatus_and_footnotes.json`) and `06_witness_coordinate_cube_index.json` strictly **read-only** via `../Shared_Lexicon/query_witness_cube.py`, and never write to `Shared_Lexicon/`.

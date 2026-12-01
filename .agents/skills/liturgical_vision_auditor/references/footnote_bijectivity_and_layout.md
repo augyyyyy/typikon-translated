@@ -5,7 +5,7 @@
    - Every footnote marker `[^N]` appearing in a cohort draft or canonical Part file (`Final/<monument>_partK_*.md`) MUST have a unique corresponding `[^N]:` definition in `Final_footnotes.txt` (or `<monument>_cohortK_footnotes.md`), and every `[^N]:` definition must be referenced at least once in the body text.
    - Audit via:
      ```powershell
-     py scripts/reconcile_footnotes.py --body "<path/to/body.md>" --footnotes "<path/to/footnotes.txt>"
+     py scripts/reconcile_footnotes.py --text "<path/to/body.md>" --footnotes "<path/to/footnotes.txt>"
      ```
 2. **Ban on Inlined Body Definitions (`PE-HSG-05`)**:
    - Footnote definitions (`[^N]: ...`) and leaked `### Notes` sections must never appear inside body prose files. During Phase 1, `attempt_deterministic_self_healing()` automatically extracts accidentally inlined `[^N]:` definitions into the cohort footnotes file.

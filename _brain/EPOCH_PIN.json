@@ -5,6 +5,7 @@
   "pinned_model_display": "Gemini 4 Hydrogen (High)",
   "thinking_tier": "high",
   "subagent_model_parameter": "inherit",
+  "subagent_dispatch_model": "inherit",
   "forbidden_subagent_models": [
     "flash",
     "flash_lite"
