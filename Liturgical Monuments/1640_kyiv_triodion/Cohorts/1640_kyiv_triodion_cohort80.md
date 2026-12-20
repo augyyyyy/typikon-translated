@@ -30,7 +30,7 @@ Having the sixth week of the fast, let us offer unto Christ a forefeast hymn of 
 *Glory: again the same. Both now: Theotokion:*
 Having divinely stretched forth thy hands, with which thou didst carry the Creator, O all-pure Virgin, implore the incarnate Goodness to deliver us from temptations, passions, and perils, who praise thee with love and cry aloud unto thee: Glory to Him that made His abode in thee! Glory to Him that came forth from thee! Glory to Him that hath freed us by thy childbearing![^2581]
 
-*Ode 1, Tone 1. Heirmos: "A song of victory" (Пѣ́снь побѣ́дную):*[^2582]
+*Three-Ode Canon, Tone 1, Ode 1. Heirmos: "A song of victory" (Пѣ́снь побѣ́дную):*[^2582]
 
 *Troparion:* Let us slay our passions by abstinence, and let us revive the spirit by divine deeds, that with pure mind we may behold the all-honorable Passion of Christ![^2583]
 
@@ -49,7 +49,7 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 
 *Troparion:* Christ comes, He advances toward Jerusalem as King, sitting upon the foal of an ass, to bow down the irrationality of the Gentiles beneath the yoke of the Father![^2589]
 
-*Triadikon:* In one Godhead, O Tri-hypostatic Unity: unbegotten Father God, and only-begotten Son, and one Holy Spirit, one imperial Sovereign Power: save them that worship Thee![^2590]
+*Triadikon:* In one Godhead, O Tri-hypostatic Unity: unbegotten Father God, and only-begotten Son, and one Holy Spirit, one imperial Sovereign Power: sanctify them that worship Thee![^2590]
 
 *Theotokion:* Most glorious things have been spoken of thee by all in the Spirit, for in the flesh thou didst bear the Creator of all, O Mary Mother of God, all-praised and unwedded![^2591]
 
@@ -73,7 +73,7 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 
 *Troparion:* The vestibule of Lazarus' revitalization has opened, for Christ comes to raise the dead one as if from sleep, and by life to conquer death![^2600]
 
-*Troparion:* Great is thy boast, O Bethany! For thou wast vouchsafed to receive as a guest the Creator, crying aloud: "Bless the works of the Lord, ye works of the Lord, and supremely exalt Him unto all ages!"[^2601]
+*Troparion:* Great is thy boast, O Bethany! For thou wast vouchsafed to receive as a guest the Creator, crying aloud: "Bless, ye works:"[^2601]
 
 *Refrain: We bless the Father, and the Son, and the Holy Spirit: the Lord.*
 *Triadikon:* Thee, the superessential, threefold Unity, united in divinity though divided in the appearance of Persons: Father, and Son, and divine Spirit, do we glorify![^2602]
@@ -81,7 +81,7 @@ Having divinely stretched forth thy hands, with which thou didst carry the Creat
 *Theotokion:* Together with the Angels we proclaim unto thee "Rejoice," for thou didst raise up joy: the Savior of the world; implore Him, O all-praised Virgin![^2603]
 
 *Refrain: Glory to Thee, our God, glory to Thee.*
-*Troparion:* A hymn we offer Thee, who ridest upon a foal, riding in the highest upon the Cherubim, that Thou mayest subdue all unto Thy dominion, O Christ![^2604]
+*Troparion:* A hymn we offer Thee, Who ridest upon a foal, riding in the highest upon the Cherubim, that Thou mayest subdue all unto Thy dominion, O Christ![^2604]
 
 *Refrain: We praise, we bless, and we worship the Lord.*
 *Katavasia (Heirmos):* A hymn we offer Thee of the bodiless hosts, as did the Children in the furnace, and singing we say: Bless and supremely exalt Christ unto the ages![^2605]
@@ -126,10 +126,10 @@ Blessed is the army of the heavenly King! For though the passion-bearers were ea
 *Glory: Both now: Theotokion, the same Tone:*
 O gracious Lady, intercede by thy prayers, and obtain for our souls a multitude of compassions and cleansing from many transgressions, we pray thee![^2620]
 
-*On the same day of the Sixth Week of the Fast, at the Sixth Hour:*
+*On the same Monday of the Sixth Week of the Fast, at the Sixth Hour:*
 
 *Troparion of the Prophecy, Tone 6:*
-This is our God, terrible in day, Whom reaching until evening we hope not; and to behold Him Thou hast vouchsafed us in Thy love for mankind: O Thrice-Holy, glory to Thee![^2621]
+This is, O God, the terrible day, whose evening we hope not to reach; and to behold it Thou hast vouchsafed us in Thy love for mankind: O Thrice-Holy, glory to Thee![^2621]
 
 *Glory: conclusion. Both now: the same. Prokeimenon from Psalm 104, Tone 6:*
 
@@ -175,12 +175,12 @@ O Lord, journeying in the flesh beyond the Jordan, Thou didst foretell that the 
 *Then those of the Menaion. In the evening, Prokeimenon from Psalm 106, Tone 4:*
 
 === LEAF p799 ===
-O give thanks unto the Lord, for He is good, for His mercy endures unto the ages! *Verse:* Let the redeemed of the Lord say so, whom He hath redeemed![^2637]
+O give thanks unto the Lord, for He is good, for His mercy endures unto the ages! *Verse:* Let the redeemed say before the Lord:[^2637]
 
 *Reading from Genesis (Chapter 27):*
 And it came to pass after Isaac was grown old, that his eyes were dim so that he could not see; and he called Esau his elder son, and said unto him: My son! And he said: Behold, here am I.[^2638]
 
-And he said unto him: Behold, I am old, and know not the day of my death.[^2639]
+And he said unto him: I am grown old, and I know not the day of my death.[^2639]
 
 Now therefore take thy weapons, thy quiver and thy bow, and go out to the field,[^2640]
 
@@ -190,7 +190,7 @@ And Rebekah heard Isaac speaking unto Esau his son; and Esau went to the field t
 
 And Rebekah spake unto Jacob her younger son, saying: Behold, I heard thy father speaking unto Esau thy brother, saying:[^2643]
 
-Bring me venison, and make me savory meat, that I may eat and bless thee before the Lord before my death.[^2644]
+Bring me venison, and make me savory meat, that I may eat and bless thee before God before my death.[^2644]
 
 Now therefore, my son, obey my voice, according as I command thee;[^2645]
 
@@ -198,7 +198,7 @@ and go to the flock, and fetch me thence two kids of the goats, tender and good,
 
 and thou shalt bring it to thy father, and he shall eat, that thy father may bless thee before his death.[^2647]
 
-And Jacob said unto Rebekah his mother: Behold, Esau my brother is a hairy man, and I am a smooth man;[^2648]
+And Jacob said unto Rebekah his mother: Esau my brother is a hairy man, and I am a smooth man;[^2648]
 
 lest perhaps my father feel me, and I shall be before him...
 
@@ -209,7 +209,7 @@ And his mother said unto him: Upon me be thy curse, my child; only obey my voice
 
 And he went, and fetched, and brought them to his mother; and his mother made savory meats, such as his father loved.[^2651]
 
-And Rebekah took goodly raiment of her elder son Esau, which was with her in the house, and put it upon Jacob her younger son.[^2652]
+And Rebekah took goodly raiment of her elder son Esau, which was with her in the house, and put it upon her younger son.[^2652]
 
 And with the skins of the kids of the goats she bound his arms,[^2653]
 
@@ -221,7 +221,7 @@ And Jacob said unto his father: I am Esau thy firstborn; I have done according a
 
 And Isaac said unto his son: How is it that thou hast found it so quickly, my child? And he said: That which the Lord God delivered before me.[^2657]
 
-And Isaac said unto Jacob: Come near, I pray thee, that I may feel thee, child, whether thou art my son Esau or not.[^2658]
+And Isaac said unto Jacob: Come near unto me, that I may feel thee, child, whether thou art my son Esau or not.[^2658]
 
 And Jacob went near unto Isaac his father, and he felt him, and said: The voice indeed is Jacob's voice, but the hands are the hands of Esau.[^2659]
 

@@ -590,32 +590,37 @@ def build_monument_process_autopsy(
     trajectory_violations_total = 0
     transcripts_matched = 0
 
-    # Check Argon Review Queue resolution state first so Argon-resolved leaves are credited
-    argon_q_path = audit_dir / "argon_review_queue.json"
+    # Check canonical data/redo_queue.json resolution state first so Argon-resolved leaves are credited
+    redo_q_path = PROJECT_ROOT / "data" / "redo_queue.json"
+    if (ws / "data" / "redo_queue.json").is_file() and not ws.resolve().is_relative_to(PROJECT_ROOT.resolve()):
+        redo_q_path = ws / "data" / "redo_queue.json"
     unresolved_quarantines = 0
     queued_for_argon_count = 0
     total_argon_items = 0
     resolved_argon_items = 0
     resolved_argon_leaves: Set[int] = set()
-    if argon_q_path.exists():
+    if redo_q_path.exists():
         try:
-            aq = json.loads(argon_q_path.read_text(encoding="utf-8-sig"))
-            items = aq.get("items", [])
+            aq = json.loads(redo_q_path.read_text(encoding="utf-8-sig"))
+            items = [
+                it for it in aq.get("items", [])
+                if isinstance(it, dict) and (it.get("monument_id") in (None, monument_id))
+            ]
             total_argon_items = len(items)
             queued_for_argon_count = sum(
-                1 for it in items if isinstance(it, dict) and it.get("status") == "QUEUED_FOR_ARGON"
+                1 for it in items if it.get("status") == "QUEUED_FOR_ARGON"
             )
             quar_count_items = sum(
-                1 for it in items if isinstance(it, dict) and it.get("status") == "QUARANTINED_FOR_ARGON"
+                1 for it in items if it.get("status") == "QUARANTINED_FOR_ARGON"
             )
-            unresolved_quarantines = max(int(aq.get("unresolved_quarantines", 0)), quar_count_items)
+            unresolved_quarantines = quar_count_items
             resolved_argon_items = sum(
-                1 for it in items if isinstance(it, dict) and it.get("status") == "RESOLVED_BY_ARGON"
+                1 for it in items if it.get("status") in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC")
             )
             resolved_argon_leaves = {
                 int(it.get("leaf_num", -1))
                 for it in items
-                if isinstance(it, dict) and it.get("status") == "RESOLVED_BY_ARGON"
+                if it.get("status") in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC") and "leaf_num" in it
             }
         except (OSError, json.JSONDecodeError):
             pass
@@ -875,12 +880,13 @@ def verify_zero_transcript_and_argon_gate() -> Dict[str, Any]:
         assert rep_zero["passed"] is False, rep_zero
         assert rep_zero["verification_tier"] == VerificationTier.SCHEMA_VALID, rep_zero
 
-        (audit_dir / "argon_review_queue.json").write_text(
+        (tmp_ws / "data").mkdir(parents=True, exist_ok=True)
+        (tmp_ws / "data" / "redo_queue.json").write_text(
             json.dumps({
                 "monument_id": "test_zero_tx",
                 "total_queued_leaves": 1,
                 "unresolved_quarantines": 0,
-                "items": [{"leaf_num": 1, "cohort": 1, "status": "QUEUED_FOR_ARGON", "reasons": ["test"]}],
+                "items": [{"monument_id": "test_zero_tx", "leaf_num": 1, "cohort": 1, "status": "QUEUED_FOR_ARGON", "reasons": ["test"]}],
             }),
             encoding="utf-8",
         )

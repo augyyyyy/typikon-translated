@@ -18,7 +18,9 @@ LLM agents carry pre-trained assumptions from modern liturgical handbooks, stand
 4. **Prohibition of Negative Hallucinations / Ghost Stubs**:
    - Internal codex grids and registries must never list un-invoked external textbook models with blank (`—`) or zero (`0`) attestations as if the historical codex were deficient or omitted them. Missing an external model belonging to a different liturgical cycle (e.g., Menaion vs. Octoechos) is not a codex defect.
 5. **Programmatic Runtime Assertion Gate**:
-   - Every primitives registry and Podoben grid builder (`scripts/generate_liturgical_primitives_registry.py`, `scripts/generate_podoben_grid.py`, `scripts/universal_corpus_extractor.py`) must programmatically assert that 100% of items in any primary monument registry satisfy `len(attested_loci) > 0`. Empty or un-attested stubs raise a fatal assertion error at runtime.
+   - Every primitives registry and Podoben grid builder (`scripts/generate_liturgical_primitives_registry.py`, `scripts/generate_podoben_grid.py`, `scripts/universal_corpus_extractor.py`, wrapped by `py scripts/run_edition_sync.py corpus`) must programmatically assert that 100% of items in any primary monument registry satisfy `len(attested_loci) > 0`. Empty or un-attested stubs raise a fatal assertion error at runtime.
+6. **Span-Scoped UCS PDF Decoding (`scripts/ucs_span_decoder.py`)**:
+   - Legacy 8-bit Church Slavonic PDF font spans (`Hirmos-ieUcs`, `Irmologion UCS`, `MPD-EvangelieUCS`) must be decoded strictly per `span["font"]` using `scripts/ucs_span_decoder.py` and `data/dictionaries/ucs_dialect_charmaps.json` (also exposed via `py scripts/run_edition_sync.py corpus --ucs-decode-pdf <pdf>`), leaving non-UCS spans 100% untouched.
 
 ---
 

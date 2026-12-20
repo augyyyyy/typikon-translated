@@ -145,8 +145,8 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 
 *Katavasia:* Prefiguring the three-day burial, the Prophet Jonah, praying in the belly of the whale, cried aloud: Deliver me from corruption, O Jesus, King of the hosts!
 
-*Tone 7, Kontakion, Automelon: "No longer does the fiery sword guard the gate of Eden" (Не ктомꙋ̀ пла́менное ѡ҆рꙋ́жїе):*[^1501]
-*And the Ikos: "Three crosses Pilate planted on Golgotha..." (see fol. 517).[^1502]*
+*Tone 7, Kontakion, Automelon: "No longer does the fiery sword..." (Не ктомꙋ̀ пла́менное ѡ҆рꙋ́жїе):*[^1501]
+*And the Ikos: "Three crosses he planted..." (look in the 3rd Sunday, fol. 517).*[^1502]
 
 *Tone 4, Ode 7. Heirmos: "The godly youths did not worship creation" (Не послꙋжи́ша тва́ри):*[^1503]
 *Ode 7. Heirmos:* The axe of Elisha, which divided the Jordan, prefigured the Cross, O Christ,[^1504] whereby Thou didst draw up the nations from the abyss of vanity, who sing: Blessed art Thou, the Lord and God of our fathers!
@@ -160,7 +160,7 @@ The mouth of an understanding man shall be praised by a man, but the hard-hearte
 *Tone 4, Ode 8. Heirmos: "The godly children in the furnace" (Ѻ҆́троки бл҃гочести́выѧ):*[^1506]
 *Ode 8. Heirmos:* Thou didst stretch out Thy hands upon the Tree, tearing up sin with unrepressed hands; and Thou wast pierced with a spear, thereby wounding the combatant, O Lord; and Thou didst taste of gall, drying up sweet wickedness; and Thou wast given vinegar to drink, O Joy of all![^1507]
 
-*Troparion:* With a pure mind and conscience, having brightly drawn near, let us bow down in worship; for the honorable and all-pure Tree lies before us, whereby Christ endured a dishonorable death, exchanging honor for those who had been grievously dishonored through transgression!
+*Troparion:* With a pure mind and conscience, having brightly drawn near, let us bow down in worship; for the honorable and all-pure Tree lies before us, whereby Christ endured a dishonorable death, bestowing the highest honor upon those who had been grievously dishonored through transgression!
 
 === LEAF p570 ===
 

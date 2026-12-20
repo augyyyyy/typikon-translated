@@ -89,7 +89,7 @@ def test_signal_5_codicological_crux_and_negation_guard(tmp_path: Path):
         fn_symmetry_passed=True,
         mon_info={"monument_type": "trebnyk_euchologion"},
     )
-    q_data = json.loads((tmp_path / "Audit_Reports" / "argon_review_queue.json").read_text(encoding="utf-8"))
+    q_data = json.loads((tmp_path / "data" / "redo_queue.json").read_text(encoding="utf-8"))
     by_leaf = {it["leaf_num"]: it for it in q_data["items"]}
     assert 1 in by_leaf
     assert by_leaf[1]["status"] == "QUEUED_FOR_ARGON"

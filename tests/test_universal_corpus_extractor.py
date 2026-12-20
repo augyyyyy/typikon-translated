@@ -255,9 +255,9 @@ def test_t3_t5_t9_octoechos_and_typikon_tabula_rasa_purity() -> None:
 
 def test_option_2b_unit_sub_slicing_and_ready_metadata() -> None:
     """Verifies Option 2B punctuation-anchored 1:2 sub-slicing in align_bilingual_leaf_blocks() and resolve_monument_year()."""
+    import scripts.universal_corpus_extractor as uce
     from scripts.universal_corpus_extractor import (
         CANONICAL_RECENSION_WITNESS_ID,
-        CANONICAL_WITNESS_PRIORITY_ORDER,
         resolve_monument_recension_stratum,
         resolve_monument_year,
     )
@@ -278,8 +278,9 @@ def test_option_2b_unit_sub_slicing_and_ready_metadata() -> None:
     assert s_1761["stratum_primacy_rank"] == 2
 
     assert CANONICAL_RECENSION_WITNESS_ID == "kyivan_ruthenian_critical"
-    assert CANONICAL_WITNESS_PRIORITY_ORDER.index("kyivan_ruthenian_critical") == 3
-    assert CANONICAL_WITNESS_PRIORITY_ORDER.index("kyivan_ruthenian_critical") < CANONICAL_WITNESS_PRIORITY_ORDER.index("st_sergius")
+    assert not hasattr(uce, "CANONICAL_WITNESS_PRIORITY_ORDER")
+    assert "canonical_witness_priority_rank" not in s_1630
+    assert "canonical_witness_priority_rank" not in s_1761
 
     slav_blocks = [
         {
@@ -408,14 +409,67 @@ def test_sme03_google_model_epoch_6_fields_and_immutable_historical_timestamp() 
     assert required_sme03_keys.issubset(ep_1905.keys())
     assert ep_1905["extracted_at_utc"].startswith("2026-10-27")
 
-    # 2. DR2 Hydrogen-pinned Monument #41 (1895_dmitrievsky_vol1)
+    # 2. DR3 Pure Gemini 4 Neon-pinned Monument #41 (1895_dmitrievsky_vol1)
+    from scripts.orchestrator_state import resolve_monument_model_epoch as _resolve_with_override
+
     info_41 = reg["monuments"]["1895_dmitrievsky_vol1"]
     ws_41 = PROJECT_ROOT / info_41["workspace_dir"]
     ep_41 = resolve_monument_model_epoch("1895_dmitrievsky_vol1", ws_41, info_41)
-    assert ep_41["epoch_stratum"] == "DR2_HYDROGEN_PINNED"
+    assert ep_41["epoch_stratum"] == "DR3_NEON_PINNED"
     assert required_sme03_keys.issubset(ep_41.keys())
-    assert ep_41["model_id"] == "gemini-4-hydrogen-high"
+    assert ep_41["model_id"] == "gemini-4-neon-medium"
+    assert ep_41["sub_batch_units"] == 5
     assert ep_41["subagent_model_parameter"] == "inherit"
+
+    # 3. Historical DR2 Hydrogen-pinned compatibility check via pin_override
+    ep_41_dr2 = _resolve_with_override(
+        "1895_dmitrievsky_vol1",
+        ws_41,
+        info_41,
+        pin_override={"pinned_model_id": "gemini-4-hydrogen-medium", "thinking_tier": "medium", "subagent_model_parameter": "inherit"},
+    )
+    assert ep_41_dr2["epoch_stratum"] == "DR2_HYDROGEN_PINNED"
+    assert ep_41_dr2["model_id"] == "gemini-4-hydrogen-medium"
+
+    # 4. DR2 fallback default uses 'gemini-4-neon-medium' when pin_override omits pinned_model_id,
+    #    while explicit orch_state pinned_model_id preserves historical DR2 lineage.
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as td:
+        td_path = Path(td)
+        ws_dr2_fallback = td_path / "dr2_fallback"
+        ws_dr2_fallback.mkdir(parents=True)
+        (ws_dr2_fallback / "orchestrator_state.json").write_text(
+            json.dumps({"epoch_stratum": "DR2_HYDROGEN_PINNED", "updated_at": "2026-11-14T12:00:00Z"}),
+            encoding="utf-8",
+        )
+        ep_fallback = _resolve_with_override(
+            "synthetic_dr2_fallback",
+            ws_dr2_fallback,
+            {"status": "completed", "default_cohort_size": 10},
+            pin_override={},
+        )
+        assert ep_fallback["epoch_stratum"] == "DR2_HYDROGEN_PINNED"
+        assert ep_fallback["model_id"] == "gemini-4-neon-medium"
+
+        ws_dr2_hist = td_path / "dr2_hist"
+        ws_dr2_hist.mkdir(parents=True)
+        (ws_dr2_hist / "orchestrator_state.json").write_text(
+            json.dumps({
+                "epoch_stratum": "DR2_HYDROGEN_PINNED",
+                "pinned_model_id": "gemini-4-hydrogen-high",
+                "updated_at": "2026-11-14T12:00:00Z",
+            }),
+            encoding="utf-8",
+        )
+        ep_hist = _resolve_with_override(
+            "synthetic_dr2_hist",
+            ws_dr2_hist,
+            {"status": "completed", "default_cohort_size": 10},
+            pin_override={},
+        )
+        assert ep_hist["epoch_stratum"] == "DR2_HYDROGEN_PINNED"
+        assert ep_hist["model_id"] == "gemini-4-hydrogen-high"
 
 
 def test_sgc10d_dot_alias_rule_class_derivation_and_parity() -> None:

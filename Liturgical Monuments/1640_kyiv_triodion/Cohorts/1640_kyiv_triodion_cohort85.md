@@ -90,9 +90,9 @@ Having set at naught the divine unctions, O my soul, thou wast cast out through 
 
 === LEAF p844 ===
 
-...called covered with the garment of passions, and deprived of the entrance of the righteous, and cast out from the bridal chamber, cry aloud unto the Savior: O awesome Eye, Who didst take what I am and didst not leave what Thou wast, and Who before the Cross wast clothed in the cloak of mockery for my sake: tear asunder my sackcloth, and clothe me in gladness, and deliver me from outer darkness and eternal weeping, and have mercy on me![^3021]
+...called covered with the garment of passions, thou shalt receive [scil. be deprived of; Slav. пои́меши] the entrance of the righteous, and be cast out from the bridal chamber, cry aloud unto the Savior: O awesome Eye, Who didst take what I am and didst not leave what Thou wast, and Who before the Cross wast clothed in the cloak of mockery for my sake: tear asunder my sackcloth, and clothe me in gladness, and deliver me from outer darkness and eternal weeping, and have mercy on me![^3021]
 
-*Verse 1: We were filled in the morning with Thy mercy, O Lord, and we rejoiced and were glad. Verse 2: And let the brightness of the Lord our God be upon us, and the works of our hands do Thou direct upon us; yea, the work of our hands do Thou direct.*
+*2. Verse: We were filled in the morning with mercy... Verse 2: And let the brightness...*
 
 *Martyrikon:*
 Come, all ye peoples, let us honor the Passion-bearers of Christ with hymns and spiritual songs, the beacons of the world and preachers of the faith, the ever-flowing springs whence healings stream forth unto the faithful: by their prayers, O Christ our God, grant peace unto Thy world, and unto our souls great mercy![^3022]
@@ -102,12 +102,12 @@ Having accomplished the Forty Days that profit the soul, we pray to see the Holy
 
 *Both now... the same.*
 
-*Then: It is good to give praise unto the Lord... Trisagion. After Our Father, the First Troparion. And the Dismissal.*[^3024]
+*Then: It is good... The First Hour according to custom. And the Dismissal.*[^3024]
 
-## ON FRIDAY OF THE SIXTH WEEK OF THE FAST, AT THE SIXTH HOUR[^3025]
+*On Friday of the 6th Week, at the 6th Hour:*[^3025]
 
 *Troparion of the Prophecy, Tone 3:*
-Invincible is the wrath of Thy threat against sinners, O Lord, and we are not worthy to gaze upward and ask mercy of Thee; yet destroy us not in Thine anger nor in Thy wrath, whom Thou didst fashion from the earth with Thine own hand![^3026]
+Unendurable, O Lord, is the wrath of Thy threat against sinners, and we are not worthy to gaze upward and ask mercy of Thee; yet destroy us not in Thine anger nor in Thy wrath, whom Thou didst fashion from the earth with Thine own hand![^3026]
 
 === LEAF p845 ===
 
@@ -164,7 +164,7 @@ And they shall go forth, and look upon the carcasses of the men that have transg
 
 ## HYMNS TO THE TRINITY IN THE EIGHT TONES[^3032]
 
-*(These are sung in the Holy Great Fast, and in the other Fasts, when we do not sing: "God is the Lord," nor the Troparion, but "Alleluia" with its stichoi: "From night my spirit wakes at dawn unto Thee, O God..." and so forth. Look on Friday of the 1st Week of the Fast, (see fol. 173)[^3033], in the current Tone of the Oktoechos.)*
+*(These are sung in the Holy Great Fast, and in the other Fasts, when we do not sing: "God is the Lord," nor the Troparion, but "Alleluia" with its stichoi: "From night my spirit wakes at dawn..." and so forth. Look on Friday of the 1st Week of the Fast, Fol. 173[^3033], in the current Tone of the Oktoechos.)*
 
 *Hymns to the Trinity, Tone 1:*
 Through bodily representations of the Bodiless Powers being led up in mind unto the immaterial and noetic, and receiving the tri-radiant illumination of the three-hypostatic Godhead through thrice-holy singing, with Cherubim we cry aloud unto the One God: Holy, Holy, Holy art Thou, our God![^3034]
@@ -179,7 +179,7 @@ Through bodily representations of the Bodiless Powers being led up in mind unto 
 *Glory...*
 With all the heavenly powers, with Cherubim we cry aloud unto Him Who is in the highest, sending up thrice-holy praise: Holy, Holy, Holy art Thou, our God![^3036]
 
-*Unto Saturday:* *And on the middle [Troparion] always:* By the prayers of all Thy Saints, have mercy on us.
+*On Saturday:* *And on the middle [Troparion] always:* By the prayers of all Thy Saints, have mercy on us.
 
 *Both now...*
 Having risen from sleep we fall down before Thee, O Good One, and we cry aloud unto Thee the angelic hymn, O Mighty One: Holy, Holy, Holy art Thou, our God. *[And on the third always:]* For the sake of the Mother of God, have mercy on us![^3037]
@@ -192,76 +192,68 @@ Imitating the Powers on high: upon earth we offer the victory song unto Thee, O 
 *Glory...*
 O uncreated Nature, Creator of all, open our lips, that we may proclaim Thy praise, crying aloud: Holy, Holy, Holy art Thou, our God![^3039]
 
-*Both now...*
+*[Both now...]*
 From the bed and sleep Thou hast raised me up, O Lord: enlighten my mind and my heart, and open my lips, that I may hymn Thee, O Holy Trinity: Holy, Holy, Holy art Thou, our God: for the sake of the Mother of God, have mercy on us![^3040]
 
 *Tone 3:*
 O Trinity consubstantial and undivided, Unity in three hypostases and co-everlasting: unto Thee as God we cry aloud the angelic hymn: Holy, Holy, Holy art Thou, our God![^3041]
 
-*Glory...*
+*[Glory...]*
 The Father without beginning, the co-unoriginate Son, and the co-everlasting Spirit, one Godhead, daring to glorify with Cherubim we say: Holy, Holy, Holy art Thou, our God: by the prayers of all Thy Saints![^3042]
 
-*Both now...*
+*[Both now...]*
 Suddenly the Judge shall come, and each man's deeds shall be laid bare; but with fear let us cry aloud at midnight: Holy, Holy, Holy art Thou, O God: for the sake of the Mother of God, have mercy on us![^3043]
 
 *Tone 4:*
 Daring to offer the prayerful hymn of Thy noetic servants, we say: Holy, Holy, Holy art Thou, our God![^3044]
 
-*Glory...*
+*[Glory...]*
 As the Angelic ranks now in heaven, and with fear the assemblies of men upon earth, we offer the victory song unto Thee, O Good One: Holy, Holy, Holy art Thou, O God: by the prayers of all Thy Saints![^3045]
 
-*Both now...*
-The Father without beginning, and Thee, O Christ God, and Thy Most Holy Spirit...[^3046]
+*[Both now...]*
+The Father without beginning, and Thee, O Christ God, and Most Holy...[^3046]
 
 === LEAF p849 ===
 
-...and Thy Most Holy Spirit, daring to glorify with Cherubim we say: Holy, Holy, Holy art Thou, our God: for the sake of the Mother of God, have mercy on us![^3047]
+...and Thy Most Holy Spirit, daring to glorify with Cherubim we say: Holy, Holy, Holy art Thou, our God: for the sake of the Mother of God...[^3047]
 
 *Tone 5:*
 It is the time of singing, and the hour of prayer; fervently let us cry aloud unto the One God: Holy, Holy, Holy art Thou, our God![^3048]
 
-*Glory...*
 Daring to represent Thine intelligible hosts, O unoriginate Trinity, with unworthy lips we cry aloud: Holy, Holy, Holy art Thou, our God: by the prayers of all the Saints![^3049]
 
-*Both now...*
 Contained within the Virgin's womb, yet not departing from the Father's bosom: receive also us with the Angels, O Christ God, as we cry aloud unto Thee: Holy, Holy, Holy art Thou, O God: for the sake of the Mother of God, have mercy![^3050]
 
 *Tone 6:*
 The Cherubim standing before Thee with fear, and the Seraphim in awe with trembling, offer the thrice-holy song with unceasing voice; with them also we sinners cry aloud: Holy, Holy, Holy art Thou, O God![^3051]
 
-*Glory...*
 With bodiless lips, with unceasing glorifications, the six-winged beings cry aloud the thrice-holy song unto Thee, our God; and we upon earth with unworthy lips send up praise unto Thee: Holy, Holy, Holy art Thou, O God: by the prayers of all the Saints![^3052]
 
-*Both now...*
 The Trinity Unity Godhead we glorify in unconfused union, and we cry aloud the angelic hymn: Holy, Holy, Holy art Thou, O God: for the sake of the Mother of God, have mercy on us![^3053]
 
 *Tone 7:*
 Hymned with the power on high in the manner of the Cherubim, and worshipped with divine glory in the manner of the Angels: receive also us upon earth, sending up a song unto Thee with unworthy lips: Holy, Holy, Holy art Thou, O God![^3054]
 
-*Glory...*
 Having cast aside slothfulness like sleep, O soul, show forth an amendment unto singing to the Judge, and cry aloud with fear: Holy, Holy, Holy art Thou, our God: by the prayers of all Thy Saints![^3055]
 
 === LEAF p850 ===
 
-*Both now...*
 Sending up Seraphic thrice-holy praise unto the unapproachable Godhead, the Trinity in Unity, with fear we cry aloud: Holy, Holy, Holy art Thou, O God: for the sake of the Mother of God, have mercy on us![^3056]
 
 *Tone 8:*
 Having our hearts toward Heaven, let us be likened unto the Angelic rank, and with fear let us fall down before the Judge, sending up the victory praise: Holy, Holy, Holy art Thou, our God![^3057]
 
-*Glory...*
 Not daring to gaze upon Thee, the Cherubim flying cry aloud with acclamation the divine song of the thrice-holy voice; with them also we cry aloud unto Thee: Holy, Holy, Holy art Thou, O God: by the prayers of all the Saints![^3058]
 
-*Both now...*
 Bowed down by the multitude of our transgressions, and not daring to look up to the height of heaven, having inclined our souls with bodies, with Angels we cry aloud the hymn unto Thee: Holy, Holy, Holy art Thou, our God: for the sake of the Mother of God, have mercy on us![^3059]
 
 *Sessional Hymns from the Oktoechos, which we sing after the first Stichology during the Holy Forty Days:*[^3060]
 
-*([Whichever Tone of the Oktoechos occurs on Cheesefare Sunday, that one we begin on Monday of the 1st Week of the Fast, in weekly order.])*[^3061]
+*[Whichever Tone of the Oktoechos occurs on Cheesefare Sunday, that one we begin on Monday of the 1st Week of the Fast, in weekly order.]*[^3061]
 
-*On Friday at Matins, after the 1st Stichology:*
+*On Monday at Matins, after the 1st Stichology:*
 
-*Penitential Sessional Hymn, Tone 1:*
+*Penitential Sessional Hymns, Tone 1:*
 In iniquities was I conceived, prodigal that I am, and I dare not look up to the height of heaven; but daring upon Thy love of mankind, I cry: O God, cleanse me and save me![^3062]
 
-*Stichos: O Lord, rebuke me not in Thine anger, neither chasten me in Thy wrath. The same verse. Both now... We say...*[^3063]
+*Stichos: O Lord, rebuke me not in Thine anger... The same. And the Theotokion: We say...*[^3063]

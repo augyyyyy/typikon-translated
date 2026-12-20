@@ -2,13 +2,13 @@
 *(fol. 668)*
 *Troparion:* Alone thou hast opened the cataracts of the wrath of thy God, O my soul, and hast flooded all, as the earth, the flesh and deeds and life; and thou hast remained outside the ark of salvation![^1891]
 
-*Troparion:* "A man have I slain," he said, "unto my wounding, and a young man to my hurt," Lamech wailing cried aloud;[^1892] but thou tremblest not, O my soul, having defiled the flesh and sullied the understanding!
+*Troparion:* "A man have I slain," he said, "unto my wounding, and a young man to my hurt," Lamech wailing cried aloud;[^1892] but thou tremblest not, O my soul, having defiled the flesh and sullied the mind!
 
 *Troparion:* O how have I rivaled Lamech, the first murderer: slaying the soul as a man, the mind as a young man, and as my brother the body, like Cain the murderer, by lustful impulses!
 
 *Troparion:* A tower thou didst contrive to build, O soul, and to establish a rampart for thy lusts,[^1893] had not the Creator restrained thy counsels, and cast down thy contrivances to the earth!
 
-*Troparion:* I have been wounded, and I have been hurt: behold, the enemy's arrows that have wounded my soul and body! Behold, sores, and festering, and darkenings cry aloud—the wounds of self-willed passions!
+*Troparion:* I have been wounded, and I have been hurt: behold, the enemy's arrows that have wounded my soul and body, and sores, and festering, and darkenings cry aloud—the wounds of self-willed passions!
 
 *Troparion:* The Lord rained fire from the Lord of old upon iniquity that provoked His wrath, as upon the Sodomites;[^1894] but thou hast kindled the fire of Gehenna, wherein thou art to be burned, O soul!
 
@@ -119,7 +119,7 @@ O light-bearing luminaries, Apostles of the Savior: enlighten us who are in the 
 O apostolic twelve, chosen of God: offer supplication, that all may now traverse the course of the fast, completing prayers in compunction, fervently performing virtues; that so we may anticipate seeing Christ God, His glorious Resurrection, offering glory and praise!
 
 *Both now... Theotokion:*
-The incomprehensible Son of God and Word, ineffably born of thee beyond understanding: do thou implore, O Mother of God, together with the Apostles, that He may grant peaceful calm unto the universe, and grant us before the end forgiveness of transgressions, and by His utmost goodness vouchsafe Thy servants the heavenly kingdom!
+The incomprehensible Son of God and Word, ineffably born of thee beyond understanding: do thou implore, O Mother of God, together with the Apostles, that He may grant peaceful calm unto the universe, and grant us before the end forgiveness of transgressions, and by His utmost goodness vouchsafe thy servants the heavenly kingdom!
 
 *Then we read the Life of our Venerable Mother Mary of Egypt in two parts. We sing the TRIODION of Thursday without prostrations. And we recite the scriptural canticle, Ode 4.*[^1913]
 

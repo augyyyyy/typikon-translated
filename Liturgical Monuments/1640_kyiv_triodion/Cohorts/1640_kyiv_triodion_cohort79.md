@@ -3,7 +3,7 @@
 
 *Troparion:* Truly the dogs licked with their tongues the sores of poor Lazarus, being more compassionate to the beggar than the rich man's mind![^2491]
 
-*Troparion:* Before the gates of the rich man Lazarus lay wallowing of old, O Savior, tormented by the afflictions of poverty; therefore now he is glorified unto me![^2492]
+*Troparion:* Before the gates of the rich man Lazarus lay wallowing of old, O Savior, tormented by the afflictions of poverty; therefore now he is glorified![^2492]
 
 *Theotokion:* Pray Thou unto God, Whom Thou didst bear, O Pure One, that they may be saved who hymn Thee, from the bondage of the deceiver; for Thou alone art our protectress![^2493]
 
@@ -17,10 +17,10 @@
 
 *Theotokion:* Thou didst surpass even the heavenly mind, O spiritual heaven of the King of all; for outside the laws of nature, O Pure One, Thou didst bear the Lawgiver and Creator of all![^2498]
 
-*Ode 5. Heirmos: Why hast Thou cast me off from Thy presence, O Light never-setting, and alien darkness has covered me, wretched that I am? But turn me, and direct my paths unto the light of Thy commandments, I pray Thee!*[^2499]
+*Ode 5. Heirmos: Why hast Thou cast me off:*[^2499]
 
 === LEAF p782 ===
-*Troparion:* When the rich man saw Lazarus in the bosom of Abraham, rejoicing in light and glory, he cried out: "Father Abraham, have mercy on me who am held fast in the fire, and have my tongue grievously in flame!"[^2500]
+*Troparion:* When the rich man saw Lazarus in the bosom of Abraham, rejoicing in light and glory, he cried out: "Father Abraham, have mercy on me who am burned in the fire, and have my tongue grievously in flame!"[^2500]
 
 *Troparion:* "Thou didst enjoy thyself, delighting in the wealth of life," Abraham said unto the rich man; "therefore thou art tormented here, being in the eternal fire; while Lazarus the poor man rejoices in unending joy!"[^2501]
 
@@ -28,7 +28,7 @@
 
 *Theotokion:* Having acquired maternal boldness toward Thy Son, O All-Pure One, despise not kindred care for us, we pray Thee; for Thee alone, as Christians, do we offer unto the Master as an acceptable propitiation![^2503]
 
-*Another Heirmos, Tone 6. Of Thy theophany, O Christ:*[^2504]
+*Another Heirmos. Of Thy theophany, O Christ:*[^2504]
 
 *Troparion:* Moses was glorified of old on Sinai, the most glorious one mystically beholding the back parts of God (Exod. 33:23); he described the strange wonder; and now Mary, fervently falling down before the all-pure image of the Manna-receiving Urn, leads an angelic life![^2505]
 
@@ -41,7 +41,7 @@
 
 *Theotokion:* Taught concerning the mystery that is in Thee by mystical theologies, O All-Pure One, the choir of Prophets foretold Thee in diverse manners; and now this Mary, falling down before the all-pure image of the Manna-receiving Urn, is a pledge for sinners unto God![^2508]
 
-*Ode 6. Heirmos: Cleanse me, O Savior, for many are my iniquities, and bring me up from the abyss of evils, I pray Thee; for unto Thee have I cried, and give ear unto me, O God of my salvation!*[^2509]
+*Ode 6. Heirmos: Cleanse me, O Savior:*[^2509]
 
 *Troparion:* The rich man condemned himself unto the fiery flame by a voluptuous life; but Lazarus the poor man, encompassed by poverty in life, was accounted worthy of unending joy![^2510]
 
@@ -81,9 +81,9 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 === LEAF p785 ===
 ...Theotokos; and deeply repenting of her sins, she said: "O All-Pure Theotokos, who didst bear Christ the Savior for all the world! I know, yea, I know that it is not fitting for me, unclean and wanton, to look upon Thy holy icon; and indeed it is a just thing that I should remain in hatred and abomination before God; yet do Thou be a surety for my repentance!" And having said this, she departed into the wilderness, and gave herself over unto great penitence and virtues; and she was so greatly exalted by dispassion that she even crossed watery rivers on foot. And when she prayed unto God, then she was borne aloft in the air. And having crossed the Jordan, she lived in the wilderness forty-seven years,[^2523] toiling uncovered and naked, and saw no man, except the blessed Father Zosimas who saw her, and she never abandoned human nature. And at last, according to God's providence, she appeared unto holy Elder Zosimas, when he had entered into the inner wilderness; and having spoken with him and related everything concerning herself, in the following year she crossed the Jordan on foot again, and having partaken of the All-Pure and Life-Creating Mysteries from the holy man, returned unto her place; and by the stream where she had spoken with Zosimas, she fell asleep [in the Lord]. And the following year, when Zosimas went, he found her relics; and when he could not bury her, a lion came and with its forepaws dug a grave for the blessed woman, by the providence of God; and Elder Zosimas buried her in the Mayum mountains,[^2524] and returned, giving glory unto God, One in Trinity, always, now and ever, and unto ages of ages. Amen.[^2525]
 
-*[Admonition: Whosoever desires to know more perfectly concerning the Life of this Venerable Mother, let him read the Account concerning her by Saint Sophronius, Patriarch of Jerusalem, which is placed at the very end of this Book (see fol. 870–896)[^2526]. For not only on Thursday of the Fifth Week of the Fast, of the Great Canon, where it is properly appointed to be used, but also here it may be read with spiritual profit by the diligent.]*[^2527]
+*[Admonition: Whosoever desires to know more perfectly concerning the Life of this Venerable Mother, let him read the Account concerning her by Saint Sophronius, Patriarch of Jerusalem, which is placed at the very end of this Book[^2526]. For not only on Thursday of the Fifth Week of the Fast, of the Great Canon, where it is properly appointed to be used, but also here it may be read with spiritual profit by the diligent.]*[^2527]
 
-*Ode 7. Heirmos: Having arrived from Judea in Babylon of old, by faith in the Trinity the Children trod down the flame of the furnace, singing: O God of our fathers, blessed art Thou!*[^2528]
+*Ode 7. Heirmos: Having arrived from Judea:*[^2528]
 
 *Troparion:* Even as Job of old [sat] in the dunghill of worms, so also Lazarus sat in the dunghill before the gates of the rich man, crying: O God of our fathers, blessed art Thou![^2529]
 
@@ -106,7 +106,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Theotokion:* Ineffably Thou didst conceive, remaining a virgin, O All-Pure One, and didst bear for the world salvation, Christ our God; therefore all we the faithful magnify Thee with hymns![^2537]
 
-*Ode 8. Heirmos: Sevenfold the tyrant of the Chaldeans madly kindled the furnace for the pious Children; but seeing them saved by a higher power, he cried unto the Creator and Deliverer: Ye Children, bless; ye priests, hymn; ye people, supremely exalt Him unto all ages!*[^2538]
+*Ode 8. Heirmos: Sevenfold:*[^2538]
 
 *Troparion:* In scarlet raiment, and fine linen, and purple, the wretched rich man arrayed himself brightly of old; while poor Lazarus lay grievously at his gates, desiring to be filled with the crumbs falling from the table, and no one gave unto him; therefore he reigns with Christ in glory![^2539]
 
@@ -117,7 +117,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Troparion:* I have become rich in pleasures, even as the rich man of old, arraying himself each day in purple; and I, O Plenteous in mercy, in the delights of this life condemn myself by pleasures and deceits; therefore I pray Thee: deliver me from eternal fire, O Christ, unto all ages![^2541]
 
-*Triadikon:* O thrice-radiant Godhead, shining forth a single radiance from one tripersonal nature: the Unoriginate Begetter, the Word consubstantial with the Father, and the co-existing consubstantial Spirit: ye Children, bless; ye priests, hymn; ye people, supremely exalt unto all ages![^2542]
+*Triadikon:* O thrice-radiant Godhead, shining forth a single radiance from one tripersonal nature: the Unoriginate Begetter, the Word consubstantial with the Father, and the co-reigning consubstantial Spirit: ye Children, bless; ye priests, hymn; ye people, supremely exalt unto all ages![^2542]
 
 *Another Heirmos, Tone 6. Be astonished, O heaven, and afraid:*[^2543]
 
@@ -132,7 +132,7 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 
 *Theotokion:* He Who is Master of all the ages renewed me wholly for the sake of goodness in Thy womb, O Pure One, without departing from the properties of His own nature; therefore as the cause of our salvation, we hymn Thee with songs unto all ages![^2547]
 
-*Ode 9. Heirmos: Thee, the unwedded Mother of God the Most High, Whom ineffably through the Word Thou didst conceive, higher than the transcendent Hosts: with ceaseless doxologies we magnify!*[^2548]
+*Ode 9. Heirmos: Thee, the unwedded:*[^2548]
 
 *Troparion:* Make me like poor Lazarus, O Christ, I pray Thee, destroying my desires for pleasures, as Thou art God by nature; and make me rich in virtues, that in faith I may magnify Thee in hymnody![^2549]
 
@@ -149,9 +149,9 @@ The venerable Mary was from Egypt. From her youth she lived at first in wantonne
 === LEAF p789 ===
 *Troparion:* With all-radiant beams the Virgin and Pure One, who alone bare Christ the Light, enlightens thee; she renders thee terrible unto enemies, O honorable woman, and makes thee manifest unto all, O Mary: beauty of fast-runners,[^2555] confirmation of the venerable!
 
-*Troparion:* Having abandoned all earthly things as a yoke, thou wast revealed as an honorable dwelling of the Spirit; pray thou unto Christ, the only Deliverer, that they who faithfully celebrate thy divine memory may be freed from worldly evils![^2556]
+*Troparion:* Having left all earthly things behind, thou wast revealed as an honorable dwelling of the Spirit; pray thou unto Christ, the only Deliverer, that they who faithfully celebrate thy divine memory may be freed from worldly evils![^2556]
 
-*Theotokion:* Hidden beyond nature from the laws of nature, O Virgin, Thou didst bear on earth a new Babe, O Pure One, Who is the Lawgiver and the Ancient of Days (Dan. 7:9), the noetic Heaven, the Creator of all; therefore in faith and love we call Thee blessed![^2557]
+*Theotokion:* Hidden beyond nature from the laws of nature, O Virgin, thou didst bear on earth a new Babe, O Pure One, Who is the Lawgiver and the Ancient of Days (Dan. 7:9), the noetic Heaven, the Creator of all; therefore in faith and love we call thee blessed![^2557]
 
 *Exapostilarion, Resurrectional.*[^2558]
 
@@ -161,7 +161,7 @@ Having thee as a pattern of repentance, O all-venerable Mary, pray thou unto Chr
 *Theotokion, Podoben (Подо́бенъ):*
 O Sweetness of the Angels, Joy of the afflicted, Protectress of Christians, O Virgin Mother of the Lord: intercede for me, and save me from eternal torments![^2560]
 
-*At the Praises: Resurrection Stichera of the Oktoechos, 4; and Anatolian, 4. Then we say the verse: "Arise, O Lord my God, lift up Thine hand, forget not Thy poor for ever" (Ps. 9:33 LXX [10:12]): Idiomelon, Tone 1:*[^2561]
+*At the Praises: Resurrection Stichera of the Oktoechos, 4; and Anatolian, 4. Then we say the verse: "Arise, O Lord my God:" (Ps. 9:33 LXX [10:12]): Idiomelon, Tone 1:*[^2561]
 The Kingdom of God is not food and drink, but righteousness and temperance with holiness (Rom. 14:17); therefore the rich shall not enter into it, but whosoever lay their treasures into the hands of the poor. These things David the Prophet also teaches, saying: "Righteous is the man that shows mercy all the day (Ps. 36:26 LXX [37:26]); delighting in the Lord, and walking in the light, he shall not stumble!"[^2562]
 
 === LEAF p790 ===

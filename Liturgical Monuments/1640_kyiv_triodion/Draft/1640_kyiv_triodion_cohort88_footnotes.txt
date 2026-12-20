@@ -16,7 +16,7 @@
 [^3224]: Monday Tone 8, Theotokion after the 1st Stichology.
 [^3225]: Monday Tone 8, Martyrikon after Ode 6 of the Canon.
 [^3226]: Rubric for Tuesday Tone 8, Penitential Sessional Hymns after the 1st Stichology.
-[^3227]: Tuesday Tone 8, Penitential Sessional Hymn after the 1st Stichology, first troparion. The left margin of physical leaf p873 (f. 255r) contains a printed/early ink correction supplying the incipit: `Ꙗ҆́кѡ блꙋ́дница припада́ю...`; cf. Luke 7:37–38.
+[^3227]: Tuesday Tone 8, Penitential Sessional Hymn after the 1st Stichology, first troparion. On physical leaf p873 (f. 255r), a paper repair patch pasted over lines 1–3 obscures portions of the text (`Ꙗ҆́кѡ блꙋ́[...]`, `и҆ в̾ мѣ́сто м[...]зы`, `ꙗ҆́кѡ ѻ҆́нꙋ о[...]и`); cf. Luke 7:37–38.
 [^3228]: Tuesday Tone 8, Penitential Sessional Hymn after the 1st Stichology, second troparion; cf. Matthew 25:1–13.
 [^3229]: Tuesday Tone 8, Theotokion after the 1st Stichology.
 [^3230]: Tuesday Tone 8, Martyrikon after Ode 6 of the Canon.
@@ -27,8 +27,8 @@
 [^3235]: Thursday Tone 8, Sessional Hymns to the Apostles after the 1st Stichology, first troparion.
 [^3236]: Thursday Tone 8, Sessional Hymn to the Apostles after the 1st Stichology, second troparion; cf. Psalm 18:5 (LXX) [Masoretic Ps. 19:4]; Romans 10:18.
 [^3237]: Thursday Tone 8, Theotokion after the 1st Stichology (opening lines). The text breaks across folios 255v (p874) and 256r (p875), with catchword `ѡ҆ на́съ`.
-[^3238]: Thursday Tone 8, Theotokion after the 1st Stichology (conclusion). The left margin of physical leaf p875 (f. 256r) contains the marginal supplement: `ѡ҆ на́съ съ а҆по́столы моли́сѧ въ ча́съ испыта́нїѧ...`.
-[^3239]: Thursday Tone 8, Martyrikon after Ode 6 of the Canon.
+[^3238]: Thursday Tone 8, Theotokion after the 1st Stichology (conclusion). On physical leaf p875 (f. 256r), a paper repair patch pasted over the upper-left-center of lines 1–3 obscures portions of lines 1–2 (`ѡ҆ на́съ съ А҆п[...]ъ` and `лита[...]жде́нїа`).
+[^3239]: Thursday Tone 8, Martyrikon after Ode 6 of the Canon. On physical leaf p875 (f. 256r), the paper repair patch obscures two letters in the opening word `Въздержа́нї[...]мъ` on line 3 (the 1640 Kyiv edition reads `Въздержа́нї[емъ]` rather than `Тѣлесна́ѧ`).
 [^3240]: Friday Tone 8, Sessional Hymns to the Cross after the 1st Stichology, first troparion; cf. Genesis 2:9, 3:6.
 [^3241]: Friday Tone 8, Sessional Hymn to the Cross after the 1st Stichology, second troparion.
 [^3242]: Friday Tone 8, Theotokion after the 1st Stichology; cf. Luke 1:48.

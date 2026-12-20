@@ -298,13 +298,11 @@ In that proclamation there shall be announced the day of the inception of the Sy
 
 indulgences most graciously granted by His Holiness, and there shall be brought to knowledge the ordo and program that is to be observed at the Synod. Namely:
 
-**Preparatory General Congregation**
-**2) Prior to the opening of the Synod there shall take place above all a Preparatory General Congregation:**  
-(As regards the general preparation, it must take place fourteen or at least eight days prior to the Synod, at which the Metropolitan, with the Bishops of the province and certain experienced churchmen, shall formulate in common consultation all the decrees and determinations that are to be submitted and discussed at the Synod, as also the order and rule of action at the same Synod); at that assembly the Metropolitan himself shall preside in the hall of the Metropolitan Palace, in order properly to prepare all that is necessary both for the opening of the Synod and for the celebration of the first public session.
+2) Prior to the opening of the Synod there shall take place above all a Preparatory General Congregation; (as regards the general preparation, it must take place fourteen or at least eight days prior to the Synod, at which the Metropolitan, with the Bishops of the province and certain experienced churchmen, shall formulate in common consultation all the decrees and determinations that are to be submitted and discussed at the Synod, as also the order and rule of action at the same Synod); at that assembly the Metropolitan himself shall preside in the hall of the Metropolitan Palace, in order properly to prepare all that is necessary both for the opening of the Synod and for the celebration of the first public session.
 
 And that in the following manner and according to the following program:
 
-In the chapel of the Metropolitan Palace before the Holy Table (*Prestol*), upon which the emblem of the Cross must stand in the midst of six candles and the Book of the Holy Gospels, there shall be prepared a table covered with green cloth for the seating of the members summoned to the Synod [^10]. At the appointed time there shall assemble there all those belonging to the Provincial Synod, namely:
+In the chapel of the Metropolitan Palace before the Holy Table (*Prestol*), upon which the emblem of the Cross must stand in the midst of six candles and the Book of the Holy Gospels, there shall be prepared a table covered with green cloth for the seating of the members summoned to the Synod. At the appointed time there shall assemble there all those belonging to the Provincial Synod, namely:
 * The Most Reverend Metropolitan in *mantiya*, *omophorion*, with pectoral cross over the *omophorion*, in *mitre* and with *staff* (*zhezl*);
 * The Most Reverend Bishops in *mantiyas* and *mitres*;
 * Chapter Canons (*Kryloshane*) in canonical togas;
@@ -313,8 +311,7 @@ In the chapel of the Metropolitan Palace before the Holy Table (*Prestol*), upon
 
 As soon as all those belonging to the Synod have assembled, the Metropolitan shall approach the Holy Table with both Bishops, followed by the Canons and the others, and shall begin this preparatory assembly with the following prayers, in the liturgical Slavonic language:
 
-*Priest:* **"Blessed is our God always, now and forever, and unto the ages of ages."**  
-*The Choir or assisting clergy responds:* **"Amen."**
+**"Blessed is our God always, now and forever, and unto the ages of ages."** — *The Choir or assisting clergy responds:* **"Amen."**
 
 *Clergy:* **"Glory to Thee, our God, glory to Thee."**
 

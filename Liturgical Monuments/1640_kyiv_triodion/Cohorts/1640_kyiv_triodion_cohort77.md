@@ -2,7 +2,7 @@
 *Troparion:* O cause of joy, grant grace unto our thoughts to cry unto Thee: Rejoice, unburnt Bush! Rejoice, all-radiant Cloud that continually overshadows the faithful![^2330]
 
 *Then the Four-Ode Canon, whose acrostic is: "This song is of Joseph."[^2331] Ode 6, Tone 6.*
-*Heirmos: Beholding the sea of life surging with the tempest of temptations, and fleeing unto Thy calm haven, I cry unto Thee: Lead up my life from corruption, O Most Merciful One!*[^2332]
+*Heirmos: The sea of life surging...*[^2332]
 
 *Troparion:* Having been wounded, O holy Martyrs, and rolling upon the ground like chosen stones, you utterly overturned every edifice of the enemy, and showed yourselves to be temples of the Living God![^2333]
 
@@ -122,7 +122,7 @@ And when thirty-six years had passed thereafter, during the reign of Constantine
 Yet a third time also, under Leo the Isaurian, the descendants of Hagar, in numbers of a hundred thousand and more, first ravaged the Persian Empire, and then Egypt and Libya; and having invaded also the Indians, Ethiopians, and Spaniards, they attacked even the Imperial City itself with an army, having brought one thousand eight hundred boats.[^2364] Having encircled the city, when they persisted in storming it relentlessly, the noble people of the capital city, bearing the precious and worthy Wood...
 
 === LEAF p767 ===
-...of the precious and Life-giving Cross, and the venerable Icon of the Mother of God the Hodegetria, went round the walls, with tears beseeching God to be merciful. The Agarenes therefore divided into two parts: some raised war against the Bulgarians, and there fell more than two millions [tens of thousands], while the others remained to take the city. And being barred by the iron chain that was stretched from Galata unto the very city wall, they were driven unto the place named Sosthenion; and there, when a severe north wind blew, all their boats filled with armed men were broken to pieces and sank. And those who remained were struck by famine and severe pestilence, falling so grievously that they even touched human flesh and fell into cannibalism; and afterwards, when fleeing and sailing unto the Aegean Sea, they consigned all their boats and themselves unto the depths of the sea and sank; for a severe and violent hailstorm fell from heaven, and causing intense heat upon the sea, melted the pitch of the ships; and so that great and truly unnumbered army perished with all their vessels, so that only three remained to report so fearful a disaster.[^2365]
+...of the precious and Life-giving Cross, and the venerable Icon of the Mother of God the Hodegetria, went round the walls, with tears beseeching God to be merciful. The Agarenes therefore divided into two parts: some raised war against the Bulgarians, and there fell more than two millions [tens of thousands], while the others remained to take the city. And being barred by the iron chain that was stretched from Galata unto the very city wall, they were driven unto the place named Sosthenion; and there, when a severe north wind blew, all their boats filled with armed men were broken to pieces and sank. And those who remained were struck by famine and severe pestilence, falling so grievously that they even touched human bodies, and the very corruptions of abomination; and afterwards, when fleeing and sailing unto the Aegean Sea, they consigned all their boats and themselves unto the depths of the sea and sank; for a severe and violent hailstorm fell from heaven, and causing intense heat upon the sea, melted the pitch of the ships; and so that great and truly unnumbered army perished with all their vessels, so that only three remained to report so fearful a disaster.[^2365]
 
 For all these supernatural miracles of the Most Pure Theotokos, therefore, do we observe and celebrate the present Feast. And it is called Akathist—that is, Unseated—because at that time all the people, standing upright throughout that night, sang the song unto the Mother of God; and whereas on all other Ikoi it is customary to sit, on the present Ikoi of the Mother of God we listen standing upright and straight.[^2366]
 
@@ -130,7 +130,7 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 
 *The Eighth Ode is chanted. For the rest (see fol. 413)[^2368].*
 
-*Ode 7. Heirmos: The godly-minded youths worshipped not the creature rather than the Creator, but trampling the threat of fire underfoot, they rejoiced, singing: Blessed art Thou, O all-hymned Lord God of our fathers!*[^2369]
+*Ode 7. Heirmos: They served not the creature:*[^2369]
 
 *Troparion:* We hymn Thee, crying aloud: Rejoice, chariot of the spiritual Sun! Rejoice, true Vine that didst cultivate the ripe cluster, which pours forth wine that makes glad the souls of those who glorify Thee with faith![^2370]
 
@@ -168,19 +168,19 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 
 *Theotokion:* Blessed art Thou, O God, Who hast shown Her that bore Thee seedlessly to be most pure in virginity, all-hymned and glorified above all![^2384]
 
-*Verse: Unto the saints that are in His earth, the Lord hath made marvelous all His will in them.*[^2385]
+*Verse: Unto the saints that are in His earth, He hath made marvelous:*[^2385]
 *Troparion:* Blessed art Thou, O God, Who didst tame the wild beasts and extinguish the fire, unto the glory of Thy saints, all-hymned and glorified above all![^2386]
 
 *Verse: Blessed are they whom Thou hast chosen and taken to Thyself.*[^2387]
-*Troparion:* Blessed art Thou, O God, Who hast translated from death unto endless life those who in this life served Thee with faith, all-hymned and glorified above all![^2388]
+*Troparion:* Blessed art Thou, O God, Who hast translated from death unto endless life those who in this life served Thee with faith![^2388]
 
 *Katavasia:* *Blessed art Thou, O God, Who beholdest the depths, Who sittest upon the Cherubim, all-hymned and glorified above all!*[^2389]
 
-*Ode 8. Heirmos: The Offspring of the Theotokos saved the godly youths in the furnace; what was then figured forth is now accomplished, and it moves the whole universe to sing: Praise the Lord, all ye works, and exalt Him above all unto all ages!*[^2390]
+*Ode 8. Heirmos: The godly youths:*[^2390]
 
 *Troparion:* Thou didst receive the Word into Thy womb; Thou didst carry Him Who carries all things; Thou didst feed with milk Him Who by His will feeds the whole universe, O Pure Lady! Unto Him do we sing: Praise the Lord, all ye works, and exalt Him above all unto all ages![^2391]
 
-*Troparion:* Moses understood in the Bush the great mystery of Thy childbearing; and the Children clearly prefigured this...
+*Troparion:* Moses understood in the Bush the great mystery of Thy childbearing; and the Children prefigured this...
 
 === LEAF p770 ===
 ...standing in the midst of fire and not being consumed, O uncorrupt, Holy Virgin! Therefore do we honor Thee unto all ages![^2392]
@@ -195,7 +195,7 @@ By the prayers of Thine all-valiant and unconquered Mother, O Christ God, delive
 
 *Troparion:* The heavenly minds were astonished at the noble deeds of the holy Martyrs; by their prayers, O Master, richly show forth the wonder of Thy mercy upon us, O Compassionate One![^2397]
 
-*Troparion:* Ye who by divine dew trampled down the fire, O truly marvelous sufferers of the Lord, deliver us from the tormenting fire, through your fervent prayers unto the Theotokos![^2398]
+*Troparion:* Ye who by divine dew trampled down the fire, O truly marvelous sufferers of the Lord, deliver us from the tormenting fire, through your fervent prayers unto the Master![^2398]
 
 *Troparion:* O All-Good Word, vouchsafe the life which is in the heavens and the brightness of the saints unto those who have departed from us in the Orthodox faith, by the prayers of the victor-martyrs![^2399]
 

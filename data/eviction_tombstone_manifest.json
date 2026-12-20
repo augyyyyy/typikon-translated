@@ -1,0 +1,2518 @@
+{
+  "schema_version": "sgc12_eviction_tombstone_v1",
+  "campaign_id": "campaign_v11d_poison_excision",
+  "spoke": "Translation",
+  "generated_at_utc": "2026-12-02T03:27:07.777326+00:00",
+  "excised_outside_workspace": true,
+  "external_disposal_vault": "E:/_Antigravity_Cold_Evictions",
+  "total_evicted_files": 526,
+  "total_evicted_bytes": 0,
+  "finding_ids": [],
+  "items": [],
+  "tombstone_records": [
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort100_footnotes.txt",
+      "sha256": "36e343e9375319665ff52a7cf5d2ce0b4696a70f1c484b1cae3549f22cca547e",
+      "size_bytes": 13939
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort101_footnotes.txt",
+      "sha256": "a376f2d19ca7e5efe347f409fc3f6af3c5b2f7bef4c3441ad10022245fb69c2a",
+      "size_bytes": 5588
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort102_footnotes.txt",
+      "sha256": "8bbcee57110172378605c5dd671c26cfa2c482b302122c70c7b9e4fa4284244f",
+      "size_bytes": 7648
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort103_footnotes.txt",
+      "sha256": "0142ddf31eb768a8389aef8e1b10d1b2e22504d1b27e205906a21b3c0aacdbba",
+      "size_bytes": 9863
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort10_footnotes.txt",
+      "sha256": "89ebc07ddb16c1d72a184d273ecbe7c3c7b61b843b41671ed8ebffbefd0ab3f0",
+      "size_bytes": 18424
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort11_footnotes.txt",
+      "sha256": "67d2797414abd9d14d46249046008ae027fd9a3341a91cc1ac64c1eeb978a406",
+      "size_bytes": 24348
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort12_footnotes.txt",
+      "sha256": "d698efec8bb2e78961563b272bd590719e6b225385e57f40c2318be887fda09a",
+      "size_bytes": 29734
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort13_footnotes.txt",
+      "sha256": "da99d9c36970f6a11dd4d46d809f0061e541c7de272de00071339ea02ea81f9a",
+      "size_bytes": 14254
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort14_footnotes.txt",
+      "sha256": "695b06f6c18236b1dc5e25463504e5fc2e973cfc0ad1a90ba34137491d18a032",
+      "size_bytes": 16232
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort15_footnotes.txt",
+      "sha256": "f2818da590e1af0cc8319c869893479524a92b5788d0fdf91f73724790230e11",
+      "size_bytes": 6004
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort16_footnotes.txt",
+      "sha256": "4733541643daf12e76b8644a741375b5f13ca30430497a8d3ad4f7e8049b3979",
+      "size_bytes": 7154
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort17_footnotes.txt",
+      "sha256": "8d883a6d2c477cfe0b594ed954ddcc722d3e44b4beb1238ecaa110e6de674240",
+      "size_bytes": 3231
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort18_footnotes.txt",
+      "sha256": "60be6ff1ba940fcfa96eecbf177e9be92f2581800e91704c7176f6cf65a7eec4",
+      "size_bytes": 3713
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort19_footnotes.txt",
+      "sha256": "d426cec842e4d79cccee0611247fe79d3924eb9c53a418e3dc31031341cd91de",
+      "size_bytes": 4011
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort1_footnotes.txt",
+      "sha256": "139010d36266a0cf07110eeec7357ff84061e654457d7dd60c5d9cbed63f96dc",
+      "size_bytes": 8718
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort20_footnotes.txt",
+      "sha256": "08b13a7f484474edd5c2f490ba3e91fdaa89a920feb807efa4426dba591e15cb",
+      "size_bytes": 9943
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort21_footnotes.txt",
+      "sha256": "bb81e489c4197f7b96c67bc4364dff2b253453a14b5052f754969bd0bfa9535c",
+      "size_bytes": 13391
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort22_footnotes.txt",
+      "sha256": "949916fbfb20e0617f76741323dfcdbd4f9b32e0151361448c8dee0d4d78320d",
+      "size_bytes": 18328
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort23_footnotes.txt",
+      "sha256": "45f2f0e72c0e9099f96f9cc39fa40327c9fe872dfb5ef7f84325200acc5c69f0",
+      "size_bytes": 16290
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort24_footnotes.txt",
+      "sha256": "45d1691ab9338733bb3fa81f09795740a5ad73c805efa735090f288d969b27ed",
+      "size_bytes": 16688
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort25_footnotes.txt",
+      "sha256": "99e9e10de7cd9ffcc0267571fba371bd66c388dd05c9007ee12c8e32422e3e73",
+      "size_bytes": 17031
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort26_footnotes.txt",
+      "sha256": "5143a70c16ec63eee6f9a99a6080dcaff25be5f1c08519d2dfad337f0f9d39e0",
+      "size_bytes": 13080
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort27_footnotes.txt",
+      "sha256": "080e0c6403bb5d7bc8c20c1d7b34675e1f68e53c21ff67ed1fbb9f8af4b3a60d",
+      "size_bytes": 12239
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort28_footnotes.txt",
+      "sha256": "47afb7c458de90feacfc3650dc048f7ba653bf765dfc28f75a126a912586ff5e",
+      "size_bytes": 12747
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort29_footnotes.txt",
+      "sha256": "cf14020aeedd884590af794e7caad3dc41df070ba42aacadafebb40ce26dce1c",
+      "size_bytes": 16183
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort2_footnotes.txt",
+      "sha256": "ff61378af43a2a42332e01112ad8c9e38e1479b7022b512e11c555e31db2924a",
+      "size_bytes": 8465
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort30_footnotes.txt",
+      "sha256": "a58047b2df726cae2209df52f77e5845bd3078d541853a0d89f2d2d9de731540",
+      "size_bytes": 10477
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort31_footnotes.txt",
+      "sha256": "7d7582904b6075c3d2fdf66c72c2e3be0def1db7feb6d6b600734afeb33c09f2",
+      "size_bytes": 11810
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort32_footnotes.txt",
+      "sha256": "94c0ec8ad63a33c0c40fff65a3a785fd6a3a93db69043c833026abb7716a00ac",
+      "size_bytes": 10582
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort33_footnotes.txt",
+      "sha256": "9d2506416de5a6c75dff1e6ed9c097f4a8316a4b903f6b0ef5090c5a03925e4a",
+      "size_bytes": 7380
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort34_footnotes.txt",
+      "sha256": "f3d89977359406ca843e9b466a97e06aa5b5ae3493ecad60568d08a8c40a9b83",
+      "size_bytes": 20273
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort35_footnotes.txt",
+      "sha256": "7b76762314914e80e81790561c1773ca8177a22b44ad791db848962447e61d8a",
+      "size_bytes": 24918
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort36_footnotes.txt",
+      "sha256": "1223d01b4794286e7fca059aec61d97cb84e42e0a19ad08e3a511fdf048d8234",
+      "size_bytes": 26063
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort37_footnotes.txt",
+      "sha256": "a537668f499d6ea3f22de257c2ea1e7ef3116b0b16e19890369a878cd9f53902",
+      "size_bytes": 25305
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort38_footnotes.txt",
+      "sha256": "f4d67a38751510c581003e2441c2a23a0b3434701019398ff90cd7599bd0be0f",
+      "size_bytes": 41693
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort39_footnotes.txt",
+      "sha256": "0df001cbf841bc5d87d9ba2d96b068d307a132287b3ea5df7f8caaa8f630dda1",
+      "size_bytes": 7509
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort3_footnotes.txt",
+      "sha256": "08d8730e9829676bf1c5a6ec4ad0991089de5e556631b615e96ad755db646914",
+      "size_bytes": 13099
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort40_footnotes.txt",
+      "sha256": "a08250b5bdab05aed9b557ad39936d61ed36af4afeff8e072d747dec52842663",
+      "size_bytes": 9127
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort41_footnotes.txt",
+      "sha256": "adf1ab7e59d3498fa33c940a944a4ed76f16f9cb16fca9ba5f2e83ed23ef4f3c",
+      "size_bytes": 9749
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort42_footnotes.txt",
+      "sha256": "75d0dae5d77320886c56a8df843f6f1011b7ddb297e80734929bb1c3ba2f85cb",
+      "size_bytes": 15466
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort43_footnotes.txt",
+      "sha256": "d594e1198a651c10c8e3947ddbc038a121507c81e7e3bd3816c638cd1a3c26fe",
+      "size_bytes": 17572
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort44_footnotes.txt",
+      "sha256": "a86154cbddcb6eeb1b3451807369c92cecd8469ab760daa18a970258427ea2bd",
+      "size_bytes": 16626
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort45_footnotes.txt",
+      "sha256": "1cf86cf47a445e970368c5271bd4d4e21c48ae2bc940f045ed5a03f819515693",
+      "size_bytes": 16295
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort46_footnotes.txt",
+      "sha256": "943beb3e7df0c0fdcaa4ac37d147cfc9f2eadcaa929e668ad795fea675a149b1",
+      "size_bytes": 18004
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort47_footnotes.txt",
+      "sha256": "d60b86e31483d7a629a30d969b7597cff6ae805e1504b7ddf406caea815fb33b",
+      "size_bytes": 17904
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort48_footnotes.txt",
+      "sha256": "835a5bf19801738e73713318cb19e8ec92fd9a0988eb9fe2ee7ab5a962b57891",
+      "size_bytes": 14972
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort49_footnotes.txt",
+      "sha256": "999d06a8f8433f91283ba56d02021393b800ce9af90242a1bc4c3b9a535267b7",
+      "size_bytes": 16972
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort4_footnotes.txt",
+      "sha256": "3356b29f2487a9a827407f79e40460854700d36d86a44ce6386cc6c6ae5c8515",
+      "size_bytes": 16687
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort50_footnotes.txt",
+      "sha256": "65d9db3213edfe54ac423fa4090d05a06bed5fd3af4797ed25cf26b61780c9d8",
+      "size_bytes": 17228
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort51_footnotes.txt",
+      "sha256": "3fea7187152de1819af8725be0e427b3f60ef40836a285d8dbe1dd96548cc5a0",
+      "size_bytes": 13149
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort52_footnotes.txt",
+      "sha256": "01a512cc10bf9bbdcae42e044cb2b08abfea84312b385114f595f74faed1b9fe",
+      "size_bytes": 19439
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort53_footnotes.txt",
+      "sha256": "37e42ede830acb7004ce7158f21ff5fa8d612a0e55116fd7b49eaa7ec6895f57",
+      "size_bytes": 19367
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort54_footnotes.txt",
+      "sha256": "1f587e96c6e6adec432365168c59acdd9c0c67e64e8f57de31fb680ce4c221e5",
+      "size_bytes": 22070
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort55_footnotes.txt",
+      "sha256": "1ff02a6a5273168cdbd73b611f4e76f972a79bdde971e4d63bb8d09da1e766f8",
+      "size_bytes": 46009
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort56_footnotes.txt",
+      "sha256": "08a25a2f5db5a5de78a77ed81d6f9cd188796067bec81aa71033850aa3de64b2",
+      "size_bytes": 51541
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort57_footnotes.txt",
+      "sha256": "9b1d59f54a6de8f1a6026b98daf9b47818ec12e44947082ee6eeff7098a3fca1",
+      "size_bytes": 17612
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort58_footnotes.txt",
+      "sha256": "638a08b056c4bb450e56c4db50e62d831adad35e0852891dce87b129fceed47b",
+      "size_bytes": 17097
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort59_footnotes.txt",
+      "sha256": "6f25159ffb3145861733ccf41016aba1108c6da189a580ca7ce35d3834a16b1b",
+      "size_bytes": 18785
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort5_footnotes.txt",
+      "sha256": "0cc88cd233733d337d56b9e2d4b1105b3ea7a97a0dd1ba5235199629aa86c969",
+      "size_bytes": 14999
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort60_footnotes.txt",
+      "sha256": "3b1c267e95ef7455bf9307aa0323b1951af1a2db34bea72654bfaa6ec6e9c6bf",
+      "size_bytes": 17914
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort61_footnotes.txt",
+      "sha256": "0d96a9bccb7377aa8de54ebd35f2285ff3b9af6048753f4e53c46cd2c24a4d7b",
+      "size_bytes": 19814
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort62_footnotes.txt",
+      "sha256": "1c1ac4423bc845708e6f2c19ef72e3fa4bc48fa07cc757b0c08da0c730cfa6f0",
+      "size_bytes": 21268
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort63_footnotes.txt",
+      "sha256": "d9d13a9a2866e3f7f341355de210ae29fdcc37e96c2d4eb5bad4fa62ddcc3b7b",
+      "size_bytes": 8714
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort64_footnotes.txt",
+      "sha256": "363cf8304c5cd1a4bda2dab8b725c931947dd5abe28181300a082d909c6c8274",
+      "size_bytes": 15795
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort65_footnotes.txt",
+      "sha256": "1931c273dd623b08be111a113ee76ca91109866a207fb3fb873fab9c502e48de",
+      "size_bytes": 16115
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort66_footnotes.txt",
+      "sha256": "9cf1b46052c3d14e383f0ae567fa4e01ad56f23e5ccd214413f7df2ae2247ffd",
+      "size_bytes": 20026
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort67_footnotes.txt",
+      "sha256": "d05fe242ce9cab99685c6057aa61044d88c2d02009e433fa4e3ccec4bc656520",
+      "size_bytes": 19173
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort68_footnotes.txt",
+      "sha256": "2e169475fa7ef01a0a6beebd111f97186a5653b7cf4eb37ffe0baa29ae4ea13b",
+      "size_bytes": 18501
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort69_footnotes.txt",
+      "sha256": "ddb27acfeeb1eb7f4e5c2a0863cc1d7486d8af63087da49d28b44709050f54dd",
+      "size_bytes": 21656
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort6_footnotes.txt",
+      "sha256": "803c04fff49a2f266ce407157947b64cd8f3d688f0449ad4653688cea8fa8a01",
+      "size_bytes": 19863
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort70_footnotes.txt",
+      "sha256": "9a0c7351b2e8377cd03271d1cb9c663d18c5c1f94bb7904ef5740c149bfd3041",
+      "size_bytes": 16984
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort71_footnotes.txt",
+      "sha256": "44848d279342404a3bb3a7af90392ba02ccb460f89131e5c7abc432e3884c79c",
+      "size_bytes": 10398
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort72_footnotes.txt",
+      "sha256": "51c288d69ae8eb44a45c9573b5fb6b4c6f90dec21b2f4af8ab817c43d86be569",
+      "size_bytes": 10716
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort73_footnotes.txt",
+      "sha256": "eee1b0ae3db7d8653a9c819d0691eb7535266bd3c753fb923e2029a0345763fa",
+      "size_bytes": 12305
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort74_footnotes.txt",
+      "sha256": "294d597a420057425dcae7897820afbb9ea590497cef81f2f00bc45dfd76a3e0",
+      "size_bytes": 17820
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort75_footnotes.txt",
+      "sha256": "c03e4de1115e61dea3e66e3e6248fe229076dbeb6ba377aeb9a1375f407cc929",
+      "size_bytes": 13119
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort76_footnotes.txt",
+      "sha256": "48f39e1bdf1a3cd702108a0e5cc3167ff80d9548e8e037a2f5121caceba54496",
+      "size_bytes": 14286
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort77_footnotes.txt",
+      "sha256": "df8c67f203e3b6740df57280cbe952534fd2e78a350bc9e9043b288b8fd1a8d6",
+      "size_bytes": 19318
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort78_footnotes.txt",
+      "sha256": "e4b516ee2fdf678351029456da2cc5bea0a8eea3886a626f211e72ac9e05764f",
+      "size_bytes": 26071
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort79_footnotes.txt",
+      "sha256": "a0d883788790cb1deab269d35f29eca97e8bc2c69cc607018b80e51997597ad8",
+      "size_bytes": 22857
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort7_footnotes.txt",
+      "sha256": "dfee3c66b1d45032d229920db7ad995a7e95c6d919b6ce7b3eab73e0323a24cb",
+      "size_bytes": 21907
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort80_footnotes.txt",
+      "sha256": "3af1ef019eb04c3583d1c1451a41628fb3be1c97002e3047166f6a83a4ae8574",
+      "size_bytes": 20600
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort81_footnotes.txt",
+      "sha256": "aeec20eb69ac9b3ac63912f399104b9b21966eea4f59d70a6730033ac671c44b",
+      "size_bytes": 13858
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort82_footnotes.txt",
+      "sha256": "e78237e223c83e0b83bf1a5be23a76cebc35d03bd3c392507845ca1950515b36",
+      "size_bytes": 18093
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort83_footnotes.txt",
+      "sha256": "62ae238e9545755dc3520682b429d80489e9ec4e1ab51236614fd7b50edfcf3a",
+      "size_bytes": 21029
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort84_footnotes.txt",
+      "sha256": "c027a9db74cabd13f34dc6d9f663dd782123fff6c78c088376dc597835c28ef6",
+      "size_bytes": 11755
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort85_footnotes.txt",
+      "sha256": "f3791269250b0317501bbd4a6df0a76cb04f267fe0f53b3c3df800272d39bcef",
+      "size_bytes": 11767
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort86_footnotes.txt",
+      "sha256": "58e42f078fd367062f9f52603226cd0ddf81a30eb024c97c5a47dde69dc2ae83",
+      "size_bytes": 16990
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort87_footnotes.txt",
+      "sha256": "ceac5a498da571224c566fa67a80bf0693e1d62286ab547cb24184c5c90de70c",
+      "size_bytes": 13647
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort88_footnotes.txt",
+      "sha256": "ba4fc8eba171b3aa1b39fe3f2b53f7e86dfa9bf73496d2716fe7a0f409a07133",
+      "size_bytes": 16078
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort89_footnotes.txt",
+      "sha256": "44f1beb161c08cc9ae8fc2fc1b7b5ddfe5b673a4ac2025229b9d1593f120befc",
+      "size_bytes": 15927
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort8_footnotes.txt",
+      "sha256": "f57cd79b3af3da103c4cdb5f1107d7a98ab516a69999a15afc3fb0280ee55d7e",
+      "size_bytes": 20206
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort90_footnotes.txt",
+      "sha256": "99da7f290b55d84a9e91a92a1560d9686d2f22ebac7a389fa58bbae7f4f86e31",
+      "size_bytes": 9706
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort91_footnotes.txt",
+      "sha256": "509a0e9c11536743efbebf31bf19807bfa43d30cfe5eedd04ee3112252690b31",
+      "size_bytes": 22679
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort92_footnotes.txt",
+      "sha256": "ea750ee0201eab052b550bd752dc580be4bf8cbe41205b4cf7299158edbf48e3",
+      "size_bytes": 20860
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort93_footnotes.txt",
+      "sha256": "f36b04c2f812de873295dae165a0f9db09803e35416fe7e624b806d790d18b95",
+      "size_bytes": 8981
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort94_footnotes.txt",
+      "sha256": "0d13f38dee2ba3b095c89d03e2ea0a58c60e1688e33655e8819a1ba9fc0ea83a",
+      "size_bytes": 23579
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort95_footnotes.txt",
+      "sha256": "718af25ce156dd601b52b02cb296b74d07b1c9dfacfcfbe75cf5f5394b60936b",
+      "size_bytes": 9277
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort96_footnotes.txt",
+      "sha256": "c03e7241be8818a6ad90669ea3bb03ff9b2937530315738f13144beead08a687",
+      "size_bytes": 9404
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort97_footnotes.txt",
+      "sha256": "2b66dd796c745f508e5ebe2457400ac5c543537fc6abea2b9a70dfb32d9a6ffd",
+      "size_bytes": 11436
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort98_footnotes.txt",
+      "sha256": "cec72ea4376dc5d759fc166375ad6607b7ff3ca41730ece4c52489205037e3c4",
+      "size_bytes": 13532
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort99_footnotes.txt",
+      "sha256": "6e949ac88f6d21dd30f183cf75da54592c17eaaff20c407a06c25364b8495c05",
+      "size_bytes": 20506
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Draft/1895_lviv_octoechos_cohort9_footnotes.txt",
+      "sha256": "16c9d3a7d62e745bf093001c33739eb401691acb19ff019560c330cbd87612b2",
+      "size_bytes": 18699
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Final/1895_lviv_octoechos_footnotes.txt",
+      "sha256": "43219a775bda5ce946702f961b71fb357c6a1c9d30445bfc2aa4a70178bc8d9f",
+      "size_bytes": 1694072
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Final/Final_footnotes.txt",
+      "sha256": "575cd913c902a1e7baec88183d79c05db5efb6decaaeacd76c44cda0555d29b8",
+      "size_bytes": 1684031
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Final MD/1895_lviv_octoechos_footnotes.md",
+      "sha256": "43219a775bda5ce946702f961b71fb357c6a1c9d30445bfc2aa4a70178bc8d9f",
+      "size_bytes": 1694072
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 15 - 1640 Kyiv Lenten Triodion/Audit_Reports/argon_review_queue.json",
+      "sha256": "d24b95749ca62301e5ee92be4eb0a488c84576bfdb570fae63cbb498011057a3",
+      "size_bytes": 129552
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 15 - 1640 Kyiv Lenten Triodion/Audit_Reports/argon_review_queue.json",
+      "sha256": "4f72348226a2cb701b7cdf9d4ad0f35d60fce25c2d320a9f59565b4e97287748",
+      "size_bytes": 1901945
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 1 - 1891 Lviv Synod/Audit_Reports/argon_review_queue.json",
+      "sha256": "a6ef57fcbf7d633762e0e396e67d10a994ac25b984938c74f2fd20270026c6bf",
+      "size_bytes": 1195
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 1 - 1891 Lviv Synod/Audit_Reports/argon_review_queue.json",
+      "sha256": "0b6b92d93aa822bb35f009a127738fd8a9fe1adfd3580af65ba803d6c01cbc3a",
+      "size_bytes": 18814
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Audit_Reports/argon_review_queue.json",
+      "sha256": "cdea05f7820cfff24d62a60a44ab8e3ad229c259ced63101fe2eaff7d92fa5b8",
+      "size_bytes": 483143
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 16 - 1895 Lviv Octoechos/Audit_Reports/argon_review_queue.json",
+      "sha256": "34b38b99bbcbf6b835b0cbd48ac9b4489a3197cdcdfd859e13a10d130feb25a5",
+      "size_bytes": 8229174
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1581_ostroh_horologion/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1581_ostroh_horologion/orchestrator_state.json",
+      "sha256": "5953597a436ee31cff7b37db94da9728968d6cad77c6db9e444a8e07f602e09f",
+      "size_bytes": 632
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1619_kyiv_anthologion/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1619_kyiv_anthologion/orchestrator_state.json",
+      "sha256": "388d1ca810ac9381a5ff906a4bc4beb3d3f24f8985b2386ab824775ba1c4e6b1",
+      "size_bytes": 630
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1619_kyiv_lavra_anthologion/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1619_kyiv_lavra_anthologion/orchestrator_state.json",
+      "sha256": "abeab25024f43b64df45c1792527919e3b147bca35e2d22dd8e03d2b4aaa191d",
+      "size_bytes": 642
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1625_kyiv_akathists/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1625_kyiv_akathists/orchestrator_state.json",
+      "sha256": "b4d9db693fd0ab638983ac130c3c7e0c3034b9e088de1bb122ed9608618d0033",
+      "size_bytes": 626
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1625_kyiv_lavra_akathistnik/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1625_kyiv_lavra_akathistnik/orchestrator_state.json",
+      "sha256": "0b9990c9b4dc5d3254f9a4edb28e96185b5438aea952da152005e4fcab9012b2",
+      "size_bytes": 642
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1627_kyiv_lavra_triod_postnaya/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1627_kyiv_lavra_triod_postnaya/orchestrator_state.json",
+      "sha256": "b664212acbe592099ee7c0ae7922909bc6f1c41c71c77f4f5f62f949ebf8c7c8",
+      "size_bytes": 648
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1627_kyiv_triodion/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1627_kyiv_triodion/orchestrator_state.json",
+      "sha256": "28af8ccbd8f5fcaf4900a8585059fe8002a6125377a4e4fa68d899bdc9289819",
+      "size_bytes": 624
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1631_kyiv_lavra_triod_tsvetnaya/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1631_kyiv_lavra_triod_tsvetnaya/orchestrator_state.json",
+      "sha256": "0fbc823c5e8d5971b15076c52aa63c98bc2cd6dbeeade288091400c9186d2903",
+      "size_bytes": 650
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1631_kyiv_pentecostarion/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1631_kyiv_pentecostarion/orchestrator_state.json",
+      "sha256": "e12b756ae3e7044ed662fa48ac7cd78f15ab1db6950c21fd0881d518480cfe34",
+      "size_bytes": 636
+    },
+    {
+      "source_rel_path": "docs/historical_artifacts/92dae9b2_branch_triage_backup_before_rewrite.md",
+      "sha256": "beff156cd6ba78c184738a07db28924b24134f1ba366cd647d3a6029f791720d",
+      "size_bytes": 39
+    },
+    {
+      "source_rel_path": "docs/historical_artifacts/92dae9b2_branch_triage_main.md",
+      "sha256": "beff156cd6ba78c184738a07db28924b24134f1ba366cd647d3a6029f791720d",
+      "size_bytes": 39
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument - 1604_striatyn_balaban_liturgikon/Source Text/images_legacy_backup/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 11 - 1906 Lviv Lenten Triodion/Source Text/images_legacy_backup/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0001.jpg",
+      "sha256": "a6a23e275867295e276257d2f6ec15a6d673d591525a10fa923d717955d0c2c0",
+      "size_bytes": 285713
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0002.jpg",
+      "sha256": "d13c18216ef70e4f39b0362c56e70dc49f3e490de2bb9f09664c6d5bb31c19e5",
+      "size_bytes": 273457
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0003.jpg",
+      "sha256": "c764d17ebf0ba73c243527eba431581b3d7856a4c0db19669067ec80084d949e",
+      "size_bytes": 215555
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0004.jpg",
+      "sha256": "75325f8fbff3b976d683c2d0b70e1180d5237d2924eb3eb8d7a4ac2459372dd2",
+      "size_bytes": 152620
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0005.jpg",
+      "sha256": "221e3570e796493c3554c7b3331b0b5410387f0d4167d07f0eb98bd3e832d42b",
+      "size_bytes": 161709
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0006.jpg",
+      "sha256": "927ff396c1ec9ed8d5f8eefed93eb88ad4484406cbecd6073fe6fe53b6c88abb",
+      "size_bytes": 231892
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0007.jpg",
+      "sha256": "6f311e2ceb237e49f121b99dafb93909eb20816a84d00ea483b334be297cfd35",
+      "size_bytes": 114847
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0008.jpg",
+      "sha256": "af7c6baac55ef0923b86d40a156bcce0775875778c60391cda0d5af15650d336",
+      "size_bytes": 552663
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0009.jpg",
+      "sha256": "34ddbf4ad5fe7a6bf30bfef4dc65b814ae882dd647c2b77080287ce2f8e0cc9d",
+      "size_bytes": 261356
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0010.jpg",
+      "sha256": "fdb23036bd54f760ce22c144cd3f5a3e29fe588817977c1801811e2140eb3471",
+      "size_bytes": 294170
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0011.jpg",
+      "sha256": "c0f1ad89ab5dc6546f18c4b862de094d2845396eeb28c9a46705141c9618b0d9",
+      "size_bytes": 348965
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0012.jpg",
+      "sha256": "bb90392a159c4f14637b783ed7099b67e411037d7a185175277b03ba0c28034c",
+      "size_bytes": 266503
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0013.jpg",
+      "sha256": "dde4e999a92670449e47551220f0aca8f0a127d419ca99d820771c6ac3a3fd93",
+      "size_bytes": 215951
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0014.jpg",
+      "sha256": "2a2fb358f17b3848538ea2c547ac708eb2a7f91cb3bc32cc1d892ae2b95347c9",
+      "size_bytes": 264735
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0015.jpg",
+      "sha256": "d5d672aa24b1d9f2dbb19ee2be4c645cae18135bd41928e785c9ca4734b436bb",
+      "size_bytes": 232122
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0016.jpg",
+      "sha256": "fab3377a402195e8c7cbc8abd962c2bbfe3312892dfba667673221a03547a5b1",
+      "size_bytes": 269919
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0017.jpg",
+      "sha256": "3810629c3d74020dec2315d902f302e44ab83c6bcdf6417065016313ee45670f",
+      "size_bytes": 239641
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0018.jpg",
+      "sha256": "d73f6b74598e2b7e0874a633eb8420fe42a1a058aefda11db457ab34e62b6c61",
+      "size_bytes": 251504
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0019.jpg",
+      "sha256": "bfb8f00b2825c84792d0e19a54901d4c1da15b2ac20d73107e5521d818d409c6",
+      "size_bytes": 242104
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 12 - 1907 Lviv Pentecostarion/Source Text/images_legacy_backup/Page_0020.jpg",
+      "sha256": "3d8e0336264573e18a9f0ab9a628a3e79d6b3e016f45b2ec0783b75411bc0b29",
+      "size_bytes": 213605
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/Monument 15 - 1640 Kyiv Lenten Triodion/Source Text/images_temp_old/desktop.ini",
+      "sha256": "b420fea70dc309e74e9594ea74b41f3b239458b1ef8fe7064c392c4757262cc0",
+      "size_bytes": 106
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort1_raw_draft.md",
+      "sha256": "9da688e12e8dc485f2fc0889f4762082c49d7494a1f97d0caa527968e287bddc",
+      "size_bytes": 42142
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort1.txt",
+      "sha256": "9da688e12e8dc485f2fc0889f4762082c49d7494a1f97d0caa527968e287bddc",
+      "size_bytes": 42142
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort10_raw_draft.md",
+      "sha256": "82e7ca0d1a40ed2a658c509f4d2e5b1ac4e55f41a22eac715782a417944d62af",
+      "size_bytes": 54738
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort10.txt",
+      "sha256": "82e7ca0d1a40ed2a658c509f4d2e5b1ac4e55f41a22eac715782a417944d62af",
+      "size_bytes": 54738
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort11_raw_draft.md",
+      "sha256": "c0355d80b93278549901034b48680da118bab6d92781bdd3293270e9229338b1",
+      "size_bytes": 43796
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort11.txt",
+      "sha256": "c0355d80b93278549901034b48680da118bab6d92781bdd3293270e9229338b1",
+      "size_bytes": 43796
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort12_raw_draft.md",
+      "sha256": "ea7519cfbb27d1496dccbfa17974e0d94fbd7e626a38acc130d3eff33a3ad185",
+      "size_bytes": 53810
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort12.txt",
+      "sha256": "ea7519cfbb27d1496dccbfa17974e0d94fbd7e626a38acc130d3eff33a3ad185",
+      "size_bytes": 53810
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort13_raw_draft.md",
+      "sha256": "a552344195d5ed963f6401d8a9967b90be3d1f71f10f39f5805844b00620d5e4",
+      "size_bytes": 40225
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort13.txt",
+      "sha256": "a552344195d5ed963f6401d8a9967b90be3d1f71f10f39f5805844b00620d5e4",
+      "size_bytes": 40225
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort14_raw_draft.md",
+      "sha256": "ccaa9e2b25718b642c6183a6ae97c586d23d8d6ffe68b281d137c07f97e70cce",
+      "size_bytes": 37158
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort14.txt",
+      "sha256": "ccaa9e2b25718b642c6183a6ae97c586d23d8d6ffe68b281d137c07f97e70cce",
+      "size_bytes": 37158
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort2_raw_draft.md",
+      "sha256": "a84947d31c588afa64530628721478eb55b0f9f64920f2be2a05ab1e1905ef9d",
+      "size_bytes": 53802
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort2.txt",
+      "sha256": "a84947d31c588afa64530628721478eb55b0f9f64920f2be2a05ab1e1905ef9d",
+      "size_bytes": 53802
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort3_raw_draft.md",
+      "sha256": "66fb22676a05141b9645be08243868e3c97d94622229d6a1fda595a9ee611207",
+      "size_bytes": 55822
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort3.txt",
+      "sha256": "66fb22676a05141b9645be08243868e3c97d94622229d6a1fda595a9ee611207",
+      "size_bytes": 55822
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort4_raw_draft.md",
+      "sha256": "eb579f151fa6037bedb9a3418c64427fc3a61ddcfbcffd542914f54f2aaa5051",
+      "size_bytes": 39951
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort4.txt",
+      "sha256": "eb579f151fa6037bedb9a3418c64427fc3a61ddcfbcffd542914f54f2aaa5051",
+      "size_bytes": 39951
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort5_raw_draft.md",
+      "sha256": "fa3332763d3046d75629c3dd0ad175a46857532e883fdd541eb06e9c83022b9c",
+      "size_bytes": 50864
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort5.txt",
+      "sha256": "fa3332763d3046d75629c3dd0ad175a46857532e883fdd541eb06e9c83022b9c",
+      "size_bytes": 50864
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort6_raw_draft.md",
+      "sha256": "3db9a848f68ebea232abc4be82fca12e46f795fc2552b51a808dd062295bec0f",
+      "size_bytes": 56012
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort6.txt",
+      "sha256": "3db9a848f68ebea232abc4be82fca12e46f795fc2552b51a808dd062295bec0f",
+      "size_bytes": 56012
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort7_raw_draft.md",
+      "sha256": "f2d5df13956c1f055c1be5b6d835bfda15c6324e5be2c12783d3ecbca0f8faa4",
+      "size_bytes": 47341
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort7.txt",
+      "sha256": "f2d5df13956c1f055c1be5b6d835bfda15c6324e5be2c12783d3ecbca0f8faa4",
+      "size_bytes": 47341
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort8_raw_draft.md",
+      "sha256": "8c4e363f8daa93b2c9e6f7b95421a7c494f8186b36d5be339e2c2dd5fb565a70",
+      "size_bytes": 52935
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort8.txt",
+      "sha256": "8c4e363f8daa93b2c9e6f7b95421a7c494f8186b36d5be339e2c2dd5fb565a70",
+      "size_bytes": 52935
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Draft/1891_lviv_synod_cohort9_raw_draft.md",
+      "sha256": "ba84d07d858d7749daede70e30825757638fce255da17d20eb7c6aec60b91a54",
+      "size_bytes": 58667
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1891_lviv_synod/Final/1891_lviv_synod_cohort9.txt",
+      "sha256": "ba84d07d858d7749daede70e30825757638fce255da17d20eb7c6aec60b91a54",
+      "size_bytes": 58667
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort1_raw_draft.md",
+      "sha256": "ca79e0952b4d9ce8234efeaabc27158b792236bced33510397e9381b38b672b4",
+      "size_bytes": 25962
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort1.txt",
+      "sha256": "ca79e0952b4d9ce8234efeaabc27158b792236bced33510397e9381b38b672b4",
+      "size_bytes": 25962
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort10_raw_draft.md",
+      "sha256": "a7945ce5509ba221b83518af7825e1860e040a7aa27987829069b2e502a99a6b",
+      "size_bytes": 33259
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort10.txt",
+      "sha256": "a7945ce5509ba221b83518af7825e1860e040a7aa27987829069b2e502a99a6b",
+      "size_bytes": 33259
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort11_raw_draft.md",
+      "sha256": "85ce6173a13820be1422c05628c0685ee23c21d37ee0c6c6f474033a4ba530b6",
+      "size_bytes": 28422
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort11.txt",
+      "sha256": "85ce6173a13820be1422c05628c0685ee23c21d37ee0c6c6f474033a4ba530b6",
+      "size_bytes": 28422
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort12_raw_draft.md",
+      "sha256": "5ff58e2a58f6b822088e2a2145ff7b141ffa5b45196e7d89c3928047eafda1ef",
+      "size_bytes": 28370
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort12.txt",
+      "sha256": "5ff58e2a58f6b822088e2a2145ff7b141ffa5b45196e7d89c3928047eafda1ef",
+      "size_bytes": 28370
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort13_raw_draft.md",
+      "sha256": "0a40c3c80ed95b3d024d03d9f5b878c18661c7c2974c9fa236a0b8a863ab7661",
+      "size_bytes": 29508
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort13.txt",
+      "sha256": "0a40c3c80ed95b3d024d03d9f5b878c18661c7c2974c9fa236a0b8a863ab7661",
+      "size_bytes": 29508
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort14_raw_draft.md",
+      "sha256": "0d1a398f565edb8a66d9d58234eb3a355170574796a084020eb23b133ad7ee6f",
+      "size_bytes": 31366
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort14.txt",
+      "sha256": "0d1a398f565edb8a66d9d58234eb3a355170574796a084020eb23b133ad7ee6f",
+      "size_bytes": 31366
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort15_raw_draft.md",
+      "sha256": "e414d3bc1182f6740da856324a05c63cbff8452b91d15d1dcd25e98e9ab6613c",
+      "size_bytes": 31570
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort15.txt",
+      "sha256": "e414d3bc1182f6740da856324a05c63cbff8452b91d15d1dcd25e98e9ab6613c",
+      "size_bytes": 31570
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort16_raw_draft.md",
+      "sha256": "ed1947fa29b98ba81d8ac0bc08c2596e0dcad3427f638cd8971ed23a6e7cf43a",
+      "size_bytes": 35180
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort16.txt",
+      "sha256": "ed1947fa29b98ba81d8ac0bc08c2596e0dcad3427f638cd8971ed23a6e7cf43a",
+      "size_bytes": 35180
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort17_raw_draft.md",
+      "sha256": "8ca303cb3a0436b703a25d122a798541732e3b9f2cfef053aacd5a1283ecbe3e",
+      "size_bytes": 32045
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort17.txt",
+      "sha256": "8ca303cb3a0436b703a25d122a798541732e3b9f2cfef053aacd5a1283ecbe3e",
+      "size_bytes": 32045
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort18_raw_draft.md",
+      "sha256": "2011afea453dadefec68361e9eb99b981fb29d3daa8f2b8c0705a445d273ef08",
+      "size_bytes": 29340
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort18.txt",
+      "sha256": "2011afea453dadefec68361e9eb99b981fb29d3daa8f2b8c0705a445d273ef08",
+      "size_bytes": 29340
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort19_raw_draft.md",
+      "sha256": "bc79d3e26d2bb84a4f011f843945b852fe7971d0c2002453e92a919c16c07983",
+      "size_bytes": 28229
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort19.txt",
+      "sha256": "bc79d3e26d2bb84a4f011f843945b852fe7971d0c2002453e92a919c16c07983",
+      "size_bytes": 28229
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort2_raw_draft.md",
+      "sha256": "62791f5c24dfd49d22c6964f779030d159bab26a660c1f3702faa5cd8f25301d",
+      "size_bytes": 34782
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort2.txt",
+      "sha256": "62791f5c24dfd49d22c6964f779030d159bab26a660c1f3702faa5cd8f25301d",
+      "size_bytes": 34782
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort20_raw_draft.md",
+      "sha256": "79e650bf90d89a1b8b4ac6b573967799810d822da69e7d3cdf8b655856bf9b7a",
+      "size_bytes": 32677
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort20.txt",
+      "sha256": "79e650bf90d89a1b8b4ac6b573967799810d822da69e7d3cdf8b655856bf9b7a",
+      "size_bytes": 32677
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort24_raw_draft.md",
+      "sha256": "642485e2f861a2fc3cd8f6dcc3aa8e6b47dac82beef872dc4ab48f4fa6e7c5ee",
+      "size_bytes": 27448
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort24.txt",
+      "sha256": "642485e2f861a2fc3cd8f6dcc3aa8e6b47dac82beef872dc4ab48f4fa6e7c5ee",
+      "size_bytes": 27448
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort27_raw_draft.md",
+      "sha256": "e1f5fcae20f41c6f8660dff2b83bcfa66af400c113a1a972a7c90c1c15eb39ca",
+      "size_bytes": 32104
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort27.txt",
+      "sha256": "e1f5fcae20f41c6f8660dff2b83bcfa66af400c113a1a972a7c90c1c15eb39ca",
+      "size_bytes": 32104
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort28_raw_draft.md",
+      "sha256": "a23aead547ba686ac89d5f45e5b47a2ee9505491aba5cf22cf045c7a569d942e",
+      "size_bytes": 29739
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort28.txt",
+      "sha256": "a23aead547ba686ac89d5f45e5b47a2ee9505491aba5cf22cf045c7a569d942e",
+      "size_bytes": 29739
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort29_raw_draft.md",
+      "sha256": "d6cb2e1242c744033da9f9fd3b50ce6362a77ade57378e7648787a57f0ad0caa",
+      "size_bytes": 45606
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort29.txt",
+      "sha256": "d6cb2e1242c744033da9f9fd3b50ce6362a77ade57378e7648787a57f0ad0caa",
+      "size_bytes": 45606
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort3_raw_draft.md",
+      "sha256": "9a7c227049bfc3c68c383eeb3d9da9c4edbd07aa73513d2ce104fd4e908ec2cd",
+      "size_bytes": 30487
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort3.txt",
+      "sha256": "9a7c227049bfc3c68c383eeb3d9da9c4edbd07aa73513d2ce104fd4e908ec2cd",
+      "size_bytes": 30487
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort30_raw_draft.md",
+      "sha256": "02396d240e9ef03d116cc80faf0244a3444dd808a5a94d3dd7c0506285642d36",
+      "size_bytes": 23295
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort30.txt",
+      "sha256": "02396d240e9ef03d116cc80faf0244a3444dd808a5a94d3dd7c0506285642d36",
+      "size_bytes": 23295
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort4_raw_draft.md",
+      "sha256": "5918888b5cc9b649a2cccd359f0b0b184fb61c1ffacabe9f76f0fdbf37c4c752",
+      "size_bytes": 26148
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort4.txt",
+      "sha256": "5918888b5cc9b649a2cccd359f0b0b184fb61c1ffacabe9f76f0fdbf37c4c752",
+      "size_bytes": 26148
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort5_raw_draft.md",
+      "sha256": "75a3a27c0e6118121753bd1a3fb835552e8578a758bc7020d5c2b72c122e2b7a",
+      "size_bytes": 26033
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort5.txt",
+      "sha256": "75a3a27c0e6118121753bd1a3fb835552e8578a758bc7020d5c2b72c122e2b7a",
+      "size_bytes": 26033
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort6_raw_draft.md",
+      "sha256": "fc758ad2d1e9df69b93f8fc5ea5566350d7c984bc2120444bb600537f2b101fe",
+      "size_bytes": 26180
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort6.txt",
+      "sha256": "fc758ad2d1e9df69b93f8fc5ea5566350d7c984bc2120444bb600537f2b101fe",
+      "size_bytes": 26180
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort7_raw_draft.md",
+      "sha256": "a7781afd7a0f857c0763ba63abb6b8db20b5248da0249f937760e7c31216c8ca",
+      "size_bytes": 29393
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort7.txt",
+      "sha256": "a7781afd7a0f857c0763ba63abb6b8db20b5248da0249f937760e7c31216c8ca",
+      "size_bytes": 29393
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort8_raw_draft.md",
+      "sha256": "bf0bd2335b396533ff6cbb21b2d31b62642322069de86b20b5d328f00c9e22be",
+      "size_bytes": 27103
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort8.txt",
+      "sha256": "bf0bd2335b396533ff6cbb21b2d31b62642322069de86b20b5d328f00c9e22be",
+      "size_bytes": 27103
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Draft/1899_dolnytsky_typikon_cohort9_raw_draft.md",
+      "sha256": "0b0625de150dbd4eb94cb27479d3ace92f5db5baa6dd1dbef2f8b1c87f49e237",
+      "size_bytes": 31073
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1899_dolnytsky_typikon/Final/1899_dolnytsky_typikon_cohort9.txt",
+      "sha256": "0b0625de150dbd4eb94cb27479d3ace92f5db5baa6dd1dbef2f8b1c87f49e237",
+      "size_bytes": 31073
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Draft/1901_mikita_typikon_cohort1_raw_draft.md",
+      "sha256": "6dc08a40bc33f4e76c56b290acba522e2f720e18257057c8d5415f278090b478",
+      "size_bytes": 11364
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Final/1901_mikita_typikon_cohort1.txt",
+      "sha256": "6dc08a40bc33f4e76c56b290acba522e2f720e18257057c8d5415f278090b478",
+      "size_bytes": 11364
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Draft/1901_mikita_typikon_cohort18_raw_draft.md",
+      "sha256": "431f39457fcc65baa85c5d650ee56f46f5aed92066d2f0c054d3902b528dd7fd",
+      "size_bytes": 25273
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Final/1901_mikita_typikon_cohort18.txt",
+      "sha256": "431f39457fcc65baa85c5d650ee56f46f5aed92066d2f0c054d3902b528dd7fd",
+      "size_bytes": 25273
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Draft/1901_mikita_typikon_cohort5_raw_draft.md",
+      "sha256": "ccf1af31ecffa69fd607f78471bfa83550e52f8a19de77876db1bbdb1d412ae3",
+      "size_bytes": 24007
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Final/1901_mikita_typikon_cohort5.txt",
+      "sha256": "ccf1af31ecffa69fd607f78471bfa83550e52f8a19de77876db1bbdb1d412ae3",
+      "size_bytes": 24007
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Draft/1901_mikita_typikon_cohort7_raw_draft.md",
+      "sha256": "5e49740c42badd3d5cf9f9be758309fd43851ec8b0bfae31f2310e4f3aad2765",
+      "size_bytes": 24679
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1901_mikita_typikon/Final/1901_mikita_typikon_cohort7.txt",
+      "sha256": "5e49740c42badd3d5cf9f9be758309fd43851ec8b0bfae31f2310e4f3aad2765",
+      "size_bytes": 24679
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort1_raw_draft.md",
+      "sha256": "037cb5db827624074a9cd83b4655acf756e55da28880de85caf2cf761491114c",
+      "size_bytes": 29341
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort1.txt",
+      "sha256": "037cb5db827624074a9cd83b4655acf756e55da28880de85caf2cf761491114c",
+      "size_bytes": 29341
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort10_raw_draft.md",
+      "sha256": "6ddd92f00be33835fb3e1551f19c789e7d7bed97304ca5b9ad44ff799dd6f4c4",
+      "size_bytes": 44936
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort10.txt",
+      "sha256": "6ddd92f00be33835fb3e1551f19c789e7d7bed97304ca5b9ad44ff799dd6f4c4",
+      "size_bytes": 44936
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort11_raw_draft.md",
+      "sha256": "fd9ca6ea11ff16568a85f8da8a4fc1c4f110f7dfc1e484369e46d0b35d358b19",
+      "size_bytes": 41466
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort11.txt",
+      "sha256": "fd9ca6ea11ff16568a85f8da8a4fc1c4f110f7dfc1e484369e46d0b35d358b19",
+      "size_bytes": 41466
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort12_raw_draft.md",
+      "sha256": "b6e63b83fe4b35734ffafc73c83ec249d329103f4daccdeab798821bc4a040ea",
+      "size_bytes": 40489
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort12.txt",
+      "sha256": "b6e63b83fe4b35734ffafc73c83ec249d329103f4daccdeab798821bc4a040ea",
+      "size_bytes": 40489
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort13_raw_draft.md",
+      "sha256": "cc11a8fd36ee713da5d86e534201f73f173697fab41209c1c407a9e511b7acd6",
+      "size_bytes": 40216
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort13.txt",
+      "sha256": "cc11a8fd36ee713da5d86e534201f73f173697fab41209c1c407a9e511b7acd6",
+      "size_bytes": 40216
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort14_raw_draft.md",
+      "sha256": "c0f4a98d7c7d4c79c6e5412839436afc332e1519ef2d97600b4567ceb0b42f71",
+      "size_bytes": 29449
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort14.txt",
+      "sha256": "c0f4a98d7c7d4c79c6e5412839436afc332e1519ef2d97600b4567ceb0b42f71",
+      "size_bytes": 29449
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort15_raw_draft.md",
+      "sha256": "3e29d42ed82bb833f97cdaca0c5603acb7ff227ed0ee7ed7fe8a2e8aacc7562f",
+      "size_bytes": 1381
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort15.txt",
+      "sha256": "3e29d42ed82bb833f97cdaca0c5603acb7ff227ed0ee7ed7fe8a2e8aacc7562f",
+      "size_bytes": 1381
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort2_raw_draft.md",
+      "sha256": "b4951e0e57e5e41262cb50a9b663fcd5d67382ec66d7ca2c7a17ff7617426da5",
+      "size_bytes": 50620
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort2.txt",
+      "sha256": "b4951e0e57e5e41262cb50a9b663fcd5d67382ec66d7ca2c7a17ff7617426da5",
+      "size_bytes": 50620
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort3_raw_draft.md",
+      "sha256": "883ca4a60831dc765b2ec15dac8e5cd9ff5dfeba949717940fdb02bdf699f2f3",
+      "size_bytes": 45542
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort3.txt",
+      "sha256": "883ca4a60831dc765b2ec15dac8e5cd9ff5dfeba949717940fdb02bdf699f2f3",
+      "size_bytes": 45542
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort4_raw_draft.md",
+      "sha256": "2eb4ba24253b877ea17785428b02f16ff533862cf9f96cd648b866e699d525c3",
+      "size_bytes": 36899
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort4.txt",
+      "sha256": "2eb4ba24253b877ea17785428b02f16ff533862cf9f96cd648b866e699d525c3",
+      "size_bytes": 36899
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort5_raw_draft.md",
+      "sha256": "f20ead884ec219c1e0fd9b3a2b95540d704bd09e9c0f303582083f3403f8b00c",
+      "size_bytes": 45936
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort5.txt",
+      "sha256": "f20ead884ec219c1e0fd9b3a2b95540d704bd09e9c0f303582083f3403f8b00c",
+      "size_bytes": 45936
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort6_raw_draft.md",
+      "sha256": "c316d0503235b8df3ad3a73fd5e0e31e445900e12afa793d3b2e4fd978442bd9",
+      "size_bytes": 48244
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort6.txt",
+      "sha256": "c316d0503235b8df3ad3a73fd5e0e31e445900e12afa793d3b2e4fd978442bd9",
+      "size_bytes": 48244
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort7_raw_draft.md",
+      "sha256": "187948fcd99d92bac8b5f5f70d9022144f878f8493055e51a9689bc003d8a1b9",
+      "size_bytes": 45838
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort7.txt",
+      "sha256": "187948fcd99d92bac8b5f5f70d9022144f878f8493055e51a9689bc003d8a1b9",
+      "size_bytes": 45838
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort8_raw_draft.md",
+      "sha256": "33a5c675a680f4f8238d70fde82cf30861baa1a03dc29e42cce13201346417b5",
+      "size_bytes": 40919
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort8.txt",
+      "sha256": "33a5c675a680f4f8238d70fde82cf30861baa1a03dc29e42cce13201346417b5",
+      "size_bytes": 40919
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Draft/1852_doskovsky_typikon_cohort9_raw_draft.md",
+      "sha256": "b2a5c7bfe8612e09b375e15dc2d4684fc053d17fbbfde27312a9580d6156ad29",
+      "size_bytes": 45369
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1852_doskovsky_typikon/Final/1852_doskovsky_typikon_cohort9.txt",
+      "sha256": "b2a5c7bfe8612e09b375e15dc2d4684fc053d17fbbfde27312a9580d6156ad29",
+      "size_bytes": 45369
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort1_raw_draft.md",
+      "sha256": "f6b748dfd8315f2b0aed963aee90d19756cf20f49616de6330a06eaeca5990d6",
+      "size_bytes": 10623
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort1.txt",
+      "sha256": "f6b748dfd8315f2b0aed963aee90d19756cf20f49616de6330a06eaeca5990d6",
+      "size_bytes": 10623
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort100_raw_draft.md",
+      "sha256": "e3d07f7dfaafa7daac543b73ef5498769957243e1b533368b26fc4a9ef39c961",
+      "size_bytes": 19548
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort100.txt",
+      "sha256": "e3d07f7dfaafa7daac543b73ef5498769957243e1b533368b26fc4a9ef39c961",
+      "size_bytes": 19548
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort11_raw_draft.md",
+      "sha256": "64708c40b59340a1d5b1e93602c5e3a6c39af57d4e98e80630adfd2b07030eda",
+      "size_bytes": 29603
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort11.txt",
+      "sha256": "64708c40b59340a1d5b1e93602c5e3a6c39af57d4e98e80630adfd2b07030eda",
+      "size_bytes": 29603
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort12_raw_draft.md",
+      "sha256": "b2f9e7f59109ccbc7aab949cdd791db1b69c5f042b179670b3d3b789aeacccc8",
+      "size_bytes": 41531
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort12.txt",
+      "sha256": "b2f9e7f59109ccbc7aab949cdd791db1b69c5f042b179670b3d3b789aeacccc8",
+      "size_bytes": 41531
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort13_raw_draft.md",
+      "sha256": "5493900d687f2dbcff6bd009bb9cc5681b8cb47801fa3deb46281cefba776288",
+      "size_bytes": 37816
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort13.txt",
+      "sha256": "5493900d687f2dbcff6bd009bb9cc5681b8cb47801fa3deb46281cefba776288",
+      "size_bytes": 37816
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort2_raw_draft.md",
+      "sha256": "11fe314184b95839fa9e8053082205d2ab6c1bd755ba21393fd376842c03fbf8",
+      "size_bytes": 18455
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort2.txt",
+      "sha256": "11fe314184b95839fa9e8053082205d2ab6c1bd755ba21393fd376842c03fbf8",
+      "size_bytes": 18455
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort21_raw_draft.md",
+      "sha256": "bdb59b48d192730f34cd5d8418a45eb8cfaccae3edd8c206e512c8c0b0fc7581",
+      "size_bytes": 42160
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort21.txt",
+      "sha256": "bdb59b48d192730f34cd5d8418a45eb8cfaccae3edd8c206e512c8c0b0fc7581",
+      "size_bytes": 42160
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort22_raw_draft.md",
+      "sha256": "5a757012c548c353e1ad9cd36d8f0c099d752a87d8ae9717c935a9a730c24e89",
+      "size_bytes": 37707
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort22.txt",
+      "sha256": "5a757012c548c353e1ad9cd36d8f0c099d752a87d8ae9717c935a9a730c24e89",
+      "size_bytes": 37707
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort28_raw_draft.md",
+      "sha256": "c7fca4bf15fc4dfa2c73542e7c2ea9d9c9ee2ac7fb558e6e5a84f401674c8455",
+      "size_bytes": 42335
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort28.txt",
+      "sha256": "c7fca4bf15fc4dfa2c73542e7c2ea9d9c9ee2ac7fb558e6e5a84f401674c8455",
+      "size_bytes": 42335
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort29_raw_draft.md",
+      "sha256": "af9c576235093a581d42928a333284160f8c4c0073e6203b18e2ee0b2d330b2b",
+      "size_bytes": 35705
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort29.txt",
+      "sha256": "af9c576235093a581d42928a333284160f8c4c0073e6203b18e2ee0b2d330b2b",
+      "size_bytes": 35705
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort3_raw_draft.md",
+      "sha256": "4d696f8ca4df0d06a5985e973ecb64c1e4bffccd2d629a6f0e7abe90c28a3d2c",
+      "size_bytes": 29575
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort3.txt",
+      "sha256": "4d696f8ca4df0d06a5985e973ecb64c1e4bffccd2d629a6f0e7abe90c28a3d2c",
+      "size_bytes": 29575
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort30_raw_draft.md",
+      "sha256": "61d8ffb100afd5ff93273027a5ce5cba9dde500d4fec85aed5822a272ad1ac20",
+      "size_bytes": 41021
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort30.txt",
+      "sha256": "61d8ffb100afd5ff93273027a5ce5cba9dde500d4fec85aed5822a272ad1ac20",
+      "size_bytes": 41021
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort31_raw_draft.md",
+      "sha256": "57f839f280de384da812b157ae85585401332037b31fdc273e87907b45a1bca1",
+      "size_bytes": 36542
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort31.txt",
+      "sha256": "57f839f280de384da812b157ae85585401332037b31fdc273e87907b45a1bca1",
+      "size_bytes": 36542
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort32_raw_draft.md",
+      "sha256": "e6cf3cf5d150f94c0e9701626245650851328f11eb6464837e1c80acd32ab7a6",
+      "size_bytes": 37813
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort32.txt",
+      "sha256": "e6cf3cf5d150f94c0e9701626245650851328f11eb6464837e1c80acd32ab7a6",
+      "size_bytes": 37813
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort33_raw_draft.md",
+      "sha256": "8f999b8dbe92777185d38b03471e34ba5ddeeb4a0edbb7bdfee868a7a106d3bc",
+      "size_bytes": 39422
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort33.txt",
+      "sha256": "8f999b8dbe92777185d38b03471e34ba5ddeeb4a0edbb7bdfee868a7a106d3bc",
+      "size_bytes": 39422
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort34_raw_draft.md",
+      "sha256": "c169bf4845b919d50ca04cfdf42e3178c0ebbac843acd3889ecc71eeb0138a10",
+      "size_bytes": 39544
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort34.txt",
+      "sha256": "c169bf4845b919d50ca04cfdf42e3178c0ebbac843acd3889ecc71eeb0138a10",
+      "size_bytes": 39544
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort35_raw_draft.md",
+      "sha256": "d19a20fd080ef5c6ed99a9db161d65dc6cb3cbfa1c653dc621bac5c3daf7be22",
+      "size_bytes": 38626
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort35.txt",
+      "sha256": "d19a20fd080ef5c6ed99a9db161d65dc6cb3cbfa1c653dc621bac5c3daf7be22",
+      "size_bytes": 38626
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort36_raw_draft.md",
+      "sha256": "d06e9fb0e1a601df782a8798e34ee157c14c494d23d486bf21322e49e2efff58",
+      "size_bytes": 39311
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort36.txt",
+      "sha256": "d06e9fb0e1a601df782a8798e34ee157c14c494d23d486bf21322e49e2efff58",
+      "size_bytes": 39311
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort37_raw_draft.md",
+      "sha256": "b196a83306ef84b36fbeed58d9bde949041d34fde02252a076866bbdec08a520",
+      "size_bytes": 40702
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort37.txt",
+      "sha256": "b196a83306ef84b36fbeed58d9bde949041d34fde02252a076866bbdec08a520",
+      "size_bytes": 40702
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort38_raw_draft.md",
+      "sha256": "e08463cd65aa931532c3c95d54732e7eb2c0746de182c8474f55edec9adc48bb",
+      "size_bytes": 41971
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort38.txt",
+      "sha256": "e08463cd65aa931532c3c95d54732e7eb2c0746de182c8474f55edec9adc48bb",
+      "size_bytes": 41971
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort39_raw_draft.md",
+      "sha256": "ebe5fdf0e4bfb5e8345307b221d46c6a0d83cbc89b2233cd3c554a09cf68be9e",
+      "size_bytes": 35665
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort39.txt",
+      "sha256": "ebe5fdf0e4bfb5e8345307b221d46c6a0d83cbc89b2233cd3c554a09cf68be9e",
+      "size_bytes": 35665
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort40_raw_draft.md",
+      "sha256": "c96ef05fdb550ffbfbcde086a2534d87ed04776e28a2e21cb00ee53d62328191",
+      "size_bytes": 42340
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort40.txt",
+      "sha256": "c96ef05fdb550ffbfbcde086a2534d87ed04776e28a2e21cb00ee53d62328191",
+      "size_bytes": 42340
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort41_raw_draft.md",
+      "sha256": "51d3d9768be9fdbdbb10b456a61b30d28e12f030163a8f6eed1ad8a7ad629003",
+      "size_bytes": 34499
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort41.txt",
+      "sha256": "51d3d9768be9fdbdbb10b456a61b30d28e12f030163a8f6eed1ad8a7ad629003",
+      "size_bytes": 34499
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort42_raw_draft.md",
+      "sha256": "a728eff3ac9b9d28057ab2c3f048b248f83bdfc4b3f0f8f70e3960e351fa667d",
+      "size_bytes": 38544
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort42.txt",
+      "sha256": "a728eff3ac9b9d28057ab2c3f048b248f83bdfc4b3f0f8f70e3960e351fa667d",
+      "size_bytes": 38544
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort43_raw_draft.md",
+      "sha256": "87133add1073d76324b4e9337ae858e52598e50ddf6f447a4aa1242f6db36b9b",
+      "size_bytes": 33616
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort43.txt",
+      "sha256": "87133add1073d76324b4e9337ae858e52598e50ddf6f447a4aa1242f6db36b9b",
+      "size_bytes": 33616
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort44_raw_draft.md",
+      "sha256": "3b0b826c5b40b9cb2055356610c24f4135e92b1bbaf256cae8b0a5a69e79cbd6",
+      "size_bytes": 38443
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort44.txt",
+      "sha256": "3b0b826c5b40b9cb2055356610c24f4135e92b1bbaf256cae8b0a5a69e79cbd6",
+      "size_bytes": 38443
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort45_raw_draft.md",
+      "sha256": "8cb09c2f4c9e42b88778f18a690619ce03dcd072efea324c5332d6967e6dcb60",
+      "size_bytes": 37560
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort45.txt",
+      "sha256": "8cb09c2f4c9e42b88778f18a690619ce03dcd072efea324c5332d6967e6dcb60",
+      "size_bytes": 37560
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort46_raw_draft.md",
+      "sha256": "a6d51c69a3528e2a30c05d542ff8b9702964449b8f05e5f8b0e2ee6bd52255d6",
+      "size_bytes": 37760
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort46.txt",
+      "sha256": "a6d51c69a3528e2a30c05d542ff8b9702964449b8f05e5f8b0e2ee6bd52255d6",
+      "size_bytes": 37760
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort47_raw_draft.md",
+      "sha256": "a866c3a19800fa4da80fcfd82d81c2c751b7f06754f484d847d472dd6afbfd18",
+      "size_bytes": 37694
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort47.txt",
+      "sha256": "a866c3a19800fa4da80fcfd82d81c2c751b7f06754f484d847d472dd6afbfd18",
+      "size_bytes": 37694
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort48_raw_draft.md",
+      "sha256": "402ffe50e0e81c735e6b69caf345cb67d893ca2fc5af333a2a6a0a84976ad2ce",
+      "size_bytes": 39577
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort48.txt",
+      "sha256": "402ffe50e0e81c735e6b69caf345cb67d893ca2fc5af333a2a6a0a84976ad2ce",
+      "size_bytes": 39577
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort49_raw_draft.md",
+      "sha256": "911ea7d2ad746b31cd4e459c7f99cb46c656dc6f831273eedc45b068b92149ba",
+      "size_bytes": 41333
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort49.txt",
+      "sha256": "911ea7d2ad746b31cd4e459c7f99cb46c656dc6f831273eedc45b068b92149ba",
+      "size_bytes": 41333
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort5_raw_draft.md",
+      "sha256": "fcdf7f6424fc66976c0f1052880cf5d1c4775b5969f9dfe74d83f50d314195aa",
+      "size_bytes": 24806
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort5.txt",
+      "sha256": "fcdf7f6424fc66976c0f1052880cf5d1c4775b5969f9dfe74d83f50d314195aa",
+      "size_bytes": 24806
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort50_raw_draft.md",
+      "sha256": "b5d2ddace84625a778e0056ef14b9f2aaa1ad74af28be5def2de83139e1617ea",
+      "size_bytes": 42051
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort50.txt",
+      "sha256": "b5d2ddace84625a778e0056ef14b9f2aaa1ad74af28be5def2de83139e1617ea",
+      "size_bytes": 42051
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort51_raw_draft.md",
+      "sha256": "3f318c4ef5e74ce7f5a57171309e43f563b07a797e4890dfba87919c9c8e0d58",
+      "size_bytes": 39646
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort51.txt",
+      "sha256": "3f318c4ef5e74ce7f5a57171309e43f563b07a797e4890dfba87919c9c8e0d58",
+      "size_bytes": 39646
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort52_raw_draft.md",
+      "sha256": "13a79c2add18f85acb6145c4855e7ef5f1980a352065377a1641f1b46e44848f",
+      "size_bytes": 39501
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort52.txt",
+      "sha256": "13a79c2add18f85acb6145c4855e7ef5f1980a352065377a1641f1b46e44848f",
+      "size_bytes": 39501
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort53_raw_draft.md",
+      "sha256": "ace0f8047a45fd2ecf5aaa499170de8c2a637f5272ed97d550b70e98c8847b2f",
+      "size_bytes": 43025
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort53.txt",
+      "sha256": "ace0f8047a45fd2ecf5aaa499170de8c2a637f5272ed97d550b70e98c8847b2f",
+      "size_bytes": 43025
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort54_raw_draft.md",
+      "sha256": "76fce5c72fc039df22b53513f79e31980acdf18570b6e16d6c1782491efa9694",
+      "size_bytes": 40928
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort54.txt",
+      "sha256": "76fce5c72fc039df22b53513f79e31980acdf18570b6e16d6c1782491efa9694",
+      "size_bytes": 40928
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort55_raw_draft.md",
+      "sha256": "6bf85380d870b8bd88ed5ff37e9b59c87242b39f6bff43e8d231280d39d6911f",
+      "size_bytes": 35993
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort55.txt",
+      "sha256": "6bf85380d870b8bd88ed5ff37e9b59c87242b39f6bff43e8d231280d39d6911f",
+      "size_bytes": 35993
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort56_raw_draft.md",
+      "sha256": "d58c156ec1e1de916973b3720b68231a7a1bdc878176dd7216605cbc5740b1e9",
+      "size_bytes": 32861
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort56.txt",
+      "sha256": "d58c156ec1e1de916973b3720b68231a7a1bdc878176dd7216605cbc5740b1e9",
+      "size_bytes": 32861
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort57_raw_draft.md",
+      "sha256": "f282bfec5627fd4c9a9b057b5ffa4a3c80a439670bac705aad96e2074dbc2934",
+      "size_bytes": 40332
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort57.txt",
+      "sha256": "f282bfec5627fd4c9a9b057b5ffa4a3c80a439670bac705aad96e2074dbc2934",
+      "size_bytes": 40332
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort58_raw_draft.md",
+      "sha256": "343be6cf0d2bace9476ab78ea0aa3ac43e03590be7cbfbef42134420bcc4051e",
+      "size_bytes": 34948
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort58.txt",
+      "sha256": "343be6cf0d2bace9476ab78ea0aa3ac43e03590be7cbfbef42134420bcc4051e",
+      "size_bytes": 34948
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort59_raw_draft.md",
+      "sha256": "a42d5782b3d3b8d9ff7347c5428c67b6bae200917a6883c59357aa9bf96d0b1e",
+      "size_bytes": 41324
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort59.txt",
+      "sha256": "a42d5782b3d3b8d9ff7347c5428c67b6bae200917a6883c59357aa9bf96d0b1e",
+      "size_bytes": 41324
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort60_raw_draft.md",
+      "sha256": "0ea761fddad7cd28127e3707249053d4012d731b543973280e612ac6b1361e97",
+      "size_bytes": 34151
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort60.txt",
+      "sha256": "0ea761fddad7cd28127e3707249053d4012d731b543973280e612ac6b1361e97",
+      "size_bytes": 34151
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort61_raw_draft.md",
+      "sha256": "ebc8cbcc77c2e3630eb922be985a0e275c42d05cec4dc4d9f61d5e82dd6a8326",
+      "size_bytes": 42444
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort61.txt",
+      "sha256": "ebc8cbcc77c2e3630eb922be985a0e275c42d05cec4dc4d9f61d5e82dd6a8326",
+      "size_bytes": 42444
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort62_raw_draft.md",
+      "sha256": "1b4a450fee18a44019fcbd780b7ee07265c5645d96f7d0768f759a3963324466",
+      "size_bytes": 40983
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort62.txt",
+      "sha256": "1b4a450fee18a44019fcbd780b7ee07265c5645d96f7d0768f759a3963324466",
+      "size_bytes": 40983
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort63_raw_draft.md",
+      "sha256": "6abe706a76d9108c2cca2c3ee6d53de8617517364f8b957ec039f3b0bd9d3bae",
+      "size_bytes": 40473
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort63.txt",
+      "sha256": "6abe706a76d9108c2cca2c3ee6d53de8617517364f8b957ec039f3b0bd9d3bae",
+      "size_bytes": 40473
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort64_raw_draft.md",
+      "sha256": "cbac07c0632361505b1f7f3b76c6bb883c4db7236aa9116572d95c8e7768d09c",
+      "size_bytes": 44723
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort64.txt",
+      "sha256": "cbac07c0632361505b1f7f3b76c6bb883c4db7236aa9116572d95c8e7768d09c",
+      "size_bytes": 44723
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort65_raw_draft.md",
+      "sha256": "80f2c0e08b50ce9c1c1e1d7a748920f5b7accfbf1c62e614957dfb317dd3c992",
+      "size_bytes": 42385
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort65.txt",
+      "sha256": "80f2c0e08b50ce9c1c1e1d7a748920f5b7accfbf1c62e614957dfb317dd3c992",
+      "size_bytes": 42385
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort66_raw_draft.md",
+      "sha256": "4b58fafc4ccb653b1ba1e9693da260558fc090331a3c276fde8b919a877c56a3",
+      "size_bytes": 42168
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort66.txt",
+      "sha256": "4b58fafc4ccb653b1ba1e9693da260558fc090331a3c276fde8b919a877c56a3",
+      "size_bytes": 42168
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort67_raw_draft.md",
+      "sha256": "8d96a9c1ba949b728b87c0a64ec3d3b0a70d036bfa2df4138b89669533405643",
+      "size_bytes": 41731
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort67.txt",
+      "sha256": "8d96a9c1ba949b728b87c0a64ec3d3b0a70d036bfa2df4138b89669533405643",
+      "size_bytes": 41731
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort70_raw_draft.md",
+      "sha256": "257022b10f97647cdc7eb463849f5ae0a3ce8757d3511cef8b7716375f137787",
+      "size_bytes": 39201
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort70.txt",
+      "sha256": "257022b10f97647cdc7eb463849f5ae0a3ce8757d3511cef8b7716375f137787",
+      "size_bytes": 39201
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort71_raw_draft.md",
+      "sha256": "6f700ebfe5da1137f5c319081f8b053acd7cfce2b106bd5e10215502f40dd970",
+      "size_bytes": 41699
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort71.txt",
+      "sha256": "6f700ebfe5da1137f5c319081f8b053acd7cfce2b106bd5e10215502f40dd970",
+      "size_bytes": 41699
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort72_raw_draft.md",
+      "sha256": "40851d7098ace5e81ab0b939e0dad0d20f9a8b8db3fd4dcf212d000b169fef3e",
+      "size_bytes": 39421
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort72.txt",
+      "sha256": "40851d7098ace5e81ab0b939e0dad0d20f9a8b8db3fd4dcf212d000b169fef3e",
+      "size_bytes": 39421
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort73_raw_draft.md",
+      "sha256": "c96b1678c7e4d397c1fade0d9ace787412a6cee8b6720d825db33a1489b5f08f",
+      "size_bytes": 43338
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort73.txt",
+      "sha256": "c96b1678c7e4d397c1fade0d9ace787412a6cee8b6720d825db33a1489b5f08f",
+      "size_bytes": 43338
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort74_raw_draft.md",
+      "sha256": "2738ac5a940c9c37d796af4079711070cc6f36c268f3bc4e2499d9a26c692d1a",
+      "size_bytes": 42895
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort74.txt",
+      "sha256": "2738ac5a940c9c37d796af4079711070cc6f36c268f3bc4e2499d9a26c692d1a",
+      "size_bytes": 42895
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort75_raw_draft.md",
+      "sha256": "1f04fba153c8c4b46d04b083fc8e59dfbc2033fee6c8116836733c9813c98425",
+      "size_bytes": 38096
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort75.txt",
+      "sha256": "1f04fba153c8c4b46d04b083fc8e59dfbc2033fee6c8116836733c9813c98425",
+      "size_bytes": 38096
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort76_raw_draft.md",
+      "sha256": "695616fb42c8c6ecaf0cb42ad9407b97826a84cb15a0716ea04671ed9bc2f4c2",
+      "size_bytes": 40565
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort76.txt",
+      "sha256": "695616fb42c8c6ecaf0cb42ad9407b97826a84cb15a0716ea04671ed9bc2f4c2",
+      "size_bytes": 40565
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort77_raw_draft.md",
+      "sha256": "de454db07b97b61ab7cea43aa3b2d0e4d680dcae37c0b6b1d81f13451ecbf71c",
+      "size_bytes": 39931
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort77.txt",
+      "sha256": "de454db07b97b61ab7cea43aa3b2d0e4d680dcae37c0b6b1d81f13451ecbf71c",
+      "size_bytes": 39931
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort78_raw_draft.md",
+      "sha256": "1aeb9649c1b8d4da411c1e5983dc91074c2f884c9d04feddc9c4cff29b6d72d7",
+      "size_bytes": 42586
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort78.txt",
+      "sha256": "1aeb9649c1b8d4da411c1e5983dc91074c2f884c9d04feddc9c4cff29b6d72d7",
+      "size_bytes": 42586
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort79_raw_draft.md",
+      "sha256": "4ced95f5d506eec16e012380a2fdf16e4be941398a883f37d3158ad2dcb33115",
+      "size_bytes": 40543
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort79.txt",
+      "sha256": "4ced95f5d506eec16e012380a2fdf16e4be941398a883f37d3158ad2dcb33115",
+      "size_bytes": 40543
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort80_raw_draft.md",
+      "sha256": "93bfdf7a1294cc7389688993c522836aa72643384cf54710de9734ef04eeaf71",
+      "size_bytes": 35556
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort80.txt",
+      "sha256": "93bfdf7a1294cc7389688993c522836aa72643384cf54710de9734ef04eeaf71",
+      "size_bytes": 35556
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort81_raw_draft.md",
+      "sha256": "7f6ea29c302f23e963af85839ba799d40c4487bec997535df597979c066a9109",
+      "size_bytes": 43085
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort81.txt",
+      "sha256": "7f6ea29c302f23e963af85839ba799d40c4487bec997535df597979c066a9109",
+      "size_bytes": 43085
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort82_raw_draft.md",
+      "sha256": "8149f1934b08b842e3702d29d376288561c5fd22ed171d1c1fb29886d3f09282",
+      "size_bytes": 49938
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort82.txt",
+      "sha256": "8149f1934b08b842e3702d29d376288561c5fd22ed171d1c1fb29886d3f09282",
+      "size_bytes": 49938
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort83_raw_draft.md",
+      "sha256": "ca3e6ac1d08d9fe500a74375c7c836fcf55736a67396d6d4c66da74615afbae2",
+      "size_bytes": 50662
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort83.txt",
+      "sha256": "ca3e6ac1d08d9fe500a74375c7c836fcf55736a67396d6d4c66da74615afbae2",
+      "size_bytes": 50662
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort84_raw_draft.md",
+      "sha256": "34d7598e0f0a1158d24787e644832b1eeeb46ba59e0147ae3eaba108495e43b2",
+      "size_bytes": 44146
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort84.txt",
+      "sha256": "34d7598e0f0a1158d24787e644832b1eeeb46ba59e0147ae3eaba108495e43b2",
+      "size_bytes": 44146
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort85_raw_draft.md",
+      "sha256": "9bbc25bf4c4d70124e529ef86343451d5898763160580139937e79cf3b6776ec",
+      "size_bytes": 45619
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort85.txt",
+      "sha256": "9bbc25bf4c4d70124e529ef86343451d5898763160580139937e79cf3b6776ec",
+      "size_bytes": 45619
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Draft/1888_violakis_typikon_cohort86_raw_draft.md",
+      "sha256": "2eb975a57e80b48e16e10de5965d7ed2c6f6c1d11f0a629da2caf947f9c94198",
+      "size_bytes": 22693
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1888_violakis_typikon/Final/1888_violakis_typikon_cohort86.txt",
+      "sha256": "2eb975a57e80b48e16e10de5965d7ed2c6f6c1d11f0a629da2caf947f9c94198",
+      "size_bytes": 22693
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort1_raw_draft.md",
+      "sha256": "9fbe68fcb2a1059690c4bca9260e2a8b6c7e642253b3d5ec9367c5cdc898b985",
+      "size_bytes": 11689
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort1.txt",
+      "sha256": "9fbe68fcb2a1059690c4bca9260e2a8b6c7e642253b3d5ec9367c5cdc898b985",
+      "size_bytes": 11689
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort21_raw_draft.md",
+      "sha256": "5453a5c2bfd9c03977f3068c19febd8a615adf76606b56768e16848a9a8ccc9e",
+      "size_bytes": 29250
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort21.txt",
+      "sha256": "5453a5c2bfd9c03977f3068c19febd8a615adf76606b56768e16848a9a8ccc9e",
+      "size_bytes": 29250
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort22_raw_draft.md",
+      "sha256": "5a2606c1c7fac3629399f1dd1f55f8f1648eb075e0a4c51ba68f9d68c56bd773",
+      "size_bytes": 28777
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort22.txt",
+      "sha256": "5a2606c1c7fac3629399f1dd1f55f8f1648eb075e0a4c51ba68f9d68c56bd773",
+      "size_bytes": 28777
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort36_raw_draft.md",
+      "sha256": "8bb97f6a58127af1b5a5b244dfe6c63b727ce4af286943730411e5d4b10ffde3",
+      "size_bytes": 32712
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort36.txt",
+      "sha256": "8bb97f6a58127af1b5a5b244dfe6c63b727ce4af286943730411e5d4b10ffde3",
+      "size_bytes": 32712
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort43_raw_draft.md",
+      "sha256": "6e47c9a08ce1bf18f881837a1217e624c72edee8af1e7966b0f1ce1195443408",
+      "size_bytes": 31415
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort43.txt",
+      "sha256": "6e47c9a08ce1bf18f881837a1217e624c72edee8af1e7966b0f1ce1195443408",
+      "size_bytes": 31415
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort44_raw_draft.md",
+      "sha256": "151792094d35974ca54f2537560bf8d5b1614052a500a4da730137a574852826",
+      "size_bytes": 29288
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort44.txt",
+      "sha256": "151792094d35974ca54f2537560bf8d5b1614052a500a4da730137a574852826",
+      "size_bytes": 29288
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort45_raw_draft.md",
+      "sha256": "710531be6662b2673d953dee2b77b2be1806815f2e17fd0589eabdf9eaf0454b",
+      "size_bytes": 24986
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort45.txt",
+      "sha256": "710531be6662b2673d953dee2b77b2be1806815f2e17fd0589eabdf9eaf0454b",
+      "size_bytes": 24986
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort46_raw_draft.md",
+      "sha256": "68d64da8f555f7fe59f67e317ab998ef4d6b7a9c17231756ab2b34147b64f9a5",
+      "size_bytes": 27132
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort46.txt",
+      "sha256": "68d64da8f555f7fe59f67e317ab998ef4d6b7a9c17231756ab2b34147b64f9a5",
+      "size_bytes": 27132
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort47_raw_draft.md",
+      "sha256": "fd4138f09240ac440b223865f7c38040539815f2e882d6f6b100331ea0090562",
+      "size_bytes": 32320
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort47.txt",
+      "sha256": "fd4138f09240ac440b223865f7c38040539815f2e882d6f6b100331ea0090562",
+      "size_bytes": 32320
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort50_raw_draft.md",
+      "sha256": "8db32d70030bd6c525f2f0357d2327019d621fd45a7843a66ac6fa9ddbbdf01d",
+      "size_bytes": 29476
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort50.txt",
+      "sha256": "8db32d70030bd6c525f2f0357d2327019d621fd45a7843a66ac6fa9ddbbdf01d",
+      "size_bytes": 29476
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort54_raw_draft.md",
+      "sha256": "94495c2bb9e0eb7f946820de64867df5f47ea0690d36d7805295262d0b101e00",
+      "size_bytes": 11082
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort54.txt",
+      "sha256": "94495c2bb9e0eb7f946820de64867df5f47ea0690d36d7805295262d0b101e00",
+      "size_bytes": 11082
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort56_raw_draft.md",
+      "sha256": "d6bd81512f4d37cdf2951f0a0acab1d8cd017a031604801a0329140732e20baf",
+      "size_bytes": 27367
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort56.txt",
+      "sha256": "d6bd81512f4d37cdf2951f0a0acab1d8cd017a031604801a0329140732e20baf",
+      "size_bytes": 27367
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort57_raw_draft.md",
+      "sha256": "7762261c42c9aabb02d9dcb3940243f92f5686bc085735d1dacf23ca3a071434",
+      "size_bytes": 28329
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort57.txt",
+      "sha256": "7762261c42c9aabb02d9dcb3940243f92f5686bc085735d1dacf23ca3a071434",
+      "size_bytes": 28329
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort58_raw_draft.md",
+      "sha256": "81d3351f044a4a53e8146bfc7526e0eaa0e9f871a8525da4ee3b8c3db61be9fb",
+      "size_bytes": 28256
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort58.txt",
+      "sha256": "81d3351f044a4a53e8146bfc7526e0eaa0e9f871a8525da4ee3b8c3db61be9fb",
+      "size_bytes": 28256
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort59_raw_draft.md",
+      "sha256": "db5e5263eab47ea6e875da3afc3146af83599ea8564feed410058148431f426d",
+      "size_bytes": 24050
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort59.txt",
+      "sha256": "db5e5263eab47ea6e875da3afc3146af83599ea8564feed410058148431f426d",
+      "size_bytes": 24050
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort60_raw_draft.md",
+      "sha256": "6d5b18eec7281cd1495feb72f19ddfe0f939b84fbaf57e513041a48920888f38",
+      "size_bytes": 23793
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort60.txt",
+      "sha256": "6d5b18eec7281cd1495feb72f19ddfe0f939b84fbaf57e513041a48920888f38",
+      "size_bytes": 23793
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort61_raw_draft.md",
+      "sha256": "54e5259a876444c03fb71954f4ebfbf9e613a6be0a0298405617ca7696bf9191",
+      "size_bytes": 27683
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort61.txt",
+      "sha256": "54e5259a876444c03fb71954f4ebfbf9e613a6be0a0298405617ca7696bf9191",
+      "size_bytes": 27683
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort62_raw_draft.md",
+      "sha256": "6e89b661c184c2825d64dc5995a22c96b6175a54fef7d33647621f4d2a2e88bf",
+      "size_bytes": 25016
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort62.txt",
+      "sha256": "6e89b661c184c2825d64dc5995a22c96b6175a54fef7d33647621f4d2a2e88bf",
+      "size_bytes": 25016
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort64_raw_draft.md",
+      "sha256": "ca8df585de1f162d6046e455aca9200881a02e2c0278a4c9a1a39deba51026d8",
+      "size_bytes": 26375
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort64.txt",
+      "sha256": "ca8df585de1f162d6046e455aca9200881a02e2c0278a4c9a1a39deba51026d8",
+      "size_bytes": 26375
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort65_raw_draft.md",
+      "sha256": "99068af5b7fb8214d33d922210072d395d9dc3d3c666f06e8b78e16b46a3fe56",
+      "size_bytes": 26211
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort65.txt",
+      "sha256": "99068af5b7fb8214d33d922210072d395d9dc3d3c666f06e8b78e16b46a3fe56",
+      "size_bytes": 26211
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort66_raw_draft.md",
+      "sha256": "4fa7d1c0a7c83e5408e6a5fbf70cd7fd551a198404f82252f4b2ad58fe73f111",
+      "size_bytes": 28224
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort66.txt",
+      "sha256": "4fa7d1c0a7c83e5408e6a5fbf70cd7fd551a198404f82252f4b2ad58fe73f111",
+      "size_bytes": 28224
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort67_raw_draft.md",
+      "sha256": "8b3a900b3253b8bdc774176564019c660c062d8a2fe0d8f77b8450b1087c5bb2",
+      "size_bytes": 27606
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort67.txt",
+      "sha256": "8b3a900b3253b8bdc774176564019c660c062d8a2fe0d8f77b8450b1087c5bb2",
+      "size_bytes": 27606
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort68_raw_draft.md",
+      "sha256": "dc5f0b3f7f13c8866ae30eece598bd452b539fa25e4998a97db071b655f1be5c",
+      "size_bytes": 26598
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort68.txt",
+      "sha256": "dc5f0b3f7f13c8866ae30eece598bd452b539fa25e4998a97db071b655f1be5c",
+      "size_bytes": 26598
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort70_raw_draft.md",
+      "sha256": "b93f4c022864e1f6f1a7c4deb2acd80980be9fd875a142cb6737dc1bf1fae6d7",
+      "size_bytes": 23845
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort70.txt",
+      "sha256": "b93f4c022864e1f6f1a7c4deb2acd80980be9fd875a142cb6737dc1bf1fae6d7",
+      "size_bytes": 23845
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort71_raw_draft.md",
+      "sha256": "bcbd4d430738bdc237aa735e0c36f827fc14058dcff3191a589355345a98565f",
+      "size_bytes": 27945
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort71.txt",
+      "sha256": "bcbd4d430738bdc237aa735e0c36f827fc14058dcff3191a589355345a98565f",
+      "size_bytes": 27945
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort72_raw_draft.md",
+      "sha256": "0b88f676dbf2c7087478a40d676f2074dc06790776666fbbb8627b907f2993b7",
+      "size_bytes": 23452
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort72.txt",
+      "sha256": "0b88f676dbf2c7087478a40d676f2074dc06790776666fbbb8627b907f2993b7",
+      "size_bytes": 23452
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort73_raw_draft.md",
+      "sha256": "e7ce78d7cd0cc3dfa83c125dffac55e456f0169c814d79c90a7bfd5ad946dedf",
+      "size_bytes": 22573
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort73.txt",
+      "sha256": "e7ce78d7cd0cc3dfa83c125dffac55e456f0169c814d79c90a7bfd5ad946dedf",
+      "size_bytes": 22573
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort74_raw_draft.md",
+      "sha256": "7b02558fab2fb66052f01a1d386d19a52cdee42274d9a605223bb4e7642fa63c",
+      "size_bytes": 23391
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort74.txt",
+      "sha256": "7b02558fab2fb66052f01a1d386d19a52cdee42274d9a605223bb4e7642fa63c",
+      "size_bytes": 23391
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort75_raw_draft.md",
+      "sha256": "f8bcc00c2e2c50b2736971dc1d4cdb4a6d6671437cb29843b71e3637b63dfdd9",
+      "size_bytes": 25922
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort75.txt",
+      "sha256": "f8bcc00c2e2c50b2736971dc1d4cdb4a6d6671437cb29843b71e3637b63dfdd9",
+      "size_bytes": 25922
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort76_raw_draft.md",
+      "sha256": "36654372f0e4f5308505f09b0437eee3d0a0fcee07b6ec2eaed6b00cad62b237",
+      "size_bytes": 27284
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort76.txt",
+      "sha256": "36654372f0e4f5308505f09b0437eee3d0a0fcee07b6ec2eaed6b00cad62b237",
+      "size_bytes": 27284
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort77_raw_draft.md",
+      "sha256": "fe8fb500869fb8ca5fa4bd32643bea42aa4c7a02fdac6fb190bd4df5520987f0",
+      "size_bytes": 33054
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort77.txt",
+      "sha256": "fe8fb500869fb8ca5fa4bd32643bea42aa4c7a02fdac6fb190bd4df5520987f0",
+      "size_bytes": 33054
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort78_raw_draft.md",
+      "sha256": "557299b1278a2e9d9f0504ff97cee7f9824593eb97cc95fcdc8a3062d0222465",
+      "size_bytes": 28270
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort78.txt",
+      "sha256": "557299b1278a2e9d9f0504ff97cee7f9824593eb97cc95fcdc8a3062d0222465",
+      "size_bytes": 28270
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort79_raw_draft.md",
+      "sha256": "55d8450af3d96f34f011d780f27d1ab44c7f864d08ec0fe1a9a23e844f28056e",
+      "size_bytes": 25032
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort79.txt",
+      "sha256": "55d8450af3d96f34f011d780f27d1ab44c7f864d08ec0fe1a9a23e844f28056e",
+      "size_bytes": 25032
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort80_raw_draft.md",
+      "sha256": "86e9ea31cfd405c4d34ec0a369f572c86d8c87bd2eebf91bcd553e2e5f2bb2b0",
+      "size_bytes": 23735
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort80.txt",
+      "sha256": "86e9ea31cfd405c4d34ec0a369f572c86d8c87bd2eebf91bcd553e2e5f2bb2b0",
+      "size_bytes": 23735
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort81_raw_draft.md",
+      "sha256": "52d92429ae673a32f48da70adc160ea29ae1efeffc893faf6c098e8f32a79898",
+      "size_bytes": 26080
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort81.txt",
+      "sha256": "52d92429ae673a32f48da70adc160ea29ae1efeffc893faf6c098e8f32a79898",
+      "size_bytes": 26080
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort82_raw_draft.md",
+      "sha256": "0dc73a5ef1b32454666b5613e0390402cf54a6230aaae742309ae52d1b37da58",
+      "size_bytes": 30744
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort82.txt",
+      "sha256": "0dc73a5ef1b32454666b5613e0390402cf54a6230aaae742309ae52d1b37da58",
+      "size_bytes": 30744
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort97_raw_draft.md",
+      "sha256": "a40fbe2e015db19f4fe01cab2e2473600026f656d7cc73f00921303142706c39",
+      "size_bytes": 31670
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort97.txt",
+      "sha256": "a40fbe2e015db19f4fe01cab2e2473600026f656d7cc73f00921303142706c39",
+      "size_bytes": 31670
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Draft/1910_skaballanovich_typikon_cohort98_raw_draft.md",
+      "sha256": "3337a92a604606292df6885e45021f7f82d2aad88210a1dc9aacc73e7057d584",
+      "size_bytes": 33938
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1910_skaballanovich_typikon/Final/1910_skaballanovich_typikon_cohort98.txt",
+      "sha256": "3337a92a604606292df6885e45021f7f82d2aad88210a1dc9aacc73e7057d584",
+      "size_bytes": 33938
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort2_raw_draft.md",
+      "sha256": "2010fe518266a04a0e8a965712ad11a7042004a1150df4efe28e22faff974c74",
+      "size_bytes": 53610
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort2.txt",
+      "sha256": "2010fe518266a04a0e8a965712ad11a7042004a1150df4efe28e22faff974c74",
+      "size_bytes": 53610
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort26_raw_draft.md",
+      "sha256": "b5e5d818b43ba6fa3f8c821319ec5a79eb649a0d5c9acd242b0a68f85aeab7ac",
+      "size_bytes": 58354
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort26.txt",
+      "sha256": "b5e5d818b43ba6fa3f8c821319ec5a79eb649a0d5c9acd242b0a68f85aeab7ac",
+      "size_bytes": 58354
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort3_raw_draft.md",
+      "sha256": "5edea4ccb3c5d03d2c67c026adeea7ec381fa499b03cc68eb212637abb1e0165",
+      "size_bytes": 58841
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort3.txt",
+      "sha256": "5edea4ccb3c5d03d2c67c026adeea7ec381fa499b03cc68eb212637abb1e0165",
+      "size_bytes": 58841
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort4_raw_draft.md",
+      "sha256": "0e763d40b7304961e4a9af8eb64bdd6f9c35bc236f0b2b809274cd850d3b752c",
+      "size_bytes": 54801
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort4.txt",
+      "sha256": "0e763d40b7304961e4a9af8eb64bdd6f9c35bc236f0b2b809274cd850d3b752c",
+      "size_bytes": 54801
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort6_raw_draft.md",
+      "sha256": "bbb13252b8bd8ff1d773569868c53b0ba6e04429eb795c3112ef0df3889d24a1",
+      "size_bytes": 57892
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort6.txt",
+      "sha256": "bbb13252b8bd8ff1d773569868c53b0ba6e04429eb795c3112ef0df3889d24a1",
+      "size_bytes": 57892
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort7_raw_draft.md",
+      "sha256": "dd80118f1b40bc85644c69f216d16424036b86ad9470b550214f258b990a66ba",
+      "size_bytes": 56055
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort7.txt",
+      "sha256": "dd80118f1b40bc85644c69f216d16424036b86ad9470b550214f258b990a66ba",
+      "size_bytes": 56055
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort8_raw_draft.md",
+      "sha256": "4a094302486afa5f4d84ef5b6c9417a08666d4d50f7cd4c1f9da0041cd1c53d4",
+      "size_bytes": 56985
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort8.txt",
+      "sha256": "4a094302486afa5f4d84ef5b6c9417a08666d4d50f7cd4c1f9da0041cd1c53d4",
+      "size_bytes": 56985
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Draft/1630_lviv_octoechos_cohort9_raw_draft.md",
+      "sha256": "4fb60ed2e574f1ab0729ddd7bc27baad8940143311ee2a173dc2a454483db4a8",
+      "size_bytes": 58658
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1630_lviv_octoechos/Final/1630_lviv_octoechos_cohort9.txt",
+      "sha256": "4fb60ed2e574f1ab0729ddd7bc27baad8940143311ee2a173dc2a454483db4a8",
+      "size_bytes": 58658
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1629_kyiv_octoechos/Draft/1629_kyiv_octoechos_cohort14_raw_draft.md",
+      "sha256": "cdf5c8b6434937ea254750ba19852f17c402afdf2ddd1f78ab910a315ef20a64",
+      "size_bytes": 17410
+    },
+    {
+      "source_rel_path": "Liturgical Monuments/1629_kyiv_octoechos/Final/1629_kyiv_octoechos_cohort14.txt",
+      "sha256": "cdf5c8b6434937ea254750ba19852f17c402afdf2ddd1f78ab910a315ef20a64",
+      "size_bytes": 17410
+    }
+  ],
+  "execution_mode": "EXCISED_TO_EXTERNAL_VAULT",
+  "terminated_or_moved_files_count": 1141,
+  "terminated_or_moved_bytes": 46515198,
+  "rescued_redo_queue": "data/redo_queue.json"
+}

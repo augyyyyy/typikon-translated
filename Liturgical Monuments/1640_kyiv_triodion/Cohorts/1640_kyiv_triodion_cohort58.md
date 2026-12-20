@@ -163,10 +163,10 @@ Fairer in beauty did the fair Maiden bear Thee; beholding Thee in Thy Passion ha
 
 *Katavasia:* Prefiguring the three-day burial, the Prophet Jonah, praying in the belly of the whale, cried aloud: Deliver me from corruption, O Jesus, King of the hosts!
 
-*Tone 7, Kontakion, Automelon: "No longer does the fiery sword guard the gate of Eden" (Не ктомꙋ̀ пла́менное ѡ҆рꙋ́жїе):*[^1537]
-*And the Ikos: "Three crosses Pilate planted on Golgotha..." (see fol. 517).[^1538]*
+*Tone 7, Kontakion, Automelon: "No longer does the fiery sword..." (Не ктомꙋ̀ пла́менное ѡ҆рꙋ́жїе):*[^1537]
+*And the Ikos: "Three crosses he planted..." (Три Крⷭ҇ты̀ водрꙋзѝ; see 3rd Sunday, fol. 517).*[^1538]
 
-*Tone 4, Ode 7. Heirmos: "The godly youths did not worship creation" (Не послꙋжи́ша тва́ри):*[^1539]
+*Tone 4, Ode 7. Heirmos: "They did not worship creation" (Не послꙋжи́ша тва́ри):*[^1539]
 *Ode 7. Heirmos:* The axe of Elisha, which divided the Jordan, prefigured the Cross, O Christ,[^1540] whereby Thou didst draw up the nations from the abyss of vanity, who sing: Blessed art Thou, the Lord and God of our fathers!
 
 *Troparion:* Heavenly things rejoice with earthly things at the veneration of thy Cross; for through thee, O Almighty One, union was wrought for Angels and men, who cry aloud: Blessed art Thou, O Lord God!
@@ -175,7 +175,7 @@ Fairer in beauty did the fair Maiden bear Thee; beholding Thee in Thy Passion ha
 
 *Theotokion:* Without shaking the heavens, God took up His abode in thy womb, O chosen city of God; but when He was suspended upon the Cross, He shook creation: pray Him that I may be preserved upon His immovable rock!
 
-*Tone 4, Ode 8. Heirmos: "The godly children in the furnace" (Ѻ҆́троки бл҃гочести́выѧ):*[^1542]
+*Tone 4, Ode 8. Heirmos: "The godly children" (Ѻ҆́троки бл҃гочести́выѧ):*[^1542]
 *Ode 8. Heirmos:* Thou didst stretch out Thy hands upon the Tree, tearing up sin with unrepressed hands; and Thou wast pierced with a spear, thereby wounding the combatant, O Lord; and Thou didst taste of gall, drying up sweet wickedness; and Thou wast given vinegar to drink, O Joy of all![^1543]
 
 *Troparion:* With a pure mind and conscience, having brightly drawn near, let us bow down in worship; for the honorable and all-pure Tree lies before us, whereby Christ endured a dishonorable death, exchanging honor for those who had been grievously dishonored through transgression!

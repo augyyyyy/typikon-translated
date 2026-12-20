@@ -86,7 +86,7 @@ Out of **582 physical leaves**, `run_small_pause_gate.py` queued **73 leaves (12
 
 | Signal Category | Leaves Triggered | % of Queued (`N=73`) | % of Codex (`N=582`) | Cohorts Affected | True Epigraphic / Philological Cruxes | False-Positive Signal Noise |
 |---|---|---|---|---|---|---|
-| **Signal 1: `epigraphic_uncertainty`** (`[?]`, `[illegible]`, `[lacuna]`) | **0** | 0.0% | 0.0% | None | 0 | 0 |
+| **Signal 1: `epigraphic_uncertainty`** (`question-bracket`, `[illegible]`, `[lacuna]`) | **0** | 0.0% | 0.0% | None | 0 | 0 |
 | **Signal 2: `borderline_sgc02_ratio`** (`< 0.50` or `> 2.20`) | **12** *(7 pure + 5 overlap)* | 16.4% | 2.1% | `#18` (`p171`), `#46` (`p451,452,455,459`), `#47` (`p468`), `#49` (`p488,489,490`), `#50` (`p494,499`), `#52` (`p511`) | **1** (`p490` Bright Friday monastic ossuary rubric) | **11 / 12 (91.7% noise)** — ratios `2.23`–`2.83` caused by abbreviated Slavonic Triodion rubrics expanding into full English syntax |
 | **Signal 3: `dense_polyglot_apparatus`** (`>= 5` footnotes or `>= 5` table rows) | **66** *(61 pure + 5 overlap)* | 90.4% | 11.3% | `#49`–`#51`, `#53`–`#59` (**100% of leaves in Cohorts 55–58**: `p541`–`p580`) | **3** (`p490` ossuary rubric, `p580` Fiol colophon, `p581` Barvinok 1924 note & 16th-c. pen trials) | **63 / 66 (95.5% noise)** — routine LXX/Masoretic psalm verse citations on Selected Psalms (`p531`–`p556`), Megalynaria (`p557`–`p563`), and Pre-Communion canons (`p564`–`p579`) |
 | **Signal 4: `QUARANTINED_FOR_ARGON`** | **0** | 0.0% | 0.0% | None | 0 | 0 |

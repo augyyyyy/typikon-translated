@@ -99,7 +99,7 @@ CORE_DELIVERABLE_SPECS: Tuple[Tuple[str, str, str], ...] = (
     (
         "EPOCH_PIN",
         "_brain/EPOCH_PIN.json",
-        "SME-01..05 Sovereign Model Epoch Pin (gemini-4-hydrogen-high, Model=inherit)",
+        "SME-01..05 Sovereign Model Epoch Pin (Pure Gemini 4 Neon High -> Medium, 2x5 warm sub-batch, Model=inherit)",
     ),
     (
         "RUNTIME_HOOKS",
@@ -333,7 +333,13 @@ def sync_spoke_status(
         str(mid) for mid, m in monuments.items() if isinstance(m, dict) and m.get("status") == "queued"
     ]
     deferred_count = sum(
-        1 for m in monuments.values() if isinstance(m, dict) and m.get("status") in ("deferred", "failed")
+        1
+        for m in monuments.values()
+        if isinstance(m, dict)
+        and (
+            m.get("status") in ("deferred", "failed")
+            or str(m.get("status") or "").startswith("superseded_")
+        )
     )
     next_dr2_id = (
         paused_ids[0]
@@ -390,7 +396,7 @@ def sync_spoke_status(
         "total_atomic_units_extracted": total_atomic_units,
         "proper_hymn_units_count": proper_hymn_units,
         "attested_podoben_models_count": attested_podoben_models,
-        "epoch_pinned_model_id": str(pin_obj.get("pinned_model_id") or "gemini-4-hydrogen-high"),
+        "epoch_pinned_model_id": str(pin_obj.get("pinned_model_id") or "gemini-4-neon-medium"),
         "enforce_pre_invocation_pin": bool(pin_obj.get("enforce_pre_invocation_pin", False)),
         "deliverables_manifest_total_indexed": len(manifest_payload["deliverables"]),
         "deliverables_manifest_audit_reports_md_indexed": audit_md_count,

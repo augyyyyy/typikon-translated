@@ -14,6 +14,7 @@ with 100% 8-Tone coverage of:
 
 from __future__ import annotations
 
+import argparse
 import json
 import re
 import sys
@@ -585,5 +586,41 @@ def build_primitives_registry() -> Dict[str, Any]:
     return registry
 
 
+def main(argv: Optional[List[str]] = None) -> int:
+    """CLI entrypoint supporting --dry-run and --json while preserving build_primitives_registry()."""
+    parser = argparse.ArgumentParser(
+        description="Build data/liturgical_primitives_registry.json from attested 1630 Octoechos & completed monuments."
+    )
+    parser.add_argument("--dry-run", action="store_true", help="Preview registry inputs and counts without writing files.")
+    parser.add_argument("--json", action="store_true", help="Emit compact single-line JSON receipt (<= 2,000 B) to stdout.")
+    args = parser.parse_args(argv)
+
+    if args.dry_run:
+        receipt = {
+            "status": "DRY_RUN",
+            "script": "generate_liturgical_primitives_registry.py",
+            "out_registry_exists": OUT_REGISTRY_FILE.is_file(),
+            "concordance_exists": CONCORDANCE_FILE.is_file(),
+            "codex_registry_exists": CODEX_REGISTRY_FILE.is_file(),
+            "irmologion_shard_exists": IRMOLOGION_SHARD.is_file(),
+            "monument_ws_exists": MONUMENT_WS.is_dir(),
+        }
+        print(json.dumps(receipt, ensure_ascii=False))
+        return 0
+
+    registry = build_primitives_registry()
+    if args.json:
+        prov = registry.get("source_provenance", {})
+        receipt = {
+            "status": "OK",
+            "script": "generate_liturgical_primitives_registry.py",
+            "attested_podoben_models_count": prov.get("attested_podoben_models_count", 0),
+            "sunday_heirmoi_count": len(registry.get("sunday_heirmoi", [])),
+            "psalm_stichoi_count": len(registry.get("psalm_stichoi", [])),
+        }
+        print(json.dumps(receipt, ensure_ascii=False))
+    return 0
+
+
 if __name__ == "__main__":
-    build_primitives_registry()
+    raise SystemExit(main())

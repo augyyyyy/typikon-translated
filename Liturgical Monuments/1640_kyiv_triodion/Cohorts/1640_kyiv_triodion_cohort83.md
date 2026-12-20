@@ -45,14 +45,14 @@ Walking in the flesh on the other side of the Jordan, O Jesus, Thou didst cry al
 
 === LEAF p823 ===
 
-...and is given over to burial. Therefore I rejoice for your sakes, my friends, that ye may know that I know all things, being immutable God, even though I appear visible as a man. Let us go therefore and awaken him, that death may know his victory, and the perfect dissolution which I shall accomplish, granting great mercy to the world.
+...and is given over to burial. Therefore I rejoice for your sakes, my friends, that ye may know that I know all things, being immutable God, even though I appear visible as a man. Let us go therefore and awaken him, that death may know his victory, and the perfect dissolution; and I shall make [it] manifest, granting great mercy to the world.
 
 Let us the faithful make ourselves like Martha and Mary, and send godly deeds unto the Lord, that having come, He may raise up our mind, which lies dead, grievously insensible in the tomb of slothfulness, in no wise beholding the divine fear, and having now no life-giving activity, crying aloud: Look, O Lord, even as by a fearful presence Thou didst raise up Thy friend Lazarus, O Thou Who alone art compassionate; so give life unto us all, granting great mercy![^2856]
 
-*Another [Sticheron], by Sir Theodore. Tone 6, Podoben: "Lord, [standing] at the tomb of Lazarus" (Гдⷭ҇и на гро́(*бѣ Ла́заревѣ*)):*
+*Another [Sticheron], by Sir Theodore. Tone 6, Podoben: "Lord, [standing] at the tomb of Lazarus" (Гдⷭ҇и на гро́[бѣ Ла́заревѣ]):*
 Lazarus has spent two days in the tomb; he sees those who have died from the beginning of the age; there he beholds strange peoples, an unnumbered multitude, held fast by the bonds of Hades; therefore his kinswomen weep bitterly, seeing his tomb beforehand. But Christ comes to give life unto His friend, to accomplish a single concord of all: Blessed art Thou, O Savior, have mercy upon us![^2857]
 
-*Then, the Martyrikon. And for the rest: as on (see fol. 236)[^2858].*
+*Then, in the Menaion. And for the rest: as on (see fol. 236)[^2858].*
 
 *Prokeimenon, Psalm 114, Tone 4:*
 **Reader:** *I will please the Lord in the land of the living.*
@@ -161,7 +161,7 @@ The offspring of wisdom is the fear of the Lord, and riches, and glory, and life
 ## ON THURSDAY OF THE SIXTH WEEK OF THE FAST, AT MATINS[^2901]
 
 *After Alleluia, the Hymns to the Trinity of the Tone. After the 1st Stichology, the Sessional Hymn in the Oktoechos.*
-*After the 2nd Stichology, Sessional Hymn of Sir Joseph. Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное (*Сло́во*)):*
+*After the 2nd Stichology, Sessional Hymn of Sir Joseph. Tone 5, Podoben: "The Word co-unoriginate" (Собезнача́льное [Сло́во]):*
 Having yoked contemplation and action together, let us make haste to send forth unto Christ's mercy our mind which has died, like another Lazarus, that He may give it life by His fearful presence, to bring unto Him branches of righteousness, and to cry: Blessed is He that comes in the Name of the Lord![^2902]
 
 *Glory... the same. Both now... Theotokion:*
@@ -179,7 +179,7 @@ O Holy Lady, Mother of our God, as having ineffably given birth unto Him, the Cr
 
 *Triodion, by Sir Joseph. Tone 2, Ode 4. Heirmos: Perceiving Thy divine [emptying]...*[^2906]
 *Troparion:*
-With the ray of your consolation, enlighten those who are shut up in the shadow of sin, O ye light-bearers, Apostles who piously praise you![^2907]
+With the ray of your consolation, enlighten those who are shut up in the shadow of sin, who piously praise you, O light-bearing Apostles![^2907]
 
 *Troparion:*
 Having yoked the days together with compassion, let us the faithful make haste to send them forth unto Christ for supplication, that He may raise us also up from the tomb of our secret passions![^2908]
@@ -188,12 +188,12 @@ Having yoked the days together with compassion, let us the faithful make haste t
 Let us not spare carnal love which has put the soul to death, and let us cleave with love unto the Redeemer, that He may deliver us from the fearful condemnation of Hades![^2909]
 
 *Troparion:*
-Thou didst foretell the falling asleep of Lazarus, whom after a little while having raised, Thou didst receive praise from the flower-bearing youths, prefiguring Thy divine passions, O my Savior![^2910]
+Thou didst foretell the falling asleep of Lazarus, whom after a little while having raised, Thou didst receive praise from the flower-bearing ones, prefiguring Thy divine passions, O my Savior![^2910]
 
 *Theotokion:*
 The divine water of immortality and life has poured forth from thee, O all-immaculate Mother of God, tasting whereof, O pure one, they are delivered from deadly thirst![^2911]
 
-*Another [Canon], by Sir Theodore. Tone 6, Ode 4. Heirmos: I have heard, O Lord, the report of Thee...*[^2912]
+*Another [Canon], by Sir Theodore. Tone 6, Ode 4. Heirmos: I have heard, O Lord, [the report of Thee]...*[^2912]
 *Troparion:*
 Lazarus is buried; and at the tomb those with Martha now weep and lament, desiring to stand before Thee, the Giver of life.[^2913]
 
@@ -210,7 +210,7 @@ Thou hast given birth in time unto the ageless Son of the Father, O Mother of Go
 
 *Troparion:*
 *Glory to Thee, our God, glory to Thee.*
-Assemble yourselves, come ye that are in the wildernesses and caves, to meet Him Who comes upon a colt, speaking of His glory in hymns![^2917]
+Assemble yourselves, come ye that are in the wildernesses and caves, to meet Him Who comes upon a colt, the Lord of glory, in hymns![^2917]
 
 *Katavasia Heirmos:*
 *I have heard, O Lord, the report of Thee, and I was afraid; I understood Thy works, and was filled with wonder. Glory to Thy power, O Lord!*[^2918]
@@ -240,7 +240,7 @@ Hades expects to be destroyed, for Life comes, crying aloud to raise up Lazarus:
 
 *Triadicon:*
 *We bless the Father, and the Son, and the Holy Spirit, the Lord.*
-By unoriginateness, and by begetting, and by procession: unto the Father Who begot I bow down, the Son Who was begotten I glorify, and the Holy Spirit Who proceeds from the Father, co-equal with the Father and the Son, I sing![^2927]
+By unoriginateness, and by begetting, and by procession: unto the Father Who begot I bow down, the Son Who was begotten I glorify, and the Holy Spirit Who proceeds together with the Father and the Son, I sing![^2927]
 
 *Theotokion:*
 Cease not ever to entreat Him Whom thou hast ineffably borne, O Virgin, as the Lover of mankind, that He may save from perils those who flee unto thee![^2928]

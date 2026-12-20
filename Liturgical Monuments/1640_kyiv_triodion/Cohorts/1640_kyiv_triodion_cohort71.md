@@ -3,7 +3,7 @@
 I sing also of the Holy Spirit, Who shone forth together with the Father and the Son.[^2013]
 
 *Now and ever:*
-*Theotokion:* We worship thy supernatural childbearing, not dividing according to nature the glory of Thy Child, O Theotokos; for He Who is one in Person is confessed twofold in natures.[^2014]
+*Theotokion:* We worship thy supernatural childbearing, not dividing according to nature the glory of thy Child, O Theotokos; for He Who is one in Person is confessed twofold in natures.[^2014]
 
 *Ode 7. Heirmos:*[^2015]
 We have sinned, we have committed iniquity, we have done unrighteously before Thee; neither have we kept, nor have we done as Thou hast commanded us; yet deliver us not up to the end, O God of the fathers!
@@ -70,7 +70,7 @@ We have sinned, we have committed iniquity, we have done unrighteously before Th
 
 *Triodion without Prostrations.*
 *Tone 8. Ode 8. Heirmos:*[^2041]
-The unoriginate King of glory, Whom the heavenly hosts tremble before, and the angelic ranks quake at: sing, ye consecrated people, and exalt Him above all forever!
+The unoriginate King of glory, Whom the heavenly hosts tremble before, and the angelic ranks quake at: sing, ye consecrated people, and exalt Him above all!
 
 *To the Apostles:*
 *Troparion:* As coals of immaterial fire, burn up
@@ -95,7 +95,7 @@ material passions, kindling now within me zeal for divine love, O Apostles![^204
 *Troparion:* O Apostles, noble colony, overseers of the world, citizens of heaven, deliver from calamities them that ever praise you![^2048]
 
 *To the Trinity:*
-*Troparion:* Tri-hypostatic, all-radiant Godhead, consubstantial Nature of equal glory and equal throne: O all-creating Father, Son, and divine Spirit, I sing of Thee unto the ages![^2049]
+*Troparion:* Tri-hypostatic, all-radiant Godhead, Nature of equal glory and equal throne: O all-creating Father, Son, and divine Spirit, I sing of Thee unto the ages![^2049]
 
 *Theotokion:*
 *Troparion:* As the honorable and exalted throne let us unceasingly praise the Mother of God, O ye people, who alone after childbearing is Mother and Virgin![^2050]

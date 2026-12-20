@@ -48,6 +48,19 @@ STATE_FILE = PROJECT_ROOT / "Liturgical Monuments" / "ACTIVE_ORCHESTRATOR_STATE.
 REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
 SCAFFOLDS_FILE = PROJECT_ROOT / "data" / "templates" / "publication_spec_scaffolds.json"
 EPOCH_PIN_FILE: Optional[Path] = None
+REDO_QUEUE_FILE: Optional[Path] = None
+
+
+def get_redo_queue_path(ws_dir: Optional[Path] = None) -> Path:
+    if REDO_QUEUE_FILE is not None:
+        return REDO_QUEUE_FILE
+    if ws_dir is not None:
+        try:
+            if not ws_dir.resolve().is_relative_to(PROJECT_ROOT.resolve()):
+                return ws_dir / "data" / "redo_queue.json"
+        except (OSError, ValueError):
+            pass
+    return PROJECT_ROOT / "data" / "redo_queue.json"
 
 
 def _resolve_epoch_pin_path() -> Path:
@@ -68,12 +81,12 @@ def load_epoch_pin() -> Dict[str, Any]:
 def resolve_worker_subagent_model() -> str:
     """
     Resolves the Stage-1A worker subagent Model parameter from _brain/EPOCH_PIN.json:
-      - Returns 'inherit' when pinned_model_id starts with 'gemini-4-hydrogen' (SME-01).
+      - Returns 'inherit' when pinned_model_id starts with 'gemini-4-neon' or 'gemini-4-hydrogen' (SME-01).
       - Falls back to 'flash' only when unpinned.
     """
     pin = load_epoch_pin()
     pinned_id = str(pin.get("pinned_model_id", "")).strip().lower()
-    if pinned_id.startswith("gemini-4-hydrogen"):
+    if pinned_id.startswith(("gemini-4-neon", "gemini-4-hydrogen")):
         return str(pin.get("subagent_model_parameter") or "inherit")
     if pin.get("subagent_model_parameter"):
         return str(pin["subagent_model_parameter"])
@@ -283,11 +296,20 @@ def resolve_monument_model_epoch(
             orch_state = {}
 
     queue_ts = ""
-    queue_file = ws_dir / "Audit_Reports" / "argon_review_queue.json"
+    queue_file = get_redo_queue_path(ws_dir)
     if queue_file.is_file():
         try:
             q_obj = json.loads(queue_file.read_text(encoding="utf-8"))
-            queue_ts = str(q_obj.get("updated_at") or q_obj.get("created_at") or "").strip()
+            mon_items = [
+                it for it in q_obj.get("items", [])
+                if isinstance(it, dict) and it.get("monument_id") == monument_id
+            ]
+            if mon_items:
+                item_ts = max(
+                    (str(it.get("resolved_at") or it.get("updated_at") or "") for it in mon_items),
+                    default="",
+                ).strip()
+                queue_ts = item_ts or str(q_obj.get("updated_at_utc") or q_obj.get("updated_at") or q_obj.get("created_at") or "").strip()
         except (OSError, json.JSONDecodeError):
             queue_ts = ""
 
@@ -321,18 +343,42 @@ def resolve_monument_model_epoch(
         else:
             extracted_ts = datetime.now(timezone.utc).isoformat()
 
+    pin_model_low = str(pin_cfg.get("pinned_model_id", "")).strip().lower()
+    translated_pages = int(orch_state.get("translated_pages", 0) or 0)
+    is_dr3_neon = (
+        orch_state.get("epoch_stratum") == "DR3_NEON_PINNED"
+        or "neon" in str(orch_state.get("google_model_epoch", "")).lower()
+        or "neon" in str(orch_state.get("pinned_model_id", "")).lower()
+        or (info.get("status") != "completed" and translated_pages == 0 and "neon" in pin_model_low)
+    )
+    if is_dr3_neon:
+        neon_sub_batch = int(pin_cfg.get("sub_batch_units") or 5)
+        return {
+            "epoch_stratum": "DR3_NEON_PINNED",
+            "model_id": pin_cfg.get("pinned_model_id", "gemini-4-neon-medium"),
+            "coordinator_model_id": pin_cfg.get("coordinator_model_id", "gemini-4-neon-high"),
+            "thinking_tier": pin_cfg.get("thinking_tier", "medium"),
+            "routing_mode": "pure_neon_warm_subbatch_pipeline",
+            "sub_batch_units": neon_sub_batch,
+            "parallel_leaf_workers": int(pin_cfg.get("parallel_leaf_workers") or 2),
+            "subagent_model_parameter": pin_cfg.get("subagent_model_parameter", "inherit"),
+            "calibration_bench_id": pin_cfg.get("calibration_bench_id", "BENCH_B_1895_DMITRIEVSKY_VOL1_COHORT_15"),
+            "pinned_at_utc": pin_cfg.get("pinned_at_utc", "2026-12-15T20:54:00Z"),
+            "extracted_at_utc": extracted_ts,
+        }
     sub_batch_units = int(info.get("default_cohort_size") or pin_cfg.get("sub_batch_units") or 10)
     is_dr2 = (
         orch_state.get("epoch_stratum") == "DR2_HYDROGEN_PINNED"
         or "hydrogen" in str(orch_state.get("google_model_epoch", "")).lower()
         or "hydrogen" in str(orch_state.get("pinned_model_id", "")).lower()
         or "hydrogen" in str(orch_state.get("routing_phase", "")).lower()
-        or (info.get("status") != "completed" and "hydrogen" in str(pin_cfg.get("pinned_model_id", "")).lower())
+        or (info.get("status") != "completed" and "hydrogen" in pin_model_low)
     )
     if is_dr2:
         return {
             "epoch_stratum": "DR2_HYDROGEN_PINNED",
-            "model_id": pin_cfg.get("pinned_model_id", "gemini-4-hydrogen-high"),
+            "model_id": str(orch_state.get("pinned_model_id") or "").strip()
+            or pin_cfg.get("pinned_model_id", "gemini-4-neon-medium"),
             "thinking_tier": pin_cfg.get("thinking_tier", "high"),
             "routing_mode": "pinned_hydrogen_sprint_argon_bookend",
             "sub_batch_units": sub_batch_units,

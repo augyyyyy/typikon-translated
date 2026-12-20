@@ -10,7 +10,7 @@
 [^2944]: Katavasia Heirmos of Sir Theodore, Tone 6: Безсѣ́менна зача́тїа рожде́нїе неска́занное... (Greek: Ἀσπόρου συλλήψεως).
 [^2945]: Aposticha Idiomelon, Tone 5: Прїиди́те пре́жде конца̀ всѝ бра́тїе... (Heb. 13:2; Ps. 103:2; Matt. 25:31–46).
 [^2946]: Morning verses from Psalm 89:14 and 89:17 (LXX 89:14, 17 / MT 90:14, 17).
-[^2947]: Martyrikon, Tone 5: Въ мꙋ́кахъ сꙋ́ще ст҃ы́и веселя́щеся вопїя́хꙋ... Catchword Пред- indicates completion on f. 405r (p833).
+[^2947]: Martyrikon, Tone 5: Въ мꙋ́кахъ сꙋ́ще ст҃ы́и веселя́щеся вопїя́хꙋ...
 [^2948]: Rubric for the Aposticha Theotokion. Catchword Пред- indicates the incipit Преизбра́ннаѧ completing on f. 405r (p833).
 [^2949]: Theotokion on the Aposticha (completion): Преизбра́ннаѧ ѿ всѣ́хъ ро́дѡвъ, ᲂу҆слы́ши гла́съ на́шъ...
 [^2950]: Rubric for concluding Matins: Тѧ̀, Бл҃го є҆́стъ и҆сповѣ́датисѧ Гдⷭ҇ви... (Ps. 91:2 [LXX 91:2 / MT 92:1]).
@@ -37,7 +37,7 @@
 [^2971]: Completion of Proverbs 24:1–5: Сы́не не ревнꙋ́й мꙋ́жемъ злы̑мъ...
 [^2972]: Aposticha Sticheron Idiomelon, Tone 8: Бога́таго и҆ неми́лостиваго подо́бїѧ... (Luke 16:19–31).
 [^2973]: Aposticha verses from Psalm 122:1 and 122:3 (LXX 122:1, 3 / MT 123:1, 3).
-[^2974]: Martyrikon, Tone 8: Мч҃ннци Гдⷭ҇ни всѧ́кое мѣ́сто ѡ҆сщ҃а́ете...
+[^2974]: Martyrikon, Tone 8: Мч҃ници Гдⷭ҇ни всѧ́кое мѣ́сто ѡ҆сщ҃а́ете...
 [^2975]: Stavrotheotokion, Tone 8, Podoben: "O most marvelous wonder" (Ѡ пресла́вное чꙋ́до / Greek: Ὢ τοῦ παραδόξου θαύματος): ѽ пресла́вномꙋ чꙋдесѝ... (John 19:25–27). Catchword В пя́- indicates heading on f. 408r (p839).
 [^2976]: Headpiece rubric for Friday of the Sixth Week: В ПѦ́ТОКЪ Ѕ҃ НЛ҃И, СТ҃ГѠ ПО́СТА. НА ᲊТРНИ...
 [^2977]: Sessional Hymn of Sir Joseph, Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ / Greek: Ταχὺ προκατάλαβε): Дво́ица посыла́ется ᲊч҃никъ... (Matt. 21:1–9).
@@ -54,4 +54,4 @@
 [^2988]: Troparion 2 of Sir Theodore, Ode 5: Сни́деся І҆ꋋде́й, ѿ І҆ерл҃и́ма въ Виѳа́нїю мно́жество... (John 11:19, 45; 12:10–11).
 [^2989]: Triadicon of Sir Theodore, Ode 5: Трⷪ҇це прⷱ҇таѧ, Ѻ҆́тче и҆ Сн҃е и҆ Дш҃е вседѣ́тельный... Trinitarian doxology.
 [^2990]: Theotokion (Stavrotheotokion) of Sir Theodore, Ode 5: На Крⷭ҇тѣ́ тя ви́дѧщи пригвожде́нна непра́ведно... (John 19:34).
-[^2991]: Troparion stichos and catchword ᲊсꙋ́го- indicating continuation on f. 409r (p841): ᲊсꙋго́би бл҃года́ть...
+[^2991]: Doxology stichos before the final Troparion (Сла́ва тебѣ́ Бг҃е на́шъ, сла́ва тебѣ́:), with catchword Се ᲂу҆го- at the bottom right indicating continuation on f. 409r (p841).

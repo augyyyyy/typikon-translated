@@ -6001,7 +6001,7 @@ Breslau. 1866. C.F.
 
 [^20]: Slavonic: *інь кр̃тꙋ ір̃мо ꙋтроба*. The abridged rubric denotes the Heirmos of Ode 6 for the Canon of the Cross and Resurrection (*Утробу Ионину во звѣри водном...* or *Иону из глубины преисподнія извел еси...*).
 
-[^21]: Slavonic: *катава̃ · Бж̃твное сїе всѐ ко [?] · цꙋ иже в д̃нь и ли бци · Застоупнице хр̃тїанѡ̃*. This composite rubric directs the Katavasia of Ode 6 (*Божественное сіе и всечестное совершающе празднество богомудріи Богоматере...*) followed by either the Sunday Kontakion of the day (Tone 1, *Воскресл еси яко Бог из гроба во славѣ...*) or the universal Marian Kontakion (*Заступнице христиан непостыдная...*).
+[^21]: Slavonic: *катава̃ · Бж̃твное сїе всѐ ко [то (red ink)] · цꙋ иже в д̃нь и ли бци · Застоупнице хр̃тїанѡ̃*. This composite rubric directs the Katavasia of Ode 6 (*Божественное сіе и всечестное совершающе празднество богомудріи Богоматере...*) followed by either the Sunday Kontakion of the day (Tone 1, *Воскресл еси яко Бог из гроба во славѣ...*) or the universal Marian Kontakion (*Заступнице христиан непостыдная...*).
 
 [^22]: Slavonic: *катва̃ непослꙋ ·*. Contracted typographical incipit for the Katavasia of Ode 7: *Не послужиша твари богомудріи паче Создавшаго, но огненное прещеніе мужески поправше, радовахуся поюще: препѣтый отцев Господь и Бог, благословен еси* (Romans 1:25, Daniel 3).
 

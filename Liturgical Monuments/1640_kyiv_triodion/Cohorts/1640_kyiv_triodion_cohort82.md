@@ -6,7 +6,7 @@ The Lord said unto Jacob: Return into the land of thy father, and unto thy kindr
 
 And Jacob sent and called Leah and Rachel to the field, where the flocks were,[^2754]
 
-and said unto them: I see the face of your father, that it is not toward me as yesterday and the third day; but the God of my father hath been with me.[^2755]
+and said unto them: I see the face of your father, that it is not toward me as yesterday and the third day; but the God of my father is with me.[^2755]
 
 And ye yourselves know that with all my power I have served your father.[^2756]
 
@@ -22,7 +22,7 @@ And the Angel of God said unto me in a dream: Jacob! And I said: What is it?[^27
 
 And He said: Lift up thine eyes, and behold the he-goats and the rams leaping upon the sheep and the goats, white and speckled, and ash-colored and dappled; for I have seen all that Laban doth unto thee.[^2762]
 
-I am thy God Who appeared unto Thee in the place of God, where...[^2763]
+I am thy God Who appeared unto thee in the place of God, where...[^2763]
 
 === LEAF p812 ===
 ...thou anointedst a pillar unto Me, and vowedst a vow unto Me there. Now therefore arise, and go forth out of this land, and go into the land of thy nativity, and I will be with thee.
@@ -80,30 +80,32 @@ The way of righteousness and mercy finds life and glory.[^2787]
 *At the Aposticha, Sticheron Idiomelon, Tone 4:* Clad in the God-woven purple of autocracy and the scarlet robe of incorruption, O my soul, thou hast disgraced thy dignity, having made sin thy riches and luxury, and despising thy kinsman, even as the rich man despised poor Lazarus: but that thou be not tormented with him, become poor in spirit, and cry unto the Lord Who became poor for thy sake: O Thou Who before the Crucifixion wast clothed with the purple robe of mockery...[^2789]
 
 === LEAF p814 ===
-...and on the Cross was crucified naked for my sake, deliver me, O Christ, from eternal torment there, through the garment of Thy Kingdom!
+...and on the Cross wast crucified naked for my sake, deliver me, O Christ, from eternal torment there, through the garment of Thy Kingdom!
 
 *Martyrikon:* O marvelous commerce was yours, holy martyrs! For ye gave your blood, and inherited the heavens; and having been tried for a season, ye rejoice eternally. Truly good was your commerce: for leaving corruptible things, ye received incorruptible things, and dancing with the Angels, ye sing unceasingly to the consubstantial Trinity![^2790]
 
-*Glory... Both now... Stavrotheotokion, Tone 1, Podoben: "O all-lauded martyrs" (Прехва́льнымъ):* A sword hath passed through my heart, O Master, cried the Virgin, as she beheld Christ hanging upon the Tree, and it rends me, even as Simeon foretold unto me of old: but arise, O Immortal One, and glorify together Thy Mother and Handmaid, we pray Thee![^2791]
+*Glory... Both now... Stavrotheotokion, Tone 1, Podoben: "O all-lauded martyrs" (Прехва́льнымъ):* A sword hath passed through my heart, O Son, cried the Virgin, as she beheld Christ hanging upon the Tree, and it rends me, O Master, even as Simeon foretold unto me of old: but arise, O Immortal One, and glorify together Thy Mother and Handmaid, we pray Thee![^2791]
 
 ## WEDNESDAY OF PALM WEEK, AT MATINS[^2792]
 
 *After Alleluia, the Hymns to the Trinity of the Tone. After the 1st Stichology, the Sessional Hymn in the Oktoechos. After the 2nd Stichology, Sessional Hymn of Sir Joseph, Tone 2, Podoben: "The stone of the tomb" (Ка́мень гро́бный):* As weighed down by a stone with many sins, I lie in the tomb of negligence, O Compassionate One: deliver me therefrom, O merciful Lord![^2793]
 
-*Glory... the same again. Both now... Stavrotheotokion, Tone 2, Podoben: "Being the wellspring of loving-kindness" (Милосе́рдїѧ):* Preserved by the precious Cross of Thy Son, O pure Lady Theotokos, we ever valiantly repel every assault of the adversary: therefore, as is our duty, we glorify thee as the Mother of the Light and the only hope of our souls.[^2794]
+*Glory... the same again. Both now... Stavrotheotokion, Tone 2, Podoben: "Being the wellspring of loving-kindness" (Милосе́рдїѧ):* Preserved by the precious Cross of thy Son, O pure Lady Theotokos, we ever valiantly repel every assault of the adversary: therefore, as is our duty, we glorify thee as the Mother of the Light and the only hope of our souls.[^2794]
 
-*After the 3rd Stichology, Sessional Hymn of Sir Theodore, Tone 2, Podoben: "Beholding the beauty of thy virginity" (Красотѣ̀):* Today Lazarus having died is buried, and a lamentation...[^2795]
+*After the 3rd Stichology, Sessional Hymn of Sir Theodore, Tone 3, Podoben: "Beholding the beauty of thy virginity" (Красотѣ̀):* Today Lazarus having died is buried, and a lamentation...[^2795]
 
 === LEAF p815 ===
 ...sing his kinsfolk; but as Foreseer and God, having beforehand declared His Passion, Thou didst proclaim unto the Disciples: Lazarus is fallen asleep, but now I go to raise up him whom I created! Therefore we all cry unto Thee: Glory to the dominion of Thy might!
 
 *Stavrotheotokion:* The unwedded pure One and Thy Mother, O Christ, beholding Thee hanging dead upon the Tree, weeping maternally, cried aloud: What hath the lawless, ungrateful synagogue of the Hebrews rendered unto Thee in return for Thy many and great gifts, O my Son and Delight? I hymn Thy divine condescension![^2796]
 
-*Triodion Canon of Sir Joseph, Tone 2. Ode 3. Heirmos:* By the power of Thy Cross, establish my mind, which hath grown weak through the assaults of the crafty one, and direct it unto Thy will, O Lord![^2797]
+*Triodion Canon of Sir Joseph, Tone 2. Ode 3. Heirmos: "My barren mind" (Непло́днаго мѝ ᲂу҆ма̀):*[^2797]
+
+*Troparion:* By the power of Thy Cross, establish my mind, which hath grown weak through the assaults of the crafty one, and direct it unto Thy will, O Lord!
 
 *Troparion:* Awaken me, O Lord, who sleep with the slumber of despondency upon the bed of passions, and show me forth a worshipper of Thy Sufferings![^2798]
 
-*Troparion:* Enlightened in our souls, let us go forth to meet in honorable manner Christ Who comes in the flesh unto Jerusalem![^2799]
+*Troparion:* Enlightened in our souls, pure through fasting, let us go forth to meet Christ Who comes in the flesh unto Jerusalem![^2799]
 
 *Troparion:* By the malice of the enemy I have put my soul to death, and I lie in the tomb of much despondency: but make haste, O Christ, to raise me up![^2800]
 
@@ -116,7 +118,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 === LEAF p816 ===
 *Troparion:* Saying that Thou wouldst go again into Judea, O Lord, Thou didst make the Disciples fearful; but Thomas cried boldly: He is Life, let us go, and even if we die, we shall straightway live![^2804]
 
-*Triadicon:* Consubstantial Trinity, all-ruling Father, co-unoriginate Son, with the enthroned divine Holy Spirit, one adoration, uncreated Godhead: all we men sing unto Thee![^2805]
+*Triadicon:* Consubstantial Trinity, all-ruling Father, co-unoriginate Son, with the co-enthroned divine Holy Spirit, one adoration, uncreated Godhead: all we men sing unto Thee![^2805]
 
 *Theotokion:* O Virgin Mother all-pure, Root of Jesse, from whom Christ shone forth, the life-bearing Flower for earthborn men, through whom we have been delivered from corruption and death: praising thee, all we earthborn sing unto thee![^2806]
 
@@ -136,7 +138,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 *Theotokion:* In thee, O pure Virgin, were truly seen...[^2813]
 
 === LEAF p817 ===
-...the footsteps of God, Who preserved Thy purity after childbearing sealed unto all ages.
+...the footsteps of God, Who preserved thy purity after childbearing manifestly sealed unto all ages.
 
 *Another Canon of Sir Theodore, Tone 3. Ode 8. Heirmos: "From the Father without mother" (И҆з̾ Ѻ҆тца̀ без̾ ма́тере):*[^2814]
 
@@ -150,9 +152,9 @@ The way of righteousness and mercy finds life and glory.[^2787]
 *Theotokion:* Behold, all generations call thee blessed, O all-pure Lady, beholding all thy greatness: for beyond nature thou bearest the Creator of all, truly God and man: therefore we bless and supremely exalt thee![^2818]
 
 *Glory to Thee, our God, glory to Thee!*
-*Troparion:* With the Children let us also go forth to meet Christ God, offering alms instead of palm branches, in contrite heart, crying Hosanna with branches: Bless and supremely exalt Him![^2819]
+*Troparion:* With the Children let us also go forth to meet Christ God, offering alms instead of palm branches, in heartfelt prayer, crying Hosanna with branches: Bless and supremely exalt Him![^2819]
 
-*Katavasia Heirmos of Sir Theodore, Tone 3:* We praise, we bless, we worship the Lord. God begotten before the ages from the unoriginate Father, and in the latter times clothed in flesh from the Virgin, as perfect man and true God, we sing, bless, and supremely exalt Him unto the ages![^2820]
+*Katavasia Heirmos of Sir Theodore, Tone 3:* We praise, we bless, we worship the Lord. God begotten before the ages from the unoriginate Father, and in the latter times clothed in flesh from the Theotokos, as perfect man and true God, we sing, bless, and supremely exalt Him unto the ages![^2820]
 
 *Triodion Canon of Sir Joseph, Tone 2. Ode 9. Heirmos: "What earthborn man" (Земноро́дный кто̀):*[^2821]
 
@@ -171,12 +173,12 @@ The way of righteousness and mercy finds life and glory.[^2787]
 
 *Troparion:* The sisters of Lazarus pour out tears over his tomb, beholding their kinsman today under the bitter stone: but my Christ, declaring this from afar, said unto His Apostles: I rejoice for your sake that I was not there in the flesh.[^2827]
 
-*Troparion:* Again Christ comes unto Thee, O murderous Judea, desiring as God to accomplish the saving Passion, Whom thou didst seek to kill with stones: behold, He comes unto Thee of His own will, unsummoned, so that He may cut short thy defiled murder.[^2828]
+*Troparion:* Again Christ comes unto thee, O murderous Judea, desiring as God to accomplish the saving Passion, Whom thou didst seek to kill with stones: behold, He comes unto thee of His own will, unsummoned, so that He may cut short thy defiled murder.[^2828]
 
 *Triadicon:* Unity in Godhead, and Trinity in nature: O most glorious mystery! United in nature, It is divided in Hypostases; in distinctive manner, without division, It is parted; being a Unity, It is triune: This is the Father...[^2829]
 
 === LEAF p819 ===
-...the Son, and the living Spirit, which preserves all things!
+...the Son, and the living Spirit, Who preserves all things!
 
 *Theotokion:* Who ever heard of a Virgin giving birth to a Child, and a Mother without a husband? A wonder dost thou accomplish in me! But tell me, how? Search not into the depth of my divine childbearing: for truly this is beyond the comprehension of the human mind![^2830]
 
@@ -189,7 +191,7 @@ The way of righteousness and mercy finds life and glory.[^2787]
 
 *At the Aposticha, Idiomelon, Tone 4:* Israel was arrayed in purple and scarlet, shining with holy and royal garments, and enriched with the Law and the Prophets, making merry with legal services. But having crucified Thee outside the gates, the Benefactor Who becamest poor, and having rejected Thee Who after the Crucifixion art alive, ever being in the bosom of God the Father, he now thirsts for a drop of grace: even as the merciless rich man, being clad in purple and scarlet, was burning in unquenchable fire, and seeing, he is in pain, beholding the once poor Gentile peoples, who lacked the crumbs of truth, now warmed in the bosom of the faith of Abraham, wearing the purple robe of Thy Blood with the scarlet of Baptism, and being renewed and delighting in Thy gifts, and crying: O Christ our God, glory to Thee![^2834]
 
-*Verse 1:* We were filled in the morning with Thy mercy, and we rejoiced and were glad: *and the same sticheron.* *Verse 2:* And let the brightness of the Lord our God be upon us.[^2835]
+*Verse 1:* "We were filled..." *and the same sticheron.* *Verse 2:* "And let the brightness..."[^2835]
 
 === LEAF p820 ===
 *Martyrikon:* Neither tribulation, nor distress, nor famine, nor persecution, nor stripes, nor the rage of wild beasts, nor the sword, nor threatening fire were able to separate you from God, O all-praised martyrs: but rather moved by love toward Him, as if in alien bodies, ye forgot nature and despised death; therefore also according to the worthiness of your afflictions ye have received the reward, and have become heirs of the Kingdom of Heaven: pray ye for our souls![^2836]

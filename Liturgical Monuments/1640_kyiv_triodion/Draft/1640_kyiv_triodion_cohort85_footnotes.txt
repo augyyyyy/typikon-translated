@@ -32,7 +32,7 @@
 [^3023]: Famous closing Sticheron of Great Lent (*Doxastikon*, Tone 8): *Дꙋшеполе́ꙁнꙋю съверши́вше Четверодесѧ́тницꙋ* ("Having accomplished the Forty Days that profit the soul"), marking the liturgical transition from the Great Fast to Holy Week.
 [^3024]: Rubrics concluding Friday Matins of the Sixth Week.
 [^3025]: Office of the Sixth Hour on Friday of the Sixth Week (Palm Week).
-[^3026]: Troparion of the Prophecy at the Sixth Hour (Tone 3): *Непобѣди́мый є҆сѝ Гдⷭ҇и гнѣ́въ* ("Invincible is the wrath of Thy threat against sinners, O Lord").
+[^3026]: Troparion of the Prophecy at the Sixth Hour (Tone 3): *Непостоѧ́нный є҆́сть Гдⷭ҇и гнѣ́въ* ("Unendurable, O Lord, is the wrath of Thy threat against sinners").
 [^3027]: Prokeimenon of the Sixth Hour from Psalm 121 (LXX), Tone 4, on physical leaf p845 (f. 226r).
 [^3028]: Scriptural reading from the Prophecy of Isaiah (Chapter 66:10–24), the final prophecy of the Sixth Hour of Great Lent.
 [^3029]: Text of Isaiah 66:10–17 on physical leaf p845 (f. 226r).
@@ -53,7 +53,7 @@
 [^3044]: Opening Trinity Hymn in Tone 4: *Мы́сленныхъ твои́хъ слꙋ́гъ* ("Daring to offer the prayerful hymn").
 [^3045]: Doxastikon (*Glory...*) of Tone 4: *Ꙗ҆́кѡ чи́ни нн҃ѣ А҆́гглтїи* ("As the Angelic ranks now in heaven").
 [^3046]: Theotokion (*Both now...*) of Tone 4, beginning at the foot of physical leaf p848 and concluding on p849 (f. 228r).
-[^3047]: Conclusion of the Tone 4 Theotokion on physical leaf p849 (f. 228r).
+[^3047]: Conclusion of the Tone 4 Theotokion on physical leaf p849 (f. 228r); a paper repair patch obscures the ending of `славослови[ти]` and the `ц҃` of `Б[ц҃]а ра́ди`, and the printed text ends at the incipit without `поми́лꙋй на́съ`.
 [^3048]: Opening Trinity Hymn in Tone 5: *Пѣ́нїю вре́мѧ* ("It is the time of singing").
 [^3049]: Doxastikon (*Glory...*) of Tone 5: *Ѡ҆браꙁова́ти смѣ́юще* ("Daring to represent Thine intelligible hosts").
 [^3050]: Theotokion (*Both now...*) of Tone 5: *Въ ложесна̀ дв҃ичаѧ* ("Contained within the Virgin's womb").
@@ -68,5 +68,5 @@
 [^3059]: Theotokion (*Both now...*) of Tone 8: *Слѧца́еми мно́жествомъ* ("Bowed down by the multitude of our transgressions").
 [^3060]: Section headpiece on physical leaf p850 (f. 228v) beneath an ornate printer's lace band: *СѢДА́ЛНЫ Ѿ Ѻ҆КТО́ИХА* (Sessional Hymns from the Oktoechos), sung after the first Stichology throughout the Great Fast.
 [^3061]: General liturgical rubric governing the weekly rotation of the Oktoechos Sessional Hymns during Great Lent based on Cheesefare Sunday's Tone.
-[^3062]: Friday Matins Penitential Sessional Hymn after the first Stichology (Tone 1): *Въ беꙁꙁако́нїихъ ꙁача́тъ є҆́смъ* ("In iniquities was I conceived", cf. Psalm 50:7 LXX).
+[^3062]: Monday Matins Penitential Sessional Hymn after the first Stichology (Tone 1): *Въ беꙁꙁако́нїихъ ꙁача́тъ є҆́смъ* ("In iniquities was I conceived", cf. Psalm 50:7 LXX).
 [^3063]: Stichos from Psalm 6:2 (LXX) with concluding rubric of the first Kathisma sessional group.

@@ -61,7 +61,7 @@
 [^2724]: Troparion of Sir Joseph, Ode 9: *Бы́вшагѡ пе́рвѣе чл҃ка первозда́ннагѡ вку́съ го́ркїй...*
 [^2725]: Troparion of Sir Joseph, Ode 9: *Въ оу҆́мъ прїемлѧ̀ твоѐ су́дище...*
 [^2726]: Troparion of Sir Joseph, Ode 9: *Стра́стныѧ и҆змы́имъсѧ скве́рны...*
-[^2727]: Theotokion of Sir Joseph, Ode 9: *И҆з тебѐ Дв҃о Бг҃облгⷣтнаѧ...*
+[^2727]: Theotokion of Sir Joseph, Ode 9: *И҆з тебѐ Дв҃о Бг҃облгⷣтнаѧ...* The 1640 print reads *ѿ небнѧ́тїа* (a typographical variant of *ѿ небы́тїа*, "from non-being").
 [^2728]: Model incipit of Sir Theodore's Ode 9 Heirmos, Tone 5: *И҆са́їа лику́й...* (Greek: Ἡσαΐα χόρευε).
 [^2729]: Troparion of Sir Theodore, Ode 9: *Нн҃ѣ мертвогро́бнаѧ готовѝ Ла́заре...* Prophesying the death and four-day burial of Lazarus.
 [^2730]: Troparion of Sir Theodore, Ode 9: *Виѳа́нїе лику́й, к тебѣ́ бо прїи́детъ Хрⷭ҇то́съ...*
@@ -84,4 +84,4 @@
 [^2747]: Sticheron of Sir Joseph, Tone 1, Podoben: *When from the Tree* (*Е҆гда̀ ѿ дре́ва* / Greek: Ὅτε ἐκ τοῦ ξύλου).
 [^2748]: Sticheron of Sir Joseph, Tone 1: *Бога́тство сласте́й тлѣтво́рныхъ...*
 [^2749]: Sticheron of Sir Theodore the Studite, Tone 3, Podoben: *They weighed thirty pieces of silver* (*Поста́виша* / Greek: Ἔστησαν τὰ τριάκοντα ἀργύρια).
-[^2750]: Concluding rubric of Vespers on Tuesday of Palm Week, cueing the Kathisma of the Psalter (*Та́же, бл҃женны* [мужъ]) for the evening service.
+[^2750]: Concluding rubric on f. 490r (p810), cueing the Menaion stichera (*Та́же, въ Мине́и*) at Vespers.

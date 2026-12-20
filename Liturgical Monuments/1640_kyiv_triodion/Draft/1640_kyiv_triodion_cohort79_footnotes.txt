@@ -7,7 +7,7 @@
 [^2496]: Troparion of the Second Canon of St. Mary of Egypt, Ode 4, Tone 6, recounting her conversion upon venerating the Holy Cross in Jerusalem.
 [^2497]: Troparion of the Second Canon of St. Mary of Egypt, Ode 4, Tone 6.
 [^2498]: Theotokion of the Second Canon of St. Mary of Egypt, Ode 4, Tone 6.
-[^2499]: Heirmos of Ode 5 of the Canon on the Rich Man and Lazarus, Tone 8: "Why hast Thou cast me off from Thy presence, O Light never-setting" (Вску́ю мѧ̀ ѿри́нулъ є҆сѝ ѿ лица̀ твоегѡ̀, свѣ́те незаходи́мый; Greek: Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου).
+[^2499]: Incipit of the Heirmos of Ode 5 of the Canon on the Rich Man and Lazarus, Tone 8: "Why hast Thou cast me off" (Вску́ю мѧ̀ ѿри́нулъ є҆сѝ; full incipit: Вску́ю мѧ̀ ѿри́нулъ є҆сѝ ѿ лица̀ твоегѡ̀, свѣ́те незаходи́мый; Greek: Ἵνα τί με ἀπώσω ἀπὸ τοῦ προσώπου σου).
 [^2500]: Troparion of the Canon on the Rich Man and Lazarus, Ode 5, Tone 8, citing the cry of the rich man in Hades (Luke 16:24).
 [^2501]: Troparion of the Canon on the Rich Man and Lazarus, Ode 5, Tone 8, citing Abraham's answer (Luke 16:25).
 [^2502]: Troparion of the Canon on the Rich Man and Lazarus, Ode 5, Tone 8.
@@ -36,7 +36,7 @@
 [^2525]: Concluding doxological formula of the Synaxarion reading.
 [^2526]: Internal cross-reference in the original 1640 edition: "кото́раѧсѧ на само́мъ концѝ тои Кни́ги поклада́етъ" - referencing the unabridged Life of St. Mary of Egypt by St. Sophronius printed on folios 870–896 of this codex.
 [^2527]: Rubrical admonition (Пристереже́нїе) permitting the reading of the unabridged Life of St. Mary of Egypt on this Fifth Sunday of Lent as well as at Matins of the Great Canon on Thursday of the Fifth Week.
-[^2528]: Heirmos of Ode 7 of the Canon on the Rich Man and Lazarus, Tone 8: "Having arrived from Judea in Babylon of old" (Ѿ І҆уде́ѧ доше́дшїи ѻ҆́троцы въ вавѵлѡ́нѣ дре́вле; Greek: Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες ἐν Βαβυλῶνι).
+[^2528]: Incipit of the Heirmos of Ode 7 of the Canon on the Rich Man and Lazarus, Tone 8: "Having arrived from Judea in Babylon of old" (Ѿ І҆уде́ѧ доше́дшїи ѻ҆́троцы въ вавѵлѡ́нѣ дре́вле; Greek: Οἱ ἐκ τῆς Ἰουδαίας καταντήσαντες παῖδες ἐν Βαβυλῶνι).
 [^2529]: Troparion of the Canon on the Rich Man and Lazarus, Ode 7, Tone 8, comparing Lazarus to Job on the dunghill (Job 2:8).
 [^2530]: Troparion of the Canon on the Rich Man and Lazarus, Ode 7, Tone 8 (spanning leaves 785 and 786).
 [^2531]: Troparion of the Canon on the Rich Man and Lazarus, Ode 7, Tone 8.
@@ -46,17 +46,17 @@
 [^2535]: Troparion of the Second Canon of St. Mary of Egypt, Ode 7, Tone 6, quoting the humble words of St. Mary unto Zosimas.
 [^2536]: Troparion of the Second Canon of St. Mary of Egypt, Ode 7, Tone 6.
 [^2537]: Theotokion of the Second Canon of St. Mary of Egypt, Ode 7, Tone 6.
-[^2538]: Heirmos of Ode 8 of the Canon on the Rich Man and Lazarus, Tone 8: "Sevenfold the tyrant of the Chaldeans madly kindled the furnace" (Се́дмъ седми́цею пе́щь халде́йскїй мучи́тель; Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος).
+[^2538]: Incipit of the Heirmos of Ode 8 of the Canon on the Rich Man and Lazarus, Tone 8: "Sevenfold" (Се́дмъ седми́цею; Greek: Ἑπταπλασίως κάμινον τῶν Χαλδαίων ὁ τύραννος).
 [^2539]: Troparion of the Canon on the Rich Man and Lazarus, Ode 8, Tone 8, contrasting the rich man's fine linen and purple with Lazarus at his gate (Luke 16:19–20).
 [^2540]: Troparion of the Canon on the Rich Man and Lazarus, Ode 8, Tone 8 (spanning leaves 786 and 787).
 [^2541]: Troparion of the Canon on the Rich Man and Lazarus, Ode 8, Tone 8.
-[^2542]: Triadikon (Hymn to the Trinity) of the Canon on the Rich Man and Lazarus, Ode 8, Tone 8.
+[^2542]: Triadikon (Hymn to the Trinity) of the Canon on the Rich Man and Lazarus, Ode 8, Tone 8; accompanied by the red marginal note "Зрѝ:" ("Behold!").
 [^2543]: Incipit of the Heirmos of Ode 8, Tone 6, from the Irmologion: "Be astonished, O heaven, and afraid" (Оу҆жасни́сѧ бо́ѧсѧ нб҃о; Greek: Ἔκστηθι φρίττων οὐρανέ).
 [^2544]: Troparion of the Second Canon of St. Mary of Egypt, Ode 8, Tone 6.
 [^2545]: Troparion of the Second Canon of St. Mary of Egypt, Ode 8, Tone 6.
 [^2546]: Troparion of the Second Canon of St. Mary of Egypt, Ode 8, Tone 6 (spanning leaves 787 and 788).
 [^2547]: Theotokion of the Second Canon of St. Mary of Egypt, Ode 8, Tone 6.
-[^2548]: Heirmos of Ode 9 of the Canon on the Rich Man and Lazarus, Tone 8: "Thee, the unwedded Mother of God the Most High" (Тѧ̀ неискусобра́чную бг҃а ма́терь; Greek: Τὴν ἀπειρόγαμον Θεοῦ Μητέρα τοῦ Ὑψίστου).
+[^2548]: Incipit of the Heirmos of Ode 9 of the Canon on the Rich Man and Lazarus, Tone 8: "Thee, the unwedded" (Тѧ̀ неискусобра́чную; full incipit: Тѧ̀ неискусобра́чную бг҃а ма́терь; Greek: Τὴν ἀπειρόγαμον Θεοῦ Μητέρα τοῦ Ὑψίστου).
 [^2549]: Troparion of the Canon on the Rich Man and Lazarus, Ode 9, Tone 8.
 [^2550]: Troparion of the Canon on the Rich Man and Lazarus, Ode 9, Tone 8, invoking both Lazarus the beggar and Lazarus of Bethany, the four-days-dead friend of Christ (John 11).
 [^2551]: Troparion of the Canon on the Rich Man and Lazarus, Ode 9, Tone 8.

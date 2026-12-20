@@ -10,7 +10,7 @@ apart, an image unto thee, O soul, and an example showing beforehand His condesc
 
 *Troparion:* The desert-loving turtle-dove, the lamp of Christ, the voice of one crying aloud, proclaimed repentance; Herod committed iniquity with Herodias; take heed, O my soul, lest thou be caught in lawless snares, but embrace repentance![^2099]
 
-*Troparion:* The Forerunner of grace made his dwelling in the wilderness, and all Judea and Samaria, hearing it, ran and confessed their sins, being eagerly baptized; whom thou, O soul, hast not emulated![^2100]`
+*Troparion:* The Forerunner of grace made his dwelling in the wilderness, and all Judea and Samaria, hearing it, ran and confessed their sins, being eagerly baptized; whom thou, O soul, hast not emulated![^2100]
 
 *Troparion:* Marriage is honorable, and the bed undefiled, for Christ blessed both beforehand, eating in the flesh, and at Cana at the marriage turning water into wine, and showing forth His first miracle, that thou, O soul, mightest be changed![^2101]
 
@@ -53,21 +53,21 @@ having heard the faith of the Canaanite woman, for whose sake her daughter was h
 
 === LEAF p714 ===
 *(fol. 702)*
-*Troparion:* Entreat the Creator for all that praise thee, O venerable mother Mary, to be delivered from tribulations and afflictions rising up round about; that, delivered from perils, we may unceasingly magnify God Who hath glorified thee![^2116]
+*Troparion:* Entreat the Creator for all that praise thee, O venerable mother, to be delivered from tribulations and afflictions rising up round about; that, delivered from perils, we may unceasingly magnify God Who hath glorified thee![^2116]
 
 *To St. Andrew:*
-*Troparion:* O venerable Andrew, thrice-blessed father, pastor of Crete, cease not to pray for them that hymn thee, that we who ever honor thy memory may be delivered from all wrath, and affliction, and corruption of unforgiven sins![^2117]
+*Troparion:* O honorable Andrew, thrice-blessed father, pastor of Crete, cease not to pray for them that hymn thee, that we who ever honor thy memory may be delivered from all wrath, and affliction, and corruption of unconquerable sins![^2117]
 
 *To the Trinity:*
 *Troparion:* O consubstantial Trinity, Tri-hypostatic Unity, we hymn Thee, glorifying the Father, magnifying the Son, and worshiping the Spirit: the one Nature, truly God, Life, and living Kingdom without end![^2118]
 
 *Theotokion:*
-*Troparion:* Preserve thy city, O all-pure Theotokos; for faithfully reigning in thee, in thee it is also strengthened, and overcoming through thee, it turns back every temptation, captures the warriors, and exercises governance![^2119]
+*Troparion:* Preserve thy city, O all-pure Theotokos; for faithfully reigning in thee, in thee it is also strengthened, and overcoming through thee, it turns back every temptation, captures the warriors, and fulfills obedience![^2119]
 
-*Then: It is truly meet: Photogogikon:*
+*Then: It is truly meet: Photagogikon:*
 
 *At the Aposticha: Stichera Idiomela, Tone 8.*
-By my own free will was I stripped of the beauty of virtues through the first transgression, and I was clothed with shame; but by Thy descent unto me, O Word of God, Thou hast not despised me fallen into grievous passions, and wounded by thieves upon the way; but having succored me by Thine all-powerful might, Thou hast deemed me worthy of protection, O most merciful One![^2120]
+Having fallen into the ways of thieves, O my soul, thou hast been grievously wounded by thine own sins, having given thyself over unto senseless enemies. But as thou hast time, cry aloud in contrition: O Hope of the hopeless, Life of the despairing, O Savior, raise up and save me![^2120]
 
 *Martyrikon:*
 Having clad yourselves well in the armor of faith, and having armed yourselves with the sign of the Cross, ye were shown forth as mighty warriors; manfully ye resisted tyrants, and trampled upon the deceit of the devil, and having become victors,
@@ -124,7 +124,7 @@ Give ear, O my people, to my law.[^2129]
 *On the same Thursday of the Fifth Week, the klepalo is sounded for Vespers rather quickly (as we also sing the whole service quickly), because of the labor of the vigil. After "Bless the Lord, O my soul:" we stichologize, instead of "Unto the Lord when I was afflicted:" the kathisma occurring in course, the 12th: "Bow down Thine ear, O Lord:"*[^2130]
 
 *At "Lord, I have cried:" we set 10 stichera. Stichera Idiomela, Tone 8.*
-By my own free will was I stripped of the beauty of virtues through the first transgression, and I was clothed with shame; but by Thy descent unto me, O Word of God, Thou hast not despised me fallen into grievous passions, and wounded by thieves upon the way; but having succored me by Thine all-powerful might, Thou hast deemed me worthy of protection, O most merciful One![^2131]
+By my own free will was I stripped of the beauty of virtues through the first transgression, and I was clothed in radiance; but by Thy descent unto me, O Word of God, Thou hast not despised me fallen into grievous passions, and wounded by thieves upon the way; but having succored me by Thine all-powerful might, Thou hast deemed me worthy of protection, O most merciful One![^2131]
 
 *Martyrikon:*
 Martyrs of the Lord, ye sanctify every place and heal every sickness; and now pray that we may be delivered from the snares of the enemy, we beseech you, for our souls![^2132]

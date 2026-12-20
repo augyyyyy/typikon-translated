@@ -185,9 +185,9 @@ def collect_argon_review_signals(
     fn_threshold_2up = int(gate_policy.get("argon_queue_2up_footnote_threshold", 10))
     pure_fn_mode = str(gate_policy.get("pure_footnote_leaves_mode", "INFO_TELEMETRY_ONLY"))
 
-    audit_dir = ws / "Audit_Reports"
-    audit_dir.mkdir(parents=True, exist_ok=True)
-    queue_path = audit_dir / "argon_review_queue.json"
+    from scripts.orchestrator_state import get_redo_queue_path
+    queue_path = get_redo_queue_path(ws)
+    queue_path.parent.mkdir(parents=True, exist_ok=True)
 
     if source_file is None:
         cand_src = ws / "Source Text" / f"{monument_id}_cohort{cohort_num}_source.txt"
@@ -216,18 +216,22 @@ def collect_argon_review_signals(
         "unresolved_quarantines": 0,
         "items": [],
     }
+    other_items: List[Dict[str, Any]] = []
     if queue_path.exists():
         try:
             loaded = json.loads(queue_path.read_text(encoding="utf-8"))
             if isinstance(loaded, dict):
                 existing_queue.update(loaded)
         except (OSError, json.JSONDecodeError) as e:
-            print(f"  [Warning] Could not read existing argon_review_queue.json ({e}), reinitializing.", file=sys.stderr)
+            print(f"  [Warning] Could not read existing redo_queue.json ({e}), reinitializing.", file=sys.stderr)
 
     items_by_leaf: Dict[int, Dict[str, Any]] = {}
     for item in existing_queue.get("items", []):
-        if isinstance(item, dict) and "leaf_num" in item:
-            items_by_leaf[int(item["leaf_num"])] = item
+        if isinstance(item, dict):
+            if item.get("monument_id") not in (None, monument_id):
+                other_items.append(item)
+            elif "leaf_num" in item:
+                items_by_leaf[int(item["leaf_num"])] = item
 
     all_leaves = sorted(set(draft_blocks.keys()) | set(src_blocks.keys()))
     newly_queued: List[int] = []
@@ -350,12 +354,14 @@ def collect_argon_review_signals(
     info_telemetry_items = [it for it in sorted_items if it.get("status") == "INFO_TELEMETRY_ONLY"]
     quarantined_items = [it for it in sorted_items if it.get("status") == "QUARANTINED_FOR_ARGON"]
 
-    existing_queue["monument_id"] = monument_id
     existing_queue["updated_at"] = datetime.now(timezone.utc).isoformat()
+    existing_queue["updated_at_utc"] = existing_queue["updated_at"]
+    all_items = other_items + sorted_items
+    existing_queue["total_items"] = len(all_items)
     existing_queue["total_queued_leaves"] = len(active_items)
     existing_queue["info_telemetry_leaves"] = len(info_telemetry_items)
     existing_queue["unresolved_quarantines"] = len(quarantined_items)
-    existing_queue["items"] = sorted_items
+    existing_queue["items"] = all_items
 
     atomic_write_json(queue_path, existing_queue, lock_name=f"argon_queue_{monument_id}")
 

@@ -83,6 +83,7 @@ from orchestrator_state import (
     resume_monument,
     resolve_monument_type,
     load_monument_scaffold,
+    get_redo_queue_path,
     load_epoch_pin,
     resolve_worker_subagent_model,
     get_dual_axis_quota_guardrail,
@@ -283,12 +284,17 @@ def get_current_context(monument_override: Optional[str] = None) -> Tuple[Dict[s
         state["current_cohort_range"] = f"pp. {curr_sp}-{curr_ep} (leaves p{curr_sp}-p{curr_ep})"
         state["routing_phase"] = "PHASE_1_FLASH_SPRINT"
         state["active_subagent_model"] = resolve_worker_subagent_model()
-        q_file = ws / "Audit_Reports" / "argon_review_queue.json"
+        q_file = get_redo_queue_path(ws)
         if q_file.exists():
             try:
                 q_data = json.loads(q_file.read_text(encoding="utf-8"))
-                state["argon_review_queue_count"] = int(q_data.get("total_queued_leaves", 0))
-                state["unresolved_quarantines"] = int(q_data.get("unresolved_quarantines", 0))
+                m_items = [it for it in q_data.get("items", []) if isinstance(it, dict) and it.get("monument_id") in (None, mon_id)]
+                state["argon_review_queue_count"] = sum(
+                    1 for it in m_items if it.get("status") not in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC", "INFO_TELEMETRY_ONLY")
+                )
+                state["unresolved_quarantines"] = sum(
+                    1 for it in m_items if it.get("status") == "QUARANTINED_FOR_ARGON"
+                )
             except (OSError, json.JSONDecodeError, ValueError):
                 state["argon_review_queue_count"] = 0
                 state["unresolved_quarantines"] = 0
@@ -1596,7 +1602,11 @@ def verify_cohort_and_advance(
             else:
                 worker_model = resolve_worker_subagent_model()
                 pin_id = str(load_epoch_pin().get("pinned_model_id", "")).lower()
-                retry_label = "HYDROGEN" if pin_id.startswith("gemini-4-hydrogen") else "FLASH"
+                retry_label = (
+                    "NEON"
+                    if pin_id.startswith("gemini-4-neon")
+                    else ("HYDROGEN" if pin_id.startswith("gemini-4-hydrogen") else "FLASH")
+                )
                 if not quiet:
                     print(
                         f"  -> [{retry_label.title()} Retry 1/1] Dispatching 1 targeted Model='{worker_model}' subagent retry for Cohort #{cohort_num} "
@@ -1678,12 +1688,17 @@ def verify_cohort_and_advance(
     ingest_and_sync(monument_id=resolved_id, cohort_num=cohort_num)
 
     # Refresh Argon queue telemetry in state
-    queue_file = ws / "Audit_Reports" / "argon_review_queue.json"
+    queue_file = get_redo_queue_path(ws)
     if queue_file.exists():
         try:
             q_data = json.loads(queue_file.read_text(encoding="utf-8"))
-            state["argon_review_queue_count"] = int(q_data.get("total_queued_leaves", 0))
-            state["unresolved_quarantines"] = int(q_data.get("unresolved_quarantines", 0))
+            m_items = [it for it in q_data.get("items", []) if isinstance(it, dict) and it.get("monument_id") in (None, resolved_id)]
+            state["argon_review_queue_count"] = sum(
+                1 for it in m_items if it.get("status") not in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC", "INFO_TELEMETRY_ONLY")
+            )
+            state["unresolved_quarantines"] = sum(
+                1 for it in m_items if it.get("status") == "QUARANTINED_FOR_ARGON"
+            )
         except (OSError, json.JSONDecodeError, ValueError) as e:
             if not quiet:
                 print(f"  [Warning] Could not refresh queue telemetry ({e})", file=sys.stderr)
@@ -1881,7 +1896,7 @@ async def run_cohort(c_num: int):
     )
     return {{"cohort": c_num, "worker": worker_res, "verify": verify_out}}
 
-phase(f"Stateless Hydrogen Pipeline: {{MONUMENT_ID}} ({{len(COHORTS)}} cohorts)")
+phase(f"Stateless Pure-Neon Pipeline: {{MONUMENT_ID}} ({{len(COHORTS)}} cohorts)")
 results = await pipeline(COHORTS, run_cohort)
 log(f"Completed {{len(results)}} cohorts under SME-05 300-leaf session brake.")
 '''
@@ -1908,7 +1923,7 @@ def run_argon_post_sprint_audit(monument_id: Optional[str] = None) -> Dict[str, 
     """
     state, mon_info, resolved_id = get_current_context(monument_id)
     ws = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{resolved_id}")
-    queue_file = ws / "Audit_Reports" / "argon_review_queue.json"
+    queue_file = get_redo_queue_path(ws)
 
     state["routing_phase"] = "PHASE_2_ARGON_DEEP_AUDIT"
     state["active_subagent_model"] = "inherit"
@@ -1921,7 +1936,9 @@ def run_argon_post_sprint_audit(monument_id: Optional[str] = None) -> Dict[str, 
             q_data = json.loads(queue_file.read_text(encoding="utf-8"))
             active_items = [
                 it for it in q_data.get("items", [])
-                if isinstance(it, dict) and it.get("status") not in ("RESOLVED_BY_ARGON", "INFO_TELEMETRY_ONLY")
+                if isinstance(it, dict)
+                and it.get("monument_id") in (None, resolved_id)
+                and it.get("status") not in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC", "INFO_TELEMETRY_ONLY")
             ]
         except Exception:
             active_items = []
@@ -2000,7 +2017,7 @@ def resolve_argon_leaf(
     """
     state, mon_info, resolved_id = get_current_context(monument_id)
     ws = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{resolved_id}")
-    queue_file = ws / "Audit_Reports" / "argon_review_queue.json"
+    queue_file = get_redo_queue_path(ws)
     if not queue_file.exists():
         return {"status": "NO_QUEUE_FILE", "monument_id": resolved_id}
 
@@ -2010,20 +2027,24 @@ def resolve_argon_leaf(
     resolved_leaves: List[int] = []
 
     for it in items:
-        if not isinstance(it, dict):
+        if not isinstance(it, dict) or it.get("monument_id") not in (None, resolved_id):
+            continue
+        if "leaf_num" not in it:
             continue
         p_num = int(it.get("leaf_num", -1))
         if resolve_all or (leaf_num is not None and p_num == int(leaf_num)):
-            if it.get("status") not in ("RESOLVED_BY_ARGON", "INFO_TELEMETRY_ONLY"):
+            if it.get("status") not in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC", "INFO_TELEMETRY_ONLY"):
                 it["status"] = "RESOLVED_BY_ARGON"
                 it["resolved_at"] = datetime.now(timezone.utc).isoformat()
                 touched_cohorts.add(int(it.get("cohort", 1)))
                 resolved_leaves.append(p_num)
 
-    active_items = [it for it in items if isinstance(it, dict) and it.get("status") not in ("RESOLVED_BY_ARGON", "INFO_TELEMETRY_ONLY")]
-    quarantined_items = [it for it in items if isinstance(it, dict) and it.get("status") == "QUARANTINED_FOR_ARGON"]
+    mon_items = [it for it in items if isinstance(it, dict) and it.get("monument_id") in (None, resolved_id)]
+    active_items = [it for it in mon_items if it.get("status") not in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC", "INFO_TELEMETRY_ONLY")]
+    quarantined_items = [it for it in mon_items if it.get("status") == "QUARANTINED_FOR_ARGON"]
 
     q_data["updated_at"] = datetime.now(timezone.utc).isoformat()
+    q_data["updated_at_utc"] = q_data["updated_at"]
     q_data["total_queued_leaves"] = len(active_items)
     q_data["unresolved_quarantines"] = len(quarantined_items)
     atomic_write_json(queue_file, q_data)
@@ -2040,22 +2061,23 @@ def resolve_argon_leaf(
     q_data = json.loads(queue_file.read_text(encoding="utf-8"))
     resolved_set = set(resolved_leaves)
     for it in q_data.get("items", []):
-        if not isinstance(it, dict):
+        if not isinstance(it, dict) or it.get("monument_id") not in (None, resolved_id) or "leaf_num" not in it:
             continue
         p_num = int(it.get("leaf_num", -1))
-        if (resolve_all or p_num in resolved_set) and it.get("status") not in ("RESOLVED_BY_ARGON", "INFO_TELEMETRY_ONLY"):
+        if (resolve_all or p_num in resolved_set) and it.get("status") not in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC", "INFO_TELEMETRY_ONLY"):
             it["status"] = "RESOLVED_BY_ARGON"
             it["resolved_at"] = datetime.now(timezone.utc).isoformat()
             if p_num not in resolved_set:
                 resolved_leaves.append(p_num)
                 resolved_set.add(p_num)
+    mon_after = [it for it in q_data.get("items", []) if isinstance(it, dict) and it.get("monument_id") in (None, resolved_id)]
     active_after = [
-        it for it in q_data.get("items", [])
-        if isinstance(it, dict) and it.get("status") not in ("RESOLVED_BY_ARGON", "INFO_TELEMETRY_ONLY")
+        it for it in mon_after
+        if it.get("status") not in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC", "INFO_TELEMETRY_ONLY")
     ]
     quarantined_after = [
-        it for it in q_data.get("items", [])
-        if isinstance(it, dict) and it.get("status") == "QUARANTINED_FOR_ARGON"
+        it for it in mon_after
+        if it.get("status") == "QUARANTINED_FOR_ARGON"
     ]
     q_data["total_queued_leaves"] = len(active_after)
     q_data["unresolved_quarantines"] = len(quarantined_after)
@@ -2083,21 +2105,27 @@ def compile_final_publication(monument_id: Optional[str] = None) -> Dict[str, An
     """
     state, mon_info, resolved_id = get_current_context(monument_id)
     ws = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{resolved_id}")
-    queue_file = ws / "Audit_Reports" / "argon_review_queue.json"
+    queue_file = get_redo_queue_path(ws)
 
     if queue_file.exists():
         try:
             q_data = json.loads(queue_file.read_text(encoding="utf-8"))
-            unresolved_q = int(q_data.get("unresolved_quarantines", 0))
+            unresolved_q = sum(
+                1
+                for it in q_data.get("items", [])
+                if isinstance(it, dict)
+                and it.get("monument_id") in (None, resolved_id)
+                and it.get("status") == "QUARANTINED_FOR_ARGON"
+            )
             if unresolved_q > 0:
                 err_msg = (
                     f"QUARANTINES_UNRESOLVED: Cannot compile canonical publication edition while "
-                    f"{unresolved_q} quarantined leaves remain unresolved in argon_review_queue.json."
+                    f"{unresolved_q} quarantined leaves remain unresolved in redo_queue.json."
                 )
                 print(f"\n[PUBLICATION GATE BLOCKED] {err_msg}", file=sys.stderr)
                 return {"status": "QUARANTINES_UNRESOLVED", "unresolved_quarantines": unresolved_q, "error": err_msg}
         except (OSError, json.JSONDecodeError, ValueError) as e:
-            print(f"  [Warning] Could not inspect argon_review_queue.json ({e})", file=sys.stderr)
+            print(f"  [Warning] Could not inspect redo_queue.json ({e})", file=sys.stderr)
 
     print("\n" + "=" * 65)
     print("  PHASE 2 ARGON AUDIT CERTIFIED — TRIGGERING LCPE COMPILATION...")
@@ -2244,12 +2272,15 @@ def generate_retrospective(monument_id: Optional[str] = None) -> Dict[str, Any]:
         "max_cohort_median": round(all_ratios[-1], 3) if all_ratios else 0.0,
     }
 
-    q_file = audit_dir / "argon_review_queue.json"
+    q_file = get_redo_queue_path(ws)
     q_items: List[Dict[str, Any]] = []
     if q_file.exists():
         try:
             q_data = json.loads(q_file.read_text(encoding="utf-8"))
-            q_items = [it for it in q_data.get("items", []) if isinstance(it, dict)]
+            q_items = [
+                it for it in q_data.get("items", [])
+                if isinstance(it, dict) and it.get("monument_id") in (None, resolved_id)
+            ]
         except (OSError, json.JSONDecodeError):
             q_items = []
 
@@ -2377,7 +2408,7 @@ def harvest_telemetry(apply_calibration: bool = False) -> Dict[str, Any]:
 
         cohort_reports = sorted(audit_dir.glob("cohort*_small_pause_report.json"))
         retro_file = audit_dir / "engine_hardening_retrospective.json"
-        q_file = audit_dir / "argon_review_queue.json"
+        q_file = get_redo_queue_path(ws)
         if not cohort_reports and not retro_file.exists() and not q_file.exists():
             continue
 
@@ -2665,14 +2696,21 @@ def approve_grand_pause(
     short_title = mon_info.get("short_title", resolved_id)
     total_pages = mon_info.get("total_physical_pages", 0)
     ws = PROJECT_ROOT / mon_info.get("workspace_dir", f"Liturgical Monuments/{resolved_id}")
-    queue_file = ws / "Audit_Reports" / "argon_review_queue.json"
+    queue_file = get_redo_queue_path(ws)
     if queue_file.exists():
         try:
             q_data = json.loads(queue_file.read_text(encoding="utf-8"))
-            if int(q_data.get("unresolved_quarantines", 0)) > 0:
-                return {"status": "FAILED", "error": "Unresolved quarantines remain in argon_review_queue.json"}
+            unresolved_q = sum(
+                1
+                for it in q_data.get("items", [])
+                if isinstance(it, dict)
+                and it.get("monument_id") in (None, resolved_id)
+                and it.get("status") == "QUARANTINED_FOR_ARGON"
+            )
+            if unresolved_q > 0:
+                return {"status": "FAILED", "error": "Unresolved quarantines remain in redo_queue.json"}
         except (OSError, json.JSONDecodeError, ValueError) as e:
-            print(f"  [Warning] Could not verify argon_review_queue.json ({e})", file=sys.stderr)
+            print(f"  [Warning] Could not verify redo_queue.json ({e})", file=sys.stderr)
 
     print("\n" + "=" * 70)
     print(f"EXECUTING GRAND PAUSE APPROVAL & FINAL SEALING: {short_title}")
@@ -3250,8 +3288,8 @@ def main():
 
         if phase == "PHASE_0_ARGON_PLANNING" or status == "PHASE_0_ARGON_PLANNING_LOCKED":
             msg = (
-                "Status is PHASE_0_ARGON_PLANNING_LOCKED. Complete Phase 0 planning and /grill-me on Gemini 4 Carbon / Argon (High), "
-                f"pin Main Window UI per _brain/EPOCH_PIN.json (Gemini 4 Hydrogen (High), Model='inherit'), then run '--unlock-flash-sprint --monument {resolved_id}'."
+                "Status is PHASE_0_ARGON_PLANNING_LOCKED. Complete Phase 0 planning and /grill-me on Gemini 4 Neon (High), "
+                f"align _brain/EPOCH_PIN.json (Gemini 4 Neon (Medium), 2x5 warm workers, Model='inherit'), then run '--unlock-flash-sprint --monument {resolved_id}'."
             )
             print(msg)
             if args.json:
@@ -3267,7 +3305,7 @@ def main():
             print(f"Status is {status} for Cohort #{curr_cohort} ({resolved_id}).")
             print(f"Dispatch subagent using manifest or run '--verify-cohort --monument {resolved_id}' once subagent completes.")
         elif status == "AWAITING_ARGON_POST_SPRINT_AUDIT":
-            print(f"Phase 1 Flash sprint complete! Switch UI dropdown to Gemini 4 Argon (High) and run '--run-argon-audit --monument {resolved_id}'.")
+            print(f"Phase 1 sprint complete! Run '--run-argon-audit --monument {resolved_id}' on Gemini 4 Neon (High).")
         elif status == "SMALL_PAUSE_GATE_FAILED":
             print(f"Status is SMALL_PAUSE_GATE_FAILED for {resolved_id}. Fix blockers listed in orchestrator_state.json.")
         elif status == "GRAND_PAUSE_READY_FOR_HUMAN_INSPECTION":

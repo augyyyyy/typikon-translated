@@ -1,6 +1,6 @@
 === LEAF p721 ===
-*(fol. 709)*
-of contention in the house.[^2143]
+*(fol. 704)*
+of sacrifices with contention.[^2143]
 
 A wise servant shall have rule over foolish masters, and among brethren he shall divide portions.[^2144]
 
@@ -8,7 +8,7 @@ As gold and silver are tried in a furnace, so are chosen hearts with the Lord.[^
 
 An evil man gives ear to the tongue of the lawless, but the righteous man heeds not lying lips.[^2146]
 
-He that mocks the poor provokes Him that made him; [and he that hath compassion shall obtain mercy;] but he that rejoices over the perishing shall not go unpunished.[^2147]
+He that mocks the poor provokes Him that made him; [and he that has compassion shall obtain mercy;] but he that rejoices over the perishing shall not go unpunished.[^2147]
 
 Children's children are the crown of old men, and the boast of children is their fathers. To the faithful man belongs the whole world of riches, but to the unfaithful not even a penny.[^2148]
 
@@ -36,7 +36,7 @@ To what purpose are riches unto a fool? For a senseless man cannot purchase wisd
 *(fol. 710)*
 [he that builds his house high seeks destruction; and he that is negligent to learn shall fall into evils.][^2159]
 
-Let a friend be unto thee at all times; and let brethren be useful in necessities, for for this cause are they born.[^2160]
+Let a friend be unto thee at all times; and let brethren be useful in necessities, since for this cause are they born.[^2160]
 
 *Then: "Let my prayer be set forth:" And the Divine Liturgy of the Presanctified Gifts is celebrated, at which, having been made worthy, we partake of the Holy Mysteries of Christ.*
 
@@ -70,7 +70,7 @@ Beholding Thee dead, O Christ, stretched out upon the Cross, Thine all-immaculat
 O Cross, guardian of the world, driver away of demons, invincible unto them that have acquired thee in every protection: vouchsafe us to pass through the remainder of the fast with a pure conscience, directing our souls before Christ, O most blessed Tree![^2167]
 
 *Glory... the same. Both now... Stavrotheotokion:*
-Honorable Virgin and honorable glory of the Angels, when thou didst stand by the Cross of Thy Son and God, unable to endure beholding the mockery of the enemies, thou didst call out, crying in motherly grief: "How dost Thou endure the threats of all, O Lover of mankind? Glory to Thy long-suffering!"[^2168]
+Honorable Virgin and honorable glory of the Angels, when thou didst stand by the Cross of thy Son and God, unable to endure beholding the mockery of the enemies, thou didst call out, crying in motherly grief: "How dost Thou endure the threats of all, O Lover of mankind? Glory to Thy long-suffering!"[^2168]
 
 *At the 4th Ode, Sessional Hymn in the Menaion.*
 
@@ -133,7 +133,7 @@ O Trinity equal in glory, co-eternal Unity, Father, and Son, and Spirit, save th
 
 *Heirmos:* Emulating the song of the children, cry aloud, sing with the youths: Bless the Lord, all ye works of the Lord, and exalt Him above all unto all ages![^2189]
 
-*Ode 9. Heirmos: "The image of the pure childbearing" (Ѻ҆́бразъ ч(*ис*)та́гѡ):*
+*Ode 9. Heirmos: "The image of the pure childbearing" (Ѻ҆́бразъ ч(ис)та́гѡ):*
 *Troparion:* Elijah beheld the Lord in a subtle whirlwind, having first refined the flesh by prayers and fasting; whom emulating, O my soul, cast away the grossness of pleasures, that thou mayest see Him Who is desired.[^2190]
 
 *Troparion:* Moses of old lifted up the serpent upon the tree, O Savior, prefiguring Thy lifting up, which was upon the Cross, O all-good One, against the venomous malice of the serpent; whereby Thou hast delivered all nations that worship Thee.[^2191]
@@ -147,11 +147,11 @@ O Trinity equal in glory, co-eternal Unity, Father, and Son, and Spirit, save th
 
 === LEAF p727 ===
 *(fol. 715)*
-of Thine! Who hath seen, or who hath heard of a Master accepting a shameful death for a servant? But glory to Thine unutterable goodness, O Lord![^2194]
+of Thine! Who hath seen, or who hath heard of a Master accepting a shameful death for a servant? But glory to Thine unutterable grace, O Lord![^2194]
 
 *Troparion:* The sun set when it beheld Thee crucified, for how could it shine, seeing the reproach of its Creator? So also all creation, bowing down, cried out to the crucifiers in silence: "Thou art the God of all, even though Thou art suffering in the flesh!"[^2195]
 
-*Trinity:* O Father of the One, the only Begetter of the only-begotten Son, and one Radiance of the light of the one Light, and one Holy Spirit of the one God, Lord, truly being Lord: O Holy Trinity, Unity, save me who theologize Thee![^2196]
+*Trinity:* O Father of the One, the only Begetter of the only-begotten Son, and one Light, Radiance of the one Light, and one Holy Spirit of the one God, of the Lord, truly being Lord: O Holy Trinity, Unity, save me who theologize Thee![^2196]
 
 *Theotokion:* The wonder of thy childbearing amazes me, O all-immaculate Lady: how dost thou conceive without seed Him Who is incomprehensible? Tell how thou remainest a virgin, having given birth as a Mother? Which, accepting by faith beyond nature, worship Him that is born; for whatsoever He wills, He can also do.[^2197]
 

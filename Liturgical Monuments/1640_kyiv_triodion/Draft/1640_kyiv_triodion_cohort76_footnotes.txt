@@ -32,7 +32,7 @@
 [^2309]: Kontakion 10 (Sigma / *Σῶσαι θέλων τὸν κόσμον* / *Спасти хотя миръ*), highlighting Christ's incarnation as the Good Shepherd calling mankind like to like (*подо́бнымъ бо подо́бное призва́въ*).
 [^2310]: Cross-reference rubric directing the repetition of the prooimion *To thee, the Champion Leader* (fol. 726/727 / p738).
 [^2311]: Rubrical instruction for the confluence of the Akathist Saturday with an commemorated Menaion saint of rank.
-[^2312]: The 1640 Kyiv text designates Tone 4 (`Гла́съ, д҃`), though the automelon *Гро́бъ тво́й* (*Τὸν τάφον σου Σωτήρ*) is canonically Tone 1; in Byzantine and Synodal Triodia, this sessional hymn (*Великій воинъ*) is set in Tone 1.
+[^2312]: Sessional Hymn (*Великій воинъ*) set in Tone 1 (`Гла́съ, а҃.`), matching the canonical tone of the automelon *Гро́бъ тво́й* (*Τὸν τάφον σου Σωτήρ*).
 [^2313]: Rubric permitting a patristic homiletic reading (from St. John Damascene or St. Germanus of Constantinople) if Matins has proceeded rapidly before dawn.
 [^2314]: Tone 4, Heirmos of Ode 4 (*Ὁ καθήμενος ἐν δόξῃ* / *Сѣдѧ́й въ сла́вѣ*), based on Hab. 3:2.
 [^2315]: Types from the Psalter and Exodus: the curdled and rich mountain of Ps. 67:16–17 LXX (*Гора Божия, гора тучная, гора усыренная*), the golden lampstand (Ex. 25:31), and the jar containing the hidden Manna (Ex. 16:33; Heb. 9:4).

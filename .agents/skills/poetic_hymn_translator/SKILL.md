@@ -11,6 +11,7 @@ When transcribing and translating liturgical hymnography (Octoechos, Triodion, P
 * All file I/O must explicitly specify `encoding="utf-8"` with `errors="strict"`. Never substitute empty strings or garbled text silently.
 * Resolve all file and lexicon paths dynamically via `pathlib.Path` relative to the project root.
 * Preserve `U+2DE0..U+2DFF` superscript Cyrillic consonants in diplomatic transcripts; fold them to base Cyrillic letters via `SUPERSCRIPT_CYRILLIC_MAP` and `normalize_slavonic_stem` from `../scripts/ecosystem_genome.py` when stemming.
+* For legacy 8-bit UCS Church Slavonic PDF font spans (`Hirmos-ieUcs`, `Irmologion UCS`, `MPD-EvangelieUCS`), decode strictly per span via `scripts/ucs_span_decoder.py` (`data/dictionaries/ucs_dialect_charmaps.json`) or `py scripts/run_edition_sync.py corpus --ucs-decode-pdf <pdf>`.
 
 ## 2. Slavonic Physical Ink Primacy vs. External Greek Concordance (`Rule 16` & `SGC-06`)
 * **Primary Witness (Physical Slavonic Ink)**: Translate strictly what is printed in the physical 300 DPI Church Slavonic facsimile (`p1`..`pN`). Never silently alter, omit, or "correct" a printed Ruthenian/Slavonic reading to match a modern Greek Menaion or post-Nikonian Russian Synodal edition (`Mandate 11`).
@@ -24,4 +25,4 @@ When transcribing and translating liturgical hymnography (Octoechos, Triodion, P
 * **Father Paul Doxology (`MTS-1`)**: *"Glory be to the Father, and to the Son, and to the Holy Spirit, now and forever, and unto the ages of ages. Amen."* (ban *"for ever and ever"*).
 
 ## 4. On-Demand Reference Playbook
-* [`references/sgc06_tabula_rasa_and_podoben_grid.md`](references/sgc06_tabula_rasa_and_podoben_grid.md) — `SGC-06` (*Tabula Rasa* bottom-up ink construction), 5-tuple attestation locus schema, internal vs. external concordance layering, and `generate_podoben_grid.py` / `generate_liturgical_primitives_registry.py` invariants.
+* [`references/sgc06_tabula_rasa_and_podoben_grid.md`](references/sgc06_tabula_rasa_and_podoben_grid.md) — `SGC-06` (*Tabula Rasa* bottom-up ink construction), 5-tuple attestation locus schema, internal vs. external concordance layering, `ucs_span_decoder.py`, `run_edition_sync.py corpus`, and `generate_podoben_grid.py` / `generate_liturgical_primitives_registry.py` invariants.

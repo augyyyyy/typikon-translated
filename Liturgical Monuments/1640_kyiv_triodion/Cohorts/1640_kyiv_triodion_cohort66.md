@@ -2,15 +2,15 @@
 *(fol. 638)*
 ...heal my soul, O my Christ, pouring out Thy mercy, even as for him who fell into the hands of thieves![^1775]
 
-*Katavasia: "Thee Who beyond nature in the flesh didst conceive in the womb the Word Who shone forth timelessly from the Father, in unceasing hymns we, the faithful, magnify!"*[^1776]
+*Heirmos:* Thee Who beyond nature in the flesh didst conceive in the womb the Word Who shone forth timelessly from the Father, in unceasing hymns we, the faithful, magnify![^1776]
 
 *Then the Exapostilarion, Tone...*
 
 *At the Aposticha: Idiomelon, Tone 7:*[^1777]
 Visit my wounded and humbled soul, O Lord, Physician of the sick, and unstormed haven of the despairing; for Thou art the Redeemer Who camest into the world to raise up the fallen from corruption: Raise me up also who fall down before Thee, according to Thy great mercy! *(Twice).*
 
-*With the usual verses: "We were filled in the morning with Thy mercy, O Lord..." (Ps. 89:14 LXX).*
-*Martyrikon:*
+*With the usual verses: "We were filled in the morning with Thy mercy..." (Ps. 89:14 LXX).*
+*[Martyrikon:]*
 In the midst of the tribunal of the lawless, the passion-bearers cried aloud rejoicing: O Lord, glory to Thee!
 
 *Glory... Both now... Theotokion:*
@@ -18,7 +18,7 @@ We hymn thee, O all-undefiled Theotokos, and we glorify God the Word Whom thou d
 
 *At the First Hour, we recite Kathisma 14: "Hear my prayer, O Lord, and let my cry come unto Thee" (Ps. 101 LXX).*[^1778]
 *At the Third Hour, Kathisma 15: "Give thanks unto the Lord, for He is good" (Ps. 104 LXX).*
-*At the Sixth Hour, Kathisma 16: "The Lord said unto my Lord: Sit Thou at My right hand" (Ps. 109 LXX).*
+*At the Sixth Hour, [Kathisma 16]: "The Lord said unto my Lord: Sit Thou at My right hand" (Ps. 109 LXX).*
 
 *On Tuesday of the Fifth Week, At the Sixth Hour.*[^1779]
 *Troparion of the Prophecy, Tone 3:*
@@ -27,7 +27,7 @@ The God of Jacob is our protector and defender in the day of affliction!
 *Glory: the conclusion. Both now: the whole troparion.*
 
 *Prokeimenon, Psalm 87, Tone 6:* I am poor and in troubles from my youth (Ps. 87:16 LXX).[^1780]
-*Verse:* And being exalted, I was humbled and exhausted (Ps. 87:16 LXX).*
+*Verse:* And being exalted, I was humbled and exhausted (Ps. 87:16 LXX).
 
 === LEAF p652 ===
 *(fol. 639)*
@@ -39,9 +39,9 @@ Thus says the Lord: To whom have ye likened the Lord, and with what likeness hav
 He gives strength to them that hunger, and grief to them that are not sorrowful; for the youths shall hunger, and the young men shall be weary, and the chosen shall be strong: But they that wait upon the Lord shall renew their strength![^1782]
 
 *Prokeimenon, Psalm 88, Tone 6:* Blessed are the people that know the festal shout (Ps. 88:16 LXX).[^1783]
-*Verse:* O Lord, in the light of Thy countenance shall they walk (Ps. 88:16 LXX).*
+*Verse:* O Lord, in the light of Thy countenance... (Ps. 88:16 LXX).
 
-*Concerning the Martyrs and concerning the Annunciation of the Most Holy Theotokos: (see fol. 644).[^1784]*
+*Concerning the Martyrs and concerning the Annunciation of the Most Holy Theotokos: (see fol. 644).*[^1784]
 
 *At the Ninth Hour, we recite Kathisma 17: "Praise ye the name of the Lord" (Ps. 134 LXX).*[^1785]
 
@@ -120,7 +120,7 @@ O Lord, when the sun beheld Thee hanging upon the Tree, the Sun of righteousness
 Adam, having tasted of the tree, bitterly reaped the fruits of the unseemliness of incontinence; but being lifted up upon the Tree, O compassionate One, Thou didst deliver him from grievous condemnation: Therefore we cry aloud unto Thee: Grant us also to abstain, O Master, from the corrupting fruit, and to do Thy will, that we may find mercy!
 
 *Glory: the same. Both now... Stavrotheotokion:*
-Preserved by the Cross of Thy Son and God, O Virgin, we ever conquer the demonic assaults and craftiness, hymning thee as the true Theotokos, and in love all generations call thee blessed, O pure one, even as thou didst foretell: Therefore grant forgiveness of our transgressions through thy prayers!
+Preserved by the Cross of thy Son and God, O Virgin, we ever conquer the demonic assaults and craftiness, hymning thee as the true Theotokos, and in love all generations call thee blessed, O pure one, even as thou didst foretell: Therefore grant forgiveness of our transgressions through thy prayers!
 
 *After the third Stychology, Kathisma 2: "I will confess Thee, O Lord" (Ps. 9 LXX).*[^1805]
 *Sessional Hymn by Lord Theodore. Tone 1, Podoben: "Unto Thine all-pure icon" (Пре́чⷭ҇томꙋ ти ѡ҆́бразꙋ):*[^1806]

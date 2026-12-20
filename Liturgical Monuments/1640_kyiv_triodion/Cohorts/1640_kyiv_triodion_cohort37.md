@@ -252,7 +252,7 @@ Come, let us cleanse ourselves in almsgiving and compassions toward the poor, no
 
 *Troparion:* Dwelling within the delights of paradise, O God-bearing Prophets, having formed a choir, beseech Christ that all who praise you with faith may be delivered from tribulations.[^1078]
 
-*Troparion:* Let us offer a choral song unto all the God-proclaiming Prophets, all having woven a choir, having been established by their words, that by their prayers we may be justified.[^1079]
+*Troparion:* O faithful, let us offer a song unto all the God-proclaiming Prophets, all having woven a choir, having been established by their words, that by their prayers we may be justified.[^1079]
 
 *Glory...*
 

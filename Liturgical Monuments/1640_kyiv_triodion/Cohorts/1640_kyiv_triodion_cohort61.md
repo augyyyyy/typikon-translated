@@ -22,22 +22,21 @@
 *Troparion:* Having vouchsafed us to behold thee and to bow down before thee, grant us to pass through the remainder of the Passion,[^1614] O Cross of Christ!
 
 === LEAF p602 ===
-*Heirmos: "Without seed was the conception" (Безсѣ́менно рождество̀):*
-Without seed was thy conceiving, O pure Theotokos, and ineffable the birth of Christ our God; with unceasing hymns we magnify thee!
+*Heirmos:* Without seed was thy birth-giving, O pure Theotokos, of Christ our God; with unceasing hymns we magnify thee!
 
-*Then: "It is truly meet to bless thee:" The Photagogicon.*
+*Then: "It is truly meet:" The Photagogicon, Tone 4.*
 
 *At the Aposticha: Stichera Idiomela, Tone 4:*[^1615]
 *Sticheron:* O Lord, Possessor of truth and Beholder of secret things, Who didst condemn the Pharisee overcome by vainglory and justifying himself by deeds of virtue, and didst justify the Publican praying with contrition and condemned by him:[^1616] show us also to be emulators of his repentance, O Thou Who wast crucified for our sake, and vouchsafe unto us remission, as Thou art the Lover of mankind! *(Twice)*
 
-*The customary Verses. Verse: We have been filled in the morning with Thy mercy, O Lord, and we have rejoiced and been glad in all our days [Ps. 89:14 LXX].*
+*The customary Verses: "We have been filled in the morning:"*
 *For the Martyrs:*
 *Sticheron:* Who does not marvel, O holy Martyrs, beholding the good contest wherein ye struggled?[^1617] How, being in the flesh, ye conquered the bodiless foe, confessing Christ and arming yourselves with the Cross! Therefore worthily have ye been revealed as expellers of demons and champions against barbarians; unceasingly pray that our souls may be saved!
 
 *Glory... Both now... Tone 8:*
 *Doxasticon:* Today the Master of creation and Lord of glory is nailed upon the Cross, and is pierced in the side;[^1618] the sweetness of the Church tastes gall and vinegar![^1619] He Who covers the heaven with clouds is crowned with thorns; He is robed in a purple garment of mockery; and He Who formed man with His hand is struck by a mortal hand! He Who robes the heaven with clouds is beaten upon His back; He receives spittings and wounds, mockery and reproaches; and all these things my Deliverer and God endures for the sake of me, the condemned, that He may save the world from deception, as He is tender-hearted!
 
-*Then: "It is good to give praise unto the Lord:" and the rest. The First Hour, and the Dismissal.*
+*Then: "It is good:" and the rest. The First Hour, and the Dismissal.*
 
 === LEAF p603 ===
 *ON THE SAME FRIDAY OF THE MID-LENT WEEK, AT THE SIXTH HOUR.*
@@ -90,7 +89,7 @@ but a deceitful man kindles lies. In the fear of the Lord is strong confidence, 
 
 *Then: "Let my prayer be set forth:" And the rest, as is written on the First Sunday of Holy Lent (see fol. 234r).*
 *If we do not celebrate the Presanctified Liturgy, see the rubrics on fol. 421r.[^1634]*
-*Only at the Aposticha: Glory... to the saint of the temple. Both now... Theotokion, Tone 6: "Thou art our God:" Seek in the Second Saturday of Lent, at Matins, at Sticheron 4.[^1635]*
+*Only at the Aposticha: Glory... to the saint of the temple. Both now... Theotokion, Tone 6: "Thou art our God:" Seek on Meatfare Saturday, at Matins, at Glory... Both now...*[^1635]
 *If the feast of the Holy Forty Martyrs, or the Five Martyrs, or the Annunciation should occur, at Matins we do not say the hymns for the departed. For the rest of the rubrics, see fol. 288r, 412r, and 498r.[^1636]*
 
 ## ON SATURDAY OF THE FOURTH WEEK (OF MID-LENT)[^1637]

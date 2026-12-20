@@ -1,7 +1,7 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-11-30T13:49:31.057962+00:00",
+  "generated_at_utc": "2026-12-20T03:38:58.916224+00:00",
   "total_deliverables_indexed": 17,
   "audit_reports_md_indexed": 8,
   "reports_md_indexed": 1,
@@ -10,8 +10,8 @@
       "deliverable_id": "CODEX_REGISTRY",
       "path": "Liturgical Monuments/codex_registry.json",
       "description": "Master 136-Monument Historical Liturgical Translation Registry (Sealed DR1 Monuments + DR2 Queue)",
-      "sha256": "adda72d5896877e893e0c8b9bb8783fb89895b95d7f7919c02a89c06637c667d",
-      "size_bytes": 403516
+      "sha256": "d6c4ed32dd337027effbcdd1aad37af75b90e43713cdc67f35b33338e6501670",
+      "size_bytes": 404843
     },
     {
       "deliverable_id": "LITURGICAL_PRIMITIVES_REGISTRY",
@@ -23,23 +23,23 @@
     {
       "deliverable_id": "EPOCH_PIN",
       "path": "_brain/EPOCH_PIN.json",
-      "description": "SME-01..05 Sovereign Model Epoch Pin (gemini-4-hydrogen-high, Model=inherit)",
-      "sha256": "4865a07d2f3f099a84bd77db4dae87f8616bf2e7446b3d288b8d3edbc23afa0a",
-      "size_bytes": 1286
+      "description": "SME-01..05 Sovereign Model Epoch Pin (Pure Gemini 4 Neon High -> Medium, 2x5 warm sub-batch, Model=inherit)",
+      "sha256": "5c304b09a6ba29257a573cf0a9c47647b1f60bee8e6fdd5a57ff28647b3d3767",
+      "size_bytes": 1672
     },
     {
       "deliverable_id": "RUNTIME_HOOKS",
       "path": ".agents/hooks.json",
       "description": "Ecosystem & Spoke v8.0 Runtime Governance Hooks (SessionStart, PreInvocation, PreToolUse, Stop at timeout=15s)",
-      "sha256": "47e8618174b33f544b3ae730358f76c910b0fd358a4cf2a7924c69a7f8c00376",
-      "size_bytes": 973
+      "sha256": "f19d8e54bc48fedd21bf1e283afe37b450ff9be9c42ad9e275cfba663e4fa29e",
+      "size_bytes": 900
     },
     {
       "deliverable_id": "SPOKE_AGENTS_CONSTITUTION",
       "path": ".agents/AGENTS.md",
       "description": "Translation Spoke Master Rules & Operational Standards (Rules 1-23, SGC-01..09, SME-01..05)",
-      "sha256": "9c7a152a1fb01636099337e6a0999ae14ebdc4093ba81245afea0423ba300366",
-      "size_bytes": 6299
+      "sha256": "765eb143d373d45da22c35da8e826afe8807a461f134e11659c4e1df3419a650",
+      "size_bytes": 6319
     },
     {
       "deliverable_id": "LAB_CHRONICLE",
@@ -52,7 +52,7 @@
       "deliverable_id": "ATOMIC_CORPUS_LEDGER_JSON",
       "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.json",
       "description": "Machine-Readable Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger",
-      "sha256": "1126ec882ff78ec2212bcec9faba10c196392edff8385537b9026eb54ba317dd",
+      "sha256": "d1c2a1d0b3c707ea662a88f373b0fd5944f4cfa52f70481ef78a6aff58e19fae",
       "size_bytes": 60367
     },
     {
@@ -80,7 +80,7 @@
       "deliverable_id": "ATOMIC_CORPUS_LEDGER",
       "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.md",
       "description": "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger (0 EXT_*/SAME Orphans)",
-      "sha256": "f8400f2f15641d1cc9cc74c532be1abbe5884e6c1c8bc319b8ae917c1410e075",
+      "sha256": "b7936b7a49e60c284fb22d0c5489595b4f8a35c01da3cde4da68f826cc4278c6",
       "size_bytes": 6418
     },
     {

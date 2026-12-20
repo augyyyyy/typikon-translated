@@ -1,5 +1,5 @@
 === LEAF p751 ===
-Not only did they not make an assault or approach to the city walls: for they occupied themselves with building houses, thinking that they would live there as at home, and that they had already subjected the city to their will and thought; but the Lord God made their counsels and plottings void and vain. And those Christ-loving people who were in the City unceasingly celebrated the Liturgies, just as they were accustomed to do in time of peace and order. At that time, having taken the Wood of the Cross, worthy of all honor, of God our Savior Jesus Christ, and the holy Icons of the Most Pure Mother of God, they conducted processions along the city walls, and lifting up their hands to God, they cried out and said: "Arise, O Lord, help us, and do not cast away Thy people to the end; for behold, Thine enemies have raged, and those who hate Thee have lifted up their head: give not up therefore Thine inheritance unto derision, that the pagans should rule over us, lest they should ever say: 'Where is their God?' But let them know that Thy name is the Lord Jesus Christ, unto the glory of God the Father."[^2278] And when they had fervently conducted divine worship for many days, a certain one from among the opposing Saracens on horseback, uttering blasphemous words against Constantinople and calling the Church by the plain name of Sophia, in a single moment[^2279] fell with his horse and perished. Moreover, their crier[^2280], having climbed a tall tree that he might proclaim their abomination and foul prayer, fell down in like manner, and miserably and wretchedly vomited out and cast forth his runaway soul. Afterwards, those impious ones standing there held counsel and made an agreement to wage war against the Bulgarians; for they had two commanders: one of them indeed remained to besiege the imperial City, while the other went off to fight against the Bulgarians; and having joined battle with them, he was defeated and vanquished by the Bulgarians, so greatly that more than twice one hundred thousand of his soldiers fell on the field, and the remainder returned unto their own with shame and disgrace.[^2281]
+Not only did they not make an assault or approach to the city walls: for they occupied themselves with building houses, thinking that they would live there as at home, and that they had already subjected the city to their will and thought; but the Lord God made their counsels and plottings void and vain. And those Christ-loving people who were in the City unceasingly celebrated the Liturgies, just as they were accustomed to do in time of peace and order. At that time, having taken the Wood of the Cross, worthy of all honor, of God our Savior Jesus Christ, and the holy Icons of the Most Pure Mother of God, they conducted processions along the city walls, and lifting up their hands to God, they cried out and said: "Arise, O Lord, help us, and do not cast away Thy people to the end; for behold, Thine enemies have raged, and those who hate Thee have lifted up their head: give not up therefore Thine inheritance unto derision, that the pagans should rule over us, lest they should ever say: 'Where is their God?' But let them know that Thy name is the Lord Jesus Christ, unto the glory of God the Father."[^2278] And when they had fervently conducted divine worship for many days, a certain one from among the opposing Saracens on horseback, uttering blasphemous words against Constantinople and calling the Church by the plain name of Sophia, in a single moment[^2279] fell with his horse and perished. Moreover, their crier[^2280], having climbed a tall tree that he might proclaim their abomination and foul prayer, fell down in like manner, and miserably and wretchedly vomited out and cast forth his godless soul. Afterwards, those impious ones standing there held counsel and made an agreement to wage war against the Bulgarians; for they had two commanders: one of them indeed remained to besiege the imperial City, while the other went off to fight against the Bulgarians; and having joined battle with them, he was defeated and vanquished by the Bulgarians, so greatly that more than twice one hundred thousand of his soldiers fell on the field, and the remainder returned unto their own with shame and disgrace.[^2281]
 
 Having then turned back from the Bulgarians, they moved by ships, desiring to press upon the City from the Blachernae side; but by the stretching of the iron chain from Constantinople even unto Galata they were hindered, being unable to bring their counsel and design to effect; and having sailed unto the place called Sosthenes and unto other small harbors, very many of them, from the severity of the winter and dreadful winds, split asunder and were wrecked, and a multitude of other great ships the Greeks burned with fire.[^2282] The City, on...
 
@@ -21,7 +21,7 @@ We in turn render thanksgiving for this, and proclaim Thy grace, concealing not 
 And thus, the ship of narrative guided by me having sailed in, now also having lowered the sails of speech, let us rest in the firm haven of silence; admonishing and reminding this assembly and the governors of the city that we should not appear senseless and ungrateful for the benefactions of our Sovereign Lady Theotokos, but being adorned with Her effective good deeds, let us not be slothful to offer at least verbal thanksgiving. For in turn benefit shall return unto us: for if we are grateful for Her past benefactions toward us, we shall prepare for ourselves great security also for future things, and shall attain unspeakable goods. By the grace and loving-kindness of our Lord Jesus Christ, unto Whom belong glory, dominion, honor, and worship, with His unoriginate Father, and the All-Holy, Good, and Life-creating Spirit, now and ever, and unto ages of ages. Amen.[^2291]
 
 === LEAF p755 ===
-*Psalm 50. We sing: "Lord, have mercy," we do not read the Psalter.*[^2293]
+*Psalm 50. We sing: "Lord," we do not read the Psalter.*[^2293]
 
 *Canons: To the Saint of the church temple, with the Heirmos, to 6; and to the Most Pure Theotokos of the Akathist, to 8.*[^2294]
 
@@ -29,7 +29,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Canon, The Composition of Kyr Joseph. Whose Acrostic is:* ***To the receptacle of joy, it is fitting for thee alone to rejoice.***[^2296] *Ode 1. Tone 4.*
 
-*Heirmos: I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing Her wonders.*[^2297]
+*Heirmos: I shall open my mouth...*[^2297]
 
 *Troparion:* Beholding Thee, the animate Book, sealed by the Spirit, the great Archangel cried aloud unto Thee: Rejoice, O receptacle of joy, through whom the curse of the first mother was destroyed![^2298]
 
@@ -41,7 +41,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Katavasia:* *I shall open my mouth, and it shall be filled with the Spirit, and I shall utter a word unto the Queen Mother, and I shall be seen radiantly celebrating, and rejoicing I shall sing Her wonders.*
 
-*Ode 3. Heirmos: O Theotokos, living and inexhaustible fountain, spiritually establish Thine assembled hymnographers...*[^2299]
+*Ode 3. Heirmos: Thy hymnographers, O Theotokos...*[^2299]
 
 *Troparion:* Having sprouted the divine Ear of corn, as a field untilled...
 
@@ -78,9 +78,9 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *And again the Kontakion: "To thee, the Champion Leader" (see fol. 727)[^2310].*
 
-*If we sing the Menaion, read its Kontakion and Ikos, and its Gospel(?); Glory... Both now... Kontakion of the Feast. But if we do not sing in the Menaion, then:*[^2311]
+*If we sing the Menaion, read its Kontakion and Ikos, and its Sessional Hymn; Glory... Both now... Kontakion of the Feast. But if we do not sing in the Menaion, then:*[^2311]
 
-*Sessional Hymn, Tone 4, Podoben: "While the soldiers were guarding Thy tomb" (Гро́бъ тво́й):*[^2312] The great warrior of the immaterial Angels, having appeared in the city of Nazareth, announces the King, Thy Son, O pure Lady, and Lord of ages, saying unto Thee: Rejoice, blessed Mary, unsearchable and ineffable depth, salvation of mankind!
+*Sessional Hymn, Tone 1, Podoben: "While the soldiers were guarding Thy tomb" (Гро́бъ тво́й):*[^2312] The great warrior of the immaterial Angels, having appeared in the city of Nazareth, announces the King, Thy Son, O pure Lady, and Lord of ages, saying unto Thee: Rejoice, blessed Mary, unsearchable and ineffable depth, salvation of mankind!
 
 *Glory... Kontakion. Both now... Sessional Hymn. And again a reading, if it be early.*[^2313]
 
@@ -99,7 +99,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Katavasia:* *Seated in glory upon the throne of the Godhead, upon a light cloud, Jesus the most divine came from the Most Pure Virgin, and saved those who cry: Glory to Thy power, O Christ!*
 
-*Ode 5. Heirmos: All things were amazed at Thy divine glory: for Thou, O unwedded Virgin, didst hold in Thy womb the God Who is over all, and didst bear the timeless Son, Who grants peace unto all who hymn Thee.*[^2319]
+*Ode 5. Heirmos: All things were amazed...*[^2319]
 
 *Troparion:* Rejoice, O all-immaculate Maiden, who didst bear the Way of life, who didst save the world from the flood of sin! Rejoice, Bride of God, hearing and report fearful! Rejoice, habitation of the Master of creation![^2320]
 
@@ -118,7 +118,7 @@ And thus, the ship of narrative guided by me having sailed in, now also having l
 
 *Here ceases the Canon to the Saint whose Temple it is (see fol. 713)[^2325].*
 
-*Ode 6. Heirmos: Celebrating this divine and august feast of the Mother of God, come, O divinely wise, let us clap our hands, glorifying God Who was born of Her.*[^2326]
+*Ode 6. Heirmos: This divine and all-honorable...*[^2326]
 
 *Troparion:* Undefiled bridal chamber of the Word, cause of the deification of all: rejoice, O all-immaculate Lady, preaching of the Prophets! Rejoice, ornament of the Apostles![^2327]
 

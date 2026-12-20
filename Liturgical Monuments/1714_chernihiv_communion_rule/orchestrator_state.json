@@ -1,0 +1,24 @@
+{
+  "active_monument": "1714 Chernihiv Rule for Holy Communion (Правило к Божественному Причащенію, Чернігів: Друкарня Троїцько-Іллінського монастиря, 1714)",
+  "monument_id": "1714_chernihiv_communion_rule",
+  "status": "in_progress",
+  "active_lease": true,
+  "total_physical_pages": 189,
+  "completed_cohorts": [],
+  "translated_pages": 0,
+  "remaining_pages": 189,
+  "current_cohort": 1,
+  "current_cohort_range": "pp. 1-10 (leaves p1-p10)",
+  "routing_phase": "PHASE_1_FLASH_SPRINT",
+  "active_subagent_model": "inherit",
+  "argon_review_queue_count": 0,
+  "unresolved_quarantines": 0,
+  "cohort_retry_counts": {},
+  "small_pause_gate_status": "AWAITING_SUBAGENT_EXECUTION",
+  "active_blockers": [],
+  "updated_at": "2026-12-03T19:17:12.313981+00:00",
+  "google_model_epoch": "gemini-4-hydrogen-medium",
+  "cohort_prepared_timestamps": {
+    "1": "2026-12-03T19:17:12.313966+00:00"
+  }
+}

@@ -50,7 +50,7 @@ With a merciful eye, O Lord, behold my humility, for little by little my life is
 As the Judge has come, be vigilant, O my soul, and meditate upon the hour of that awesome day; for judgment is without mercy to them that have not shown mercy; therefore spare me, O Savior, for Thou alone art the Lover of mankind![^3223]
 
 *Theotokion:*
-Rejoice, thou who through the Angel didst receive joy for the world! Rejoice, thou who didst bear the Creator of creation! Rejoice, thou who wast accounted worthy to be the Mother of Christ God![^3224]
+Rejoice, thou who through the Angel didst receive joy for the world! Rejoice, thou who didst bear the Creator of creation and the Lord! Rejoice, thou who wast accounted worthy to be the Mother of Christ God![^3224]
 
 *After Ode 6, Martyrikon:*
 Today the memory of the Passion-bearers shines with heavenly light; for in it the angelic hosts rejoice, and with them the human ranks make merry: by their prayers, send down upon Thy world reconciliation, O Christ, and great mercy![^3225]
@@ -60,12 +60,12 @@ Today the memory of the Passion-bearers shines with heavenly light; for in it th
 === LEAF p873 ===
 
 *Troparion:*
-Like the harlot I fall down before Thee, that I may receive forgiveness; tears from my heart I offer unto Thee, O Christ God, that Thou mayest cleanse me, O Savior, and grant forgiveness of sins; for like her I cry unto Thee: deliver me from the mire of my deeds![^3227]
+Like the [...] I fall down, that I may receive forgiveness; and instead of [...] from my heart I offer unto Thee, O Christ God, that as [...] me, O Savior, and grant forgiveness of sins; for like her I cry unto Thee: deliver me from the mire of my deeds![^3227]
 
 *Troparion:*
 Reflecting upon that awesome day, be watchful, O my soul, kindling thy lamp, enlightening it with oil; for thou knowest not when the voice shall come unto thee, saying: Behold thy Bridegroom! Beware therefore, O my soul, lest thou slumber and remain outside knocking, like the five virgins; but wait vigilantly, that thou mayest meet Christ with rich oil, and He will give thee the divine bridal chamber of His glory![^3228]
 
-*Theotokion:*
+*Glory, and now: Theotokion:*
 O all-pure Virgin, save us by thy prayers, moving thy maternal compassion toward thy Son and God![^3229]
 
 *After Ode 6, Martyrikon:*
@@ -100,10 +100,10 @@ O Protection of the faithful, Mother of God, joy to the sorrowful and great cons
 
 === LEAF p875 ===
 
-...pray with the Apostles for us, that we may be delivered in the hour of trial![^3238]
+...for us with the Ap[...], that we may be delivered in the hour of trial, [...] condemnation![^3238]
 
 *After Ode 6, Martyrikon:*
-Having mortified the fiery appearances and motions of the body, the Martyrs of Christ received grace to drive away ailments from the sick, and being alive and after their repose to work wonders: truly a most glorious wonder, that bare bones pour forth healings! Glory to the only God and Creator![^3239]
+Through abstinence having mortified the fiery appearances and motions, the Martyrs of Christ received grace to drive away ailments from the sick, and being alive and after their repose to work wonders: truly a most glorious wonder, that bare bones pour forth healings! Glory to the only God and Creator![^3239]
 
 *On Friday, after the 1st Stichology, Sessional Hymns to the Cross, Tone 8:*
 
@@ -114,7 +114,7 @@ In the midst of Eden a tree blossomed forth death, but in the midst of all the e
 In Paradise the enemy formerly stripped me bare by the tree through tasting, bringing in mortification; but the Tree of the Cross brought unto men the garment of life: it was planted upon the earth, and the whole world was filled with all joy; beholding it exalted, we, the people, cry aloud unto God in faith with one accord: Full of glory is His temple![^3241]
 
 *Theotokion:*
-Being ever preserved by the Cross of thy Son and God, O Virgin, we overcome the demonic assaults and wiles; chanting of thee in love as the true Mother of God, all generations bless thee, O all-pure one, even as thou didst foretell; therefore grant forgiveness unto our transgressions by thy prayers, and send down upon Thy world reconciliation and great mercy![^3242]
+Being ever preserved by the Cross of thy Son and God, O Virgin, we overcome the demonic assaults and wiles; chanting of thee in love as the true Mother of God, all generations bless thee, O all-pure one, even as thou didst foretell; therefore grant forgiveness unto our transgressions by thy prayers, and send down upon thy world reconciliation and great mercy![^3242]
 
 *After Ode 6, Martyrikon:*
 *With heavenly light... Look on Friday of this Tone.*[^3243]
@@ -155,9 +155,11 @@ O Christ Who art light, enlighten me with Thyself, by the intercession of the Bo
 
 *The Life and Conduct of Our Venerable Mother Mary of Egypt, Written by the Most Holy Sophronius, Patriarch of Jerusalem.*[^3253]
 
-It is good to keep close the secret of a king, but it is honorable to reveal the works of the Lord openly. For so said the Angel unto Tobit, after the marvelous restoration of the sight of his blinded eyes, and after those tribulations through which he passed, and from which he was delivered by grace. For not to keep the secret of a king is perilous and ruinous; but to keep silence concerning the marvelous works of God brings peril unto the soul. Therefore, seized with fear of keeping silence concerning His divine proclamations, and fearing the threatened peril of the servant who received a talent from the Master and buried it in the earth, hiding without profit that which was given him for trading, I shall in no wise keep silence concerning the sacred narrative that has reached me.[^3254]
+*[In the margin: Month of April, 1. And on the 5th Sunday of the Fast it is fitting to read it. But also on other days and at Matins separately, without the Canon, we read it having divided it into two parts, as indicated on fol. [672 (Slav. х̃о̃в, partially abraded)].]*
 
-Therefore let no one disbelieve me, for I write that which I have heard; nor let any marvel at me, as though I were contriving something beyond all others. Far be it from me to tell falsehoods concerning divine things, or to make merchandise of the word wherein God is commemorated! Rather than meditating upon lesser things that are unworthy of the majesty of God the Word Incarnate, or disbelieving them that speak thus, it does not seem unto me to be praiseworthy.[^3255]
+It is good to keep close the secret of a king, but it is honorable to proclaim the works of the Lord gloriously. For so said the Angel unto Tobit, after the marvelous restoration of the sight of his blinded eyes, and after those tribulations through which he passed, and from which he was delivered for the sake of piety. For not to keep the secret of a king is perilous and ruinous; but to keep silence concerning the marvelous works of God brings peril unto the soul. Therefore I also, seized with fear of keeping silence concerning divine things, and fearing the threatened peril of the servant who received a talent from the Master and buried it in the earth, hiding without profit that which was given for trading, I shall in no wise keep silence concerning the sacred narrative that has reached me.[^3254]
+
+Therefore let no one disbelieve me, for I write that which I have heard; nor let any marvel at me, as though I were contriving something beyond all others. Far be it from me to tell falsehoods concerning divine things, or to make merchandise of the word wherein God is commemorated! For it does not seem unto me to be praiseworthy to meditate upon lesser things that are unworthy of the majesty of God the Word Incarnate, or to disbelieve them that speak thus.[^3255]
 
 If any, receiving such writings and marveling at the sublime wonder of the account, should be reluctant to believe, may the Lord be merciful also unto them; for they, considering the infirmity of human nature, deem it impossible for marvelous things to be spoken concerning men.[^3256]
 
@@ -175,9 +177,9 @@ The blessed Zosimas himself used to relate that from his very swaddling clothes,
 
 === LEAF p879 ===
 
-"Can there be any monk capable of delivering unto me something strange, or able to profit me, or to show me a form of asceticism which I know not and have not accomplished? Can there be found among the philosophers who dwell in the wilderness one who is superior to me in action or contemplation?" While the elder was meditating in this manner, someone stood before him and said: "O Zosimas, well indeed hast thou contended, as far as it is possible for a man; well hast thou run the course of asceticism. Yet there is no one among men who possesses perfection, but the contest that lies ahead is greater than that which is already past, of which thou knowest not. That thou mayest know also thyself how many other ways there are unto salvation: go forth out of thy land, and from thy kindred, and from thy father's house, even as that renowned Abraham among the Patriarchs, and come unto one of the monasteries situated near the river Jordan."[^3262]
+"Can there be any monk capable of delivering unto me something strange, or able to profit me, or to show me a form of asceticism which I know not and have not accomplished? Can there be found among the philosophers who dwell in the wilderness one who is superior to me in action or contemplation?" While the elder was meditating in this manner, someone stood before him and said: "O Zosimas, well indeed hast thou contended, as far as it is possible for a man; well hast thou run the course of asceticism. Yet there is no one among men who possesses perfection, but the contest that lies ahead is greater than that which is already past, of which thou knowest not. That thou mayest know also thyself how many other ways there are unto salvation: go forth out of thy land, and from thy kindred, and from thy father's house, even as that renowned Abraham among the Patriarchs, and come unto one of the monasteries (having also indicated its name) situated near the river Jordan."[^3262]
 
-Straightway the elder, following the one who commanded him, went forth from the monastery wherein he had lived as a monk from infancy; and having reached the Jordan (which is the holiest among rivers), he was guided by the one who called him unto that monastery wherein God had commanded him to be. Having knocked with his hand upon the gate of the courtyard, he met the monk who guarded the gate, and the latter announced him unto the Abbot, who received him. And the Abbot, beholding his reverent appearance and manner, and seeing that he made the customary monastic metania and received a blessing, questioned him in this manner:[^3263]
+Straightway the elder, following the one who commanded him, went forth from the monastery wherein he had lived as a monk from infancy; and having reached the Jordan (which is the holiest among rivers), he was guided by the one who called him unto that monastery wherein God had commanded him to be. Having knocked with his hand upon the gate of the courtyard, he met the monk who guarded the gate, and the latter announced him unto the Abbot, who received him. And the Abbot, beholding his reverent appearance and manner, and seeing that he made the customary monastic metania and received a prayer, questioned him in this manner:[^3263]
 
 "Whence art thou, brother, and why hast thou come unto us humble elders?"[^3264]
 

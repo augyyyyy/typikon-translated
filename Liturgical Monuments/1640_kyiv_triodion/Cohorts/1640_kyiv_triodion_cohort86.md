@@ -37,7 +37,7 @@ When Thou wast crucified, O Christ, the tyranny perished; the might of the enemy
 *Stichos: Exalt ye the Lord our God, and worship the footstool of His feet, for it is holy.[^3075] We say the same verse.*
 
 *Troparion:*
-We worship the wood of Thy Cross, O Lover of mankind, for upon it Thou didst nail the Life of all; Thou didst open paradise, O Savior, unto the thief who came to Thee with faith, and didst vouchsafe Him delight when he confessed unto Thee: Remember me, O Lord! Receive us also as Him, as we cry aloud: We all have sinned; in Thy tender mercy despise us not![^3076]
+We worship the wood of Thy Cross, O Lover of mankind, for upon it Thou didst nail the Life of all; Thou didst open paradise, O Savior, unto the thief who came to Thee with faith, and didst vouchsafe him delight when he confessed unto Thee: Remember me, O Lord! Receive us also as him, as we cry aloud: We all have sinned; in Thy tender mercy despise us not![^3076]
 
 *Stavrotheotokion:*
 The Ewe-lamb, seeing upon the Wood the Lamb, Thee, O Word, patiently crucified with two thieves, and pierced in the side with a spear, cried out, exclaiming as a mother: What is this strange and awesome mystery, O my Son?[^3077]
@@ -54,7 +54,7 @@ By the wounds of the Saints which they suffered for Thy sake, be Thou implored, 
 *Troparion:*
 Having torn asunder the rhetorical embroideries with the spiritual net of the Cross, the simple fishermen enlightened the Gentiles piously to glorify Thee, the true God; therefore we also cry aloud a song unto Thee that didst strengthen them: Glory to the Father and to the Son; glory to the consubstantial Spirit; glory to Him that for their sake enlightened the world![^3080]
 
-*Stichos: Their sound has gone forth into all the earth, and their words unto the ends of the world.[^3081]*
+*Stichos: Their sound has gone forth into all the earth, and unto the ends...[^3081]*
 
 *Troparion:*
 All-wise fishermen of the universe, having received mercy from God, pray now also for us who cry aloud: O Lord, save the King and Thy City, and for the sake of the Apostles deliver our souls from the evils that encompass us![^3082]
@@ -78,7 +78,7 @@ The weapon of the Cross was shown forth of old in battles unto the pious Emperor
 Thou Who of old didst fashion Adam from the earth, wast struck with a blow by a clay hand, O Compassionate One, and didst endure crucifixion, mockings, and wounds. O wonder, O Thy great longsuffering! Glory, O Lord, to Thy life-bearing Passion, whereby Thou hast saved us![^3087]
 
 *Glory... Both now... Stavrotheotokion:*
-Seeing Thee, O Christ, stretched out dead upon the Cross, the all-immaculate Mother cried aloud: O my Son, Who art co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby with Thy pure hand Thou hast saved Thy creation, O Master?[^3088]
+Seeing Thee, O Christ, stretched out dead upon the Cross, the all-immaculate Mother cried aloud: O my Son, Who art co-unoriginate with the Father and the Spirit, what is this Thine ineffable dispensation, whereby, O Compassionate One, with Thy pure hand Thou hast saved Thy creation, O Master?[^3088]
 
 *At Ode 6, Martyrikon:*
 *By the boast of sufferings... Seek [it] on Monday of this Tone.*[^3089]
@@ -125,7 +125,7 @@ The life-creating Cross of Thy goodness, which Thou hast granted unto us who are
 === LEAF p856 ===
 
 *Troparion:*
-Thou Didst work salvation in the midst of the earth, O Christ God, having stretched out Thy pure hands upon the Cross, gathering all nations who cry aloud: O Lord, glory to Thee![^3101]
+Thou didst work salvation in the midst of the earth, O Christ God, having stretched out Thy pure hands upon the Cross, gathering all nations who cry aloud: O Lord, glory to Thee![^3101]
 
 *Glory... Both now... Stavrotheotokion:*
 We magnify thee, O Mother of God, crying aloud: Rejoice, Rod from which without seed thou didst bud forth God, Who by the Wood destroyed death![^3102]
@@ -136,7 +136,7 @@ Thou Who didst enlighten Thy Saints more than gold, and didst glorify Thy Venera
 *On Thursday, after the 1st Stichology, Sessional Hymns to the Apostles, Tone 2:*
 
 *Troparion:*
-Having made the fishermen wiser than rhetoricians, and sent them forth as preachers unto all the earth by Thine ineffable love of mankind, O Christ God: for their sake establish Thy Church, and send down Thy blessedness upon the faithful, O Thou Who alone restest in the Saints![^3104]
+Having made the fishermen wiser than rhetoricians, and sent them forth as preachers unto all the earth by Thine ineffable love of mankind, O Christ God: for their sake establish Thy Church, and send down Thy blessing upon the faithful, O Thou Who alone restest in the Saints![^3104]
 
 *Troparion:*
 The fishermen, having caught the nations and taught the ends of the earth to worship Thee, by Thine ineffable love of mankind, O Christ God: for their sake establish Thy Church, and send down Thy blessing upon the faithful, O Thou Who alone art most merciful and Lover of mankind![^3105]
@@ -234,7 +234,7 @@ Armed with the help of Christ, and clad in the armor of faith, like archers ye c
 *On Friday, after the 1st Stichology, Sessional Hymns to the Cross, Tone 3:*
 
 *Troparion:*
-Having willed to suffer the Cross and death, Thou didst plant it in the midst of creation. When Thou wast pleased, O Savior, to have Thy body nailed, then also the sun hid its rays. Seeing these things, the thief sang of Thee as God, crying aloud unto Thee: Remember me, O Lord! and having believed, He received Paradise![^3130]
+Having willed to suffer the Cross and death, Thou didst plant it in the midst of creation. When Thou wast pleased, O Savior, to have Thy body nailed, then also the sun hid its rays. Seeing these things, the thief sang of Thee as God, crying aloud unto Thee: Remember me, O Lord! and having believed, he received Paradise![^3130]
 
 *Troparion:*
 At Thine uncircumscribed power and Thy voluntary crucifixion, the angelic hosts beholding were astonished: how He Who is invisible received wounds in the flesh, desiring to deliver mankind from corruption! Therefore as unto the Benefactor we cry aloud unto Thee: Glory, O Christ, to Thy tender compassion![^3131]
@@ -245,4 +245,4 @@ A reproachful death, O Compassionate One, and crucifixion Thou didst endure of T
 *After Ode 6, Martyrikon:*
 *Magnanimity of endurance... Look on Monday of this Tone.*[^3133]
 
-*On Monday, after the 1st Stichology, Penitential Sessional Hymns, Tone 4:*[^3134]
+*On Monday, after the 1st Stichology, Penitential Sessional Hymns, Tone [4]:*[^3134]

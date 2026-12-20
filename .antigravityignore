@@ -1,0 +1,29 @@
+# Translation Spoke (.antigravityignore) — Modeled on Parent Hub.
+# Shields background IDE context indexing from transient, cold-archive, raster, and
+# database/staging blobs while keeping explicit read_file and Python Path / sqlite3
+# resolvers 100% accessible (SGC-09 compliant).
+
+.git/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.pyo
+scratch/
+**/scratch/
+_dedup_meta/
+**/_dedup_meta/
+*.sqlite*
+*.db
+*.tmp
+*.tmp.*
+*.bak
+*.log
+
+# Cold staging, archival, and media/raster caches
+_antigravity_cold_evictions/
+archive/
+archive*/
+reports/archive_cold/
+**/Source Text/images/
+.system_generated/
+.tempmediaStorage/

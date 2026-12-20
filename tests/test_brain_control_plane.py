@@ -43,16 +43,15 @@ EXPECTED_SKILLS = {
         "bookend_routing_and_concurrency.md",
         "house_style_and_work_order_mandates.md",
         "drive_e_vault_and_extraction.md",
+        "edition_compilation_and_hub_sync.md",
         "rerun_vs_patch_and_autopsy.md",
     ],
     "liturgical_glossary_enforcer": [
         "mts1_registers_and_realia.md",
         "anti_slop_and_pronoun_gates.md",
     ],
-    "liturgical_text_auditor": [
+    "liturgical_epigraphic_auditor": [
         "chunking_and_alignment_rules.md",
-    ],
-    "liturgical_vision_auditor": [
         "footnote_bijectivity_and_layout.md",
         "sgc_potemkin_and_publication_gates.md",
     ],
@@ -151,7 +150,9 @@ def test_progressive_disclosure_skills_and_total_agents_budget() -> None:
             assert "Gemini 3.8 Flash" not in skill_text
             assert 'Model="flash"' not in skill_text
             assert "/plan prompt" not in skill_text
-            assert "Gemini 4 Hydrogen (High)" in skill_text
+            assert "/compact first if >= 120K" not in skill_text
+            assert "Gemini 4 Neon (Medium)" in skill_text
+            assert "compact_handoff.md" in skill_text
             assert 'Model="inherit"' in skill_text
             assert "onboarding prompt" in skill_text
 
@@ -170,7 +171,8 @@ def test_progressive_disclosure_skills_and_total_agents_budget() -> None:
                 assert "Gemini 3.8 Flash" not in ref_text
                 assert 'Model="flash"' not in ref_text
                 assert "[/plan]" not in ref_text
-                assert "Gemini 4 Hydrogen (High)" in ref_text
+                assert "Gemini 4 Neon (Medium)" in ref_text
+                assert "compact_handoff.md" in ref_text
                 assert 'Model="inherit"' in ref_text
                 assert "Vector 11D" in ref_text
 
@@ -312,6 +314,7 @@ def test_governance_gate_line0_and_sgc06a_worker_command_block(tmp_path: Path) -
     for idx, retry_header in enumerate((
         "TARGETED FLASH RETRY (Attempt 1/1) for 1630 Lviv Octoechos — Cohort 1 (leaves p1..p10).",
         "TARGETED HYDROGEN RETRY (Attempt 1/1) for 1895 Dmitrievsky Vol 1 — Cohort 1 (leaves p1..p10).",
+        "TARGETED NEON RETRY (Attempt 1/1) for 1895 Dmitrievsky Vol 1 — Cohort 1 (leaves p1..p10).",
         "DELTA-ONLY CONTINUATION RETRY (Attempt 1/1) for 1630 Lviv Octoechos — Cohort 1.",
     )):
         retry_cid = f"subagent-flash-retry-00{idx + 4}"
@@ -587,22 +590,26 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
     assert any("governance_gate.py" in c and "--unified" in c and "ecosystem_runtime_hook.py" in c and "--mode pre-tool" in c for c in cmds)
 
     assert "governance_gate.py" in str(pre_tool[0])
-    assert "read_file" in str(pre_tool[0].get("matcher") or "")
-    assert "search_web" in str(pre_tool[0].get("matcher") or "")
+    assert pre_tool[0].get("matcher") == ".*"
 
     repo_map = PROJECT_ROOT / "_brain" / "REPO_MAP.md"
     assert repo_map.is_file(), "_brain/REPO_MAP.md must exist"
     assert repo_map.stat().st_size <= 3000, "_brain/REPO_MAP.md must be <= 3,000 bytes"
 
-    # _brain/EPOCH_PIN.json must enforce gemini-4-hydrogen-high and forbid flash
+    # _brain/EPOCH_PIN.json must enforce Pure Gemini 4 Neon (High -> Medium, 2x5 warm workers) and forbid flash
     epoch_pin_path = PROJECT_ROOT / "_brain" / "EPOCH_PIN.json"
     assert epoch_pin_path.is_file(), "_brain/EPOCH_PIN.json must exist"
     pin = json.loads(epoch_pin_path.read_text(encoding="utf-8"))
     assert pin["spoke"] == "Translation"
-    assert pin["pinned_model_id"] == "gemini-4-hydrogen-high"
-    assert pin["thinking_tier"] == "high"
+    assert pin["coordinator_model_id"] == "gemini-4-neon-high"
+    assert pin["pinned_model_id"] == "gemini-4-neon-medium"
+    assert pin["thinking_tier"] == "medium"
     assert pin["subagent_model_parameter"] == "inherit"
+    assert pin["subagent_dispatch_model"] == "inherit"
     assert "flash" in pin["forbidden_subagent_models"]
+    assert pin["sub_batch_units"] == 5
+    assert pin["parallel_leaf_workers"] == 2
+    assert pin["zero_ui_dropdown_switching"] is True
     assert isinstance(pin["enforce_pre_invocation_pin"], bool)
     assert pin["execution_primitive"] == "run_workflow"
     assert pin["workflow_pattern"] == "stateless_python_pipeline"
@@ -612,6 +619,13 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
     assert dg.get("five_hour_quota_floor_pct") == 15
     assert dg.get("session_brake_max_leaves") == 300
     assert dg.get("session_brake_max_cohorts") == 30
+
+    # Workspace root .antigravityignore must shield cold staging, caches, scratch, dedup, and sqlite files
+    agy_ignore = PROJECT_ROOT / ".antigravityignore"
+    assert agy_ignore.is_file(), ".antigravityignore must exist at Translation workspace root"
+    agy_ignore_txt = agy_ignore.read_text(encoding="utf-8")
+    for required_pat in (".git/", "__pycache__/", ".pytest_cache/", "scratch/", "_dedup_meta/", "*.sqlite*"):
+        assert required_pat in agy_ignore_txt, f"Missing '{required_pat}' in .antigravityignore"
 
     # Hermetic Subprocess Test 1: SessionStart on blind child worker transcript -> {} with 0 Hub report writes
     hub_radar_file = PROJECTS_ROOT / "reports" / "ecosystem_step1_radar.json"
@@ -794,7 +808,7 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
     (fake_proj / "Audit_Reports").mkdir(parents=True)
     (fake_proj / "Liturgical Monuments").mkdir(parents=True)
     (fake_proj / "data").mkdir(parents=True)
-    (fake_proj / "_brain" / "EPOCH_PIN.json").write_text('{"pinned_model_id": "gemini-4-hydrogen-high"}\n', encoding="utf-8")
+    (fake_proj / "_brain" / "EPOCH_PIN.json").write_text('{"pinned_model_id": "gemini-4-neon-medium"}\n', encoding="utf-8")
     (fake_proj / ".agents" / "hooks.json").write_text('{"translation-governance": {"enabled": true}}\n', encoding="utf-8")
     (fake_proj / ".agents" / "AGENTS.md").write_text("# Test Agents\n", encoding="utf-8")
     (fake_proj / "CHRONICLE.md").write_text("# Test Chronicle\n", encoding="utf-8")
@@ -864,3 +878,31 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
     assert manifest_path.stat().st_mtime_ns == prod_manifest_mtime, (
         "Monkeypatched tmp_path EPOCH_PIN toggle must never mutate production _brain/deliverables_manifest.json"
     )
+
+
+def test_edition_sync_and_primitives_cli_dry_run_json_receipts() -> None:
+    """Verifies --dry-run and <= 2,000 B single-line JSON stdout receipts for unified and primitives CLIs."""
+    cli_cases = [
+        (["py", "scripts/run_edition_sync.py", "compile", "--dry-run"], "compile"),
+        (["py", "scripts/run_edition_sync.py", "corpus", "--dry-run"], "corpus"),
+        (["py", "scripts/run_edition_sync.py", "vault", "--verify-all", "--dry-run"], "vault"),
+        (["py", "scripts/run_edition_sync.py", "hub-sync", "--dry-run"], "hub-sync"),
+        (["py", "scripts/run_edition_sync.py", "verify", "--dry-run"], "verify"),
+        (["py", "scripts/generate_liturgical_primitives_registry.py", "--dry-run"], None),
+    ]
+    for cmd, expected_sub in cli_cases:
+        proc = subprocess.run(
+            cmd,
+            cwd=str(PROJECT_ROOT),
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+        )
+        assert proc.returncode == 0, f"{cmd} failed: {proc.stderr}"
+        lines = [ln for ln in proc.stdout.strip().splitlines() if ln.strip()]
+        assert len(lines) == 1, f"{cmd} must emit single-line JSON stdout, got {len(lines)} lines"
+        assert len(lines[0].encode("utf-8")) <= 2000, f"{cmd} stdout exceeded 2,000 B"
+        payload = json.loads(lines[0])
+        assert payload.get("status") == "DRY_RUN"
+        if expected_sub is not None:
+            assert payload.get("subcommand") == expected_sub

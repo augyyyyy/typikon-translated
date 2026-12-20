@@ -13,7 +13,8 @@
 - Every monument workspace's image directory (`Liturgical Monuments/<Monument>/Source Text/images/` or `JPGs/`) must be mapped via an **NTFS Directory Junction** (`mklink /J`) pointing directly to its Drive E master vault directory.
 - Verify or repair Drive E asset mirrors and junctions via:
   ```powershell
-  py scripts/sync_drive_e_asset_mirror.py --verify
+  py scripts/run_edition_sync.py vault --verify-all [--dry-run]
+  py scripts/sync_drive_e_asset_mirror.py --verify-all
   ```
 
 ## 3. Two-Tier Extraction Hierarchy (`scripts/extract_cohort_leaves.py`)

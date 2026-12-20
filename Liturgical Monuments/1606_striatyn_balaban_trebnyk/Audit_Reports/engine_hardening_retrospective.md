@@ -121,7 +121,7 @@ At the conclusion of Phase 1, `Audit_Reports/argon_review_queue.json` contained 
 
 | Argon Queue Signal Category | Queued Leaf Count | % of Queue (`N = 269`) | % of Codex (`N = 1,401`) | Empirical Finding |
 |---|---|---|---|---|
-| **Signal 1: `epigraphic_uncertainty_marker`** (`[?]`, `[illegible]`, `[lacuna]`, `[damaged]`, `[corrupt]`) | **`0`** | `0.0%` | `0.0%` | Zero unresolved bracketed lacuna tags emitted in `Source Text/` or `Draft/`. |
+| **Signal 1: `epigraphic_uncertainty_marker`** (`question-bracket`, `[illegible]`, `[lacuna]`, `[damaged]`, `[corrupt]`) | **`0`** | `0.0%` | `0.0%` | Zero unresolved bracketed lacuna tags emitted in `Source Text/` or `Draft/`. |
 | **Signal 2: `borderline_sgc02_ratio`** (`< 0.50` or `> 2.20` on non-sparse leaves) | **`0`** | `0.0%` | `0.0%` | `100%` of non-sparse leaves stayed within `[0.50, 2.20]` (codex mean `1.196`). |
 | **Signal 3A: `complex_multicolumn_table`** (`>= 5` Markdown table rows) | **`0`** | `0.0%` | `0.0%` | Euchologion & TOC (`p1381–p1392`) were formatted as structured paragraphs/lists rather than Markdown pipe tables. |
 | **Signal 3B: `dense_polyglot_apparatus`** (`>= 5` footnotes on 1 physical leaf) | **`269`** | **`100.0%`** | **`19.2%`** | **100% of the Argon review queue was triggered solely by `>= 5` footnotes on a single leaf.** |

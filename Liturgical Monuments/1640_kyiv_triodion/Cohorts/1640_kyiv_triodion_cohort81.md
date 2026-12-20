@@ -82,11 +82,11 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 *Troparion:* Show me to be poor like Lazarus in sins, O Christ, and scatter the riches which I have evilly gathered; and having fulfilled Thine absolute manifestation, O Compassionate One, deliver me from the fearful torment there![^2701]
 
 === LEAF p805 ===
-*Troparion:* Having strengthened the Children, Thou didst make them firmer than fire of old in Babylon as they sang: therefore, emulating them, O my soul, despond not, but quench the fire of passions with the dew of the Spirit![^2702]
+*Troparion:* Having strengthened the Children, the fast of old in Babylon made them firmer than fire: therefore, emulating them, O my soul, despond not, but quench the fire of passions with the dew of the Spirit![^2702]
 
 *Theotokion:* Rejoice, we cry unto thee who didst bear Joy, O Virgin Theotokos full of grace: pray God Whom thou didst bear, that they may be delivered from perils and corruption who ever hymn thee![^2703]
 
-*Another Canon of Sir Theodore, Tone 5. Ode 2. Heirmos: "See, see that I am God" (Ви́дите, ви́дите ꙗ҆́кѡ а҆́зъ є҆́смъ Бг҃ъ):*[^2704]
+*Another Heirmos of Sir Theodore, Tone 5: "See, see" (Види́те ви́дите):*[^2704]
 *Troparion:* See, see that I am God, Who walk on the other side of the Jordan, having heard that Lazarus is sick, and having said that he shall not die, for this is for My glory![^2705]
 
 *Troparion:* Encompassed with weeping, the sisters of Lazarus stand before Thee, manifesting him unto Thee Who knowest all things; but Thou abidest a little while, that Thou mayest raise up a wonder, and show awesome things unto Thy disciples![^2706]
@@ -109,36 +109,36 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 
 *Troparion:* Held fast by sickness of soul, and ready to die in despair, I need Thy visitation, O Jesus, Who givest life unto those that call upon Thee![^2714]
 
-*Theotokion:* All-pure Virgin, do thou save me; be a help unto my weakness, who didst bear the Benefactor of mercy, Whom we exalt unto all ages![^2715]
+*Theotokion:* All-pure Virgin, do thou save me; be a help unto my weakness, who didst bear the Willer of mercy, Whom we exalt unto all ages![^2715]
 
 *Another Canon of Sir Theodore, Ode 8. Heirmos: "Thy venerable Children" (Преподо́бнїи твоѝ ѿро́цы):*[^2716]
 *Troparion:* Rejoice, O Bethany, homeland of Lazarus; for Christ coming unto thee shall accomplish a great deed, having revived Lazarus![^2717]
 
-*Troparion:* Lazarus is sick, that Thou, O Son of God, mayest be glorified in him; and he hymns Thee unceasingly: All ye works of the Lord, bless the Lord, and exalt Him above all forever![^2718]
+*Troparion:* Lazarus is sick, that Thou, O Son of God, mayest be glorified in him; and he hymns Thee unceasingly: All ye works, hymn the Lord, and exalt Him unto the ages![^2718]
 
 *Let us bless the Father, and the Son, and the Holy Spirit, the Lord.*
-*Triadicon:* Hymning the Trinity enthroned together in Father, and Son, and Holy Spirit, we sing: Bless the Lord, all ye works of the Lord, and hymn the Lord![^2719]
+*Triadicon:* Hymning the Trinity enthroned together in Father, and Son, and Holy Spirit, we sing: Bless, all ye works of the Lord, hymn the Lord![^2719]
 
-*Both now... Theotokion:* All of us hymn thine ineffable childbearing, O pure one; and honoring Him as God, all ye works bless Him as Creator and Lord![^2720]
+*Theotokion:* All of us hymn thine ineffable childbearing, O pure one; and honoring Him as God, all ye works bless Him as Creator and Lord![^2720]
 
 *Glory to Thee, our God, glory to Thee!*
-*Troparion:* Preparing branches of virtues unto the meeting of Christ, we cry: Bless the Lord, all ye works of the Lord, and exalt Him above all![^2721]
+*Troparion:* Preparing branches of virtues unto the meeting of Christ, we cry: Bless, ye works of the Lord, hymn the Lord, and exalt...[^2721]
 
 *We praise, we bless, and we worship the Lord, hymning the Lord.*
-*Katavasia Heirmos:* Thy venerable Children in the furnace, singing, praised Christ: Bless the Lord, all ye works of the Lord, and exalt Him above all forever![^2722]
+*Katavasia Heirmos:* Thy venerable Children in the furnace, singing, praised Christ: Bless, ye works of the Lord, the Lord, and exalt Him unto the ages![^2722]
 
 === LEAF p807 ===
 *Ode 9. Heirmos: "God cannot be seen of men" (Бо́га человѣ́комъ):*[^2723]
 *Troparion:* The bitter tasting of the first-created man of old cruelly cast him out of Paradise, and bound him unto the corruption of death: fast, O my soul, flee imitation, flee the enjoyment of much-painful pleasure![^2724]
 
-*Troparion:* Taking into mind Thy judgment-seat and the unquenchable flame, O most righteous Judge, I condemn myself before the judgment; for I am amazed and I tremble, having immeasurably sinned against Thee as no one else on earth: therefore I pray Thee, have compassion upon me![^2725]
+*Troparion:* Taking into mind Thy judgment-seat and the unceasing flame, O most righteous Judge, I condemn myself before the judgment; for I am amazed and I tremble, having immeasurably sinned against Thee as no one else on earth: therefore I pray Thee, have compassion upon me![^2725]
 
-*Troparion:* Let us wash away the stains of passions with radiant prayers, and bearing branches of virtues, let us hasten to meet Christ, Who now comes to sit upon the foal of an ass, preparing Himself for the Passion, for our salvation![^2726]
+*Troparion:* Let us wash away the stains of passions with radiant prayers, and bearing branches of virtues, let us hasten to meet Christ, Who is expected now to mount a foal, preparing Himself for the Passion, for our salvation![^2726]
 
-*Theotokion:* From thee, O Virgin full of God's grace, upon those held fast in the night of passions a Light hath shone forth, and the Giver of peace, Christ, loosing the transgression of the embrace, and clearly granting redemption unto us![^2727]
+*Theotokion:* From thee, O Virgin full of God's grace, upon those held fast in the night of passions a Light hath shone forth, and the Giver of peace, Christ, loosing the transgression from non-being, and clearly granting redemption unto us![^2727]
 
 *Another Canon of Sir Theodore, Ode 9. Heirmos: "Rejoice, O Isaiah" (И҆са́їа лику́й):*[^2728]
-*Troparion:* Now prepare thy burial garments, O dead Lazarus, for thou art departing from life, being about to die tomorrow; behold the grave wherein thou shalt dwell; but Christ shall again revive thee, raising thee on the fourth day![^2729]
+*Troparion:* Now prepare thy burial garments, O wise Lazarus, for thou art departing from life, being about to die tomorrow; behold the grave wherein thou shalt dwell; but Christ shall again revive thee, raising thee on the fourth day![^2729]
 
 *Troparion:* Rejoice, O Bethany, for Christ comes unto thee to accomplish a great and awesome wonder: having bound death, He will wholly raise up as God the dead Lazarus, who magnifies the Creator![^2730]
 
@@ -174,7 +174,7 @@ When a pestilent man is scourged, a fool becomes more subtle; and if thou reprov
 *Reading from the Prophecy of Isaiah (Chapter 49):*[^2740]
 Thus says the Lord: Behold, I have given Thee for a covenant of a race, for a light of the Gentiles, that Thou mayest be for salvation unto the ends of the earth.[^2741]
 
-Thus says the Lord, the God of Israel that hath redeemed thee: Sanctify Him that is despised, sanctify Him that abhorrs His soul, Him that is abominable unto the nations, a servant of rulers. Kings shall see Him, and princes shall arise and bow down to Him for the Lord's sake, because the Holy One of Israel is faithful, and I have chosen Thee.[^2742]
+Thus says the Lord, the God of Israel that hath redeemed thee: Sanctify Him that is despised, sanctify Him that abhors His soul, Him that is abominable unto the nations, a servant of rulers. Kings shall see Him, and princes shall arise and bow down to Him for the Lord's sake, because the Holy One of Israel is faithful, and I have chosen Thee.[^2742]
 
 Thus says the Lord: In an acceptable time have I heard Thee, and in a day of salvation have I helped Thee; and I have formed Thee, and given Thee for a covenant of the Gentiles, to establish the earth, and to inherit the heritage of the wilderness;[^2743]
 
@@ -197,4 +197,4 @@ Riches of corrupting pleasures have I ever acquired through the working of the c
 *Another Sticheron of Sir Theodore, Tone 3, Podoben: "They weighed thirty pieces of silver" (Поста́виша):*
 Today Lazarus dies, and Bethany weeps for him, whom Thou, O Savior of others, shalt raise from the dead, and shalt fully convince Thy friends of Thine awesome Resurrection, the slaying of Hades, and the reviving of Adam: therefore we hymn Thee![^2749]
 
-*Then: "Blessed..."*[^2750]
+*Then, in the Menaion.*[^2750]

@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """
-Native run_workflow Emitter & Leaf Assembler for Translation Cohorts (v9.0)
-===========================================================================
+Native run_workflow Emitter & Leaf Assembler for Translation Cohorts (v9.1 — Pure Neon Warm Sub-Batch)
+======================================================================================================
 Emits a stateless run_workflow Python script using:
   - pipeline() over pending cohorts up to the SME-05 300-leaf (30-cohort) session brake
   - --prepare-cohort and --verify-cohort compact single-line JSON CLI calls
-  - parallel() over 10 single-leaf agent(..., model="inherit") workers (1 leaf image + 1 scratch/cohorts/ brief each)
+  - parallel() over 2 warm workers x 5 leaves each (<= 80K tokens peak context, amortizing
+    Step-1 startup prefixes by 80%) using agent(..., schema=LEAF_RESULT_SCHEMA, model="inherit")
+    with immediate per-leaf fragment checkpointing to disk before advancing
   - --assemble-cohort to merge isolated per-leaf fragments without write races
 """
 
@@ -35,6 +37,7 @@ if str(PROJECT_ROOT) not in sys.path:
 from concurrency_lock import atomic_write_text
 from orchestrator_state import (
     get_dual_axis_quota_guardrail,
+    load_epoch_pin,
     load_registry,
     load_state,
     resolve_monument_id,
@@ -42,6 +45,9 @@ from orchestrator_state import (
 )
 
 REL_COHORTS_DIR = Path("scratch") / "cohorts"
+DEFAULT_SUB_BATCH_UNITS = 5
+DEFAULT_PARALLEL_LEAF_WORKERS = 2
+DEFAULT_MAX_WARM_WORKER_CONTEXT_TOKENS = 80000
 
 LEAF_RESULT_SCHEMA: Dict[str, Any] = {
     "type": "object",
@@ -56,13 +62,27 @@ LEAF_RESULT_SCHEMA: Dict[str, Any] = {
 }
 
 
+def partition_leaf_sub_batches(
+    leaf_briefs: List[Dict[str, Any]],
+    sub_batch_units: int = DEFAULT_SUB_BATCH_UNITS,
+) -> List[Dict[str, Any]]:
+    """Partition ascending leaf briefs into warm sub-batches (default 5 leaves per worker)."""
+    size = max(1, int(sub_batch_units))
+    batches: List[Dict[str, Any]] = []
+    for idx in range(0, len(leaf_briefs), size):
+        chunk = leaf_briefs[idx : idx + size]
+        if chunk:
+            batches.append({"batch_index": len(batches), "leaves": chunk})
+    return batches
+
+
 def emit_monument_workflow_script(
     monument_id: Optional[str] = None,
     start_cohort: Optional[int] = None,
     max_cohorts: Optional[int] = None,
     five_hour_quota_pct: Optional[float] = None,
 ) -> Dict[str, Any]:
-    """Build a native run_workflow Python loop for pending monument cohorts up to the 300-leaf brake."""
+    """Build a native run_workflow Python loop (2 parallel warm workers x 5 leaves) up to the 300-leaf brake."""
     resolved_id = resolve_monument_id(monument_id)
     state = load_state(monument_id=resolved_id)
     registry = load_registry()
@@ -70,8 +90,12 @@ def emit_monument_workflow_script(
     if not mon_info:
         raise ValueError(f"Monument '{resolved_id}' not found in codex_registry.json")
 
+    pin = load_epoch_pin()
     guardrail = get_dual_axis_quota_guardrail()
     worker_model = resolve_worker_subagent_model()
+    sub_batch_units = max(1, int(pin.get("sub_batch_units") or DEFAULT_SUB_BATCH_UNITS))
+    parallel_leaf_workers = max(1, int(pin.get("parallel_leaf_workers") or DEFAULT_PARALLEL_LEAF_WORKERS))
+    max_warm_ctx = int(pin.get("max_warm_worker_context_tokens") or DEFAULT_MAX_WARM_WORKER_CONTEXT_TOKENS)
 
     total_pages = int(mon_info.get("total_physical_pages", 0) or 0)
     cohort_size = int(mon_info.get("default_cohort_size", 10) or 10)
@@ -93,7 +117,7 @@ def emit_monument_workflow_script(
     quota_arg = f" --quota-pct {float(five_hour_quota_pct)}" if five_hour_quota_pct is not None else ""
     leaf_schema_literal = json.dumps(LEAF_RESULT_SCHEMA, ensure_ascii=False)
 
-    script_text = f'''# Native run_workflow loop for {resolved_id} (SME-01 & SME-05 300-leaf session brake)
+    script_text = f'''# Native run_workflow loop for {resolved_id} (Pure Gemini 4 Neon, {parallel_leaf_workers}x{sub_batch_units} warm sub-batch, SME-05 300-leaf brake)
 import json
 from pathlib import Path
 
@@ -101,6 +125,9 @@ MONUMENT_ID = {resolved_id!r}
 COHORTS = {cohort_ids!r}
 WORKER_MODEL = {worker_model!r}
 QUOTA_ARG = {quota_arg!r}
+SUB_BATCH_UNITS = {sub_batch_units}
+PARALLEL_LEAF_WORKERS = {parallel_leaf_workers}
+MAX_WARM_WORKER_CONTEXT_TOKENS = {max_warm_ctx}
 LEAF_RESULT_SCHEMA = {leaf_schema_literal}
 
 
@@ -114,24 +141,56 @@ def _load_leaf_briefs(prep_meta: dict) -> list:
     return []
 
 
-async def run_leaf(leaf_meta: dict):
-    leaf_num = leaf_meta["leaf_num"]
-    image_path = leaf_meta["image_path"]
-    brief_path = leaf_meta["brief_path"]
-    prompt = (
-        f"Translate physical leaf p{{leaf_num}} of {{MONUMENT_ID}}.\\n"
-        f"1. Read ONLY your assigned leaf brief at '{{brief_path}}' and 300 DPI leaf scan at '{{image_path}}'.\\n"
-        f"2. Write your exact '=== LEAF p{{leaf_num}} ===' Slavonic transcription to leaf_source_out_path, "
-        f"English Draft MD to leaf_draft_out_path, and footnotes '[^N]: ...' to leaf_footnotes_out_path specified in '{{brief_path}}'.\\n"
-        f"3. Do NOT read other leaves, external concordance files, or run verification scripts."
+def _partition_sub_batches(leaf_briefs: list, sub_batch_size: int) -> list:
+    size = max(1, int(sub_batch_size))
+    batches = []
+    for idx in range(0, len(leaf_briefs), size):
+        chunk = leaf_briefs[idx : idx + size]
+        if chunk:
+            batches.append({{"batch_index": len(batches), "leaves": chunk}})
+    return batches
+
+
+async def run_warm_sub_batch(batch_meta: dict):
+    batch_idx = batch_meta["batch_index"]
+    leaves = batch_meta["leaves"]
+    p_start = leaves[0]["leaf_num"]
+    p_end = leaves[-1]["leaf_num"]
+    standing_prompt = (
+        f"You are ephemeral_translator, a context-sequestered liturgical scribe and translator for {{MONUMENT_ID}}.\\n"
+        f"Assigned warm sub-batch {{batch_idx + 1}} (leaves p{{p_start}}-p{{p_end}}, <= {{SUB_BATCH_UNITS}} leaves, "
+        f"<= {{MAX_WARM_WORKER_CONTEXT_TOKENS}} peak tokens).\\n"
+        f"Rules: For EACH leaf turn, read ONLY the assigned leaf brief JSON and 300 DPI leaf scan, "
+        f"immediately checkpoint exact '=== LEAF pN ===' Slavonic transcription to leaf_source_out_path, "
+        f"English Draft MD to leaf_draft_out_path, and footnotes '[^N]: ...' to leaf_footnotes_out_path on disk "
+        f"before finishing the turn. Do NOT read unassigned leaves, external concordances, or run verification scripts."
     )
-    return await agent(
-        prompt=prompt,
+    worker = agent(
+        prompt=standing_prompt,
         schema=LEAF_RESULT_SCHEMA,
-        role=f"Leaf p{{leaf_num}} ({{MONUMENT_ID}})",
+        role=f"Warm Worker {{batch_idx + 1}} p{{p_start}}-p{{p_end}} ({{MONUMENT_ID}})",
         type_name="ephemeral_translator",
         model="inherit",
     )
+    leaf_results = []
+    try:
+        for leaf_meta in leaves:
+            leaf_num = leaf_meta["leaf_num"]
+            image_path = leaf_meta["image_path"]
+            brief_path = leaf_meta["brief_path"]
+            turn_prompt = (
+                f"Translate and immediately checkpoint physical leaf p{{leaf_num}} of {{MONUMENT_ID}}.\\n"
+                f"1. Read ONLY '{{brief_path}}' and 300 DPI leaf scan '{{image_path}}'.\\n"
+                f"2. Immediately write '=== LEAF p{{leaf_num}} ===' Slavonic transcription to leaf_source_out_path, "
+                f"English Draft MD to leaf_draft_out_path, and footnotes '[^N]: ...' to leaf_footnotes_out_path "
+                f"specified in '{{brief_path}}' before calling finish.\\n"
+                f"3. Return leaf_num={{leaf_num}}, status, source_path, draft_path, and footnotes_path."
+            )
+            res = await worker(turn_prompt, LEAF_RESULT_SCHEMA)
+            leaf_results.append(res)
+    finally:
+        del worker
+    return leaf_results
 
 
 async def run_cohort(c_num: int):
@@ -143,7 +202,14 @@ async def run_cohort(c_num: int):
     )
     prep_meta = json.loads(prep_out.strip().splitlines()[-1]) if prep_out.strip() else {{}}
     leaf_briefs = _load_leaf_briefs(prep_meta)
-    leaf_results = await parallel(leaf_briefs, run_leaf)
+    sub_batches = _partition_sub_batches(leaf_briefs, SUB_BATCH_UNITS)
+    leaf_results = []
+    wave_width = max(1, PARALLEL_LEAF_WORKERS)
+    for wave_start in range(0, len(sub_batches), wave_width):
+        wave = sub_batches[wave_start : wave_start + wave_width]
+        wave_outputs = await parallel(wave, run_warm_sub_batch)
+        for batch_res in wave_outputs:
+            leaf_results.extend(batch_res)
     await call_tool(
         "run_command",
         CommandLine=f"py scripts/emit_monument_workflow.py --assemble-cohort --monument {{MONUMENT_ID}} --cohort {{c_num}}",
@@ -157,10 +223,10 @@ async def run_cohort(c_num: int):
         toolSummary=f"Verify Cohort {{c_num}}",
     )
     verify_meta = json.loads(verify_out.strip().splitlines()[-1]) if verify_out.strip() else {{}}
-    return {{"cohort": c_num, "leaves": len(leaf_results), "verify": verify_meta}}
+    return {{"cohort": c_num, "sub_batches": len(sub_batches), "leaves": len(leaf_results), "verify": verify_meta}}
 
 
-phase(f"Stateless Monument Workflow: {{MONUMENT_ID}} ({{len(COHORTS)}} cohorts, max 300 leaves)")
+phase(f"Pure-Neon Warm Sub-Batch Workflow: {{MONUMENT_ID}} ({{len(COHORTS)}} cohorts, {{PARALLEL_LEAF_WORKERS}}x{{SUB_BATCH_UNITS}} leaves)")
 results = await pipeline(COHORTS, run_cohort)
 log(f"Finished {{len(results)}} cohort(s) under 300-leaf session brake.")
 '''
@@ -169,6 +235,9 @@ log(f"Finished {{len(results)}} cohort(s) under 300-leaf session brake.")
         "monument_id": resolved_id,
         "execution_primitive": "run_workflow",
         "worker_model": worker_model,
+        "sub_batch_units": sub_batch_units,
+        "parallel_leaf_workers": parallel_leaf_workers,
+        "max_warm_worker_context_tokens": max_warm_ctx,
         "cohort_ids": cohort_ids,
         "session_brake_max_leaves": max_leaves,
         "session_brake_max_cohorts": max_coh_brake,

@@ -20,7 +20,7 @@ Rejoice, unwedded Bride![^2241]
 *And again the Kontakion:*
 *To thee, the Champion Leader: (see fol. 726).*[^2243]
 
-*And we read from the Homily of the Akathist, Part 1; all of this is divided into eleven parts:*[^2244]
+*And we read from the Homily of the Akathist, Part 1; for we divide all of this into ten parts:*[^2244]
 
 *A profitable history compiled from ancient writings, demonstrating and recalling the marvel which conspicuously came to pass, when the Persians and barbarians besieged Constantinople with war, who also perished by the divine judgment, while the City remained unharmed; and from that time, a prayer of thanksgiving is celebrated, and that day is named "The Akathist," that is, "The Unseated Hymn." Bless, father, to read.*[^2245]
 

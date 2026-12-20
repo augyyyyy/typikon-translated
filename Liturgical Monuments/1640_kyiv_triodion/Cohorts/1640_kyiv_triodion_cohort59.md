@@ -5,7 +5,7 @@
 
 *Troparion:* This tripartite and great Cross,[^1549] small though it be to look upon, is wider than the heavens by its power, ever leading men up unto God; whereby we bless Christ unto the ages!
 
-*Trinity Hymn:* I glorify one Essence in three Persons, unconfusedly of one Hypostasis in three, neither dividing the form of the Father, and of the Son, with the Spirit; for there is one God over all in Trinity!
+*Trinity Hymn:* I glorify one Essence in three Persons, neither confounding the three into one person, nor dividing the form of the Father, and of the Son, with the Spirit; for there is one God over all in Trinity!
 
 *Theotokion:* Thou alone among mothers hast been shown forth, O Virgin Mary, Bride of God, having given birth without a man unto Christ the Savior, having preserved the seal of virginity; we bless thee, O pure one, unto the ages!
 

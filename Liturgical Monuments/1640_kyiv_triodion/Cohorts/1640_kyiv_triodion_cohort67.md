@@ -1,6 +1,6 @@
 === LEAF p661 ===
 *(fol. 648)*
-...and to cleanse the purulent sores of sin, pouring forth fountains from the side of Thy Childbearing,[^1813] and cleansing with streams from them; for unto thee I cry aloud, unto thee I flee for refuge, and thee I entreat, O full of grace!
+...and to cleanse the purulent sores of sin, pouring forth fountains from the side of thy Childbearing,[^1813] and cleansing with streams from them; for unto thee I cry aloud, unto thee I flee for refuge, and thee I entreat, O full of grace!
 
 *Another Heirmos [Tone 2]: "In voices of angels" (Въ гла́сѣхъ А҆́гг҃лскихъ):*[^1814]
 *Troparion:* Praise ye Jesus, Who was crucified in the flesh and suffered not in His Godhead, ye angels and earthborn, unto all ages!
@@ -57,10 +57,10 @@ By robber-like thoughts was I wounded, wretched one,
 *(fol. 650)*
 and was left barely alive, O Lord! The prophetic choir, looking past me and seeing me half dead, and incurable by human arts;[^1821] therefore, grievously suffering, in humility of heart I cry unto Thee, O Christ God: As Thou art tenderly compassionate, pour out Thy great mercy upon me!
 
-*Tone 3. Verse: "We were filled in the morning with Thy mercy, O Lord, and we rejoiced and were glad" (Ps. 89:14 LXX).*[^1822]
+*Tone 3. Verse: "We were filled in the morning" (Ps. 89:14 LXX).*[^1822]
 *Sticheron:* Having abandoned the height of virtues, O my soul, thou didst descend into the depth of sin, having fallen among evil robbers, and being full of foul-smelling sores, thou liest cast down and speechless: Therefore cry aloud, O soul, unto Christ God Who was crucified for thee and willingly received wounds: Care for me, O Savior, and save me!
 
-*Verse 2: "And let the brightness of the Lord our God be upon us, and direct Thou the works of our hands upon us" (Ps. 89:17 LXX). Martyrikon:*[^1823]
+*Verse 2: "And let the brightness" (Ps. 89:17 LXX). [Martyrikon]:*[^1823]
 The powers of the holy angels marveled at the sufferings of the martyrs; for, compassed with the body, they took no thought of tortures, having become imitators of the sufferings of Christ the Savior, and they pray for us, that our souls may be saved.
 
 *Glory... Both now... Stavrotheotokion:*
@@ -94,32 +94,32 @@ The Lord is King, and He has clothed Himself with majesty!
 *Verse:* The Lord has clothed Himself with power and girded Himself (Ps. 92:1 LXX).
 
 *At the Ninth Hour: Stychology: Kathisma 16 [Kathisma 6]: "O Lord, rebuke me not in Thine anger" (Ps. 37 LXX).*[^1831]
-*On the same Wednesday of the Mid-Fast [Fifth Week]. At Vespers, instead of "Unto the Lord when I was in affliction": Stychology: Kathisma 17 [Kathisma 7]: "Clap your hands, all ye nations" (Ps. 46 LXX).*
+*On the same Wednesday of the [Fifth] Week of the Fast. At Vespers, instead of "Unto the Lord when I was in affliction": Stychology: Kathisma 17 [Kathisma 7]: "Clap your hands, all ye nations" (Ps. 46 LXX).*
 
 *At "Lord, I have cried": Set 30 stichoi, beginning from: "They shall fall into their net" (Ps. 140:10 LXX):*[^1832]
 
 *Idiomelon Sticheron, Tone 8:*[^1833]
 Having fallen among robbers by my own thoughts, I was taken captive in mind, wretched one, and was grievously wounded, having injured my whole soul; and I lie utterly stripped of virtues on the path of life. The priest, seeing me suffering from incurable wounds, passed me by and looked not upon me; the Levite likewise, unable to bear soul-corrupting wounds, saw me and went by. But Thou Who wast well pleased to become incarnate, not from Samaria, but from Mary, O Christ God: in Thy love for mankind grant me healing, pouring out Thy great mercy upon me!
 
-*Verse: "With my voice unto the Lord I cried, with my voice unto the Lord I made my supplication" (Ps. 141:2 LXX). Again the same.*
+*Verse: "With my voice unto the Lord I cried, with my voice..." (Ps. 141:2 LXX). Again the same.*
 
-*Verse: "I will pour out my prayer before Him, my affliction before Him will I declare" (Ps. 141:3 LXX). Martyrikon:*[^1834]
+*Verse: "I will pour out my prayer before Him, my affliction before Him..." (Ps. 141:3 LXX). Martyrikon:*[^1834]
 If any virtue and if any praise befitting the saints: for by the sword they bent their necks for Thy sake Who didst bow the heavens and come down; they shed their blood for Thy sake Who didst empty Thyself and take the form of a servant; they humbled themselves unto death, imitating Thy poverty:
 
 === LEAF p666 ===
 *(fol. 653)*
 By their prayers, according to the multitude of Thy tender mercies, O God, have mercy on us![^1835]
 
-*Tone 8, Podoben: "O Lord, though Thou didst stand before the tribunal" (Гдⷭ҇и а҆́ще на сꙋди́щи):*[^1836]
+*Other Stichera, Tone 8, Podoben: "O Lord, though Thou didst stand before the tribunal" (Гдⷭ҇и а҆́ще на сꙋди́щи):*[^1836]
 *Verse: "When my spirit was fainting within me, then Thou knewest my paths" (Ps. 141:4 LXX).*
 *Sticheron 1:* O Lord, Thou didst reveal Thy sacred disciples as noetic heavens: By their sacred intercessions deliver me from earthly things, by abstinence ever lifting up my understanding from thoughts inclined unto passions, as Thou art compassionate and the Lover of mankind!
 
 *Verse: "In the way wherein I walked have they privily laid a snare for me" (Ps. 141:4 LXX).*
-*Sticheron 2:* Having all the season of the fast as a fellow helper unto godly deeds, let us weep from all the heart, and cry aloud unto the Savior: For the sake of Thy disciples, O most merciful Lord, save them that with fear hymn Thy great love for mankind![^1837]`
+*Sticheron 2:* Having all the season of the fast as a fellow helper unto godly deeds, let us weep from all the heart, and cry aloud unto the Savior: For the sake of Thy disciples, O most merciful Lord, save them that with fear hymn Thy great love for mankind![^1837]
 
 *Another Sticheron, by Lord Theodore, the same Tone [Tone 8]:*[^1838]
 *Verse: "I looked upon my right hand, and beheld, but there was none that knew me" (Ps. 141:5 LXX).*
-*Sticheron:* All-laudable Apostles, intercessors for the world, physicians of the sick, guardians of health! Preserve us at all times as we pass the season of the fast, divinely keeping peace in both [body and soul], delivering the powerless mind from passions, that we all may sing a hymn unto Christ risen, as Conqueror!
+*Sticheron:* All-laudable Apostles, intercessors for the world, physicians of the sick, guardians of health! Preserve me in both [body and soul] as we pass the season of the fast, divinely keeping peace in both, delivering the untroubled mind from passions, that we all may sing a hymn unto Christ risen, as Conqueror!
 
 *Other Stichera, 24, of the Great Canon. The work of Lord Andrew of Crete, according to the Alphabet.*
 *Tone 4, Podoben: "With tears I desired" (Хотѣ́хъ слеза́ми):*[^1839]
@@ -132,7 +132,7 @@ all and Physician of the sick? O Lord, before I perish utterly, save me![^1840]
 
 *And we make three prostrations at each verse.*[^1841]
 
-*Verse: "I cried unto Thee, O Lord; I said: Thou art my hope, my portion in the land of the living" (Ps. 141:6 LXX).*
+*Verse: "I cried unto Thee, O Lord; I said: Thou art my hope, my portion..." (Ps. 141:6 LXX).*
 *Sticheron 2 [Beta]:* Held fast by the weight of negligence, wallowing in the mire, struck by the arrow of Beliar, I corrupt that which is according to Thine image, O Converter of the careless and Liberator of them that have sinned: O Lord, before I perish utterly, save me![^1842]
 
 *Verse: "Attend unto my supplication, for I am brought very low" (Ps. 141:7 LXX).*
@@ -157,13 +157,13 @@ number me with Thy flock; grant me time for repentance, that groaning I may cry 
 *Verse: "Let Thine ears be attentive to the voice of my supplication" (Ps. 129:2 LXX).*
 *Sticheron 8 [Theta]:* Wild beasts have compassed me about, but snatch me from them, O Master; for Thou desirest that all men should be saved and come unto the knowledge of the truth, as the Creator: and with all save me also! O Lord, before I perish utterly, save me![^1849]
 
-*Verse: "If Thou, O Lord, should mark iniquities, Lord, who shall stand? For with Thee there is forgiveness" (Ps. 129:3-4 LXX).*
+*Verse: "If Thou, O Lord, should mark iniquities, Lord, who shall stand? For..." (Ps. 129:3-4 LXX).*
 *Sticheron 9 [Iota]:* Be Thou healing unto me, O Benefactor, my Liberator and Savior, and cast me not away! Behold me lying in iniquities, and raise me up as the All-powerful, that I also may declare Thy deeds and cry aloud unto Thee: O Lord, before I perish utterly, save me![^1850]
 
-*Verse: "For Thy name's sake have I waited for Thee, O Lord; my soul has waited for Thy word" (Ps. 129:5 LXX).*
+*Verse: "For Thy name's sake have I waited for Thee, O Lord; my soul has waited..." (Ps. 129:5 LXX).*
 *Sticheron 10 [Kappa]:* I hid the talent given unto me, as a foolish servant; I buried it in the earth, therefore as unprofitable was I condemned, and I dare not further petition Thee: As Thou art without malice, have compassion on me, that I also may cry aloud: O Lord, before I perish utterly, save me![^1851]
 
-*Verse: "From the morning watch until night, from the morning watch let Israel hope in the Lord" (Ps. 129:6 LXX).*
+*Verse: "From the morning watch until night, from the morning watch let..." (Ps. 129:6 LXX).*
 *Sticheron 11 [Lambda]:* O Thou Who didst dry up the lake of passions of the woman with the issue of blood by the touch of the hem of Thy garments![^1852] I shall receive remission of
 
 === LEAF p669 ===
@@ -176,8 +176,8 @@ sins, fleeing unto Thee with unhesitating faith: Receive me also as her, and hea
 *Verse: "Praise the Lord, all ye nations; praise Him, all ye peoples" (Ps. 116:1 LXX).*
 *Sticheron 13 [Nu]:* Look down with a compassionate eye, and be merciful unto me, O only Savior! Grant streams of healings unto my poor and wretched soul; wash away the filth of my deeds, that I may sing: O Lord, before I perish utterly, save me![^1855]
 
-*Verse: "For His mercy is confirmed upon us, and the truth of the Lord endures unto ages" (Ps. 116:2 LXX).*
-*Sticheron 14 [Xi]:* Beliar has prepared a sword, striving to ensnare my humble soul; he makes me a stranger, O compassionate One, unto the illumination of the knowledge of Thy countenance: O Thou Who art mighty in strength, snatch me from this vessel of his! O Lord, before I perish utterly, save me![^1856]
+*Verse: "For His mercy is confirmed upon us, and the truth of the Lord..." (Ps. 116:2 LXX).*
+*Sticheron 14 [Xi]:* Beliar has prepared a sword, striving to ensnare my humble soul; he makes me a stranger, O compassionate One, unto the illumination of the knowledge of Thy countenance: O Thou Who art mighty in strength, snatch me from the vessels of this one! O Lord, before I perish utterly, save me![^1856]
 
 *Verse: "Unto Thee have I lifted up mine eyes, unto Thee that dwellest in heaven. Behold, as the eyes of servants look unto the hands of their masters, as the eyes of a maiden unto the hands of her mistress, so look our eyes unto the Lord our God, until He have compassion on us" (Ps. 122:1-2 LXX).*
 *Sticheron 15 [Omicron]:* Wholly have I been enslaved unto passions, having abandoned the Law and the divine Scriptures; heal me entirely, O Benefactor, Who for my sake didst become like unto me, O Good One! Turn me back, O compassionate Overthrower of passions: O Lord, before I perish utterly, save me![^1857]
@@ -186,11 +186,10 @@ sins, fleeing unto Thee with unhesitating faith: Receive me also as her, and hea
 
 === LEAF p670 ===
 *(fol. 657)*
-*Sticheron 16 [Pi]:* The harlot bedews Thy most pure and immaculate feet with tears,[^1858] exhorting all to hasten and receive remission of their sins: Grant that faith unto me also, O Savior, that I may cry aloud unto Thee: O Lord, before I perish utterly, save me!
+*Sticheron 16 [Pi]:* The harlot bedews Thy most pure and precious feet with tears,[^1858] exhorting all to hasten and receive remission of their sins: Grant that faith unto me also, O Savior, that I may cry aloud unto Thee: O Lord, before I perish utterly, save me!
 
 *Unto the remaining [stichera] we chant as refrain: "Glory to Thee, our God, glory to Thee."*[^1859]
 
-*Refrain: "Glory to Thee, our God, glory to Thee."*
 *Sticheron 17 [Rho]:* To cleanse the defilement of my soul, Thou Who for my sake didst become poor and didst become an infant in the flesh: Sending down drops of Thy mercy upon me, the weak and wretched one, O Christ, wash away my defilement, and heal him that is sick! O Lord, before I perish utterly, save me![^1860]
 
 *Refrain: "Glory to Thee, our God, glory to Thee."*

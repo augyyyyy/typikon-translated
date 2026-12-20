@@ -129,7 +129,7 @@ During Phase 1, `collect_argon_review_signals()` ([`scripts/run_small_pause_gate
 
 | Argon Queue Signal | Queued Leaves | % of Queue | True Positives (Genuine Crux) | False Positives (Signal Noise) | Signal Precision |
 |---|---:|---:|---:|---:|---:|
-| **Signal 1: `epigraphic_uncertainty`** (`[?]`, `[illegible]`, `[lacuna]`) | 0 | 0.0% | 0 | 0 | N/A |
+| **Signal 1: `epigraphic_uncertainty`** (`question-bracket`, `[illegible]`, `[lacuna]`) | 0 | 0.0% | 0 | 0 | N/A |
 | **Signal 2: `borderline_sgc02_ratio`** (`< 0.50` or `> 2.20`) | 1 (`p188`) | 1.7% | 0 (expected rubric expansion `2.37`) | 1 | **0.0%** |
 | **Signal 3A: `high_complexity_table`** (`>= 5` table rows) | 0 | 0.0% | 0 | 0 | N/A |
 | **Signal 3B: `dense_polyglot_apparatus`** (`>= 5` footnotes on leaf) | 58 | 98.3% | **8 leaves** (`p4, p5, p252, p269, p273, p274, p281, p291`) | **50 leaves** | **13.8%** |
@@ -144,7 +144,7 @@ During Phase 1, `collect_argon_review_signals()` ([`scripts/run_small_pause_gate
 2. **Why `p188` Triggered a False-Positive `borderline_sgc02_ratio` (`2.37`)**:
    - On Leaf `p188` (Cohort 19, Liturgy of the Presanctified Gifts), the printed Slavonic text uses ultra-compact nomina sacra and liturgical incipits (`Гд҃и воззвахъ`, `Да и҆справитсѧ`, `Слава, и҆ нынѣ`) totaling 935 characters, whereas the idiomatic English rubrical translation naturally expands abbreviated grammatical constructions to 2,220 characters (`ratio = 2.37`).
 3. **False Negatives (Genuine Physical Lacunae Missed by the 4 Signals)**:
-   - Because Signal 1 only scans the English draft body for literal `[?]`, `[illegible]`, or `[lacuna]` strings, **four major physical binding anomalies and lost leaves** documented by the workers in footnotes with `< 5` footnotes on the leaf were **never queued for Argon**:
+   - Because Signal 1 only scans the English draft body for literal `question-bracket`, `[illegible]`, or `[lacuna]` strings, **four major physical binding anomalies and lost leaves** documented by the workers in footnotes with `< 5` footnotes on the leaf were **never queued for Argon**:
      - **Cohort 7 (`p66`–`p67`)**: Binder's transposition of the outer bifolia of Quire Zh (`ж`) and Quire Z (`з`) during historical rebinding (only 3 footnotes on leaf $\rightarrow$ not queued).
      - **Cohort 14 (`p131`, `p133`–`p134`)**: Printer's pagination jump (`241` $\rightarrow$ `244`) and physically lost Folio 132 (pp. 246–247), breaking off the Prayer of the Trisagion mid-sentence (only 2 footnotes on leaf $\rightarrow$ not queued).
      - **Cohort 15 (`p149`–`p150`)**: Physically lost leaf between `p149R` (p. 283) and `p150L` (p. 286), causing a 2-page chasm mid-Cherubic Prayer (only 2 footnotes on leaf $\rightarrow$ not queued).

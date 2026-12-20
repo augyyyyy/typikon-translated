@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "spoke": "Translation",
+  "policy_id": "Q8_Q9_STAGE1A_REGISTER_AND_PROJECTION_POLICY",
+  "ratified_at_utc": "2026-12-08T13:33:00Z",
+  "status": "RATIFIED",
+  "stage_1a_historical_translation": {
+    "ratification_ref": "Q8_Q9",
+    "pronoun_register": "MTS-1 hieratic Thou/Thy",
+    "terminology_rule": "verbatim historical terminology as inked in the physical witness (Rule 16 / Epigraphic Fidelity)",
+    "prohibited_at_stage_1a": [
+      "contemporary You/Your pronoun modernization",
+      "downstream Holy/Royal Doors or parish-edition glossary substitutions"
+    ]
+  },
+  "downstream_profile_projection": {
+    "ratification_ref": "Q8_Q9",
+    "applies_strictly_at": "downstream profile-projection time",
+    "permitted_projections": [
+      "contemporary You/Your pronoun register projection",
+      "Holy/Royal Doors and target-ecclesial glossary projection"
+    ],
+    "invariant": "Downstream profile projections must never mutate or overwrite Stage-1A historical source translations or atomic corpus records."
+  }
+}

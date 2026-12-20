@@ -238,6 +238,43 @@ def _fold_superscript_cyrillic(text: str) -> str:
     return "".join(SUPERSCRIPT_CYRILLIC_MAP.get(ch, ch) for ch in text)
 
 
+_RE_PUA_FEAST_CONTEXT = re.compile(
+    r"(?:^\s*(?:\d{1,2}\s+)?\uf03d|\uf03d\s*(?:\t|\s)*(?:[А-ЯІЇЄҐ]{3,}|ГОСПОДН|ВОЗДВИЖЕН|РІЗДВ|БОГОЯВЛЕН|ПЕРЕОБРАЖ|ВЕЛИКД|НЕДІЛ|ВОЗНЕС|ЄВХАРИСТ))",
+    re.IGNORECASE,
+)
+
+
+def _decode_pua_symbols(text: str) -> str:
+    """Deterministically decodes 0xF03D Symbol/Typikon PUA glyphs (2010_lviv_typikon)."""
+    if "\uf03d" not in text:
+        return text
+    out_lines: List[str] = []
+    for ln in text.splitlines():
+        if "\uf03d" in ln:
+            if _RE_PUA_FEAST_CONTEXT.search(ln):
+                ln = ln.replace("\uf03d", "[✠]")
+            else:
+                ln = ln.replace("\uf03d", "=")
+        out_lines.append(ln)
+    return "\n".join(out_lines)
+
+
+def _is_greek_dominant_block(text: str) -> bool:
+    """Returns True when a block is predominantly Greek script (for 1888 Violakis column separation)."""
+    clean = re.sub(r"[\s\d\W_]+", "", text)
+    if not clean:
+        return False
+    greek_cnt = sum(1 for ch in clean if ("\u0370" <= ch <= "\u03ff") or ("\u1f00" <= ch <= "\u1fff"))
+    latin_cnt = sum(1 for ch in clean if ("A" <= ch <= "Z") or ("a" <= ch <= "z"))
+    return greek_cnt >= 12 and greek_cnt > latin_cnt * 1.5
+
+
+def _extract_inline_slavonic_marginalia(text: str) -> Tuple[str, List[str]]:
+    """Extracts inline/standalone `*)` printed Slavonic marginalia markers deterministically."""
+    markers = re.findall(r"\*\)\s*[^\n]*", text) if text.lstrip().startswith("*)") else re.findall(r"\*\)", text)
+    return text, markers
+
+
 def _sanitize_dot_segment(raw: str, default: str = "general", max_len: int = 48) -> str:
     """Normalize any coordinate segment to a strict lowercase [a-z0-9_]+ dot token."""
     s = re.sub(r"\[\^[^\]]+\]", "", str(raw or "")).lower()
@@ -600,7 +637,7 @@ def parse_standalone_footnote_definitions(fn_path: Path) -> List[Dict[str, Any]]
     raw_bytes = fn_path.read_bytes()
     file_sha256 = hashlib.sha256(raw_bytes).hexdigest()
     rel_path = f"Translation/{fn_path.resolve().relative_to(PROJECT_ROOT).as_posix()}"
-    lines = raw_bytes.decode("utf-8-sig", errors="ignore").splitlines()
+    lines = _decode_pua_symbols(raw_bytes.decode("utf-8-sig", errors="ignore")).splitlines()
 
     defs: List[Dict[str, Any]] = []
     cur_key: Optional[str] = None
@@ -1157,6 +1194,26 @@ def parse_slavonic_blocks_by_leaf(
                 if not joined:
                     continue
 
+                is_marg_block = joined.lstrip().startswith("*)")
+                _, marg_markers = _extract_inline_slavonic_marginalia(joined)
+                if is_marg_block:
+                    verbatim_slice = "\n".join(lines[p_start - 1 : p_end]).strip()[:1200]
+                    all_raw_blocks.append({
+                        "leaf": curr_leaf,
+                        "text": joined,
+                        "is_marginalia": True,
+                        "marginalia_markers": marg_markers,
+                        "provenance": {
+                            "source_file": rel_path,
+                            "source_sha256": file_sha256,
+                            "source_format": "TEXT_LINES",
+                            "start_line": p_start,
+                            "end_line": p_end,
+                            "verbatim_source": verbatim_slice,
+                        },
+                    })
+                    continue
+
                 if len(surviving) == 1 and is_slavonic_standalone_role(joined) and len(joined) <= 105:
                     if pending_role:
                         pending_role = f"{pending_role} {joined}"
@@ -1190,6 +1247,7 @@ def parse_slavonic_blocks_by_leaf(
                 base_blk = {
                     "leaf": curr_leaf,
                     "text": joined,
+                    "marginalia_markers": marg_markers,
                     "provenance": {
                         "source_file": rel_path,
                         "source_sha256": file_sha256,
@@ -1206,7 +1264,7 @@ def parse_slavonic_blocks_by_leaf(
         stitched_slav: List[Dict[str, Any]] = []
         for blk in all_raw_blocks:
             txt = blk["text"]
-            if stitched_slav and not txt.startswith("#") and not stitched_slav[-1]["text"].startswith("#"):
+            if stitched_slav and not blk.get("is_marginalia") and not stitched_slav[-1].get("is_marginalia") and not txt.startswith("#") and not stitched_slav[-1]["text"].startswith("#"):
                 prev = stitched_slav[-1]
                 prev_txt = re.sub(r"(?:\s*\[\^\d+\]|\*)+$", "", prev["text"]).rstrip()
                 prev_plain = _strip_combining(prev_txt)
@@ -1313,7 +1371,7 @@ def parse_slavonic_blocks_by_leaf(
         u_files = sorted(
             [
                 uf
-                for uf in (ws_dir / "Ukrainian TXTs").glob("*.txt")
+                for uf in list((ws_dir / "Ukrainian TXTs").glob("*.txt")) + list((ws_dir / "Ukrainian TXTs").glob("*.md"))
                 if "footnote" not in uf.name.lower() and "complete" not in uf.name.lower()
             ],
             key=lambda p: _mon0_part_leaf(p.name),
@@ -1322,7 +1380,7 @@ def parse_slavonic_blocks_by_leaf(
             raw_bytes = uf.read_bytes()
             file_sha256 = hashlib.sha256(raw_bytes).hexdigest()
             rel_path = f"Translation/{uf.resolve().relative_to(PROJECT_ROOT).as_posix()}"
-            lines = raw_bytes.decode("utf-8-sig", errors="ignore").splitlines()
+            lines = _decode_pua_symbols(raw_bytes.decode("utf-8-sig", errors="ignore")).splitlines()
             curr_leaf, _ = _mon0_part_leaf(uf.name)
             leaf_blks: List[Dict[str, Any]] = []
             cur_start = 1
@@ -1332,10 +1390,11 @@ def parse_slavonic_blocks_by_leaf(
                 if not s:
                     if cur_lines:
                         joined = "\n".join(l.strip() for l in cur_lines).strip()
-                        if not joined.startswith("#") and joined != "---":
+                        if joined and joined != "---":
                             leaf_blks.append({
                                 "leaf": curr_leaf,
-                                "text": joined,
+                                "text": joined.lstrip("# ").strip() if joined.startswith("#") else joined,
+                                "is_header": joined.startswith("#"),
                                 "provenance": {
                                     "source_file": rel_path,
                                     "source_sha256": file_sha256,
@@ -1372,10 +1431,11 @@ def parse_slavonic_blocks_by_leaf(
                             )
                             if starts_block or prev_complete:
                                 joined = "\n".join(l.strip() for l in cur_lines).strip()
-                                if not joined.startswith("#") and joined != "---":
+                                if joined and joined != "---":
                                     leaf_blks.append({
                                         "leaf": curr_leaf,
-                                        "text": joined,
+                                        "text": joined.lstrip("# ").strip() if joined.startswith("#") else joined,
+                                        "is_header": joined.startswith("#"),
                                         "provenance": {
                                             "source_file": rel_path,
                                             "source_sha256": file_sha256,
@@ -1391,10 +1451,11 @@ def parse_slavonic_blocks_by_leaf(
                     cur_lines.append(raw_ln)
             if cur_lines:
                 joined = "\n".join(l.strip() for l in cur_lines).strip()
-                if not joined.startswith("#") and joined != "---":
+                if joined and joined != "---":
                     leaf_blks.append({
                         "leaf": curr_leaf,
-                        "text": joined,
+                        "text": joined.lstrip("# ").strip() if joined.startswith("#") else joined,
+                        "is_header": joined.startswith("#"),
                         "provenance": {
                             "source_file": rel_path,
                             "source_sha256": file_sha256,
@@ -1534,8 +1595,42 @@ def collect_cohort_blocks(
         pending_speaker: Optional[str] = None
         pending_woodcut_initial: Optional[str] = None
         pending_hymn_role: Optional[str] = None
+        pending_hymn_span: Optional[Tuple[int, int]] = None
         pending_start_line: Optional[int] = None
         pending_rescued_footnotes: List[str] = []
+
+        def _flush_pending_on_milestone() -> None:
+            nonlocal pending_hymn_role, pending_hymn_span, pending_start_line
+            nonlocal pending_prayer_title, pending_delivery_mode, pending_speaker, pending_woodcut_initial
+            if pending_hymn_role and pending_hymn_span is not None:
+                h_start, h_end = pending_hymn_span
+                raw_blocks.append({
+                    "cohort": c_idx,
+                    "leaf": curr_leaf,
+                    "leaf_span": [f"p{curr_leaf}"],
+                    "locus": curr_locus,
+                    "running_header": curr_running_header,
+                    "text": pending_hymn_role,
+                    "chained_prayer_title": pending_prayer_title,
+                    "chained_delivery_mode": pending_delivery_mode,
+                    "chained_speaker": pending_speaker,
+                    "woodcut_initial": pending_woodcut_initial,
+                    "provenance": {
+                        "source_file": rel_path,
+                        "source_sha256": file_sha256,
+                        "source_format": "TEXT_LINES",
+                        "start_line": h_start,
+                        "end_line": h_end,
+                        "verbatim_source": "\n".join(lines[h_start - 1 : h_end]).strip()[:1200],
+                    },
+                })
+                pending_hymn_role = None
+                pending_hymn_span = None
+                pending_prayer_title = None
+                pending_delivery_mode = None
+                pending_speaker = None
+                pending_woodcut_initial = None
+            pending_start_line = None
 
         for p_start, p_end, p_lines in para_tuples:
             surviving_lines: List[str] = []
@@ -1543,6 +1638,7 @@ def collect_cohort_blocks(
                 sl = raw_l.strip()
                 m_lf = RE_LEAF_BANNER.match(sl)
                 if m_lf:
+                    _flush_pending_on_milestone()
                     curr_leaf = int(m_lf.group(1))
                     curr_locus = (
                         f"f. {curr_leaf - folio_offset}r"
@@ -1553,40 +1649,43 @@ def collect_cohort_blocks(
 
                 m_2up = RE_2UP_MILESTONE.match(sl)
                 if m_2up:
+                    _flush_pending_on_milestone()
                     f_code = (m_2up.group(2) or m_2up.group(3) or "").strip()
                     if f_code:
                         curr_locus = f"f. {f_code}" if not f_code.lower().startswith("f") else f_code
-                    pending_rescued_footnotes.extend(re.findall(r"\[\^\d+\]", sl))
                     continue
 
                 if RE_COLUMN_MARKER.match(sl) or RE_CONTINUATION_BRACKET.match(sl):
-                    pending_rescued_footnotes.extend(re.findall(r"\[\^\d+\]", sl))
+                    _flush_pending_on_milestone()
                     continue
 
                 m_rh = RE_RUNNING_HEADER_BRACKET.match(sl)
                 if m_rh:
+                    _flush_pending_on_milestone()
                     if m_rh.group(1):
                         curr_locus = f"f. {m_rh.group(1)}"
                     curr_running_header = m_rh.group(2).strip()
-                    pending_rescued_footnotes.extend(re.findall(r"\[\^\d+\]", sl))
                     continue
 
                 if RE_SHORT_RUNNING_TITLE.match(sl):
+                    _flush_pending_on_milestone()
                     curr_running_header = sl.strip("* .")
-                    pending_rescued_footnotes.extend(re.findall(r"\[\^\d+\]", sl))
                     continue
 
                 m_wc = RE_WOODCUT_INITIAL.match(sl)
                 if m_wc:
+                    _flush_pending_on_milestone()
                     if m_wc.group(1):
                         curr_locus = f"f. {m_wc.group(1)}"
                     pending_woodcut_initial = m_wc.group(2).upper()
                     if pending_start_line is None:
                         pending_start_line = p_start
-                    pending_rescued_footnotes.extend(re.findall(r"\[\^\d+\]", sl))
                     continue
 
-                if sl == "---" or re.match(r"^\s*\[\^[A-Za-z0-9_-]+\]:", sl):
+                if sl == "---":
+                    _flush_pending_on_milestone()
+                    continue
+                if re.match(r"^\s*\[\^[A-Za-z0-9_-]+\]:", sl):
                     continue
 
                 surviving_lines.append(raw_l)
@@ -1627,11 +1726,14 @@ def collect_cohort_blocks(
                     and len(joined_text.split()) <= 20
                     and bool(re.search(r"(?::\*?|\.\*?|\])\s*(?:\[\^\d+\])*$", joined_text))
                 ):
-                    role_norm = joined_text if joined_text.startswith("*") else f"*{joined_text.strip('* ')}*"
+                    role_norm = joined_text
                     if pending_hymn_role:
-                        pending_hymn_role = f"{role_norm} {pending_hymn_role}"
+                        pending_hymn_role = f"{pending_hymn_role} {role_norm}"
+                        if pending_hymn_span is not None:
+                            pending_hymn_span = (pending_hymn_span[0], p_end)
                     else:
                         pending_hymn_role = role_norm
+                        pending_hymn_span = (p_start, p_end)
                     if pending_start_line is None:
                         pending_start_line = p_start
                     continue
@@ -1640,6 +1742,7 @@ def collect_cohort_blocks(
                 if not joined_text.startswith("#"):
                     joined_text = f"{pending_hymn_role} {joined_text}"
                 pending_hymn_role = None
+                pending_hymn_span = None
 
             if pending_rescued_footnotes:
                 for fn_tok in pending_rescued_footnotes:
@@ -1759,24 +1862,14 @@ def collect_cohort_blocks(
                     and (not is_pure_italic_rubric(curr_clean) or is_pure_italic_rubric(prev["text"]))
                 )
             )
-            if blk["leaf"] >= prev["leaf"] and (blk["leaf"] - prev["leaf"]) <= 1 and is_prev_open and is_curr_cont:
-                merged_prev = re.sub(r"(?:\.\.\.|…)\s*$", "", prev_base).rstrip()
-                merged_curr = re.sub(r"^(?:\.\.\.|…)\s*", "", curr_clean).lstrip()
-                if lowercase_cont and merged_prev.endswith('."') and merged_curr.endswith('"') and not merged_curr.startswith('"'):
-                    merged_prev = merged_prev[:-2]
-                # If both halves are wrapped in *...*, merge cleanly without an internal ** seam
-                m_prev_fns = re.search(r"(\*(?:\s*\[\^\d+\])*)$", merged_prev)
-                if m_prev_fns and merged_curr.startswith("*") and not merged_curr.startswith("**"):
-                    fns_only = re.findall(r"\[\^\d+\]", m_prev_fns.group(1))
-                    base_prev = merged_prev[: m_prev_fns.start()].rstrip()
-                    inner_curr = merged_curr[1:].lstrip()
-                    combined = f"{base_prev} {inner_curr}"
-                    for fn_t in fns_only:
-                        if fn_t not in combined:
-                            combined = f"{combined} {fn_t}"
-                    prev["text"] = combined
-                else:
-                    prev["text"] = f"{merged_prev} {merged_curr}"
+            if (
+                blk["leaf"] >= prev["leaf"]
+                and (blk["leaf"] - prev["leaf"]) <= 1
+                and is_prev_open
+                and is_curr_cont
+            ):
+                # Preserve exact Markdown (**bold**, * bullet, [^fn], ...) for SGC-02 full-text parity
+                prev["text"] = f"{prev['text']} {txt}"
                 leaf_tag = f"p{blk['leaf']}"
                 if leaf_tag not in prev["leaf_span"]:
                     prev["leaf_span"].append(leaf_tag)
@@ -2026,27 +2119,30 @@ def align_bilingual_leaf_blocks(
         e_len = max(1, ei["length"])
         ratio = s_len / e_len
 
-        # Hard guard: a short Slavonic header/fragment (< 60 chars, < 0.28x English length)
+        # Hard guard: a short Slavonic header/fragment (< 60 chars, < 0.18x English length)
         # can never pair with a full English BODY stanza (>= 90 chars).
-        if si["kind"] == "BODY" and ei["kind"] == "BODY" and s_len < 60 and e_len >= 90 and ratio < 0.28:
+        if si["kind"] == "BODY" and ei["kind"] == "BODY" and s_len < 60 and e_len >= 90 and ratio < 0.18:
             return -45
 
         if si["kind"] != ei["kind"]:
             # Allow plain-text Slavonic rubrics (`BODY`) to pair with italicized English rubrics (`RUBRIC`)
-            # and vice versa with a conservative score (+14) when lengths and anchors agree.
+            # and vice versa when lengths and non-conflicting anchors agree.
+            ode_ok = si["ode_num"] is None or ei["ode_num"] is None or si["ode_num"] == ei["ode_num"]
+            role_ok = si["role_tag"] is None or ei["role_tag"] is None or si["role_tag"] == ei["role_tag"]
+            dox_ok = si["doxology"] is None or ei["doxology"] is None or si["doxology"] == ei["doxology"]
             if (
                 {si["kind"], ei["kind"]} == {"BODY", "RUBRIC"}
-                and 0.52 <= ratio <= 1.70
-                and si["ode_num"] == ei["ode_num"]
-                and si["role_tag"] == ei["role_tag"]
-                and si["doxology"] == ei["doxology"]
+                and 0.35 <= ratio <= 2.85
+                and ode_ok
+                and role_ok
+                and dox_ok
             ):
-                return 14
+                return 18 if (si["ode_num"] == ei["ode_num"] and si["role_tag"] == ei["role_tag"]) else 14
             return -55
 
         score = 28 if si["kind"] == "BODY" else 22
         if si["kind"] == "BODY":
-            if 0.35 <= ratio <= 2.50:
+            if 0.25 <= ratio <= 3.20:
                 score += 10
 
         if si["ode_num"] is not None and ei["ode_num"] is not None:
@@ -2166,7 +2262,7 @@ def align_bilingual_leaf_blocks(
                 }
                 used_s_indices.add(s_i - 1)
 
-    # Post-DP Pass 2 (Generalized Option 2B / Decision 3): Punctuation-anchored 1-to-K (K in 2..8)
+    # Post-DP Pass 2 (Generalized Option 2B / Decision 3): Punctuation-anchored 1-to-K (K in 2..16)
     # sub-slicing for multi-stanza Slavonic blocks corresponding to K consecutive English BODY stanzas.
     split_boundary_re = re.compile(
         r"([\.!\?:;\u00b7\u0387]|:[~\-–\.])(?:\s*\[\^\d+\]|\*)*\s+(?=[А-ЯІЇЄҐѢѴѠꙊѦѪѮѰѲA-Z\*])"
@@ -2177,13 +2273,13 @@ def align_bilingual_leaf_blocks(
             k += 1
             continue
 
-        # Test candidate run lengths K from 2 up to min(8, n - k)
+        # Test candidate run lengths K from 2 up to min(16, n - k)
         best_run_k: Optional[int] = None
         best_run_slices: Optional[List[str]] = None
         best_run_s_blk: Optional[Dict[str, Any]] = None
         best_run_score = 999.0
 
-        for cand_k in range(2, min(8, n - k) + 1):
+        for cand_k in range(2, min(16, n - k) + 1):
             run_e_infos = e_infos[k : k + cand_k]
             if any(
                 ri["kind"] != "BODY"
@@ -2201,7 +2297,10 @@ def align_bilingual_leaf_blocks(
             e_lens = [max(1, ri["length"]) for ri in run_e_infos]
             total_e_len = sum(e_lens)
             comb_ratio = len(s_txt) / max(1, total_e_len)
-            if len(s_txt) < 25 * cand_k or not (0.35 <= comb_ratio <= 2.35):
+            min_per_slice = 18 if cand_k > 8 else 25
+            min_comb = 0.28 if cand_k > 8 else 0.35
+            max_comb = 2.65 if cand_k > 8 else 2.35
+            if len(s_txt) < min_per_slice * cand_k or not (min_comb <= comb_ratio <= max_comb):
                 continue
 
             s_plain = _strip_combining(s_txt)
@@ -2277,22 +2376,81 @@ def align_bilingual_leaf_blocks(
 
         k += 1
 
-    # Post-DP Pass 3: Monotone recovery of unaligned BODY blocks when an unused Slavonic BODY block
-    # lies strictly between the adjacent aligned Slavonic block indices on the same leaf.
+    # Post-DP Pass 2B: Generalized K-to-1 (K in 2..16) merge for multiple consecutive Slavonic
+    # BODY blocks corresponding to a single merged English BODY stanza.
+    for e_j in range(n):
+        cur_s = aligned[e_j]
+        s_i = aligned_s_idx_by_e[e_j]
+        if cur_s is None or s_i is None or e_infos[e_j]["kind"] != "BODY" or e_infos[e_j]["is_stichos"]:
+            continue
+        e_len = max(1, e_infos[e_j]["length"])
+        cur_ratio = len(cur_s["text"].strip()) / e_len
+        if cur_ratio >= 0.72:
+            continue
+        prev_bound = max((aligned_s_idx_by_e[r] for r in range(0, e_j) if aligned_s_idx_by_e[r] is not None), default=-1)
+        next_bound = min((aligned_s_idx_by_e[r] for r in range(e_j + 1, n) if aligned_s_idx_by_e[r] is not None), default=m)
+        merged_indices = [s_i]
+        # Expand forward within monotone bounds up to K=16
+        for cand_s in range(s_i + 1, min(next_bound, s_i + 16)):
+            if cand_s in used_s_indices or s_infos[cand_s]["kind"] != "BODY" or s_infos[cand_s]["is_stichos"]:
+                break
+            cand_txt = " ".join(s_blocks[idx]["text"].strip() for idx in merged_indices + [cand_s])
+            new_ratio = len(cand_txt) / e_len
+            old_txt = " ".join(s_blocks[idx]["text"].strip() for idx in merged_indices)
+            old_ratio = len(old_txt) / e_len
+            if new_ratio <= 2.65 and abs(new_ratio - 0.88) < abs(old_ratio - 0.88):
+                merged_indices.append(cand_s)
+            else:
+                break
+        # Expand backward if still short
+        for cand_s in range(s_i - 1, max(prev_bound, s_i - 16), -1):
+            if len(merged_indices) >= 16:
+                break
+            if cand_s in used_s_indices or s_infos[cand_s]["kind"] != "BODY" or s_infos[cand_s]["is_stichos"]:
+                break
+            cand_list = [cand_s] + merged_indices
+            cand_txt = " ".join(s_blocks[idx]["text"].strip() for idx in cand_list)
+            new_ratio = len(cand_txt) / e_len
+            old_txt = " ".join(s_blocks[idx]["text"].strip() for idx in merged_indices)
+            old_ratio = len(old_txt) / e_len
+            if new_ratio <= 2.65 and abs(new_ratio - 0.88) < abs(old_ratio - 0.88):
+                merged_indices = cand_list
+            else:
+                break
+        if len(merged_indices) >= 2:
+            for idx in merged_indices:
+                used_s_indices.add(idx)
+            first_blk = s_blocks[merged_indices[0]]
+            last_blk = s_blocks[merged_indices[-1]]
+            merged_prov = dict(first_blk["provenance"]) if first_blk.get("provenance") else None
+            if (
+                merged_prov is not None
+                and last_blk.get("provenance")
+                and merged_prov.get("source_file") == last_blk["provenance"].get("source_file")
+            ):
+                merged_prov["end_line"] = int(last_blk["provenance"].get("end_line", merged_prov.get("end_line", 1)))
+                merged_prov["merge_count"] = len(merged_indices)
+            aligned[e_j] = {
+                **first_blk,
+                "text": " ".join(s_blocks[idx]["text"].strip() for idx in merged_indices),
+                "alignment_method": "MERGED_K_TO_1",
+                "provenance": merged_prov,
+            }
+
+    # Post-DP Pass 3: Monotone recovery of unaligned BODY blocks (including 2-up seam edges)
     for e_j in range(n):
         if aligned[e_j] is not None or e_infos[e_j]["kind"] != "BODY" or e_infos[e_j]["is_stichos"]:
             continue
-        # Only recover if there is an aligned block AFTER e_j on the same leaf (never attach trailing unmatched blocks)
         next_s_indices = [aligned_s_idx_by_e[r] for r in range(e_j + 1, n) if aligned_s_idx_by_e[r] is not None]
-        if not next_s_indices:
-            continue
         prev_s_indices = [aligned_s_idx_by_e[r] for r in range(0, e_j) if aligned_s_idx_by_e[r] is not None]
+        if not next_s_indices and not prev_s_indices:
+            continue
         low_s = (max(prev_s_indices) + 1) if prev_s_indices else 0
-        high_s = min(next_s_indices)
+        high_s = min(next_s_indices) if next_s_indices else m
         for cand_s in range(low_s, high_s):
             if cand_s not in used_s_indices and s_infos[cand_s]["kind"] == "BODY" and not s_infos[cand_s]["is_stichos"]:
                 ratio = s_infos[cand_s]["length"] / max(1, e_infos[e_j]["length"])
-                if 0.30 <= ratio <= 2.50:
+                if 0.30 <= ratio <= 2.65:
                     aligned[e_j] = s_blocks[cand_s]
                     aligned_s_idx_by_e[e_j] = cand_s
                     used_s_indices.add(cand_s)
@@ -2734,22 +2892,13 @@ def resolve_monument_year(monument_id: str, mon_info: Dict[str, Any]) -> int:
 
 CANONICAL_RECENSION_WITNESS_ID = "kyivan_ruthenian_critical"
 CANONICAL_RECENSION_TITLE = "Kyivan-Galician Ruthenian Critical Recension"
-CANONICAL_WITNESS_PRIORITY_ORDER: Tuple[str, ...] = (
-    "royal_doors",
-    "stamford_2014",
-    "sheptytsky_2021",
-    "kyivan_ruthenian_critical",
-    "st_sergius",
-    "mci",
-    "monthly_menaion",
-    "royaldoors_old",
-)
 
 
 def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict[str, Any]] = None) -> Dict[str, Any]:
     """
-    Deterministically resolves recension witness identity, 3-rank native Kyivan-Galician
-    stratum, or SGC-06b segregated foil / secondary scholarly commentary classification.
+    Deterministically resolves descriptive recension witness identity, historical
+    chronological stratum, or SGC-06b segregated foil / secondary scholarly commentary
+    classification without winner-crowning witness priority.
     Preserves backward compatibility when bare unit-test dicts omit v3.0.0 registry fields.
     """
     info = mon_info or {}
@@ -2763,7 +2912,6 @@ def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict
         return {
             "canonical_recension_witness_id": "scholarly_secondary_commentary",
             "canonical_recension_title": "Secondary Scholarly Commentary (Shard 07 / SGC-06b)",
-            "canonical_witness_priority_rank": 99,
             "historical_stratum": "SECONDARY_SCHOLARLY_COMMENTARY",
             "stratum_witness_id": "scholarly_secondary_commentary",
             "stratum_title": "Secondary Scholarly Commentary & Historical Apparatus",
@@ -2781,7 +2929,6 @@ def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict
         return {
             "canonical_recension_witness_id": foil_id,
             "canonical_recension_title": f"Comparative Segregated Witness ({foil_id}, SGC-06b)",
-            "canonical_witness_priority_rank": 99,
             "historical_stratum": "COMPARATIVE_SEGREGATED_FOIL",
             "stratum_witness_id": foil_id,
             "stratum_title": f"Comparative Segregated Foil ({foil_id})",
@@ -2799,7 +2946,6 @@ def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict
         return {
             "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
             "canonical_recension_title": CANONICAL_RECENSION_TITLE,
-            "canonical_witness_priority_rank": 4,
             "historical_stratum": "POST_1721_KYIV_LAVRA_SYNODAL_CENSORED",
             "stratum_witness_id": "kyivan_synodal_period_witness",
             "stratum_title": "Post-1721 Kyiv-Pechersk Lavra & Chernihiv Synodal-Period Witness (Rank 3 — Local Supplement Only)",
@@ -2826,7 +2972,6 @@ def resolve_monument_recension_stratum(monument_id: str, mon_info: Optional[Dict
     return {
         "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
         "canonical_recension_title": CANONICAL_RECENSION_TITLE,
-        "canonical_witness_priority_rank": 4,
         "historical_stratum": stratum_code,
         "stratum_witness_id": stratum_witness_id,
         "stratum_title": stratum_title,
@@ -2886,12 +3031,14 @@ def emit_pipeline_ready_event(
 
     has_unresolved_argon = False
     ws_dir_ep = PROJECT_ROOT / ws_rel
-    aq_ep_path = ws_dir_ep / "Audit_Reports" / "argon_review_queue.json"
-    if aq_ep_path.is_file():
+    redo_q_ep_path = PROJECT_ROOT / "data" / "redo_queue.json"
+    if redo_q_ep_path.is_file():
         try:
-            aq_ep = json.loads(aq_ep_path.read_text(encoding="utf-8-sig"))
+            aq_ep = json.loads(redo_q_ep_path.read_text(encoding="utf-8-sig"))
             has_unresolved_argon = any(
-                isinstance(it, dict) and it.get("status") in ("QUEUED_FOR_ARGON", "QUARANTINED_FOR_ARGON")
+                isinstance(it, dict)
+                and it.get("monument_id") == monument_id
+                and it.get("status") in ("QUEUED_FOR_ARGON", "QUARANTINED_FOR_ARGON")
                 for it in (aq_ep.get("items") or [])
             )
         except (OSError, json.JSONDecodeError):
@@ -3085,12 +3232,29 @@ def extract_monument_atomic_corpus(
 
     pod_catalog, stichoi_catalog = load_primitives_data()
     blocks = collect_cohort_blocks(ws_dir, folio_offset=folio_offset)
+
+    # Greek/English column separation for bilingual facing-page editions (1888_violakis_typikon)
+    greek_col_by_leaf: Dict[int, List[Dict[str, Any]]] = {}
+    if source_language == "el" or "violakis" in monument_id:
+        filtered_blocks: List[Dict[str, Any]] = []
+        for blk in blocks:
+            if _is_greek_dominant_block(blk["text"]):
+                greek_col_by_leaf.setdefault(blk["leaf"], []).append(blk)
+            else:
+                filtered_blocks.append(blk)
+        blocks = filtered_blocks
+
     eng_cross_leaf_starts = {b["leaf"] for b in blocks if len(b.get("leaf_span", [])) > 1}
     slavonic_blocks_by_leaf = parse_slavonic_blocks_by_leaf(
         source_dir,
         ws_dir,
         english_cross_leaf_starts=eng_cross_leaf_starts,
     )
+    if greek_col_by_leaf:
+        for g_lf, g_blks in greek_col_by_leaf.items():
+            target_lf = g_lf + 1 if (g_lf + 1) not in slavonic_blocks_by_leaf and g_lf not in slavonic_blocks_by_leaf else g_lf
+            if target_lf not in slavonic_blocks_by_leaf:
+                slavonic_blocks_by_leaf[target_lf] = g_blks
 
     # Pre-align unit-emitting English blocks with source blocks on each physical leaf (T-1)
     eng_units_by_leaf: Dict[int, List[Dict[str, Any]]] = {}
@@ -3098,6 +3262,7 @@ def extract_monument_atomic_corpus(
         if not blk["text"].strip().startswith("#"):
             eng_units_by_leaf.setdefault(blk["leaf"], []).append(blk)
 
+    aligned_s_ids_by_leaf: Dict[int, Set[int]] = {}
     for lf_num, e_leaf_list in eng_units_by_leaf.items():
         s_leaf_list = slavonic_blocks_by_leaf.get(lf_num, [])
         if len(e_leaf_list) > 60 and len(s_leaf_list) > 30:
@@ -3117,6 +3282,7 @@ def extract_monument_atomic_corpus(
                 for e_b, s_b in zip(sub_e, aligned_sub):
                     e_b["aligned_slavonic_block"] = s_b
                     if s_b is not None:
+                        aligned_s_ids_by_leaf.setdefault(lf_num, set()).add(id(s_b))
                         try:
                             rel_idx = sub_s.index(s_b)
                             if rel_idx + 1 > max_matched_offset:
@@ -3128,6 +3294,34 @@ def extract_monument_atomic_corpus(
             aligned_s = align_bilingual_leaf_blocks(s_leaf_list, e_leaf_list)
             for e_b, s_b in zip(e_leaf_list, aligned_s):
                 e_b["aligned_slavonic_block"] = s_b
+                if s_b is not None:
+                    aligned_s_ids_by_leaf.setdefault(lf_num, set()).add(id(s_b))
+
+    # 2-up cross-leaf seam alignment pass for unaligned edge BODY blocks
+    for lf_num, e_leaf_list in eng_units_by_leaf.items():
+        if not e_leaf_list:
+            continue
+        for edge_idx, adj_lf, take_first in ((0, lf_num - 1, False), (len(e_leaf_list) - 1, lf_num + 1, True)):
+            e_b = e_leaf_list[edge_idx]
+            if e_b.get("aligned_slavonic_block") is not None:
+                continue
+            e_info = classify_alignment_anchor(e_b["text"], is_slavonic=False)
+            if e_info["kind"] != "BODY" or e_info["is_stichos"]:
+                continue
+            adj_s_list = slavonic_blocks_by_leaf.get(adj_lf, [])
+            if not adj_s_list:
+                continue
+            used_adj = aligned_s_ids_by_leaf.get(adj_lf, set())
+            cand_s = adj_s_list[0] if take_first else adj_s_list[-1]
+            if id(cand_s) in used_adj or cand_s.get("is_marginalia"):
+                continue
+            s_info = classify_alignment_anchor(cand_s["text"], is_slavonic=True)
+            if s_info["kind"] != "BODY" or s_info["is_stichos"]:
+                continue
+            ratio = s_info["length"] / max(1, e_info["length"])
+            if 0.35 <= ratio <= 2.65:
+                e_b["aligned_slavonic_block"] = {**cand_s, "alignment_method": "CROSS_LEAF_SEAM"}
+                aligned_s_ids_by_leaf.setdefault(adj_lf, set()).add(id(cand_s))
 
     # Determine if Part 0 is Front Matter with a verified Part 1 start_landmark within first 20 leaves (T-8 / SGC-06)
     pub_parts = mon_info.get("publication_spec", {}).get("parts", [])
@@ -4490,12 +4684,15 @@ def extract_monument_atomic_corpus(
                 verification_tier = VerificationTier.HUMAN_VERIFIED
         except (OSError, json.JSONDecodeError):
             pass
-    if (audit_dir_ep / "argon_review_queue.json").is_file():
+    redo_q_path = PROJECT_ROOT / "data" / "redo_queue.json"
+    if redo_q_path.is_file():
         try:
-            aq_obj = json.loads((audit_dir_ep / "argon_review_queue.json").read_text(encoding="utf-8-sig"))
+            aq_obj = json.loads(redo_q_path.read_text(encoding="utf-8-sig"))
             aq_items = aq_obj.get("items", []) if isinstance(aq_obj, dict) else []
             has_unresolved_argon = any(
-                isinstance(it, dict) and it.get("status") in ("QUEUED_FOR_ARGON", "QUARANTINED_FOR_ARGON")
+                isinstance(it, dict)
+                and it.get("monument_id") == monument_id
+                and it.get("status") in ("QUEUED_FOR_ARGON", "QUARANTINED_FOR_ARGON")
                 for it in aq_items
             )
         except (OSError, json.JSONDecodeError):
@@ -4764,7 +4961,6 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         "corpus_schema": "5.0.0",
         "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
         "canonical_recension_title": CANONICAL_RECENSION_TITLE,
-        "canonical_witness_priority_order": list(CANONICAL_WITNESS_PRIORITY_ORDER),
         "total_monuments_extracted": len(summaries),
         "propers_bearing_monuments_count": len(propers_monument_ids),
         "total_atomic_units_extracted": total_units_all,
@@ -4791,7 +4987,6 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
             "producer_spoke": "Translation",
             "canonical_recension_witness_id": CANONICAL_RECENSION_WITNESS_ID,
             "canonical_recension_title": CANONICAL_RECENSION_TITLE,
-            "canonical_witness_priority_order": list(CANONICAL_WITNESS_PRIORITY_ORDER),
             "generated_at": now_iso,
             "total_monuments_ready": len(summaries),
             "propers_bearing_monuments_count": len(propers_monument_ids),

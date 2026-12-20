@@ -12,31 +12,15 @@
       "witness_id": "kyivan_ruthenian_critical",
       "title": "Kyivan-Galician Ruthenian Critical Recension",
       "formal_citation": "Kyivan-Galician Ruthenian Critical Recension (Diachronic Monument Corpus, 1491–1910, MTS-1)",
-      "canonical_witness_priority": [
-        "royal_doors",
-        "stamford_2014",
-        "sheptytsky_2021",
-        "kyivan_ruthenian_critical",
-        "st_sergius",
-        "mci",
-        "monthly_menaion",
-        "royaldoors_old"
-      ],
-      "stratum_primacy_order": [
-        "PRE_NIKONIAN_KYIVAN_STAUROPEGION",
-        "POST_ZAMOSC_POCHAIV_GALICIAN"
-      ],
       "strata": {
         "PRE_NIKONIAN_KYIVAN_STAUROPEGION": {
           "stratum_witness_id": "kyivan_prenikonian_critical",
           "title": "Pre-Nikonian Kyivan & Stauropegion Critical Recension (1491–1719)",
-          "primacy_rank": 1,
           "max_year_inclusive": 1719
         },
         "POST_ZAMOSC_POCHAIV_GALICIAN": {
           "stratum_witness_id": "galician_synodal_critical",
           "title": "Post-Zamość Pochaiv & Lviv Synodal Critical Recension (1720–2026)",
-          "primacy_rank": 2,
           "min_year_inclusive": 1720
         }
       }

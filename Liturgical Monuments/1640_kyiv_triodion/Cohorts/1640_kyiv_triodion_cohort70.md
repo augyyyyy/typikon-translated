@@ -1,7 +1,7 @@
 === LEAF p691 ===
 *(fol. 679)*
 *To St. Mary:*
-*Troparion:* Passing through a bodiless life in the flesh, thou didst truly receive great, acceptable grace with God; protect them that faithfully honor Thee; therefore we pray Thee, deliver us also from every calamity by thy prayers![^1930]
+*Troparion:* Passing through a bodiless life in the flesh, thou didst truly receive great, acceptable grace with God; protect them that faithfully honor thee; therefore we pray thee, deliver us also from every calamity by thy prayers![^1930]
 
 *Troparion:* Cast down into the deep of great enormities, thou wast not held fast; but thou didst run with higher understanding unto the perfection manifest in deeds of virtue, O glorious Mary, astonishing the nature of the Angels![^1931]
 
@@ -179,7 +179,7 @@ By his prayers, O God, have mercy on us!
 
 *In Thy Kingdom when Thou comest, remember us, O Lord!*
 
-*Troparion:* Thou didst make the Thief a citizen of Paradise, O Christ, when He cried unto Thee upon the Cross: "Remember me!" Vouchsafe unto me also, unworthy though I be, his repentance![^1998]
+*Troparion:* Thou didst make the Thief a citizen of Paradise, O Christ, when he cried unto Thee upon the Cross: "Remember me!" Vouchsafe unto me also, unworthy though I be, his repentance![^1998]
 
 *Blessed are the poor in spirit, for theirs is the Kingdom of heaven.*
 

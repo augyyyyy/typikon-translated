@@ -1,5 +1,7 @@
 === LEAF p861 ===
 
+*Tone 4:*
+
 *Troparion:*
 Visit my humble soul, O Lord, which has spent all its life in sins; like the harlot receive me also, and save me![^3135]
 
@@ -215,10 +217,10 @@ As Thou didst come into the midst of Thy disciples, O Savior, giving them peace:
 Thy disciples, O Jesus, being sent unto the ends of the earth, having piously caught the nations, as it were, brought them unto Thy grace, O Lord; therefore for their sake we cry unto Thee, O Lover of mankind: Grant unto Thy people great mercy![^3193]
 
 *Theotokion:*
-Most holy Mother of God, in the time of my life forsake me not, and entrust me not unto human help, but do thou thyself defend me, and save me![^3194]
+All-holy Mother of God, in the time of my life forsake me not, and entrust me not unto human help, but do thou thyself defend me, and save me![^3194]
 
 *After Ode 6, Martyrikon:*
-O Lord, the memory of Thy Saints today has been shown forth like the Paradise that is in Eden; for in it all creation rejoices: and grant us by their prayers compunction and great mercy![^3195]
+O Lord, the memory of Thy Saints today has been shown forth like the Paradise that is in Eden; for in it all creation rejoices: and grant us by their prayers humility and great mercy![^3195]
 
 *On Friday, after the 1st Stichology, Sessional Hymns to the Cross, Tone 6:*
 

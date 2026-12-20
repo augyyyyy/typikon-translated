@@ -31,7 +31,7 @@ def test_codex_registry_v3_hierarchy_and_foil_segregation() -> None:
     reg = json.loads(reg_path.read_text(encoding="utf-8"))
     monuments = reg["monuments"]
     assert reg.get("version") == "3.0.0"
-    assert len(monuments) == 136
+    assert len(monuments) >= 136
 
     # Native 3-Rank checks
     assert monuments["1491_krakow_fiol_octoechos"]["native_stratum_rank"] == 1

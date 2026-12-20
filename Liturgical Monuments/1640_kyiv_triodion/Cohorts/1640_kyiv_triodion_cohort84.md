@@ -5,18 +5,18 @@
 *Theotokion:*
 In two wills and essences hast thou given birth for us unto the Father's only-begotten Son, O Virgin, Who became man, that the supremely divine One might show us to be partakers of the divine nature, O most pure one![^2936]
 
-*Another [Canon], by Sir Theodore. Tone 6, Ode 9. Heirmos: Conception without seed...*[^2937]
+*Another Heirmos: Conception without seed...*[^2937]
 *Troparion:*
 Lazarus spends a second day in the tomb today, and over him Mary and Martha shed tears as his devoted sisters; but Christ comes unto him with the divine Apostles, to show forth a great sign![^2938]
 
 *Troparion:*
-O all-destructive death, receive thou dissolution, and let thy gatekeepers watch the bolts; for Christ shall crush thy gates like a thunderbolt, having raised up Lazarus; drink this first, O Hades! The Prophet cries aloud to thee with us![^2939]
+O all-destructive death, receive thou dissolution, and let thy gatekeepers watch the bolts; for Christ shall crush thy gates by a word, having raised up Lazarus; drink this first, O Hades! The Prophet cries aloud to thee with us![^2939]
 
 *Triadicon:*
 O Father of the One, Sole Begetter of the only-begotten Son; and O One of the One, Light, Radiance of the Light; and Thou alone One of the One God, Holy Spirit of the Lord, truly being the Lord: O Holy Trinity, Unity, save me who theologize Thee![^2940]
 
 *Theotokion:*
-The wonder of thy childbearing astonishes me, O all-immaculate one: how dost thou conceive without seed Him Who cannot be contained? How alone dost thou remain a virgin having given birth as a mother? Accepting with faith that which is above nature, bow down to Him Who is born, for whatsoever He wills, He also can do![^2941]
+The wonder of thy childbearing astonishes me, O all-immaculate one: how dost thou conceive without seed Him Who cannot be contained? Say, how dost thou remain a virgin having given birth as a mother? Accepting with faith that which is above nature, let us bow down to Him Who is born, for whatsoever He wills, He also can do![^2941]
 
 *Troparion:*
 *Glory to Thee, our God, glory to Thee.*
@@ -45,7 +45,7 @@ Being in torments, the holy ones cried aloud, rejoicing: This is our commerce wi
 Chosen out of all generations, give ear unto our voice, and grant the requests of our souls, deliverance from passions and sicknesses, for the sake of the Apostles, O thou who canst do all things as the Mother of God![^2949]
 *Then: It is good to give praise unto the Lord...*[^2950]
 
-## ON THE SAME THURSDAY, AT THE SIXTH HOUR[^2951]
+*On the same Thursday, at the Sixth Hour.*[^2951]
 
 *Troparion of the Prophecy, Tone 7:*
 Forget not the voices of Thy suppliants, O Lord; remember that we have ever placed our trust in Thee, the Almighty, and help us, O Merciful One![^2952]
@@ -212,7 +212,7 @@ O most marvelous wonder! O awesome mystery! O fearful undertaking! cried the Vir
 *Sessional Hymn of Sir Joseph. Tone 4, Podoben: "Speedily anticipate" (Ско́рѡ предварѝ):*
 A pair of disciples is sent to bring the colt, even as it is written, whereon Christ, having mounted, shall enter in beauty, to receive divine praise from infants. Therefore let us eagerly go to meet Him, bringing unto Him the branches of virtues by our deeds![^2977]
 *Glory... the same. Both now... Stavrotheotokion:*
-O all-hymned Virgin, Mother of Christ God, a sword pierced through thine all-holy soul when thou sawest Thy Son and God voluntarily crucified; Whom cease not to entreat, O blessed one, that He may grant unto us remission of sins in the season of the Fast![^2978]
+O all-hymned Virgin, Mother of Christ God, a sword pierced through thine all-holy soul when thou sawest thy Son and God voluntarily crucified; Whom cease not to entreat, O blessed one, that He may grant unto us remission of sins in the season of the Fast![^2978]
 
 *After the 3rd Stichology, Sessional Hymn of Sir Theodore. Tone 4, Podoben: "Having risen from the dead" (Въскрⷭ҇съ и҆ме́:):*
 A pair of disciples is sent today to bring the colt unto the Master of all; He comes to sit upon it, Who is borne by the multitudes of Seraphim; He begins to make manifest unto the human race the One Who first took captive through Lazarus all-destroying death, ruler of the world![^2979]
@@ -248,6 +248,4 @@ O all-immaculate Trinity, Father, Son, and all-creating Spirit, blessed Godhead,
 *Theotokion:*
 Beholding Thee unjustly nailed to the Cross, O Christ, she that bore Thee, seeing the blood and water flowing from Thy life-bearing ribs, was consumed with motherly compassion; for she knew Thee as her Son![^2990]
 
-*Troparion:*
-*Glory to Thee, our God, glory to Thee.*
-[Redouble...][^2991]
+*Glory to Thee, our God, glory to Thee.*[^2991]

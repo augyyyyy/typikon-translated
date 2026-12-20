@@ -8,7 +8,7 @@
 [^1820]: Idiomelon Sticheron at the Aposticha of Wednesday Matins, Tone 8. The printed heading contains the printer's erratum "Гла́съ, н҃" (Tone 50) for "Гла́съ, и҃" (Tone 8).
 [^1821]: Conclusion of the Tone 8 Idiomelon Sticheron at the Aposticha of Wednesday Matins from fol. 649v (physical leaf p662).
 [^1822]: Sticheron at the Aposticha of Wednesday Matins, Tone 3. Verse: Ps. 89:14 LXX (MT 90:14).
-[^1823]: Martyrikon Sticheron at the Aposticha of Wednesday Matins, Tone 3. Verse: Ps. 89:17 LXX (MT 90:17).
+[^1823]: Martyrikon Sticheron at the Aposticha of Wednesday Matins, Tone 3. Verse: Ps. 89:17 LXX (MT 90:17). The printed rubric reads "Трⷪ҇и:" (a printer's erratum for "Мч҃:", Martyrikon).
 [^1824]: Systematic typesetter erratum in the Kathisma numbering at the Lenten Little Hours on Wednesday of the Fifth Week: The printed text sets "Ка́: г҃і" (13), "д҃і" (14), and "е҃і" (15) for Kathismata 3, 4, and 5 respectively, inadvertently appending an iota (і = 10) to the single-digit numeral; the accompanying psalm incipits correspond strictly to Kathisma 3 at the First Hour (Ps. 17 LXX), Kathisma 4 at the Third Hour (Ps. 24 LXX), and Kathisma 5 at the Sixth Hour (Ps. 32 LXX).
 [^1825]: Troparion of the Prophecy at the Sixth Hour, Tone 4.
 [^1826]: Conclusion of the Troparion of the Prophecy at the Sixth Hour from fol. 650v (physical leaf p663).
@@ -43,7 +43,7 @@
 [^1855]: Sticheron 13 (Nu) of the Great Canon: "При́зри ѻ҆́комъ..." (Νεῦσον ὄμματι...).
 [^1856]: Sticheron 14 (Xi) of the Great Canon: "Ме́чъ ꙋ҆гото́ва Велїа́ръ..." (Ξίφος ἡτοίμασε Βελίαρ...).
 [^1857]: Sticheron 15 (Omicron) of the Great Canon: "Ве́сь страсте́мъ порабо́тихсѧ..." (Ὅλος τοῖς πάθεσιν ἐδουλώθην...).
-[^1858]: Sticheron 16 (Pi) of the Great Canon from fol. 656v (physical leaf p669): "Блꙋ́дница слеза́ми ѡ҆кроплѧ́етъ..." (Πόρνη τοῖς δάκρυσι...).
+[^1858]: Sticheron 16 (Pi) of the Great Canon on fol. 657 (physical leaf p670; catchword on fol. 656v / p669): "Блꙋ́дница слеза́ми ѡ҆кроплѧ́етъ..." (Πόρνη τοῖς δάκρυσι...).
 [^1859]: Rubric directing that the remaining alphabetical stichera of the Great Canon use the refrain "Glory to Thee, our God, glory to Thee."
 [^1860]: Sticheron 17 (Rho) of the Great Canon: "Скве́рнꙋ ѡ҆чстити..." (Ῥύπον ἐκκάθαρον...).
 [^1861]: Sticheron 18 (Sigma) of the Great Canon: "У҆твердѝ Вл҃ко..." (Στήριξον Δέσποτα...).

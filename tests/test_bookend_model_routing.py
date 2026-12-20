@@ -184,7 +184,7 @@ def test_argon_review_queue_4_signals(tmp_path):
     assert res["total_queued_leaves"] == 4
     assert res["unresolved_quarantines"] == 1
 
-    q_data = json.loads((ws / "Audit_Reports" / "argon_review_queue.json").read_text(encoding="utf-8"))
+    q_data = json.loads((ws / "data" / "redo_queue.json").read_text(encoding="utf-8"))
     items_map = {it["leaf_num"]: it for it in q_data["items"]}
     assert 1 not in items_map
     assert any("epigraphic_uncertainty_marker" in r for r in items_map[2]["reasons"])
@@ -261,7 +261,8 @@ def test_phase_2_argon_audit_batching_and_quarantine_gate(monkeypatch, tmp_path)
 
     fake_ws = tmp_path / "mon7_ws"
     (fake_ws / "Audit_Reports").mkdir(parents=True)
-    queue_file = fake_ws / "Audit_Reports" / "argon_review_queue.json"
+    queue_file = fake_ws / "data" / "redo_queue.json"
+    queue_file.parent.mkdir(parents=True, exist_ok=True)
 
     fake_registry = {
         "monuments": {
@@ -751,15 +752,42 @@ def test_v9_compact_json_stdout_and_emit_monument_workflow(monkeypatch, tmp_path
     emitted = emit_monument_workflow.emit_monument_workflow_script("1895_dmitrievsky_vol1")
     assert emitted["execution_primitive"] == "run_workflow"
     assert emitted["worker_model"] == "inherit"
+    assert emitted["sub_batch_units"] == 5
+    assert emitted["parallel_leaf_workers"] == 2
+    assert emitted["max_warm_worker_context_tokens"] == 80000
     assert emitted["session_brake_max_leaves"] == 300
     assert emitted["session_brake_max_cohorts"] == 30
     assert len(emitted["cohort_ids"]) == 30
+    assert "SUB_BATCH_UNITS = 5" in emitted["script"]
+    assert "PARALLEL_LEAF_WORKERS = 2" in emitted["script"]
     assert "LEAF_RESULT_SCHEMA =" in emitted["script"]
     assert "schema=LEAF_RESULT_SCHEMA" in emitted["script"]
     assert 'model="inherit"' in emitted["script"]
     assert "await pipeline(COHORTS, run_cohort)" in emitted["script"]
-    assert "await parallel(leaf_briefs, run_leaf)" in emitted["script"]
+    assert "await parallel(wave, run_warm_sub_batch)" in emitted["script"]
+    assert "await worker(turn_prompt, LEAF_RESULT_SCHEMA)" in emitted["script"]
+    assert "You are ephemeral_translator" in emitted["script"]
+    assert "immediately checkpoint" in emitted["script"].lower()
     compile(emitted["script"], "<workflow>", "exec", flags=ast.PyCF_ALLOW_TOP_LEVEL_AWAIT)
+
+    # Verify deterministic 2x5 partitioning and partial-cohort partitioning (7 leaves -> 5 + 2)
+    batches_10 = emit_monument_workflow.partition_leaf_sub_batches([{"leaf_num": i} for i in range(1, 11)], 5)
+    assert [len(b["leaves"]) for b in batches_10] == [5, 5]
+    batches_7 = emit_monument_workflow.partition_leaf_sub_batches([{"leaf_num": i} for i in range(1, 8)], 5)
+    assert [len(b["leaves"]) for b in batches_7] == [5, 2]
+
+    ast_res = emit_monument_workflow.verify_subgate_3d_ast("1895_dmitrievsky_vol1")
+    assert ast_res["status"] == "PASS"
+    assert ast_res["subgate_3d_ast_verified"] is True
+
+    # Verify resolve_worker_subagent_model accepts Pure Gemini 4 Neon pins
+    neon_pin = tmp_path / "NEON_EPOCH_PIN.json"
+    neon_pin.write_text(
+        json.dumps({"pinned_model_id": "gemini-4-neon-medium", "subagent_model_parameter": "inherit"}),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(orchestrator_state, "EPOCH_PIN_FILE", neon_pin)
+    assert orchestrator_state.resolve_worker_subagent_model() == "inherit"
 
     indented_wf = "\n".join("    " + ln for ln in emitted["script"].splitlines())
     wf_tree = ast.parse(f"async def __wf_test__():\n{indented_wf}\n")
@@ -792,6 +820,60 @@ def test_v9_compact_json_stdout_and_emit_monument_workflow(monkeypatch, tmp_path
     assert len(lines) == 1
     assert len(lines[0].encode("utf-8")) <= 2000
     assert json.loads(lines[0])["status"] == "OK"
+
+
+def test_verify_cohort_emits_targeted_neon_retry_label(monkeypatch, tmp_path):
+    """Verifies verify_cohort_and_advance labels retries 'TARGETED NEON RETRY' under gemini-4-neon* pins."""
+    _sandbox_mon7_env(monkeypatch, tmp_path)
+    neon_pin = tmp_path / "NEON_EPOCH_PIN.json"
+    neon_pin.write_text(
+        json.dumps(
+            {
+                "spoke": "Translation",
+                "pinned_model_id": "gemini-4-neon-medium",
+                "coordinator_model_id": "gemini-4-neon-high",
+                "subagent_model_parameter": "inherit",
+                "forbidden_subagent_models": ["flash", "flash_lite"],
+                "enforce_pre_invocation_pin": False,
+            },
+            indent=2,
+        ),
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(orchestrator_state, "EPOCH_PIN_FILE", neon_pin)
+
+    ws = tmp_path / "mon7_ws"
+    (ws / "Source Text").mkdir(parents=True)
+    (ws / "Draft").mkdir(parents=True)
+    (ws / "Audit_Reports").mkdir(parents=True)
+    (ws / "Source Text" / "1895_dmitrievsky_vol1_cohort1_source.txt").write_text(
+        "".join(f"=== LEAF p{p} ===\nSlavonic {p}\n" for p in range(1, 11)),
+        encoding="utf-8",
+    )
+    (ws / "Draft" / "1895_dmitrievsky_vol1_cohort1_raw_draft.md").write_text(
+        "".join(f"=== LEAF p{p} ===\nEnglish {p}\n" for p in range(1, 11)),
+        encoding="utf-8",
+    )
+    (ws / "Draft" / "1895_dmitrievsky_vol1_cohort1_footnotes.txt").write_text("", encoding="utf-8")
+    (ws / "Audit_Reports" / "cohort1_small_pause_report.json").write_text(
+        json.dumps({"failed_gates": ["gate_1b_slop"], "failed_leaves": [3]}),
+        encoding="utf-8",
+    )
+
+    orchestrator_state.set_monument("1895_dmitrievsky_vol1")
+    autonomous_orchestrator.unlock_flash_sprint("1895_dmitrievsky_vol1")
+    monkeypatch.setattr(autonomous_orchestrator, "run_gate", lambda **kwargs: 1)
+
+    res = autonomous_orchestrator.verify_cohort_and_advance(
+        monument_id="1895_dmitrievsky_vol1",
+        cohort_num=1,
+        quiet=True,
+    )
+    assert res["status"] == "RETRY_ON_FLASH"
+    assert res["model"] == "inherit"
+    assert res["prompt"].startswith("TARGETED NEON RETRY (Attempt 1/1) for ")
+    assert "TARGETED FLASH RETRY" not in res["prompt"]
+
 
 
 

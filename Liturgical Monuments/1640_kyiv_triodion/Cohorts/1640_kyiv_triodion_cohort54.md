@@ -77,18 +77,18 @@ embracing the Precious Cross, and unto it let us cry aloud: O all-honored Cross,
 
 *Sticheron:* Drawing near, draw ye inexhaustible waters, poured forth by the grace of the Cross (Isa. 12:3);[^1408] beholding the Holy Tree lying before us, the fountain of gifts, watered by the Blood and water of the Master of all (John 19:34), Who was willingly lifted up thereon and hath raised up the earthly!
 
-*Verse: Exalt ye the Lord our God, and worship the footstool of His feet, for He is holy (Ps. 98:5 LXX):*[^1409]
+*Verse: Exalt ye the Lord our God, and worship the footstool... (Ps. 98:5 LXX):*[^1409]
 *Sticheron:* The confirmation of the Church, the dominion of kings, the boast and salvation of monastics art thou, O all-honored Cross! Therefore, bowing down in worship before thee, we are illuminated in heart and soul today by the Divine grace of Him Who was nailed upon thee, Who shattered the dominion of the deceiver and blotted out the curse!
 
-*Verse: For God is our King of old, He hath wrought salvation in the midst of the earth (Ps. 73:12 LXX):*[^1410]
+*Verse: For God is our King of old, He hath wrought salvation... (Ps. 73:12 LXX):*[^1410]
 *Repeat the first Sticheron: "With voices let us shout aloud..."*
 
 *Then: Tone 8, Idiomelon:*
-*Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not Thy poor (Ps. 9:33 LXX):*[^1411]
+*Verse: Arise, O Lord my God, let Thy hand be lifted up; forget not the poor (Ps. 9:33 LXX):*[^1411]
 The Lord of all taught us by a parable to flee the haughty mind of the wicked Pharisees, and instructed all not to think more highly than one ought to think (Rom. 12:3), having Himself become an image and pattern, even unto Crucifixion and death, having emptied Himself (Phil. 2:7–8).[^1412] Giving thanks, therefore, with the Publican let us say: O God Who didst suffer for us and didst remain impassible, deliver us from passions, and save our souls!
 
 *Glory: the same Sticheron.*
-*Now and ever: "Most blessed art thou, O Virgin Theotokos." Great Doxology.*
+*Now and ever: "Most blessed art thou..." Great Doxology.*
 
 === LEAF p537 ===
 *And when we begin to sing: "Glory to God in the highest": then the Priest comes, vested in all the priestly vestments. [Or if there be a senior priest anywhere, it is proper for this to be performed by the foremost in both of their places.] And taking the censer, he censes the Holy Table and the Precious Cross; then he takes it upon the Diskos with its case upon his head, and goes out from the left side of the altar through the north door, two candles and censers preceding him, and goes as far as the church doors.*

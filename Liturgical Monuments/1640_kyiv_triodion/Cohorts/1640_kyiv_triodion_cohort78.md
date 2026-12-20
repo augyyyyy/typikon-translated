@@ -1,12 +1,12 @@
 === LEAF p771 ===
-*Another Heirmos, Tone 6. The Creator of creation:*[^2401]
+*Another Heirmos: The Creator of creation:*[^2401]
 
 *Troparion:* O holy choirs of Martyrs, remember in love those who praise you, and who supremely exalt Christ unto the ages![^2402]
 
 *Troparion:* Being cut down by the sword, the Martyrs rejoiced, praising Christ and supremely exalting Him unto all ages![^2403]
 
 *Verse: Let us bless the Father, and the Son, and the Holy Spirit, the Lord.*[^2404]
-*Triadikon:* Strangely and wondrously the Trinity is divided, and remains undivided as God; supremely exalt Her unto all ages![^2405]
+*Triadikon:* Strangely and marvelously the Trinity is divided, and remains undivided as God, Whom we supremely exalt unto all ages![^2405]
 
 *Theotokion:* The young Virgin brought forth, for God was incarnate of Her; let all creation praise Him unto the ages![^2406]
 
@@ -19,7 +19,7 @@
 *Verse: We praise, bless, and worship the Lord, singing:*[^2411]
 *Katavasia:* *The Creator of creation, before Whom the Angels tremble, praise, O ye peoples, and supremely exalt Him unto all ages!*[^2412]
 
-*Ode 9. Heirmos: Let every earthborn mortal leap for joy in spirit, bearing his torch; and let the nature of the bodiless minds celebrate with honor the sacred festival of the Mother of God, and cry aloud: Rejoice, all-blessed Theotokos, pure Ever-Virgin!*[^2413]
+*Ode 9. Heirmos: Let every earthborn...*[^2413]
 
 *Troparion:* That we the faithful may cry unto thee: "Rejoice!", having through thee become partakers of everlasting joy: deliver us from the assaults of barbarian captivity, and from every other plague, O Maiden, which comes upon sinful men on account of the multitude of transgressions![^2414]
 
@@ -30,13 +30,13 @@
 
 *Troparion:* O Dove who didst bring forth the Merciful One, rejoice, Ever-Virgin! Rejoice, Boast of all the venerable, and Crowning of the sufferers! Rejoice, divine Adornment of all the righteous, and Salvation of us the faithful![^2417]
 
-*Troparion:* Spare Thy heritage, O God, overlooking all our sins now, having Her to intercede with Thee Who on earth bore Thee without seed, O Christ, Who because of Thy great mercy didst desire to take human form![^2418]
+*Troparion:* Spare Thy heritage, O God, overlooking all our sins now, having Her to intercede with Thee who on earth bore Thee without seed, O Christ, Who because of Thy great mercy didst desire to take human form![^2418]
 
 *Another Heirmos, Tone 6. It is not possible for man to see God:*[^2419]
 
 *Troparion:* Having shone forth like light and like the sun, the Martyrs enlightened all the earth with the rays of piety and with the beacons of wonders, and dispersed the darkness of polytheism; by their prayers, O our God, have mercy upon us![^2420]
 
-*Troparion:* O invincible host of martyrs, strengthen us all to struggle well and to complete the stadium of the Fast, that having accomplished the work of divine life, we may be partakers of life, dwelling therein![^2421]
+*Troparion:* O invincible host of martyrs, strengthen us all to struggle well and to complete the stadium of the Fast, that having accomplished the work of divine life, we may be partakers of life, rejoicing![^2421]
 
 *Troparion:* Let Thy grace anticipate, O Lord, those who have departed from us by Thy awesome command; let Thy mercy encompass them, and guide them unto the enlightened habitations by the light of Thy countenance![^2422]
 
@@ -45,26 +45,26 @@
 === LEAF p773 ===
 ...which we offer in this time of the Fast, and present them unto God as incense![^2423]
 
-*Another Heirmos, Tone 5. Rejoice, O Isaiah:*[^2424]
+*Another Heirmos. Rejoice, O Isaiah:*[^2424]
 
 *Troparion:* Celebrating the feast of the Martyrs, today, O ye people, let us cry aloud in songs, praising Christ the Bestower of the contest, Who granted them victory over their enemies, Whom in hymns we magnify![^2425]
 
-*Troparion:* Torn by iron claws and severed limb by limb by swords, you appeared well-pleasing unto Christ, O all-praised Martyrs; therefore, now dwelling in the heavens, pray for us all![^2426]
+*Troparion:* Torn by iron claws and severed limb by limb by swords, you appeared well-pleasing unto Christ, O all-praised Martyrs; therefore, now rejoicing in the heavens, pray for all![^2426]
 
 *Triadikon:* One in essence do we hymn Thee, O beginningless Trinity, honored, life-originating, indivisible Unity: unbegotten Father, and begotten Word and Son, and Holy Spirit; save us who hymn Thee![^2427]
 
 *Theotokion:* Beyond understanding is thy childbearing, O Mother of God, for without a man was the conception in thee, and virginal was the birth, for He that was born is God; Whom magnifying, we call thee blessed, O Virgin![^2428]
 
-*Verse: Unto the saints that are in His earth, the Lord hath made marvelous all His will in them.*[^2429]
+*Verse: Unto the saints that are in His earth, He hath made marvelous...*[^2429]
 *Troparion:* The valiant army of the King of all and God, the martyrs, let us crown with songs, O ye people; for they visibly conquered the demonic hosts, and praising them, we magnify the Master![^2430]
 
-*Verse: Blessed are they whom Thou hast chosen and taken to Thyself, O Lord.*[^2431]
+*Verse: Blessed are they whom Thou hast chosen and received.*[^2431]
 *Troparion:* When Thou shalt raise up all Thy creation to be judged, O Christ, have mercy on Thy faithful servants whom Thou hast received, forgive them their transgressions committed in this life, and give them rest with Thy saints unto the ages![^2432]
 
 *Katavasia:* *Rejoice, O Isaiah! The Virgin was with child, and brought forth a Son, Emmanuel, God and man, Dayspring is His name; Whom magnifying, we call thee blessed, O Virgin!*[^2433]
 
 === LEAF p774 ===
-*Exapostilarion, Tone 2, Podoben: "Give ear, ye women" (Жены оуслышите):* The mystery which was from the ages is made known today: God the Word, the Son of the Virgin Mary, out of compassion becomes man, and Gabriel announces the joy of the Annunciation. With him let us all cry aloud: Rejoice, O Mother of the Lord![^2434]
+*Exapostilarion, Podoben: "Give ear, ye women" (Жены оуслышите):* The Divine mystery which was from the ages is made known today: God the Word out of compassion becomes the Son of the Virgin Mary, and Gabriel announces the joy of the Annunciation. With him let us all cry aloud: Rejoice, O Mother of the Lord![^2434]
 
 *At the Praises: Let every breath. We set 4 stichera, and we sing Stichera, Tone 4, Podoben: "As one noble among the martyrs" (Я́кѡ до́бля):*[^2435]
 
@@ -89,17 +89,17 @@ A tongue which she knew not did the Theotokos hear, for the Archangel spoke unto
 *At the Liturgy:*
 *The Beatitudes, from the Canon of the Akathist, Ode 3 and Ode 6, and of the Four-Ode Canon.*[^2441]
 
-*Prokeimenon, Tone 3. Song of the Theotokos: My soul doth magnify the Lord, and my spirit hath rejoiced in God my Savior.*[^2442]
-*Verse: For He hath regarded the low estate of His handmaiden.*[^2443]
+*Prokeimenon, Tone 3. Song of the Theotokos: My soul magnifies the Lord...*[^2442]
+*Verse: For He hath regarded...*[^2443]
 
-*Epistle: One for the day, to the Hebrews, Pericope 322: "Brethren, Christ having come..." (Heb. 9:11-14). Another, for the Theotokos, to the Hebrews, Pericope 320: "Brethren, the first tabernacle had..." (Heb. 9:1-7).*[^2444]
+*Epistle: One for the day, to the Hebrews, Pericope 322: "Brethren, not made with hands..." (Heb. 9:11-14). Another, for the Theotokos, to the Hebrews, Pericope 320: "Brethren, the first tabernacle had..." (Heb. 9:1-7).*[^2444]
 
 *Alleluia, Tone 8: Give ear, O daughter, and see, and incline thine ear.*[^2445]
 *Verse: The rich among the people shall entreat thy countenance.*[^2446]
 
 *Gospel: For the day, from Mark, Pericope 35: "At that time, Jesus went out and His disciples..." (Mark 8:27-31). Another, for the Theotokos, from Luke, Pericope 54: "At that time, Jesus entered into a certain village..." (Luke 10:38-42; 11:27-28). According to others, Pericope 4: "At that time, Mary arose..." (Luke 1:39-49, 56).*[^2447]
 
-*Communion Verse: I will take the cup of salvation, and call upon the name of the Lord. Alleluia.*[^2448]
+*Communion Verse: I will take the cup of salvation...*[^2448]
 
 *At the Trapeza: We eat two cooked dishes with oil, and we drink wine, giving thanks unto our all-hymned Sovereign Lady, the Theotokos, for the miracle that was wrought by Her.*[^2449]
 
@@ -156,7 +156,7 @@ The snaring of the soul and the passions of the flesh thou didst cut down with t
 *Canons, 3: The Resurrectional Canon with its Theotokion on 6; the present Triodion on 4; and of the Venerable Mother on 4.*[^2466]
 
 *Canon on the Rich Man and Lazarus. Ode 1, Tone 8.*
-*Heirmos: Having crossed the water as if it were dry land, and having escaped the wickedness of Egypt, the Israelite cried aloud: Let us sing unto our Deliverer and God!*[^2467]
+*Heirmos: Having crossed the water:*[^2467]
 
 *Troparion:* The wealth of pleasures hath forsaken me, who rejoiced each day in wanton pleasure like the rich man; therefore I pray Thee, O Savior: deliver me from the fire, even as Thou didst Lazarus![^2468]
 
@@ -179,7 +179,7 @@ The snaring of the soul and the passions of the flesh thou didst cut down with t
 
 *Theotokion:* O the multitude of Thy tender mercy, O my God, and Thine ineffable condescension: how through the consolations of Thy Mother, Thou didst liken her who was formerly a harlot unto the Angels, as pure and undefiled![^2476]
 
-*Ode 3. Heirmos: Thou art the confirmation of those that run unto Thee, O Lord; Thou art the light of the darkened, and my spirit hymns Thee!*[^2477]
+*Ode 3. Heirmos: Thou art the confirmation:*[^2477]
 
 *Troparion:* Even as Thou didst save Lazarus from the flame, O Christ, so deliver me, Thine unworthy servant, from the fire of Gehenna![^2478]
 
@@ -206,4 +206,4 @@ Having bridled all wanton fleshly stirrings by ascetic labors, thou didst show f
 *Glory... Both now... Theotokion, Podoben (Подо́бенъ):*
 The Heavenly Gate and the Ark, the All-Holy Mountain, the radiant Cloud let us hymn, the Unburnt Bush, the spiritual Paradise, the recall of Eve, the great treasure of all the universe; for in Her salvation was wrought for the world, and remission of ancient transgressions. Therefore also we cry unto Her: Pray Thou unto Thy Son and God to grant remission of sins unto those who piously worship Thy all-holy childbearing![^2488]
 
-*Ode 4. Heirmos: I have heard, O Lord, the mystery of Thy dispensation; I have considered Thy works, and have glorified Thy Divinity!*[^2489]
+*Ode 4. Heirmos: I have heard, O Lord:*[^2489]

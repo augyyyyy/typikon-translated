@@ -1,11 +1,11 @@
 === LEAF p511 ===
 *If we do not celebrate the Presanctified Liturgy, see the instruction (see fol. 493)[^1351]. Only: At the Aposticha: Glory: to the saint of the temple; Both now: Theotokion, Tone 6: "Thou art our God" (seek on Meatfare Saturday: at Matins, at the Sessional Hymns, Tone 4). On the same Friday we sing at Compline the service of the saint of the Menaion who falls on this day, on account of the Sunday of the Adoration of the Cross.*
 
-*If there fall on this Third Saturday of the Fast the Finding of the Head of the Forerunner, or the Forty Martyrs: their service is sung as on the Second Saturday of the Fast. Only the Canon of the Temple is sung with the Heirmos to 6; and of the Forerunner, or [of the Forty Martyrs] (see fol. 493)[^1352]. And Mark's Chapter, Chapter 66.*[^1353]
+*If there fall on this Third Saturday of the Fast the Finding of the Head of the Forerunner, or the Forty Martyrs: their service is sung as on the Second Saturday of the Fast. Only the Canon of the Temple is sung with the Heirmos to 6; and of the Forerunner, to 8 (see fol. 493)[^1352]. And Mark's Chapter, Chapter 66.*[^1353]
 
 *Markian Chapter 80: If there fall on the Third or Fourth Saturday of the Fast the Annunciation of the Most Holy Theotokos:*[^1354]
 
-*On Friday evening: Kathisma: "Unto the Lord when I was in affliction" (Ps. 119 LXX [120]). Stichera on 10: Idiomelon of the day, 2; and of the feast, 8. Glory... Both now...: Of the feast. And the Readings are read: first of the day, and after them of the feast, 5: "Moses beheld" (Exod. 3:1–8), 1; "The Lord created me" (Prov. 8:22–30), 3, which shall be from that of the day; and the other two readings. And the Presanctified Liturgy.*[^1355]
+*On Friday evening: Kathisma: "Unto the Lord when I was in affliction" (Ps. 119 LXX [120]). Stichera on 10: Idiomelon of the day, 2; and of the feast, 8. Glory... Both now...: Of the feast. And the Readings are read: first of the day, and after them of the feast, 5: "Moses beheld" (Exod. 3:1–8), 1; "The Lord created me" (Prov. 8:22–30), 3, which is from that of the day; and the other two readings. And the Presanctified Liturgy.*[^1355]
 
 *At the same hour of the night, we sing Great Compline: when we reach the Canticle of the Prophet Isaiah, we sing "God is with us" [in the same manner as we do on fast days] on both choirs. After the 1st Trisagion, Troparion of the feast. After the 2nd Trisagion, Kontakion of the feast. After "Glory to God in the highest": Procession. And the rest as above (see fol. 474).*[^1356]
 

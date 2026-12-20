@@ -1,6 +1,6 @@
-# 3-Phase Bookend Hybrid Model Routing & Sequestered Concurrency Playbook
+# 3-Phase Pure Gemini 4 Neon Routing & Sequestered Concurrency Playbook
 
-## 1. Phase 0: Bookend Planning (`PHASE_0_ARGON_PLANNING` — `Gemini 4 Carbon / Argon (High)`)
+## 1. Phase 0: Bookend Planning (`PHASE_0_ARGON_PLANNING` — `Gemini 4 Neon (High)`)
 
 ### 1.1 Preflight & Vision Budget Contract
 1. Initialize or inspect the target monument:
@@ -31,19 +31,20 @@
      ```
   4. This marks the monument `"status": "failed"` (`"wave": 5`), moves it to the back of `Liturgical Monuments/codex_registry.json`, and emits the next monument's Rule 19 onboarding prompt.
 
-### 1.3 Phase 0 → Phase 1 Circuit-Breaker (`--unlock-flash-sprint`)
+### 1.3 Phase 0 → Phase 1 Circuit-Breaker (`--unlock-flash-sprint`) & CAPC `90K / 15m` Guard
 - `prepare_cohort()` and `--step` are programmatically blocked from emitting a Cohort 1 subagent manifest while `small_pause_gate_status == "PHASE_0_ARGON_PLANNING_LOCKED"`.
-- After the human operator approves `implementation_plan.md` and pins the Main Window UI dropdown per `_brain/EPOCH_PIN.json` (`Gemini 4 Hydrogen (High)`), unlock the sprint:
+- **CAPC `90K / 15m` Cold-`/compact` Guard**: Run `/compact` **only when cache-warm** (`< 10m` idle at `>= 140K` tokens). Once a tab sits idle `>= 15m` at `>= 90K` tokens, **ban cold `/compact`** and rotate to a fresh `< 25K`-token tab via the `Stop`-prestaged `compact_handoff.md` (`"take over from <uuid>"`).
+- After the human operator approves `implementation_plan.md` and aligns `_brain/EPOCH_PIN.json` to Pure Gemini 4 Neon (`coordinator_model_id: "gemini-4-neon-high"`, `pinned_model_id: "gemini-4-neon-medium"`, `zero_ui_dropdown_switching: true`; retiring Carbon/Hydrogen defaults post-canary), unlock the sprint:
   ```powershell
   py scripts/autonomous_orchestrator.py --unlock-flash-sprint --monument <ID>
   ```
 
 ---
 
-## 2. Phase 1: Epoch-Pinned Sprint (`PHASE_1_FLASH_SPRINT` — `Gemini 4 Hydrogen (High)`)
+## 2. Phase 1: Pure-Neon Warm Sub-Batch Sprint (`PHASE_1_FLASH_SPRINT` — `Gemini 4 Neon (Medium)`)
 
-### 2.1 Stateless `run_workflow` & Lean Worker Subagent (`ephemeral_translator`)
-- Phase 1 dispatches via the stateless `run_workflow` loop emitted by `py scripts/emit_monument_workflow.py --monument <ID> --out scratch/run_<ID>.py --json` (`pipeline()` over cohorts up to the SME-05 300-leaf/30-cohort brake, calling `parallel()` over 10 single-leaf `agent(..., schema=LEAF_RESULT_SCHEMA, type_name="ephemeral_translator", model="inherit")` workers; unpinned floating aliases are prohibited by `SME-01`).
+### 2.1 Stateless `run_workflow` & `2 x 5`-Leaf Warm Workers (`ephemeral_translator`)
+- Phase 1 dispatches via the stateless `run_workflow` loop emitted by `py scripts/emit_monument_workflow.py --monument <ID> --out scratch/run_<ID>.py --json` (`pipeline()` over cohorts up to the SME-05 300-leaf/30-cohort brake, calling `parallel()` over **`2` warm workers x `5` leaves each**, `<= 80K` peak context, amortizing Step-1 startup prefixes by `80%`, using persistent `worker = agent(..., schema=LEAF_RESULT_SCHEMA, type_name="ephemeral_translator", model="inherit")` with immediate per-leaf fragment checkpointing to disk before `--assemble-cohort`; unpinned floating aliases are prohibited by `SME-01`).
 - Runtime tool calls and post-cohort trajectories are enforced by `.agents/scripts/governance_gate.py` (`PreToolUse` hook, `timeout: 15`) and `scripts/audit_transcript_trajectory.py` (Vector 11):
   1. Blocks `search_web` (`Rule 1` & `Rule 16`).
   2. Blocks `.py` generator script creation (`SGC-01A`) and restricts file writes strictly to `Source Text/`, `Draft/`, `Audit_Reports/`, `scratch/`, or `.gemini/antigravity/brain/`.
@@ -71,26 +72,26 @@ When `--verify-cohort --monument <ID>` runs:
 
 ---
 
-## 3. Phase 2: Carbon / Argon Deep Audit & Grand Pause Sealing (`Gemini 4 Carbon / Argon (High)`)
+## 3. Phase 2: Deep Audit & Grand Pause Sealing (`Gemini 4 Neon (High)`)
 
 1. **Transition to Phase 2**:
-   - When `remaining_pages == 0`, the orchestrator halts at `AWAITING_ARGON_POST_SPRINT_AUDIT` (`enforce_pre_invocation_pin=false`) so the operator can switch the Main Window UI dropdown to `Gemini 4 Carbon / Argon (High)`.
+   - When `remaining_pages == 0`, the orchestrator halts at `AWAITING_ARGON_POST_SPRINT_AUDIT` (`enforce_pre_invocation_pin=false`) so the coordinator resolves queued cruxes on `Gemini 4 Neon (High)` (`zero_ui_dropdown_switching: true`).
 2. **Deep Audit Execution (`--run-argon-audit`)**:
    ```powershell
    py scripts/autonomous_orchestrator.py --run-argon-audit --monument <ID>
    ```
-   - Resolves `argon_review_queue.json` directly in parent `Carbon / Argon` if `<= 5` leaves, or via batched `Model="inherit"` `Carbon / Argon` subagents of `<= 8` leaves if `> 5` leaves, then re-verifies touched cohorts.
+   - Resolves `argon_review_queue.json` directly in parent `Gemini 4 Neon (High)` if `<= 5` leaves, or via batched `Model="inherit"` subagents of `<= 8` leaves if `> 5` leaves, then re-verifies touched cohorts.
 3. **Canonical Publication Compilation (`--compile-publication`)**:
    ```powershell
    py scripts/autonomous_orchestrator.py --compile-publication --monument <ID>
    ```
-   - Gated on `unresolved_quarantines == 0`. Runs `UniversalPublicationEngine` (`scripts/compile_final_edition.py`) and 6-Gate LCPE verification (`scripts/verify_publication_edition.py`).
+   - Gated on `unresolved_quarantines == 0`. Runs `UniversalPublicationEngine` (`scripts/compile_final_edition.py`) and 8-Gate LCPE verification (`scripts/verify_publication_edition.py`).
 4. **Sovereign Grand Pause & Automated Sealing (`--approve-grand-pause`)**:
    ```powershell
    py scripts/autonomous_orchestrator.py --approve-grand-pause --monument <ID>
    ```
    - Re-verifies `unresolved_quarantines == 0`, publication edition integrity, and leaf conservation.
-   - Copies sealed deliverables to `../Typikon Coded/Data/Inbox/`, updates `handoff_note.md`, and synchronizes `_brain/deliverables_manifest.json` + `spoke_status/translation.json` (`Step M -> Step S`).
+   - Copies sealed deliverables to `../Typikon Coded/Data/Inbox/`, updates `handoff_note.md` (`assemble_and_sync_hub.py`), synchronizes `CHRONICLE.md` (`chronicle_manager.py`), and seals `_brain/deliverables_manifest.json` + `spoke_status/translation.json` (`sync_spoke_status.py`).
    - Stages and commits scoped monument paths (`feat(<monument>): seal canonical publication edition (leaves 1..N)`) and pushes to `origin master`.
    - Emits the next monument's Rule 19 / `GLOBAL_SYSTEM_RULES.md` §10 copy-pasteable onboarding prompt (zero slash commands inside copy block) and **retires the current chat session**.
 
@@ -98,7 +99,7 @@ When `--verify-cohort --monument <ID>` runs:
 
 ## 4. Multi-Monument Sequestered Concurrency Protocol
 
-- **Explicit Target Binding (`--monument <ID>`)**: Every mutating orchestrator and gate CLI call MUST pass `--monument <ID>` (or set `$env:ACTIVE_MONUMENT_ID="<ID>"`).
+- **Explicit Target Binding (`--monument <ID>`)**: Every mutating orchestrator, work-order (`scripts/generate_work_order.py`), state (`scripts/orchestrator_state.py`), and gate CLI call MUST pass `--monument <ID>` (or set `$env:ACTIVE_MONUMENT_ID="<ID>"`).
 - **Disambiguation Circuit-Breaker (`[DISAMBIGUATION REQUIRED]`)**: When `>= 2` monuments hold `active_lease=True`, calling any mutating script without `--monument <ID>` or `ACTIVE_MONUMENT_ID` raises `RuntimeError("[DISAMBIGUATION REQUIRED]...")`. Calling read-only `py scripts/autonomous_orchestrator.py --status` displays the **Parallel Sequestered Monuments Telemetry Dashboard**.
 - **Lease Lifecycle Commands**:
   - Claim next unclaimed `"ready"` monument: `py scripts/autonomous_orchestrator.py --claim-next-monument`
