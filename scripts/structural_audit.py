@@ -31,6 +31,7 @@ if str(PROJECT_ROOT) not in sys.path:
 REGISTRY_FILE = PROJECT_ROOT / "Liturgical Monuments" / "codex_registry.json"
 
 from orchestrator_state import resolve_monument_type, load_monument_scaffold
+from lint_liturgical_slop import audit_ocr_utf8_file, SGC13_OCR_HYGIENE_CAN_FAIL, SGC13_GATE_ID
 
 BANNED_FABRICATED_HEADING_PATTERNS = [
     (re.compile(r"^#{1,6}\s+(?:At\s+(?:Sunday\s+)?(?:Midnight\s+Office|Matins|Vespers|the\s+Praises)|Sunday\s+Divine\s+Liturgy|On\s+(?:Saturday|Sunday)\s+Evening|On\s+Sunday\s+at\s+the\s+Liturgy|Canon\s+(?:to|of)\s+|Ode\s+\d+|Sessional\s+Hymn|Hypakoe|Hymns\s+of\s+Ascent|Gradual\s+Hymns|Prokeimenon|The\s+Beatitudes|Penitential\s+Stichera|Other\s+Stichera|Antiphon\s+\d+)", re.IGNORECASE), "FABRICATED_LITURGICAL_HEADING"),
@@ -113,8 +114,13 @@ def audit_structure(
     if not filepath.exists():
         raise FileNotFoundError(f"Target file not found: {filepath}")
 
-    with open(filepath, "r", encoding="utf-8") as f:
-        content = f.read()
+    ocr_hygiene_defects = audit_ocr_utf8_file(filepath)
+
+    raw_bytes = filepath.read_bytes()
+    try:
+        content = raw_bytes.decode("utf-8")
+    except UnicodeDecodeError:
+        content = raw_bytes.decode("utf-8", errors="replace")
 
     lines = content.splitlines()
 
@@ -153,6 +159,11 @@ def audit_structure(
     current_leaf: Optional[int] = None
     paragraph_count = 0
     anomalies: List[str] = []
+
+    for defect in ocr_hygiene_defects:
+        anomalies.append(
+            f"SGC13_OCR_HYGIENE (L{defect['line']}, {defect['defect_class']}): {defect['line_snippet']}"
+        )
 
     for line_num, line in enumerate(lines, 1):
         s = line.strip()
@@ -310,12 +321,15 @@ def audit_structure(
     return {
         "file": str(filepath.name),
         "passed": passed,
+        "can_fail": SGC13_OCR_HYGIENE_CAN_FAIL,
+        "gate_id": SGC13_GATE_ID,
         "paragraphs": paragraph_count,
         "headings_count": len(headings),
         "headings": headings[:15],
         "numbered_items_count": len(numbered_items),
         "number_breaks": breaks,
         "leaf_stats": leaf_stats,
+        "ocr_hygiene_defects": ocr_hygiene_defects,
         "anomalies": anomalies
     }
 
