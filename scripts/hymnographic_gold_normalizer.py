@@ -2423,7 +2423,7 @@ def refresh_monument_primitives_and_drift_companions(
     drift_ledger_md_dir = final_md_dir / f"{monument_id}_drift_ledger.json"
     drift_ledger_audit_dir = ws_dir / "Audit_Reports" / f"{monument_id}_drift_ledger.json"
     drift_report_path = final_md_dir / f"{monument_id}_drift_report.md"
-    root_audit_ledger = PROJECT_ROOT / "Audit_Reports" / f"{monument_id}_drift_ledger.json"
+    root_audit_ledger = PROJECT_ROOT / "reports" / f"{monument_id}_drift_ledger.json"
 
     if drift_ledger_md_dir.exists() or drift_ledger_audit_dir.exists():
         drift_ledger_md_dir.write_text(ledger_json_str, encoding="utf-8")

@@ -2384,8 +2384,8 @@ def harvest_telemetry(apply_calibration: bool = False) -> Dict[str, Any]:
     """
     Aggregates empirical cohort gate reports, Argon review queues, and
     engine_hardening_retrospective.json dossiers across all monuments into:
-      - Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.json
-      - Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.md
+      - reports/CROSS_MONUMENT_TELEMETRY_LEDGER.json
+      - reports/CROSS_MONUMENT_TELEMETRY_LEDGER.md
     When apply_calibration=True, writes empirical calibration summaries back into
     data/templates/publication_spec_scaffolds.json.
     """
@@ -2600,7 +2600,7 @@ def harvest_telemetry(apply_calibration: bool = False) -> Dict[str, Any]:
         "retrospective_proposals": retrospective_proposals,
     }
 
-    ledger_dir = PROJECT_ROOT / "Audit_Reports"
+    ledger_dir = PROJECT_ROOT / "reports"
     ledger_dir.mkdir(parents=True, exist_ok=True)
     ledger_json_path = ledger_dir / "CROSS_MONUMENT_TELEMETRY_LEDGER.json"
     ledger_md_path = ledger_dir / "CROSS_MONUMENT_TELEMETRY_LEDGER.md"
@@ -3053,7 +3053,7 @@ def main():
     parser.add_argument("--defer-monument", action="store_true", help="Gate 0 remediation: mark monument failed, move to back of codex_registry.json, and hand off to next monument")
     parser.add_argument("--reason", type=str, default="", help="Reason for deferring a monument via --defer-monument")
     parser.add_argument("--generate-retrospective", action="store_true", help="Synthesize engine_hardening_retrospective.{json,md} for --monument")
-    parser.add_argument("--harvest-telemetry", action="store_true", help="Aggregate cross-monument telemetry into Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.{json,md}")
+    parser.add_argument("--harvest-telemetry", action="store_true", help="Aggregate cross-monument telemetry into reports/CROSS_MONUMENT_TELEMETRY_LEDGER.{json,md}")
     parser.add_argument("--apply-calibration", action="store_true", help="Write harvested empirical distribution telemetry into publication_spec_scaffolds.json")
     parser.add_argument("--rotate-jpgs", type=int, choices=[90, 180, 270], help="Normalize rotated/inverted 300-DPI leaf JPEGs in place by 90, 180, or 270 degrees clockwise")
     parser.add_argument("--start-page", type=int, default=1, help="Start page for --rotate-jpgs (default: 1)")

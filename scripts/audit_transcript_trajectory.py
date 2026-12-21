@@ -283,7 +283,9 @@ def discover_cohort_subagent_transcript(
                     step0_content = str(step_obj.get("content") or "").lower()
                     break
             except json.JSONDecodeError:
-                pass
+                prompt_line = ln_low
+                step0_content = ln_low
+                break
             prompt_line = ln_low
             step0_content = ln_low
             break
@@ -398,14 +400,17 @@ def audit_cohort_subagent_trajectory(
             "tool_call_waste_pct": 0.0,
             "violations": [],
             "contaminated_leaves": [],
+            "malformed_json_lines": 0,
         }
 
+    malformed_json_lines = 0
     for line in lines:
         if not line.strip():
             continue
         try:
             step = json.loads(line)
         except json.JSONDecodeError:
+            malformed_json_lines += 1
             continue
 
         step_ts = str(step.get("created_at") or "")
@@ -562,6 +567,7 @@ def audit_cohort_subagent_trajectory(
         "tool_call_waste_pct": waste_pct,
         "violations": violations,
         "contaminated_leaves": sorted(contaminated_leaves),
+        "malformed_json_lines": malformed_json_lines,
     }
 
 
@@ -589,6 +595,7 @@ def build_monument_process_autopsy(
     v5c_violations_total = 0
     trajectory_violations_total = 0
     transcripts_matched = 0
+    audit_io_errors: List[str] = []
 
     # Check canonical data/redo_queue.json resolution state first so Argon-resolved leaves are credited
     redo_q_path = PROJECT_ROOT / "data" / "redo_queue.json"
@@ -622,14 +629,19 @@ def build_monument_process_autopsy(
                 for it in items
                 if it.get("status") in ("RESOLVED_BY_ARGON", "VERIFIED_DETERMINISTIC") and "leaf_num" in it
             }
-        except (OSError, json.JSONDecodeError):
-            pass
+        except (OSError, json.JSONDecodeError) as exc:
+            msg = f"redo_queue_read_error ({redo_q_path}): {exc}"
+            audit_io_errors.append(msg)
+            print(f"[audit_transcript_trajectory] Warning: {msg}", file=sys.stderr)
 
     cohort_trajectories_summary: List[Dict[str, Any]] = []
     for rep_path in cohort_reports:
         try:
             rep = json.loads(rep_path.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError):
+        except (OSError, json.JSONDecodeError) as exc:
+            msg = f"cohort_report_read_error ({rep_path}): {exc}"
+            audit_io_errors.append(msg)
+            print(f"[audit_transcript_trajectory] Warning: {msg}", file=sys.stderr)
             continue
         if rep.get("overall_status") == "PASSED":
             first_pass_cohorts += 1
@@ -723,8 +735,10 @@ def build_monument_process_autopsy(
                     total_argon_items = len(sorted_aq)
                     if write_artifacts:
                         argon_q_path.write_text(json.dumps(aq_live, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
-            except (OSError, json.JSONDecodeError, ValueError):
-                pass
+            except (OSError, json.JSONDecodeError, ValueError) as exc:
+                msg = f"argon_queue_sync_error ({argon_q_path}): {exc}"
+                audit_io_errors.append(msg)
+                print(f"[audit_transcript_trajectory] Warning: {msg}", file=sys.stderr)
 
         cohort_trajectories_summary.append({
             "cohort": c_num,
@@ -800,8 +814,10 @@ def build_monument_process_autopsy(
                 and hv_data.get("human_philologist_status") == "HUMAN_VERIFIED"
             ):
                 verification_tier = VerificationTier.HUMAN_VERIFIED
-        except (OSError, json.JSONDecodeError):
-            pass
+        except (OSError, json.JSONDecodeError) as exc:
+            msg = f"philological_verification_read_error ({human_verif_path}): {exc}"
+            audit_io_errors.append(msg)
+            print(f"[audit_transcript_trajectory] Warning: {msg}", file=sys.stderr)
 
     if unresolved_argon_total > 0:
         certification_status = "FAILED_UNRESOLVED_ARGON_QUEUE"
@@ -839,6 +855,7 @@ def build_monument_process_autopsy(
             "argon_queue_unresolved_quarantines": unresolved_quarantines,
         },
         "cohort_trajectories": cohort_trajectories_summary,
+        "audit_io_errors": audit_io_errors,
     }
 
     out_path = audit_dir / "process_autopsy_report.json"
@@ -849,8 +866,10 @@ def build_monument_process_autopsy(
                 encoding="utf-8",
                 newline="\n",
             )
-        except OSError:
-            pass
+        except OSError as exc:
+            msg = f"process_autopsy_write_error ({out_path}): {exc}"
+            audit_io_errors.append(msg)
+            print(f"[audit_transcript_trajectory] Warning: {msg}", file=sys.stderr)
 
     return autopsy_report
 

@@ -43,7 +43,7 @@ The repository was restructured into the **Monotonic Monument Hierarchy** (`Litu
 ---
 
 ## Chapter 5: The 3-Phase Bookend Hybrid Routing Architecture, `SGC-06` *Tabula Rasa* Law & Brain Control-Plane Compression
-**Date:** October – November 2026 · **Scope:** 41+ Sealed Monuments · **Historical Artifact Ledger:** [`Audit_Reports/ARTIFACT_REGISTRY.md`](Audit_Reports/ARTIFACT_REGISTRY.md)
+**Date:** October – November 2026 · **Scope:** 41+ Sealed Monuments · **Historical Artifact Ledger:** [`reports/ARTIFACT_REGISTRY.md`](reports/ARTIFACT_REGISTRY.md)
 
 Scaling autonomous execution across early-modern Kyivan, Lviv Stauropegion, and Pochaiv hymnographic and euchological codices exposed three architectural frontiers: model-tier token economics, pre-training data incursion into primary codex registries, and Antigravity's `24,000-byte` (`24 KB`) per-file rule truncation cliff.
 

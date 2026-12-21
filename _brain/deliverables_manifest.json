@@ -1,10 +1,10 @@
 {
   "schema_version": "4.3.0",
   "spoke": "Translation",
-  "generated_at_utc": "2026-12-21T01:25:00.803651+00:00",
+  "generated_at_utc": "2026-12-21T12:40:27.355108+00:00",
   "total_deliverables_indexed": 17,
-  "audit_reports_md_indexed": 8,
-  "reports_md_indexed": 1,
+  "audit_reports_md_indexed": 0,
+  "reports_md_indexed": 9,
   "deliverables": [
     {
       "deliverable_id": "CODEX_REGISTRY",
@@ -45,85 +45,85 @@
       "deliverable_id": "LAB_CHRONICLE",
       "path": "CHRONICLE.md",
       "description": "Byzantine-Ruthenian Typikon Translation Lab Chronicle & Ledger of Intent (Markers 1.0-4.0)",
-      "sha256": "aa9236ce65dce2f830cd220cc750fc209d750568ac83378ad97ccf5f30d338f0",
-      "size_bytes": 13238
+      "sha256": "0ab674687e42201022c9112aeb831d42a8c2fd12aa6bf27a0af348c830a07243",
+      "size_bytes": 13226
     },
     {
       "deliverable_id": "ATOMIC_CORPUS_LEDGER_JSON",
-      "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.json",
+      "path": "reports/ATOMIC_CORPUS_LEDGER.json",
       "description": "Machine-Readable Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger",
       "sha256": "d1c2a1d0b3c707ea662a88f373b0fd5944f4cfa52f70481ef78a6aff58e19fae",
       "size_bytes": 60367
     },
     {
       "deliverable_id": "CROSS_MONUMENT_TELEMETRY_LEDGER_JSON",
-      "path": "Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.json",
+      "path": "reports/CROSS_MONUMENT_TELEMETRY_LEDGER.json",
       "description": "Machine-Readable Cross-Monument 3-Phase Hybrid Routing & SGC-02 Telemetry Ledger",
       "sha256": "9d613076b3f159ae6b41061dae0a1031e49bb65909e3812e7ea6ec23b13757c5",
       "size_bytes": 36216
     },
     {
       "deliverable_id": "ENGINE_PARITY_AND_STRATIFICATION_REPORT",
-      "path": "Audit_Reports/41_MONUMENT_ENGINE_PARITY_AND_STRATIFICATION_REPORT.md",
+      "path": "reports/41_MONUMENT_ENGINE_PARITY_AND_STRATIFICATION_REPORT.md",
       "description": "41-Monument Engine Parity, Recensional Stratification, & Quality Gate Audit Report",
       "sha256": "0974d74721198b4e5c2dfe7333829f773d1bb26adc9847e6ef2d9482b2204115",
       "size_bytes": 11435
     },
     {
       "deliverable_id": "ARTIFACT_REGISTRY",
-      "path": "Audit_Reports/ARTIFACT_REGISTRY.md",
+      "path": "reports/ARTIFACT_REGISTRY.md",
       "description": "Sanitized Master Historical Artifact Registry (342 Tracked Deliverables)",
-      "sha256": "7a90bb587811700e18d324089af76f1bfdc29b8bd49bc98b925c65fb978f2272",
-      "size_bytes": 110872
+      "sha256": "adbdecffa75fa8e3da94dc39bf71529eb0d38cb53240766950a7290ba24cf2c2",
+      "size_bytes": 73210
     },
     {
       "deliverable_id": "ATOMIC_CORPUS_LEDGER",
-      "path": "Audit_Reports/ATOMIC_CORPUS_LEDGER.md",
+      "path": "reports/ATOMIC_CORPUS_LEDGER.md",
       "description": "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger (0 EXT_*/SAME Orphans)",
       "sha256": "b7936b7a49e60c284fb22d0c5489595b4f8a35c01da3cde4da68f826cc4278c6",
       "size_bytes": 6418
     },
     {
+      "deliverable_id": "REPORT_CHRONICLE_INDEX",
+      "path": "reports/CHRONICLE_INDEX.md",
+      "description": "Translation Spoke Chronicle & Cold-Archive Index",
+      "sha256": "c3d83cfef109fafe76385c0883fc311c8e3021505899136b95e2f4c7339f993d",
+      "size_bytes": 1825
+    },
+    {
       "deliverable_id": "CROSS_MONUMENT_TELEMETRY_LEDGER",
-      "path": "Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.md",
+      "path": "reports/CROSS_MONUMENT_TELEMETRY_LEDGER.md",
       "description": "3-Phase Bookend Hybrid Routing & Quality Gate Telemetry Ledger",
       "sha256": "e05fa7eb7d19817784957415d40fc2a1813031f25c31fd522f886951640feb1e",
       "size_bytes": 5522
     },
     {
       "deliverable_id": "REPORT_PRIMARY_WITNESS_DOWNLOAD_QUEUE",
-      "path": "Audit_Reports/PRIMARY_WITNESS_DOWNLOAD_QUEUE.md",
+      "path": "reports/PRIMARY_WITNESS_DOWNLOAD_QUEUE.md",
       "description": "Primary Witness Acquisition & Download Queue (Gate 0 Deferrals & Missing Sources)",
       "sha256": "158904a39f5e4cf08a35df5e01a2c31c97f376cecc1ca4cea72060f3e978d168",
       "size_bytes": 1472
     },
     {
       "deliverable_id": "SESSION_HANDOFF_1761_POCHAIV_MENAION_CYCLE",
-      "path": "Audit_Reports/SESSION_HANDOFF_1761_POCHAIV_MENAION_CYCLE.md",
+      "path": "reports/SESSION_HANDOFF_1761_POCHAIV_MENAION_CYCLE.md",
       "description": "Archival Session Handoff Dossier: 12-Volume 1761 Pochaiv Menaion Cycle Seal",
       "sha256": "223f3a1c8d797ef1d2903735462be9d01a4b8b25bc2d8a75e7fecd31d7f7228b",
       "size_bytes": 4420
     },
     {
       "deliverable_id": "SESSION_HANDOFF_PROMPT_4_2_GOVERNANCE_AND_PODOBEN_OVERHAUL",
-      "path": "Audit_Reports/SESSION_HANDOFF_PROMPT_4_2_GOVERNANCE_AND_PODOBEN_OVERHAUL.md",
+      "path": "reports/SESSION_HANDOFF_PROMPT_4_2_GOVERNANCE_AND_PODOBEN_OVERHAUL.md",
       "description": "Archival Session Handoff Dossier: Internal Governance Overhaul & POD.T1..8.* Normalization (Prompt 4.2)",
       "sha256": "57999e01387225625d0bb267921fd3e07491868ea594d74b2f27d06099125d83",
       "size_bytes": 4910
     },
     {
       "deliverable_id": "SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE",
-      "path": "Audit_Reports/SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE.md",
+      "path": "reports/SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE.md",
       "description": "Archival Session Handoff Dossier: Ecosystem v8.0 Hook Hardening, SessionStart, & SGC-09 Back-Wiring (Prompt 8.9)",
       "sha256": "08a93919fe167e1cff31f24b4886dc18aa83f986642f9d21d9adcdf960f7dca9",
       "size_bytes": 5592
-    },
-    {
-      "deliverable_id": "REPORT_CHRONICLE_INDEX",
-      "path": "reports/CHRONICLE_INDEX.md",
-      "description": "Translation Spoke Chronicle & Cold-Archive Index",
-      "sha256": "c25c1b54ee6fdfe6032a86cd046c95f2805718f5cfc1a7e58a91a15dab6dfc52",
-      "size_bytes": 2049
     }
   ]
 }

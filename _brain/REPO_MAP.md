@@ -6,8 +6,7 @@ Architectural index for `Projects/Translation/`.
 - `.agents/`: Spoke constitution (`AGENTS.md`), hooks (`hooks.json`), sandbox (`scripts/governance_gate.py`), 4 skills (`skills/*/SKILL.md` + `references/`).
 - `_brain/`: `EPOCH_PIN.json`, `REPO_MAP.md`, `deliverables_manifest.json`, `STAGE1A_REGISTER_AND_PROJECTION_POLICY.json`.
 - `Liturgical Monuments/`: `codex_registry.json`, `ACTIVE_ORCHESTRATOR_STATE.json`, and per-monument workspaces (`Source Text/`, `Draft/`, `Final/`, `Final MD/`, `Work_Orders/`, `Audit_Reports/`).
-- `Audit_Reports/`: Ledgers (`ATOMIC_CORPUS_LEDGER.{json,md}`, `CROSS_MONUMENT_TELEMETRY_LEDGER.{json,md}`, `ARTIFACT_REGISTRY.md`, `41_MONUMENT_ENGINE_PARITY_AND_STRATIFICATION_REPORT.md`, `PRIMARY_WITNESS_DOWNLOAD_QUEUE.md`, `SESSION_HANDOFF_*.md`).
-- `reports/`: `CHRONICLE_INDEX.md` and `archive_cold/`.
+- `reports/`: `CHRONICLE_INDEX.md`, canonical ledgers (`ATOMIC_CORPUS_LEDGER.{json,md}`, `CROSS_MONUMENT_TELEMETRY_LEDGER.{json,md}`, `ARTIFACT_REGISTRY.md`, `41_MONUMENT_ENGINE_PARITY_AND_STRATIFICATION_REPORT.md`, `PRIMARY_WITNESS_DOWNLOAD_QUEUE.md`, `SESSION_HANDOFF_*.md`), and `archive_cold/`.
 - `data/`: `epistemic_ledger.jsonl`, `liturgical_primitives_registry.json`, `byzantine_automela_concordance.json`, `dictionaries/`, `templates/`.
 - `scripts/` & `tests/`: Pipeline CLIs and hermetic pytest suites.
 - `scratch/cohorts/`: Offloaded cohort manifests and per-leaf briefs.
@@ -24,4 +23,4 @@ Architectural index for `Projects/Translation/`.
 - `py "../scripts/verify_ecosystem_integrity.py" --spoke "Translation"`
 
 ## Manifest Deliverables (`_brain/deliverables_manifest.json`)
-16 core governance/registry/ledger/handoff artifacts (`codex_registry.json`, `liturgical_primitives_registry.json`, `EPOCH_PIN.json`, `hooks.json`, `AGENTS.md`, `CHRONICLE.md`, `Audit_Reports/` ledgers & 3 `SESSION_HANDOFF_*.md` files) plus `reports/CHRONICLE_INDEX.md`.
+17 core governance/registry/ledger/handoff artifacts (`codex_registry.json`, `liturgical_primitives_registry.json`, `EPOCH_PIN.json`, `hooks.json`, `AGENTS.md`, `CHRONICLE.md`, `reports/` ledgers, `CHRONICLE_INDEX.md`, & 3 `SESSION_HANDOFF_*.md` files).

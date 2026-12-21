@@ -4,12 +4,12 @@
 Regression test suite for the Translation Spoke v8.0 Brain Control Plane:
 1. .agents/AGENTS.md byte budget (< 15,500 B), Rules 1..23 completeness, SGC-09/SGC-06a wiring, and zero backslashes.
 2. Progressive-disclosure skills (.agents/skills/*/SKILL.md < 4,000 B + SME-01 alignment) and total .agents/ < 250 KB.
-3. Relocation and sanitization of Audit_Reports/ARTIFACT_REGISTRY.md + CHRONICLE.md Marker 3.0 & Marker 4.0 anchors.
+3. Relocation and sanitization of reports/ARTIFACT_REGISTRY.md + CHRONICLE.md Marker 3.0 & Marker 4.0 anchors.
 4. .agents/scripts/governance_gate.py Line-0 subagent detection & SGC-06a blind-worker run_command denial.
 5. scripts/audit_transcript_trajectory.py Vector 11D SGC-06a post-cohort read_file/view_file & run_command contamination guard.
 6. .agents/hooks.json v8.0 SessionStart + 15s timeout contract & hermetic SessionStart/PreInvocation execution.
 7. Acyclic Step M -> Step S SGC-02 raw-byte SHA-256 & size_bytes parity across _brain/deliverables_manifest.json
-   (100% of Audit_Reports/*.md) and ../Typikon Coded/Data/Inbox/spoke_status/translation.json.
+   (100% of canonical reports/*.md) and ../Typikon Coded/Data/Inbox/spoke_status/translation.json.
 """
 
 from __future__ import annotations
@@ -186,21 +186,21 @@ def test_progressive_disclosure_skills_and_total_agents_budget() -> None:
 
 def test_artifact_registry_relocated_and_sanitized() -> None:
     root_registry = PROJECT_ROOT / "ARTIFACT_REGISTRY.md"
-    relocated_registry = PROJECT_ROOT / "Audit_Reports" / "ARTIFACT_REGISTRY.md"
+    relocated_registry = PROJECT_ROOT / "reports" / "ARTIFACT_REGISTRY.md"
 
     assert not root_registry.exists(), "ARTIFACT_REGISTRY.md must not exist at workspace root (zero root stub)"
-    assert relocated_registry.is_file(), "Audit_Reports/ARTIFACT_REGISTRY.md must exist"
+    assert relocated_registry.is_file(), "reports/ARTIFACT_REGISTRY.md must exist"
 
     raw = relocated_registry.read_bytes()
-    assert b"\x00" not in raw, "Audit_Reports/ARTIFACT_REGISTRY.md must contain zero null bytes (\\x00)"
+    assert b"\x00" not in raw, "reports/ARTIFACT_REGISTRY.md must contain zero null bytes (\\x00)"
     text = raw.decode("utf-8")
     assert "Master Historical Artifact Registry" in text
     assert not HARDCODED_WIN_PATH_RE.search(text), (
-        "Audit_Reports/ARTIFACT_REGISTRY.md must have zero Windows backslash paths"
+        "reports/ARTIFACT_REGISTRY.md must have zero Windows backslash paths"
     )
 
     chronicle_text = (PROJECT_ROOT / "CHRONICLE.md").read_text(encoding="utf-8")
-    assert "Audit_Reports/ARTIFACT_REGISTRY.md" in chronicle_text
+    assert "reports/ARTIFACT_REGISTRY.md" in chronicle_text
     assert "## Chapter 5:" in chronicle_text
     assert "Marker 3.0: Brain Control-Plane & Progressive-Disclosure Overhaul" in chronicle_text
     assert "Marker 4.0: Ecosystem v8.0 Runtime Hook & SGC-09 Governance Seal" in chronicle_text
@@ -730,13 +730,15 @@ def test_runtime_hooks_v8_contract_and_hermetic_session_start(monkeypatch: Any, 
 def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> None:
     from scripts.sync_spoke_status import sync_spoke_status
 
-    # 1. Verify pinned Audit_Reports/ and v9.0 reports/CHRONICLE_INDEX.md + reports/archive_cold/
-    assert (PROJECT_ROOT / "Audit_Reports").is_dir()
+    # 1. Verify consolidated canonical reports/ (zero root split-brain Audit_Reports/) and reports/archive_cold/
+    assert not (PROJECT_ROOT / "Audit_Reports").exists(), (
+        "Root split-brain Audit_Reports/ must be consolidated into canonical reports/"
+    )
+    assert (PROJECT_ROOT / "reports").is_dir()
     assert (PROJECT_ROOT / "reports" / "CHRONICLE_INDEX.md").is_file(), (
         "reports/CHRONICLE_INDEX.md must exist for v9.0 cold-archive indexing"
     )
     assert (PROJECT_ROOT / "reports" / "archive_cold" / "1630_lviv_octoechos_drift_ledger.json").is_file()
-    assert not (PROJECT_ROOT / "Audit_Reports" / "1630_lviv_octoechos_drift_ledger.json").exists()
 
     manifest_path = PROJECT_ROOT / "_brain" / "deliverables_manifest.json"
     assert manifest_path.is_file(), "_brain/deliverables_manifest.json must exist"
@@ -757,19 +759,19 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
         assert entry.get("size_bytes") == len(raw), f"size_bytes mismatch in deliverables_manifest.json for {rel_p}"
         indexed_rel_paths.add(rel_p.lower())
 
-    # Verify 100% of Audit_Reports/*.md (and any reports/*.md / reports/handoffs/*.md) are indexed
-    audit_mds = sorted((PROJECT_ROOT / "Audit_Reports").glob("*.md"))
-    assert len(audit_mds) >= 7
-    assert any(p.name == "SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE.md" for p in audit_mds)
-    for md_p in audit_mds:
-        rel_md = md_p.relative_to(PROJECT_ROOT).as_posix().lower()
-        assert rel_md in indexed_rel_paths, f"Unindexed Audit_Reports markdown deliverable: {rel_md}"
+    # Verify 100% of canonical reports/*.md (and any reports/handoffs/*.md) are indexed
+    report_mds = sorted((PROJECT_ROOT / "reports").glob("*.md"))
+    assert len(report_mds) >= 9
+    assert any(p.name == "SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE.md" for p in report_mds)
+    assert any(p.name == "CHRONICLE_INDEX.md" for p in report_mds)
+    for rmd in report_mds:
+        rel_rmd = rmd.relative_to(PROJECT_ROOT).as_posix().lower()
+        assert rel_rmd in indexed_rel_paths, f"Unindexed report deliverable: {rel_rmd}"
 
-    for sub_glob in ("reports/*.md", "reports/handoffs/*.md"):
-        for rmd in sorted(PROJECT_ROOT.glob(sub_glob)):
-            if rmd.is_file():
-                rel_rmd = rmd.relative_to(PROJECT_ROOT).as_posix().lower()
-                assert rel_rmd in indexed_rel_paths, f"Unindexed report deliverable: {rel_rmd}"
+    for rmd in sorted(PROJECT_ROOT.glob("reports/handoffs/*.md")):
+        if rmd.is_file():
+            rel_rmd = rmd.relative_to(PROJECT_ROOT).as_posix().lower()
+            assert rel_rmd in indexed_rel_paths, f"Unindexed report handoff deliverable: {rel_rmd}"
 
     # 2. Verify ../Typikon Coded/Data/Inbox/spoke_status/translation.json SGC-02 raw-bytes parity
     spoke_status_path = (PROJECTS_ROOT / "Typikon Coded/Data/Inbox/spoke_status/translation.json").resolve()
@@ -784,7 +786,8 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
     assert metrics.get("completed_monuments_count", 0) >= 40
     assert metrics.get("v8_governance_pass_vision_cohorts_dispatched") == 0
     assert metrics.get("deliverables_manifest_total_indexed") == len(deliverables)
-    assert metrics.get("deliverables_manifest_audit_reports_md_indexed") == len(audit_mds)
+    assert metrics.get("deliverables_manifest_audit_reports_md_indexed") == 0
+    assert metrics.get("deliverables_manifest_reports_md_indexed") == len(report_mds)
 
     artifacts = st_obj.get("artifacts") or {}
     assert "deliverables_manifest" in artifacts
@@ -805,7 +808,7 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
     fake_proj = tmp_path / "Projects" / "Translation"
     (fake_proj / "_brain").mkdir(parents=True)
     (fake_proj / ".agents").mkdir(parents=True)
-    (fake_proj / "Audit_Reports").mkdir(parents=True)
+    (fake_proj / "reports").mkdir(parents=True)
     (fake_proj / "Liturgical Monuments").mkdir(parents=True)
     (fake_proj / "data").mkdir(parents=True)
     (fake_proj / "_brain" / "EPOCH_PIN.json").write_text('{"pinned_model_id": "gemini-4-neon-medium"}\n', encoding="utf-8")
@@ -816,11 +819,11 @@ def test_deliverables_manifest_and_spoke_status_sgc02_parity(tmp_path: Path) -> 
         json.dumps({"monuments": {"m1": {"status": "completed"}, "m2": {"status": "paused"}}}),
         encoding="utf-8",
     )
-    (fake_proj / "Audit_Reports" / "ATOMIC_CORPUS_LEDGER.json").write_text(
+    (fake_proj / "reports" / "ATOMIC_CORPUS_LEDGER.json").write_text(
         json.dumps({"total_atomic_units_extracted": 100, "propers_bearing_monuments_count": 1}),
         encoding="utf-8",
     )
-    (fake_proj / "Audit_Reports" / "ATOMIC_CORPUS_LEDGER.md").write_text("# Ledger\n", encoding="utf-8")
+    (fake_proj / "reports" / "ATOMIC_CORPUS_LEDGER.md").write_text("# Ledger\n", encoding="utf-8")
     (fake_proj / "data" / "liturgical_primitives_registry.json").write_text(
         json.dumps({"source_provenance": {"attested_podoben_models_count": 10}}),
         encoding="utf-8",
@@ -906,3 +909,48 @@ def test_edition_sync_and_primitives_cli_dry_run_json_receipts() -> None:
         assert payload.get("status") == "DRY_RUN"
         if expected_sub is not None:
             assert payload.get("subcommand") == expected_sub
+
+
+def test_governance_gate_self_test_and_strict_exit(tmp_path: Path) -> None:
+    """Verifies governance_gate.py --self-test exits 0 and --strict-exit exits 1 on denied worker call."""
+    gate_script = PROJECT_ROOT / ".agents" / "scripts" / "governance_gate.py"
+    self_proc = subprocess.run(
+        [sys.executable, str(gate_script), "--self-test"],
+        cwd=str(PROJECT_ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+    )
+    assert self_proc.returncode == 0, f"--self-test failed: {self_proc.stdout} {self_proc.stderr}"
+    self_payload = json.loads(self_proc.stdout)
+    assert self_payload.get("self_test") == "PASSED"
+
+    brain_root = tmp_path / "brain"
+    worker_cid = "subagent-strict-exit-test"
+    worker_log_dir = brain_root / worker_cid / ".system_generated" / "logs"
+    worker_log_dir.mkdir(parents=True)
+    (worker_log_dir / "transcript_full.jsonl").write_text(
+        json.dumps({
+            "step_index": 0,
+            "source": "SYSTEM",
+            "content": "TARGETED NEON RETRY (Attempt 1/1) for 1895 Dmitrievsky Vol 1 — Cohort 1 (leaves p1..p10).",
+        }) + "\n",
+        encoding="utf-8",
+    )
+    env = dict(**os.environ, ANTIGRAVITY_BRAIN_DIR=str(brain_root))
+    denied_payload = {
+        "conversationId": worker_cid,
+        "toolCall": {"name": "search_web", "args": {"query": "test"}},
+    }
+    strict_proc = subprocess.run(
+        [sys.executable, str(gate_script), "--mode", "pre-tool", "--strict-exit"],
+        input=json.dumps(denied_payload),
+        cwd=str(PROJECT_ROOT),
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        env=env,
+    )
+    assert strict_proc.returncode == 1, f"--strict-exit must return 1 on deny, got {strict_proc.returncode}"
+    strict_out = json.loads(strict_proc.stdout)
+    assert strict_out.get("decision") == "deny"

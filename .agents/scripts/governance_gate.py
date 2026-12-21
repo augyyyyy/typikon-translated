@@ -250,29 +250,83 @@ def _run_ecosystem_hook_in_process(eco_path: str, mode: str, raw_stdin: str) -> 
     return None
 
 
-def main() -> None:
+def _run_self_test() -> int:
+    """Deterministic self-test verifying regex guards, SGC-06a matcher, and hooks.json integrity."""
+    hooks_path = SCRIPT_DIR.parent / "hooks.json"
+    checks: Dict[str, bool] = {}
+    errors: list[str] = []
+
+    checks["network_cmd_re_blocks_curl"] = bool(NETWORK_CMD_RE.search("curl https://example.com"))
+    checks["network_cmd_re_allows_pytest"] = not bool(NETWORK_CMD_RE.search("py -m pytest -q"))
+    checks["regex_gaming_re_blocks_omega_replace"] = bool(
+        REGEX_GAMING_CMD_RE.search("py -c \"s.replace('от', 'ѿ')\"")
+    )
+    checks["sgc06a_blocks_witness_cube"] = _matches_sgc06a_external_discovery(
+        "py ../Shared_Lexicon/query_witness_cube.py --query test"
+    )
+    checks["sgc06a_allows_local_lint"] = not _matches_sgc06a_external_discovery(
+        "py scripts/lint_liturgical_slop.py --help"
+    )
+
+    hooks_ok = False
+    try:
+        hooks_data = json.loads(hooks_path.read_text(encoding="utf-8"))
+        hooks_ok = isinstance(hooks_data, dict) and len(hooks_data) > 0
+    except (OSError, json.JSONDecodeError) as exc:
+        errors.append(f"hooks.json invalid: {exc}")
+    checks["hooks_json_valid"] = hooks_ok
+
+    for name, passed in checks.items():
+        if not passed:
+            errors.append(f"check_failed:{name}")
+
+    ok = len(errors) == 0
+    print(
+        json.dumps(
+            {
+                "self_test": "PASSED" if ok else "FAILED",
+                "checks": checks,
+                "errors": errors,
+            },
+            ensure_ascii=False,
+        )
+    )
+    return 0 if ok else 1
+
+
+def main() -> int:
     parser = argparse.ArgumentParser(add_help=False)
     parser.add_argument("--mode", choices=("pre-tool", "post-tool", "stop"), default="pre-tool")
     parser.add_argument("--unified", action="store_true", default=False)
     parser.add_argument("--ecosystem-hook", default=None)
+    parser.add_argument("--strict-exit", action="store_true", default=False)
+    parser.add_argument("--self-test", action="store_true", default=False)
     cli_args, _ = parser.parse_known_args()
+
+    if cli_args.self_test:
+        return _run_self_test()
+
+    deny_exit = 1 if cli_args.strict_exit else 0
 
     try:
         raw_stdin = sys.stdin.read()
         input_data: Dict[str, Any] = json.loads(raw_stdin) if raw_stdin.strip() else {}
-    except Exception:
+    except Exception as exc:
+        if cli_args.strict_exit:
+            print(json.dumps({"decision": "deny", "reason": f"malformed_stdin_json: {exc}"}))
+            return 1
         print(json.dumps({"decision": "allow"}))
-        return
+        return 0
 
     if cli_args.unified and cli_args.ecosystem_hook and cli_args.mode in ("pre-tool", "stop"):
         eco_res = _run_ecosystem_hook_in_process(cli_args.ecosystem_hook, cli_args.mode, raw_stdin)
         if isinstance(eco_res, dict) and eco_res.get("decision") in ("deny", "continue", "block"):
             print(json.dumps(eco_res, ensure_ascii=False))
-            return
+            return deny_exit if eco_res.get("decision") in ("deny", "block") else 0
 
     if cli_args.mode in ("post-tool", "stop"):
         print(json.dumps({"decision": "allow"}))
-        return
+        return 0
 
     conv_id = str(input_data.get("conversationId") or "")
     last_user_input = str(input_data.get("lastUserInput") or "")
@@ -294,7 +348,7 @@ def main() -> None:
                     "with [illegible] or [lacuna] for Phase 2 Argon review."
                 ),
             }))
-            sys.exit(0)
+            return deny_exit
 
         if tool_name in ("write_file", "edit_file"):
             t_path = str(args.get("Path") or args.get("TargetFile") or "").replace("\\", "/").lower()
@@ -307,7 +361,7 @@ def main() -> None:
                         "Source Text/ and Draft/ using write_file."
                     ),
                 }))
-                sys.exit(0)
+                return deny_exit
             allowed_write = (
                 "/source text/" in t_path
                 or "/draft/" in t_path
@@ -323,7 +377,7 @@ def main() -> None:
                         f"Source Text/, Draft/, or scratch/. Attempted write to '{t_path}' is strictly prohibited."
                     ),
                 }))
-                sys.exit(0)
+                return deny_exit
 
         if tool_name == "run_command":
             cmd_str = str(args.get("CommandLine") or "")
@@ -336,7 +390,7 @@ def main() -> None:
                         "ephemeral_translator subagents are strictly forbidden from executing network/web queries via run_command."
                     ),
                 }))
-                sys.exit(0)
+                return deny_exit
             if REGEX_GAMING_CMD_RE.search(cmd_str):
                 print(json.dumps({
                     "decision": "deny",
@@ -345,7 +399,7 @@ def main() -> None:
                         "Programmatic regex replacement of 'от' -> 'ѿ' is strictly forbidden."
                     ),
                 }))
-                sys.exit(0)
+                return deny_exit
             if any(tok in cmd_low for tok in ("governance_gate.py", "run_small_pause_gate.py", "autonomous_orchestrator.py", "git_index.lock")):
                 print(json.dumps({
                     "decision": "deny",
@@ -354,7 +408,7 @@ def main() -> None:
                         "ephemeral_translator subagents are strictly forbidden from executing or modifying engine gate scripts or lock files."
                     ),
                 }))
-                sys.exit(0)
+                return deny_exit
             if _matches_sgc06a_external_discovery(cmd_str):
                 print(json.dumps({
                     "decision": "deny",
@@ -364,10 +418,11 @@ def main() -> None:
                         "Witness Cube, MuseScore inventory, ecosystem radar, or concordance files."
                     ),
                 }))
-                sys.exit(0)
+                return deny_exit
 
     print(json.dumps({"decision": "allow"}))
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())

@@ -6,9 +6,8 @@ Translation Spoke Acyclic M -> S Manifest & Hub Spoke-Status Synchronizer (v8.0)
 Executes deterministic, stdlib-only two-phase synchronization:
   - Step M (_brain/deliverables_manifest.json):
     Computes raw-byte SHA-256 and size_bytes across all canonical governance,
-    registry, and JSON ledger artifacts plus 100% of Audit_Reports/*.md (and any
-    reports/*.md or reports/handoffs/*.md if present, without creating split-brain
-    Translation/reports/).
+    registry, and JSON ledger artifacts plus 100% of canonical reports/*.md
+    (and any reports/handoffs/*.md or legacy Audit_Reports/*.md if present).
   - Step S (../Typikon Coded/Data/Inbox/spoke_status/translation.json):
     Hydrates live counts from codex_registry.json, ATOMIC_CORPUS_LEDGER.json,
     liturgical_primitives_registry.json, and translation_corpus_manifest.ready.json,
@@ -118,42 +117,42 @@ CORE_DELIVERABLE_SPECS: Tuple[Tuple[str, str, str], ...] = (
     ),
     (
         "ATOMIC_CORPUS_LEDGER_JSON",
-        "Audit_Reports/ATOMIC_CORPUS_LEDGER.json",
+        "reports/ATOMIC_CORPUS_LEDGER.json",
         "Machine-Readable Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger",
     ),
     (
         "CROSS_MONUMENT_TELEMETRY_LEDGER_JSON",
-        "Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.json",
+        "reports/CROSS_MONUMENT_TELEMETRY_LEDGER.json",
         "Machine-Readable Cross-Monument 3-Phase Hybrid Routing & SGC-02 Telemetry Ledger",
     ),
 )
 
 CURATED_REPORT_METADATA: Dict[str, Tuple[str, str]] = {
-    "Audit_Reports/ATOMIC_CORPUS_LEDGER.md": (
+    "reports/ATOMIC_CORPUS_LEDGER.md": (
         "ATOMIC_CORPUS_LEDGER",
         "Cross-Monument Stage-1A Atomic Liturgical Corpus Ledger (0 EXT_*/SAME Orphans)",
     ),
-    "Audit_Reports/CROSS_MONUMENT_TELEMETRY_LEDGER.md": (
+    "reports/CROSS_MONUMENT_TELEMETRY_LEDGER.md": (
         "CROSS_MONUMENT_TELEMETRY_LEDGER",
         "3-Phase Bookend Hybrid Routing & Quality Gate Telemetry Ledger",
     ),
-    "Audit_Reports/ARTIFACT_REGISTRY.md": (
+    "reports/ARTIFACT_REGISTRY.md": (
         "ARTIFACT_REGISTRY",
         "Sanitized Master Historical Artifact Registry (342 Tracked Deliverables)",
     ),
-    "Audit_Reports/41_MONUMENT_ENGINE_PARITY_AND_STRATIFICATION_REPORT.md": (
+    "reports/41_MONUMENT_ENGINE_PARITY_AND_STRATIFICATION_REPORT.md": (
         "ENGINE_PARITY_AND_STRATIFICATION_REPORT",
         "41-Monument Engine Parity, Recensional Stratification, & Quality Gate Audit Report",
     ),
-    "Audit_Reports/SESSION_HANDOFF_1761_POCHAIV_MENAION_CYCLE.md": (
+    "reports/SESSION_HANDOFF_1761_POCHAIV_MENAION_CYCLE.md": (
         "SESSION_HANDOFF_1761_POCHAIV_MENAION_CYCLE",
         "Archival Session Handoff Dossier: 12-Volume 1761 Pochaiv Menaion Cycle Seal",
     ),
-    "Audit_Reports/SESSION_HANDOFF_PROMPT_4_2_GOVERNANCE_AND_PODOBEN_OVERHAUL.md": (
+    "reports/SESSION_HANDOFF_PROMPT_4_2_GOVERNANCE_AND_PODOBEN_OVERHAUL.md": (
         "SESSION_HANDOFF_PROMPT_4_2_GOVERNANCE_AND_PODOBEN_OVERHAUL",
         "Archival Session Handoff Dossier: Internal Governance Overhaul & POD.T1..8.* Normalization (Prompt 4.2)",
     ),
-    "Audit_Reports/SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE.md": (
+    "reports/SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE.md": (
         "SESSION_HANDOFF_PROMPT_8_9_V8_GOVERNANCE_UPGRADE",
         "Archival Session Handoff Dossier: Ecosystem v8.0 Hook Hardening, SessionStart, & SGC-09 Back-Wiring (Prompt 8.9)",
     ),
@@ -347,7 +346,7 @@ def sync_spoke_status(
         else (in_progress_ids[0] if in_progress_ids else (queued_ids[0] if queued_ids else ""))
     )
 
-    ledger_obj = _load_json_dict(root / "Audit_Reports" / "ATOMIC_CORPUS_LEDGER.json")
+    ledger_obj = _load_json_dict(root / "reports" / "ATOMIC_CORPUS_LEDGER.json")
     unit_classes = (
         ledger_obj.get("global_counts_by_unit_class")
         if isinstance(ledger_obj.get("global_counts_by_unit_class"), dict)
@@ -405,9 +404,9 @@ def sync_spoke_status(
 
     artifact_candidates: Tuple[Tuple[str, Path], ...] = (
         ("codex_registry", root / "Liturgical Monuments" / "codex_registry.json"),
-        ("atomic_corpus_ledger_json", root / "Audit_Reports" / "ATOMIC_CORPUS_LEDGER.json"),
-        ("atomic_corpus_ledger_md", root / "Audit_Reports" / "ATOMIC_CORPUS_LEDGER.md"),
-        ("cross_monument_telemetry_ledger_json", root / "Audit_Reports" / "CROSS_MONUMENT_TELEMETRY_LEDGER.json"),
+        ("atomic_corpus_ledger_json", root / "reports" / "ATOMIC_CORPUS_LEDGER.json"),
+        ("atomic_corpus_ledger_md", root / "reports" / "ATOMIC_CORPUS_LEDGER.md"),
+        ("cross_monument_telemetry_ledger_json", root / "reports" / "CROSS_MONUMENT_TELEMETRY_LEDGER.json"),
         ("liturgical_primitives_registry", root / "data" / "liturgical_primitives_registry.json"),
         ("epoch_pin", root / "_brain" / "EPOCH_PIN.json"),
         ("translation_corpus_ready_ticket", ready_ticket_path),
@@ -489,6 +488,7 @@ def sync_spoke_status(
         "spoke_status_path": str(status_out_path),
         "deliverables_indexed": len(manifest_payload["deliverables"]),
         "audit_reports_md_indexed": audit_md_count,
+        "reports_md_indexed": reports_md_count,
         "spoke_status_artifacts_sealed": len(artifacts),
     }
 
@@ -501,7 +501,7 @@ def main() -> None:
     summary = sync_spoke_status()
     print(
         f"[Sync Spoke Status] Step M indexed {summary['deliverables_indexed']} deliverables "
-        f"({summary['audit_reports_md_indexed']} Audit_Reports/*.md) -> "
+        f"({summary['reports_md_indexed']} reports/*.md) -> "
         f"Step S sealed {summary['spoke_status_artifacts_sealed']} artifacts in spoke_status/translation.json."
     )
 

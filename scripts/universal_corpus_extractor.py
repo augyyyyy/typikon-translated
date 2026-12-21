@@ -17,7 +17,7 @@ Emits:
        new propers corpora for Triodion, Pentecostarion, Horologion, Anthologion,
        Liturgikon, and Trebnyk codices)
   3. Final MD/{monument_id}_podoben_grid.{json,md} (for hymnographic/Horologion codices)
-  4. Audit_Reports/ATOMIC_CORPUS_LEDGER.{json,md} (when --all-completed is run)
+  4. reports/ATOMIC_CORPUS_LEDGER.{json,md} (when --all-completed is run)
 
 Schema Compatibility:
   - Shared_Lexicon 4-Shard Primitives Corpus (01_ordinarium_primitives.json ..
@@ -4971,7 +4971,7 @@ def batch_extract_all_completed(sync_hub: bool = False, emit_event: bool = False
         "monuments": summaries,
     }
 
-    audit_dir = PROJECT_ROOT / "Audit_Reports"
+    audit_dir = PROJECT_ROOT / "reports"
     audit_dir.mkdir(parents=True, exist_ok=True)
     ledger_json = audit_dir / "ATOMIC_CORPUS_LEDGER.json"
     ledger_md = audit_dir / "ATOMIC_CORPUS_LEDGER.md"

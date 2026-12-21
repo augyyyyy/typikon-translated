@@ -146,8 +146,11 @@ def audit_structure(
             lang = mon_entry.get("source_language", "")
             if "bilingual" in lang.lower():
                 is_bilingual = True
-        except (KeyError, json.JSONDecodeError, OSError):
-            pass
+        except (KeyError, json.JSONDecodeError, OSError) as exc:
+            print(
+                f"[structural_audit] Warning: failed to read codex_registry.json for {resolved_monument}: {exc}",
+                file=sys.stderr,
+            )
     if "1888_violakis" in filepath.name:
         is_bilingual = True
 

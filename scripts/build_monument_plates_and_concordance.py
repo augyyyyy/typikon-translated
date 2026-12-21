@@ -257,8 +257,11 @@ def build_editorial_concordance(monument_id: str) -> Path:
                 hits = rec_rep["hits_by_recension"].get(rk, 0)
                 lines.append(f"| `{rk}` | {hits} | {score:.2f}% |")
             lines.append("")
-    except (OSError, KeyError, json.JSONDecodeError):
-        pass
+    except (OSError, KeyError, json.JSONDecodeError) as exc:
+        print(
+            f"[Plates & Concordance] Warning: recension affinity audit skipped for {monument_id}: {exc}",
+            file=sys.stderr,
+        )
 
     # Attested Podoben cross-reference (read-only from data/byzantine_automela_concordance.json)
     pod_grid_path = final_md_dir / f"{monument_id}_podoben_grid.json"
@@ -290,8 +293,11 @@ def build_editorial_concordance(monument_id: str) -> Path:
                     slav_fmt = f"(*{slav}*)" if slav else "-"
                     lines.append(f"| `{pid}` | {tone} | {slav_fmt} | {grk} | {cnt} |")
                 lines.append("")
-        except (OSError, json.JSONDecodeError, KeyError):
-            pass
+        except (OSError, json.JSONDecodeError, KeyError) as exc:
+            print(
+                f"[Plates & Concordance] Warning: podoben concordance section skipped for {monument_id}: {exc}",
+                file=sys.stderr,
+            )
 
     # Archival repository sigla cited in footnotes
     fn_file = next((p for p in final_md_dir.glob("*footnote*.md") if p.is_file()), None)
